@@ -1,25 +1,10 @@
 {
   "kind": "security-watch",
-  "as_of_utc": "2026-12-07T05:59:49Z",
-  "cold_start": true,
-  "state_load_error": "no prior state (first run in a7-feeds)",
-  "new_count": 1,
-  "items": [
-    {
-      "source": "osv",
-      "kind": "watch",
-      "id": "GHSA-69x8-hrgq-fjj8",
-      "packages": [
-        "litellm"
-      ],
-      "modified": "2026-12-06T02:11:21.355631Z",
-      "url": "https://osv.dev/vulnerability/GHSA-69x8-hrgq-fjj8",
-      "summary": "LiteLLM: Password hash exposure and pass-the-hash authentication bypass",
-      "aliases": [
-        "CVE-2026-145676"
-      ]
-    }
-  ],
+  "as_of_utc": "2026-12-07T18:59:00Z",
+  "cold_start": false,
+  "state_load_error": null,
+  "new_count": 0,
+  "items": [],
   "checks": {
     "ghsa_pip": {
       "status": 200,
@@ -49,8 +34,8 @@
     },
     "kev": {
       "status": 200,
-      "n_total": 1814,
-      "new_since_last_run_all_vendors": 22,
+      "n_total": 1815,
+      "new_since_last_run_all_vendors": 1,
       "error": null
     }
   },

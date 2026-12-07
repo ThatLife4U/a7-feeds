@@ -1,16 +1,280 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-06 21:59:43 PT",
-  "fetched_at_utc": "2026-12-07T05:59:43Z",
+  "fetched_at_pt": "2026-12-07 10:58:54 PT",
+  "fetched_at_utc": "2026-12-07T18:58:54Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
     {
+      "id": "2612.06252",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "published_at": "2026-12-02T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "xinyue-zhu",
+      "url": "https://huggingface.co/papers/2612.06252"
+    },
+    {
+      "id": "2612.07598",
+      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "marik0",
+      "url": "https://huggingface.co/papers/2612.07598"
+    },
+    {
+      "id": "2612.06478",
+      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+      "published_at": "2026-12-02T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "QiLong26",
+      "url": "https://huggingface.co/papers/2612.06478"
+    },
+    {
+      "id": "2612.06945",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "jasperburns",
+      "url": "https://huggingface.co/papers/2612.06945"
+    },
+    {
+      "id": "2612.07837",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "ameroyer",
+      "url": "https://huggingface.co/papers/2612.07837"
+    },
+    {
+      "id": "2612.07857",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "humain2",
+      "url": "https://huggingface.co/papers/2612.07857"
+    },
+    {
+      "id": "2612.07718",
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "alemiaschi",
+      "url": "https://huggingface.co/papers/2612.07718"
+    },
+    {
+      "id": "2612.07331",
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 7,
+      "submitted_by": "kkt94",
+      "url": "https://huggingface.co/papers/2612.07331"
+    },
+    {
+      "id": "2611.02509",
+      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 7,
+      "submitted_by": "kkt94",
+      "url": "https://huggingface.co/papers/2611.02509"
+    },
+    {
+      "id": "2612.06851",
+      "title": "Asynchronous Agentic Poisoning",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 11,
+      "submitted_by": "bigglesworthnotcat",
+      "url": "https://huggingface.co/papers/2612.06851"
+    },
+    {
+      "id": "2612.04585",
+      "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+      "published_at": "2026-12-01T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "tiangexiang",
+      "url": "https://huggingface.co/papers/2612.04585"
+    },
+    {
+      "id": "2612.05419",
+      "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
+      "published_at": "2026-12-02T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "Lehoi",
+      "url": "https://huggingface.co/papers/2612.05419"
+    },
+    {
+      "id": "2612.00541",
+      "title": "A symplectic genus 2 surface in an exotic CP^2#2mathbb{CP}^2 with simply connected complement",
+      "published_at": "2026-11-29T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "Lehoi",
+      "url": "https://huggingface.co/papers/2612.00541"
+    },
+    {
+      "id": "2612.06456",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "published_at": "2026-12-02T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "afshinsadeghi",
+      "url": "https://huggingface.co/papers/2612.06456"
+    },
+    {
+      "id": "2612.07985",
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 4,
+      "submitted_by": "haofeixu",
+      "url": "https://huggingface.co/papers/2612.07985"
+    },
+    {
+      "id": "2612.05699",
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "published_at": "2026-12-02T19:00:00.000Z",
+      "upvotes": 21,
+      "submitted_by": "zecongtanghku",
+      "url": "https://huggingface.co/papers/2612.05699"
+    },
+    {
+      "id": "2612.04855",
+      "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+      "published_at": "2026-12-02T19:00:00.000Z",
+      "upvotes": 3,
+      "submitted_by": "weikaih",
+      "url": "https://huggingface.co/papers/2612.04855"
+    },
+    {
+      "id": "2611.39249",
+      "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+      "published_at": "2026-11-28T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "berkegokmen1",
+      "url": "https://huggingface.co/papers/2611.39249"
+    },
+    {
+      "id": "2611.33165",
+      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+      "published_at": "2026-10-03T20:00:00.000Z",
+      "upvotes": 6,
+      "submitted_by": "CharlesArnal",
+      "url": "https://huggingface.co/papers/2611.33165"
+    },
+    {
+      "id": "2612.06960",
+      "title": "Motion-Language Alignment Without Paired Motion-Text Supervision",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "KanameYOkoYAMA",
+      "url": "https://huggingface.co/papers/2612.06960"
+    },
+    {
+      "id": "2612.03691",
+      "title": "EventWorld: Forecasting Future Geometry from Events Alone",
+      "published_at": "2026-12-01T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "yanjunhao",
+      "url": "https://huggingface.co/papers/2612.03691"
+    },
+    {
+      "id": "2611.35696",
+      "title": "One2multi Learning",
+      "published_at": "2026-11-25T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "hengtian",
+      "url": "https://huggingface.co/papers/2611.35696"
+    },
+    {
+      "id": "2611.36923",
+      "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
+      "published_at": "2026-11-26T19:00:00.000Z",
+      "upvotes": 5,
+      "submitted_by": "leesuyun",
+      "url": "https://huggingface.co/papers/2611.36923"
+    },
+    {
+      "id": "2612.02063",
+      "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
+      "published_at": "2026-11-30T19:00:00.000Z",
+      "upvotes": 2,
+      "submitted_by": "muwing",
+      "url": "https://huggingface.co/papers/2612.02063"
+    },
+    {
+      "id": "2612.02298",
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "published_at": "2026-11-30T19:00:00.000Z",
+      "upvotes": 11,
+      "submitted_by": "AlexLovesAI",
+      "url": "https://huggingface.co/papers/2612.02298"
+    },
+    {
+      "id": "2611.40739",
+      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+      "published_at": "2026-11-29T19:00:00.000Z",
+      "upvotes": 14,
+      "submitted_by": "zzhugging",
+      "url": "https://huggingface.co/papers/2611.40739"
+    },
+    {
+      "id": "2612.07080",
+      "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "NKUMason",
+      "url": "https://huggingface.co/papers/2612.07080"
+    },
+    {
+      "id": "2612.05610",
+      "title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
+      "published_at": "2026-12-02T19:00:00.000Z",
+      "upvotes": 7,
+      "submitted_by": "royve",
+      "url": "https://huggingface.co/papers/2612.05610"
+    },
+    {
+      "id": "2611.38708",
+      "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+      "published_at": "2026-11-27T19:00:00.000Z",
+      "upvotes": 10,
+      "submitted_by": "pstoehr",
+      "url": "https://huggingface.co/papers/2611.38708"
+    },
+    {
+      "id": "2612.07941",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 12,
+      "submitted_by": "kdwon",
+      "url": "https://huggingface.co/papers/2612.07941"
+    },
+    {
+      "id": "2612.07087",
+      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+      "published_at": "2026-12-03T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "huangjy-pku",
+      "url": "https://huggingface.co/papers/2612.07087"
+    },
+    {
+      "id": "2612.06392",
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "published_at": "2026-12-02T19:00:00.000Z",
+      "upvotes": 17,
+      "submitted_by": "gogoduan",
+      "url": "https://huggingface.co/papers/2612.06392"
+    },
+    {
+      "id": "2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "published_at": "2026-12-01T19:00:00.000Z",
+      "upvotes": 79,
+      "submitted_by": "mayingpeng",
+      "url": "https://huggingface.co/papers/2612.04464"
+    },
+    {
       "id": "2612.05000",
       "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
       "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 15,
+      "upvotes": 22,
       "submitted_by": "imnotyinbo",
       "url": "https://huggingface.co/papers/2612.05000"
     },
@@ -26,7 +290,7 @@
       "id": "2612.01730",
       "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
       "published_at": "2026-11-30T19:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 5,
       "submitted_by": "hywslxh",
       "url": "https://huggingface.co/papers/2612.01730"
     },
@@ -42,7 +306,7 @@
       "id": "2611.35062",
       "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
       "published_at": "2026-11-24T19:00:00.000Z",
-      "upvotes": 15,
+      "upvotes": 30,
       "submitted_by": "JohnnyZ666",
       "url": "https://huggingface.co/papers/2611.35062"
     },
@@ -50,7 +314,7 @@
       "id": "2612.07628",
       "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
       "published_at": "2026-12-03T19:00:00.000Z",
-      "upvotes": 19,
+      "upvotes": 28,
       "submitted_by": "sisyphm",
       "url": "https://huggingface.co/papers/2612.07628"
     },
@@ -58,7 +322,7 @@
       "id": "2612.05284",
       "title": "Robots Should Not Start Over",
       "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 17,
       "submitted_by": "yukangcao",
       "url": "https://huggingface.co/papers/2612.05284"
     },
@@ -66,7 +330,7 @@
       "id": "2612.06455",
       "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
       "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 11,
       "submitted_by": "KunlunZhu",
       "url": "https://huggingface.co/papers/2612.06455"
     },
@@ -74,7 +338,7 @@
       "id": "2612.07890",
       "title": "CodeV: Taming Video Generation via Agentic Coding",
       "published_at": "2026-12-03T19:00:00.000Z",
-      "upvotes": 27,
+      "upvotes": 36,
       "submitted_by": "wxli318",
       "url": "https://huggingface.co/papers/2612.07890"
     },
@@ -82,7 +346,7 @@
       "id": "2612.05783",
       "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
       "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 21,
       "submitted_by": "ZeyuJiang1",
       "url": "https://huggingface.co/papers/2612.05783"
     },
@@ -90,7 +354,7 @@
       "id": "2612.07271",
       "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
       "published_at": "2026-12-03T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 18,
       "submitted_by": "GJZhang",
       "url": "https://huggingface.co/papers/2612.07271"
     },
@@ -98,7 +362,7 @@
       "id": "2612.07395",
       "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
       "published_at": "2026-12-03T19:00:00.000Z",
-      "upvotes": 24,
+      "upvotes": 45,
       "submitted_by": "MiniMax-AI",
       "url": "https://huggingface.co/papers/2612.07395"
     },
@@ -106,39 +370,15 @@
       "id": "2611.31397",
       "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
       "published_at": "2026-11-22T19:00:00.000Z",
-      "upvotes": 12,
+      "upvotes": 13,
       "submitted_by": "hangke",
       "url": "https://huggingface.co/papers/2611.31397"
-    },
-    {
-      "id": "2611.38624",
-      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
-      "published_at": "2026-11-27T19:00:00.000Z",
-      "upvotes": 10,
-      "submitted_by": "kyfafyd",
-      "url": "https://huggingface.co/papers/2611.38624"
-    },
-    {
-      "id": "2611.38824",
-      "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
-      "published_at": "2026-11-27T19:00:00.000Z",
-      "upvotes": 10,
-      "submitted_by": "kyfafyd",
-      "url": "https://huggingface.co/papers/2611.38824"
-    },
-    {
-      "id": "2611.38651",
-      "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
-      "published_at": "2026-11-27T19:00:00.000Z",
-      "upvotes": 8,
-      "submitted_by": "kyfafyd",
-      "url": "https://huggingface.co/papers/2611.38651"
     },
     {
       "id": "2612.03822",
       "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
       "published_at": "2026-12-01T19:00:00.000Z",
-      "upvotes": 20,
+      "upvotes": 24,
       "submitted_by": "zbhpku",
       "url": "https://huggingface.co/papers/2612.03822"
     },
@@ -146,7 +386,7 @@
       "id": "2611.34292",
       "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
       "published_at": "2026-11-24T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "Eurayka",
       "url": "https://huggingface.co/papers/2611.34292"
     },
@@ -162,249 +402,9 @@
       "id": "2612.04936",
       "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
       "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 23,
+      "upvotes": 26,
       "submitted_by": "Leavingseason",
       "url": "https://huggingface.co/papers/2612.04936"
-    },
-    {
-      "id": "2610.10703",
-      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
-      "published_at": "2026-11-20T19:00:00.000Z",
-      "upvotes": 0,
-      "submitted_by": "happyPHD",
-      "url": "https://huggingface.co/papers/2610.10703"
-    },
-    {
-      "id": "2612.02599",
-      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-      "published_at": "2026-11-30T19:00:00.000Z",
-      "upvotes": 1,
-      "submitted_by": "ugrino",
-      "url": "https://huggingface.co/papers/2612.02599"
-    },
-    {
-      "id": "2612.06280",
-      "title": "IPE: Inverse Physics Engine for Video",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 2,
-      "submitted_by": "NeutrinoLiu",
-      "url": "https://huggingface.co/papers/2612.06280"
-    },
-    {
-      "id": "2612.06207",
-      "title": "Diffusion-Based View Synthesis Revisited",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 8,
-      "submitted_by": "NeutrinoLiu",
-      "url": "https://huggingface.co/papers/2612.06207"
-    },
-    {
-      "id": "2612.04874",
-      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 10,
-      "submitted_by": "codezakh",
-      "url": "https://huggingface.co/papers/2612.04874"
-    },
-    {
-      "id": "2612.02295",
-      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
-      "published_at": "2026-11-29T19:00:00.000Z",
-      "upvotes": 2,
-      "submitted_by": "Rituraj19",
-      "url": "https://huggingface.co/papers/2612.02295"
-    },
-    {
-      "id": "2611.33145",
-      "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
-      "published_at": "2026-11-23T19:00:00.000Z",
-      "upvotes": 4,
-      "submitted_by": "Dyfcalid",
-      "url": "https://huggingface.co/papers/2611.33145"
-    },
-    {
-      "id": "2603.26738",
-      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
-      "published_at": "2026-12-01T19:00:00.000Z",
-      "upvotes": 3,
-      "submitted_by": "Feng613",
-      "url": "https://huggingface.co/papers/2603.26738"
-    },
-    {
-      "id": "2611.36740",
-      "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
-      "published_at": "2026-11-26T19:00:00.000Z",
-      "upvotes": 0,
-      "submitted_by": "akgokce",
-      "url": "https://huggingface.co/papers/2611.36740"
-    },
-    {
-      "id": "2612.06161",
-      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 6,
-      "submitted_by": "milkkarten",
-      "url": "https://huggingface.co/papers/2612.06161"
-    },
-    {
-      "id": "2612.02533",
-      "title": "A possible path towards intelligence",
-      "published_at": "2026-11-30T19:00:00.000Z",
-      "upvotes": 0,
-      "submitted_by": "catrugenberger",
-      "url": "https://huggingface.co/papers/2612.02533"
-    },
-    {
-      "id": "2612.04123",
-      "title": "Variable-size Discovery and Representation of Atomic Propositions",
-      "published_at": "2026-12-01T19:00:00.000Z",
-      "upvotes": 10,
-      "submitted_by": "francescoortame",
-      "url": "https://huggingface.co/papers/2612.04123"
-    },
-    {
-      "id": "2612.03699",
-      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
-      "published_at": "2026-12-01T19:00:00.000Z",
-      "upvotes": 2,
-      "submitted_by": "shamangary",
-      "url": "https://huggingface.co/papers/2612.03699"
-    },
-    {
-      "id": "2612.05100",
-      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 2,
-      "submitted_by": "sznnzs",
-      "url": "https://huggingface.co/papers/2612.05100"
-    },
-    {
-      "id": "2612.06318",
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 12,
-      "submitted_by": "yulunliu",
-      "url": "https://huggingface.co/papers/2612.06318"
-    },
-    {
-      "id": "2612.04759",
-      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 2,
-      "submitted_by": "laputazz",
-      "url": "https://huggingface.co/papers/2612.04759"
-    },
-    {
-      "id": "2612.04567",
-      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-      "published_at": "2026-12-01T19:00:00.000Z",
-      "upvotes": 1,
-      "submitted_by": "xuefeng-xu",
-      "url": "https://huggingface.co/papers/2612.04567"
-    },
-    {
-      "id": "2612.05810",
-      "title": "Probabilistic Transformers for Generative Models",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 15,
-      "submitted_by": "hyunsoolee",
-      "url": "https://huggingface.co/papers/2612.05810"
-    },
-    {
-      "id": "2612.06003",
-      "title": "Towards Training Your Language Flow Model from Scratch",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 8,
-      "submitted_by": "kabachuha",
-      "url": "https://huggingface.co/papers/2612.06003"
-    },
-    {
-      "id": "2612.04520",
-      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
-      "published_at": "2026-12-01T19:00:00.000Z",
-      "upvotes": 1,
-      "submitted_by": "Mapika",
-      "url": "https://huggingface.co/papers/2612.04520"
-    },
-    {
-      "id": "2611.40308",
-      "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 3,
-      "submitted_by": "lmsdss",
-      "url": "https://huggingface.co/papers/2611.40308"
-    },
-    {
-      "id": "2612.05462",
-      "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 1,
-      "submitted_by": "gferetzakis",
-      "url": "https://huggingface.co/papers/2612.05462"
-    },
-    {
-      "id": "2612.05855",
-      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 0,
-      "submitted_by": "abdurad",
-      "url": "https://huggingface.co/papers/2612.05855"
-    },
-    {
-      "id": "2611.38866",
-      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
-      "published_at": "2026-11-27T19:00:00.000Z",
-      "upvotes": 13,
-      "submitted_by": "gwkrsrch",
-      "url": "https://huggingface.co/papers/2611.38866"
-    },
-    {
-      "id": "2612.06254",
-      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 6,
-      "submitted_by": "mpapucci",
-      "url": "https://huggingface.co/papers/2612.06254"
-    },
-    {
-      "id": "2612.02323",
-      "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
-      "published_at": "2026-11-30T19:00:00.000Z",
-      "upvotes": 1,
-      "submitted_by": "glhr",
-      "url": "https://huggingface.co/papers/2612.02323"
-    },
-    {
-      "id": "2612.06090",
-      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
-      "published_at": "2026-12-02T19:00:00.000Z",
-      "upvotes": 6,
-      "submitted_by": "hxma",
-      "url": "https://huggingface.co/papers/2612.06090"
-    },
-    {
-      "id": "2612.03276",
-      "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
-      "published_at": "2026-12-01T19:00:00.000Z",
-      "upvotes": 3,
-      "submitted_by": "zhehuderek",
-      "url": "https://huggingface.co/papers/2612.03276"
-    },
-    {
-      "id": "2611.41408",
-      "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
-      "published_at": "2026-11-29T19:00:00.000Z",
-      "upvotes": 13,
-      "submitted_by": "hiberrrr",
-      "url": "https://huggingface.co/papers/2611.41408"
-    },
-    {
-      "id": "2611.40816",
-      "title": "ZoomLynx: Learning to Zoom In on What Matters",
-      "published_at": "2026-11-29T19:00:00.000Z",
-      "upvotes": 11,
-      "submitted_by": "Skywalker0410",
-      "url": "https://huggingface.co/papers/2611.40816"
     }
   ],
   "error": null,

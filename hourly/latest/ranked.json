@@ -98,21 +98,51 @@
         "id": "2612.05000",
         "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
         "url": "https://huggingface.co/papers/2612.05000",
-        "score": 2.417,
+        "score": 2.767,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 15
+        "upvotes": 22
       },
       {
-        "id": "2612.03276",
-        "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
-        "url": "https://huggingface.co/papers/2612.03276",
-        "score": 2.15,
+        "id": "2612.07331",
+        "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+        "url": "https://huggingface.co/papers/2612.07331",
+        "score": 2.35,
         "terms": [
-          "self_improvement:self-improv"
+          "mcp_security:jailbreak"
         ],
-        "upvotes": 3
+        "upvotes": 7
+      },
+      {
+        "id": "2611.33165",
+        "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+        "url": "https://huggingface.co/papers/2611.33165",
+        "score": 2.3,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "upvotes": 6
+      },
+      {
+        "id": "2612.02298",
+        "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+        "url": "https://huggingface.co/papers/2612.02298",
+        "score": 2.217,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "upvotes": 11
+      },
+      {
+        "id": "2612.06455",
+        "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+        "url": "https://huggingface.co/papers/2612.06455",
+        "score": 2.217,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "upvotes": 11
       },
       {
         "id": "2612.03336",
@@ -125,52 +155,32 @@
         "upvotes": 8
       },
       {
-        "id": "2612.06455",
-        "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-        "url": "https://huggingface.co/papers/2612.06455",
-        "score": 2.067,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "upvotes": 8
-      },
-      {
-        "id": "2610.10703",
-        "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
-        "url": "https://huggingface.co/papers/2610.10703",
+        "id": "2612.07857",
+        "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+        "url": "https://huggingface.co/papers/2612.07857",
         "score": 2.0,
         "terms": [
-          "agent_evals:benchmark"
+          "self_improvement:self-evolv"
         ],
         "upvotes": 0
       },
       {
-        "id": "2612.06161",
-        "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-        "url": "https://huggingface.co/papers/2612.06161",
-        "score": 1.967,
+        "id": "2612.06945",
+        "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+        "url": "https://huggingface.co/papers/2612.06945",
+        "score": 1.667,
         "terms": [
-          "time_horizon:long-horizon"
+          "multi_agent:multi-agent"
         ],
-        "upvotes": 6
+        "upvotes": 0
       },
       {
-        "id": "2612.04567",
-        "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-        "url": "https://huggingface.co/papers/2612.04567",
-        "score": 1.383,
-        "terms": [
-          "memory:retrieval"
-        ],
-        "upvotes": 1
-      },
-      {
-        "id": "2603.26738",
-        "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
-        "url": "https://huggingface.co/papers/2603.26738",
+        "id": "2611.02509",
+        "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+        "url": "https://huggingface.co/papers/2611.02509",
         "score": 0.0,
         "terms": [],
-        "upvotes": 3
+        "upvotes": 7
       },
       {
         "id": "2611.31397",
@@ -178,15 +188,7 @@
         "url": "https://huggingface.co/papers/2611.31397",
         "score": 0.0,
         "terms": [],
-        "upvotes": 12
-      },
-      {
-        "id": "2611.33145",
-        "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
-        "url": "https://huggingface.co/papers/2611.33145",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 4
+        "upvotes": 13
       }
     ],
     "github_trending": [
@@ -199,45 +201,47 @@
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 1580
+        "stars": 1585
       },
       {
-        "id": "wrong-nebula/forma",
+        "id": "wrong-nebula/sculta",
         "title": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
-        "url": "https://github.com/wrong-nebula/forma",
-        "score": 3.22,
+        "url": "https://github.com/wrong-nebula/sculta",
+        "score": 3.229,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 11620
+        "stars": 12504
       },
       {
         "id": "mxhm11cr/WSM",
         "title": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
         "url": "https://github.com/mxhm11cr/WSM",
-        "score": 2.099,
+        "score": 2.108,
         "terms": [
           "harness:runtime"
         ],
-        "stars": 4588
+        "stars": 4948
       },
       {
         "id": "openai/mcpfs",
         "title": "MCP Filesystem Tools",
         "url": "https://github.com/openai/mcpfs",
-        "score": 2.027,
+        "score": 2.04,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2658
+        "stars": 2918
       },
       {
-        "id": "3kh0/portal-2",
-        "title": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
-        "url": "https://github.com/3kh0/portal-2",
-        "score": 0.0,
-        "terms": [],
-        "stars": 671
+        "id": "sarvarbekabdupattoyev/dictator-win",
+        "title": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "score": 1.874,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 817
       },
       {
         "id": "DimitriFourny/vibeOS",
@@ -245,7 +249,7 @@
         "url": "https://github.com/DimitriFourny/vibeOS",
         "score": 0.0,
         "terms": [],
-        "stars": 786
+        "stars": 849
       },
       {
         "id": "EchoStretch/kstuff-ng",
@@ -253,7 +257,7 @@
         "url": "https://github.com/EchoStretch/kstuff-ng",
         "score": 0.0,
         "terms": [],
-        "stars": 1221
+        "stars": 1244
       },
       {
         "id": "Futureppo/fuck_baidunetdisk",
@@ -261,7 +265,7 @@
         "url": "https://github.com/Futureppo/fuck_baidunetdisk",
         "score": 0.0,
         "terms": [],
-        "stars": 1315
+        "stars": 1374
       },
       {
         "id": "HKUDS/Game-Anything",
@@ -269,7 +273,7 @@
         "url": "https://github.com/HKUDS/Game-Anything",
         "score": 0.0,
         "terms": [],
-        "stars": 1061
+        "stars": 2133
       },
       {
         "id": "LumineResearch/Lumine2",
@@ -277,7 +281,7 @@
         "url": "https://github.com/LumineResearch/Lumine2",
         "score": 0.0,
         "terms": [],
-        "stars": 1073
+        "stars": 1325
       }
     ]
   },
@@ -288,7 +292,7 @@
   },
   "n_nonzero": {
     "arxiv": 5,
-    "hf_papers": 7,
-    "github_trending": 4
+    "hf_papers": 8,
+    "github_trending": 5
   }
 }

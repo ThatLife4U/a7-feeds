@@ -3,68 +3,68 @@
  "cadence": "hourly",
  "status": "ok",
  "n": 50,
- "prev_n": "NOT_FOUND",
+ "prev_n": 50,
  "error": null,
- "first_run": true,
- "n_changes": 50,
+ "first_run": false,
+ "n_changes": 33,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.05000",
-   "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars"
+   "key": "2612.06252",
+   "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"
   },
   {
    "kind": "new",
-   "key": "2612.04093",
-   "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?"
+   "key": "2612.07598",
+   "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears"
   },
   {
    "kind": "new",
-   "key": "2612.01730",
-   "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence"
+   "key": "2612.06478",
+   "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding"
   },
   {
    "kind": "new",
-   "key": "2612.03336",
-   "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents"
+   "key": "2612.06945",
+   "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems"
   },
   {
    "kind": "new",
-   "key": "2611.35062",
-   "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds"
+   "key": "2612.07837",
+   "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information"
   },
   {
    "kind": "new",
-   "key": "2612.07628",
-   "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game"
+   "key": "2612.07857",
+   "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents"
   },
   {
    "kind": "new",
-   "key": "2612.05284",
-   "title": "Robots Should Not Start Over"
+   "key": "2612.07718",
+   "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces"
   },
   {
    "kind": "new",
-   "key": "2612.06455",
-   "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems"
+   "key": "2612.07331",
+   "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models"
   },
   {
    "kind": "new",
-   "key": "2612.07890",
-   "title": "CodeV: Taming Video Generation via Agentic Coding"
+   "key": "2611.02509",
+   "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open"
   },
   {
    "kind": "new",
-   "key": "2612.05783",
-   "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions"
+   "key": "2612.06851",
+   "title": "Asynchronous Agentic Poisoning"
   }
  ],
  "extra": {
-  "n_new": 50,
-  "rolling_72h": 50
+  "n_new": 33,
+  "rolling_72h": 83
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-07T05:59:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760323293"
+ "at_utc": "2026-12-07T18:59:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47896961885"
 }

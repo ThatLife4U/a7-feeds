@@ -3,68 +3,28 @@
  "cadence": "hourly",
  "status": "ok",
  "n": 25,
- "prev_n": "NOT_FOUND",
+ "prev_n": 25,
  "error": null,
- "first_run": true,
- "n_changes": 25,
+ "first_run": false,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "wrong-nebula/forma",
+   "key": "wrong-nebula/sculta",
    "title": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
    "kind": "new",
-   "key": "larpcity/larp",
-   "title": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets"
-  },
-  {
-   "kind": "new",
-   "key": "mxhm11cr/WSM",
-   "title": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
-  },
-  {
-   "kind": "new",
-   "key": "openai/mcpfs",
-   "title": "MCP Filesystem Tools"
-  },
-  {
-   "kind": "new",
-   "key": "ibelick/skills",
-   "title": "Making things with agents."
-  },
-  {
-   "kind": "new",
-   "key": "luka0x12/Lyra",
-   "title": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT"
-  },
-  {
-   "kind": "new",
-   "key": "okimesem1983/blender-ai-mcp-addon",
-   "title": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op"
-  },
-  {
-   "kind": "new",
-   "key": "Futureppo/fuck_baidunetdisk",
-   "title": "去你妈的限速，百度网盘不限速下载！"
-  },
-  {
-   "kind": "new",
-   "key": "paipiange/uncensored-nsfw-ai-zh",
-   "title": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
-  },
-  {
-   "kind": "new",
-   "key": "EchoStretch/kstuff-ng",
+   "key": "MiniMax-AI/MFlashKV",
    "title": ""
   }
  ],
  "extra": {
-  "n_new": 25,
-  "rolling_72h": 25
+  "n_new": 2,
+  "rolling_72h": 27
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-07T05:59:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760323293"
+ "at_utc": "2026-12-07T18:59:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47896961885"
 }

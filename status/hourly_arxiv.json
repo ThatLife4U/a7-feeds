@@ -3,68 +3,17 @@
  "cadence": "hourly",
  "status": "ok",
  "n": 40,
- "prev_n": "NOT_FOUND",
+ "prev_n": 40,
  "error": null,
- "first_run": true,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.07984v1",
-   "title": "Predicting Final Model Behavior with Function Coordinates is Feasible"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07980v1",
-   "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07974v1",
-   "title": "What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07960v1",
-   "title": "Shoal: Hundreds of docked ligands per second on a single GPU"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07950v1",
-   "title": "Manifold-Weighted Neural Networks"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07943v1",
-   "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07941v1",
-   "title": "Denoising Predictive Coding: End-to-End Generative World Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07937v1",
-   "title": "The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07929v1",
-   "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07928v1",
-   "title": "Debiasing Functions of Multiple Private Statistics in Postprocessing"
-  }
- ],
+ "first_run": false,
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
+  "n_new": 0,
   "rolling_72h": 40
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-07T05:59:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760323293"
+ "at_utc": "2026-12-07T18:59:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47896961885"
 }
