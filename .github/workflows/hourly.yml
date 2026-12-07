@@ -1,0 +1,48 @@
+name: hourly public feeds (arXiv, HF papers, GitHub search, security watch, ranking) - migrated from a7-runner
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hourly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checkout data branch
+        run: bash collect/data_branch.sh checkout
+      - name: Fetch public feeds
+        run: python feeds/fetch_all.py
+      - name: Feed ranking + security watch
+        continue-on-error: true
+        env:
+          A7_SEC_STATE: data/hourly/security/state.json
+        run: |
+          python feeds/rank_feeds.py
+          python security/security_watch.py
+      - name: Publish to data/hourly (latest + 72h rolling) + status
+        id: publish
+        continue-on-error: true
+        run: python collect/rolling.py data
+      - name: Rebuild digest
+        run: python collect/collect.py --digest-only --data data
+      - name: Push data branch
+        run: bash collect/data_branch.sh push "hourly ${{ github.run_id }}"
+      - name: Selftest
+        if: steps.publish.outcome != 'success'
+        run: |
+          echo "hourly regression; see publish step"
+          exit 1

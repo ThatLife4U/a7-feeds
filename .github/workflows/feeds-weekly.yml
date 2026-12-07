@@ -1,0 +1,37 @@
+name: feeds-weekly (Semantic Scholar citations, Epoch AI models, OpenReview)
+
+on:
+  schedule:
+    - cron: "51 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checkout data branch
+        run: bash collect/data_branch.sh checkout
+      - name: Collect (weekly)
+        id: collect
+        continue-on-error: true
+        run: python collect/collect.py --cadence weekly --data data
+      - name: Push data branch
+        run: bash collect/data_branch.sh push "feeds-weekly ${{ github.run_id }}"
+      - name: Selftest (fail if a source that had items now returns empty/error)
+        if: steps.collect.outcome != 'success'
+        run: |
+          echo "collector exit was non-zero; see 'Collect' log (SELFTEST FAIL line lists regressed sources)"
+          exit 1
