@@ -1,0 +1,9 @@
+{
+  "schema": "a7-mcp-targets-v1",
+  "note": "Pinned manifest of public MCP servers to scan with Cisco mcp-scanner (YARA analyzer only, no keys). Servers are launched over stdio on an ephemeral runner step that has no repo token. Add targets by PR only; versions are pins, bump deliberately.",
+  "targets": [
+    {"name": "mcp-server-fetch", "pypi": "mcp-server-fetch", "version": "2026.12.5"},
+    {"name": "mcp-server-time", "pypi": "mcp-server-time", "version": "2026.12.5"}
+  ],
+  "static_fixtures": ["security/fixtures/poisoned-tools.json"]
+}
