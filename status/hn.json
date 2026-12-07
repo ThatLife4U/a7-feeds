@@ -1,0 +1,16 @@
+{
+ "source": "hn",
+ "cadence": "6h",
+ "status": "ok",
+ "n": 10,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 10,
+ "changes": [],
+ "extra": {},
+ "regressed": false,
+ "secs": 0.3,
+ "at_utc": "2026-12-07T05:54:47Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759747864"
+}
