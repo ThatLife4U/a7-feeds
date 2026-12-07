@@ -1,0 +1,24 @@
+{
+  "schema": "a7-security-watch-v1",
+  "note": "Public package names only. Seeded from Agent7's own scan scope (agent frameworks, coding agents, MCP SDKs, serving stacks). Not a copy of any peer watchlist.",
+  "packages": {
+    "pip": {"osv": "PyPI", "names": [
+      "langchain", "langchain-core", "langchain-community", "langgraph", "crewai", "smolagents", "openai-agents",
+      "mcp", "fastmcp", "google-adk", "pydantic-ai", "letta", "agno", "openhands-ai", "litellm", "vllm", "sglang",
+      "llama-index", "autogen-agentchat", "trl", "inspect-ai", "garak", "langflow", "dspy", "semantic-kernel",
+      "gradio", "ollama", "mcp-server-git", "mcp-server-fetch", "browser-use", "swe-agent", "strands-agents"
+    ]},
+    "npm": {"osv": "npm", "names": [
+      "@modelcontextprotocol/sdk", "@modelcontextprotocol/inspector", "@modelcontextprotocol/server-filesystem",
+      "@anthropic-ai/claude-code", "@openai/codex", "@google/gemini-cli", "@mastra/core", "promptfoo", "cline",
+      "opencode-ai", "langchain", "@langchain/core", "@langchain/langgraph", "n8n", "ai", "@openai/agents", "mcp-remote"
+    ]},
+    "go": {"osv": "Go", "names": [
+      "github.com/ollama/ollama", "github.com/modelcontextprotocol/go-sdk"
+    ]}
+  },
+  "keywords": ["mcp", "model context protocol", "langchain", "langgraph", "langflow", "litellm", "ollama", "vllm", "n8n",
+    "openhands", "claude code", "gemini cli", "codex cli", "llm agent", "ai agent", "agent framework", "crewai", "autogen"],
+  "cold_start_days": {"ghsa": 7, "osv": 7, "kev": 14},
+  "max_items_in_summary": 20
+}
