@@ -2,15 +2,82 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 10,
- "prev_n": "NOT_FOUND",
+ "n": 16,
+ "prev_n": 10,
  "error": null,
- "first_run": true,
- "n_changes": 10,
- "changes": [],
+ "first_run": false,
+ "n_changes": 11,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "50792109",
+   "points": 225,
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+  },
+  {
+   "kind": "new",
+   "key": "50795092",
+   "points": 134,
+   "title": "The Flattening of Culture Enters the A.I. Era"
+  },
+  {
+   "kind": "new",
+   "key": "50792703",
+   "points": 105,
+   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s"
+  },
+  {
+   "kind": "new",
+   "key": "50798847",
+   "points": 77,
+   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'"
+  },
+  {
+   "kind": "new",
+   "key": "50792833",
+   "points": 31,
+   "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?"
+  },
+  {
+   "kind": "new",
+   "key": "50795781",
+   "points": 22,
+   "title": "A California lawmaker wants to stop AI from being used to write the state's laws"
+  },
+  {
+   "kind": "new",
+   "key": "50791373",
+   "points": 22,
+   "title": "FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks"
+  },
+  {
+   "kind": "new",
+   "key": "50793930",
+   "points": 21,
+   "title": "Harry Potter publisher gets £7.2M payout from Anthropic"
+  },
+  {
+   "kind": "new",
+   "key": "50795511",
+   "points": 20,
+   "title": "Amazon Ergo vs. Claude: A Code Review Benchmark"
+  },
+  {
+   "kind": "new",
+   "key": "50790346",
+   "points": 18,
+   "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption"
+  },
+  {
+   "kind": "new",
+   "key": "50798011",
+   "points": 16,
+   "title": "Over €15M in U.S. computer chips stolen in Amsterdam's Schiphol Airport"
+  }
+ ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-07T05:54:47Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759747864"
+ "secs": 0.4,
+ "at_utc": "2026-12-07T19:51:47Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47904381439"
 }
