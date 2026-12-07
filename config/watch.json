@@ -1,0 +1,29 @@
+{
+  "schema": "a7-feeds-watch-v1",
+  "note": "Public names only. Repos/packages watched for releases, stars and versions.",
+  "repos": [
+    "langchain-ai/langgraph", "langchain-ai/langchain", "microsoft/autogen", "crewAIInc/crewAI", "All-Hands-AI/OpenHands",
+    "SWE-agent/SWE-agent", "SWE-agent/mini-swe-agent", "huggingface/smolagents", "stanfordnlp/dspy", "UKGovernmentBEIS/inspect_ai",
+    "modelcontextprotocol/servers", "modelcontextprotocol/python-sdk", "modelcontextprotocol/typescript-sdk", "modelcontextprotocol/modelcontextprotocol",
+    "ggml-org/llama.cpp", "vllm-project/vllm", "sgl-project/sglang", "ollama/ollama", "openai/openai-agents-python", "openai/codex",
+    "google/adk-python", "google-gemini/gemini-cli", "anthropics/claude-code", "pydantic/pydantic-ai", "letta-ai/letta", "agno-agi/agno",
+    "BerriAI/litellm", "run-llama/llama_index", "browser-use/browser-use", "microsoft/semantic-kernel", "mastra-ai/mastra",
+    "cline/cline", "sst/opencode", "Aider-AI/aider", "princeton-nlp/SWE-bench", "SWE-bench/SWE-bench", "METR/eval-analysis-public",
+    "strands-agents/sdk-python", "NVIDIA/garak", "promptfoo/promptfoo", "huggingface/trl", "openai/swarm", "geekan/MetaGPT",
+    "Significant-Gravitas/AutoGPT", "camel-ai/camel"
+  ],
+  "pypi": ["langgraph", "langchain-core", "crewai", "smolagents", "dspy", "inspect-ai", "mcp", "fastmcp", "openai-agents",
+    "google-adk", "pydantic-ai", "letta", "agno", "litellm", "vllm", "sglang", "llama-index", "autogen-agentchat", "trl",
+    "openhands-ai", "browser-use", "strands-agents", "garak", "semantic-kernel", "swe-rex", "mini-swe-agent", "aider-chat"],
+  "npm": ["@modelcontextprotocol/sdk", "@modelcontextprotocol/inspector", "@anthropic-ai/claude-code", "@openai/codex",
+    "@google/gemini-cli", "@mastra/core", "promptfoo", "opencode-ai", "@langchain/core", "@langchain/langgraph", "ai",
+    "@openai/agents", "mcp-remote", "fastmcp"],
+  "hn_terms": ["agent", "agentic", "llm", "mcp", "model context protocol", "openai", "anthropic", "claude", "gemini", "grok",
+    "deepseek", "qwen", "llama", "benchmark", "swe-bench", "reasoning", "rlhf", "fine-tun", "inference", "gpu", "ai ",
+    " ai", "a.i.", "language model", "transformer", "copilot", "cursor", "codex", "self-improv", "alignment", "interpretab"],
+  "s2_seed_arxiv": ["2308.08155", "2308.00352", "2308.03688", "2307.13854", "2303.17760", "2310.06770", "2405.15793",
+    "2210.03629", "2303.11366", "2302.04761", "2305.16291", "2309.17421", "2401.13649", "2402.01030", "2404.07972",
+    "2407.16741", "2503.14499", "2310.08560", "2305.10601", "2406.12045", "2402.12370", "2311.12983"],
+  "lmarena_configs": ["text", "webdev", "vision", "search", "agent"],
+  "openreview_terms": ["LLM agent", "agentic", "self-improving"]
+}
