@@ -1,0 +1,19 @@
+{
+  "as_of_utc": "2026-12-07T05:59:49Z",
+  "items": [
+    {
+      "source": "osv",
+      "kind": "watch",
+      "id": "GHSA-69x8-hrgq-fjj8",
+      "packages": [
+        "litellm"
+      ],
+      "modified": "2026-12-06T02:11:21.355631Z",
+      "url": "https://osv.dev/vulnerability/GHSA-69x8-hrgq-fjj8",
+      "summary": "LiteLLM: Password hash exposure and pass-the-hash authentication bypass",
+      "aliases": [
+        "CVE-2026-145676"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "kind": "hourly-feeds",
+  "fetched_at_pt": "2026-12-06 21:59:44 PT",
+  "fetched_at_utc": "2026-12-07T05:59:44Z",
+  "feeds": [
+    {
+      "source": "arxiv",
+      "ok": true,
+      "n_items": 40,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "source": "hf_papers",
+      "ok": true,
+      "n_items": 50,
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "source": "github_trending",
+      "ok": true,
+      "n_items": 25,
+      "http_status": 200,
+      "error": null
+    }
+  ],
+  "all_ok": true,
+  "model_calls": 0,
+  "ranking": {
+    "arxiv": [
+      {
+        "id": "2612.07830v1",
+        "title": "Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts",
+        "url": "http://arxiv.org/abs/2612.07830v1",
+        "score": 3.0,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "published": "2026-12-04T17:13:16Z"
+      },
+      {
+        "id": "2612.07857v1",
+        "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+        "url": "http://arxiv.org/abs/2612.07857v1",
+        "score": 3.0,
+        "terms": [
+          "self_improvement:self-evolv"
+        ],
+        "published": "2026-12-04T17:36:43Z"
+      },
+      {
+        "id": "2612.07937v1",
+        "title": "The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation",
+        "url": "http://arxiv.org/abs/2612.07937v1",
+        "score": 2.5,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "published": "2026-12-04T18:37:36Z"
+      },
+      {
+        "id": "2612.07926v1",
+        "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+        "url": "http://arxiv.org/abs/2612.07926v1",
+        "score": 2.0,
+        "terms": [
+          "harness:harness"
+        ],
+        "published": "2026-12-04T18:31:24Z"
+      },
+      {
+        "id": "2612.07980v1",
+        "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+        "url": "http://arxiv.org/abs/2612.07980v1",
+        "score": 2.0,
+        "terms": [
+          "self_improvement:self-improv"
+        ],
+        "published": "2026-12-04T18:59:39Z"
+      },
+      {
+        "id": "2612.07814v1",
+        "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+        "url": "http://arxiv.org/abs/2612.07814v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-04T17:00:55Z"
+      },
+      {
+        "id": "2612.07818v1",
+        "title": "Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking",
+        "url": "http://arxiv.org/abs/2612.07818v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-04T17:03:50Z"
+      },
+      {
+        "id": "2612.07822v1",
+        "title": "A Successor-Measure-Based Framework for Unsupervised RL",
+        "url": "http://arxiv.org/abs/2612.07822v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-04T17:10:24Z"
+      },
+      {
+        "id": "2612.07826v1",
+        "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
+        "url": "http://arxiv.org/abs/2612.07826v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-04T17:11:49Z"
+      },
+      {
+        "id": "2612.07827v1",
+        "title": "Misconceptions in CS Students' Mental Models of AI Code Completion Tools",
+        "url": "http://arxiv.org/abs/2612.07827v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-04T17:12:05Z"
+      }
+    ],
+    "hf_papers": [
+      {
+        "id": "2612.05000",
+        "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+        "url": "https://huggingface.co/papers/2612.05000",
+        "score": 2.417,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "upvotes": 15
+      },
+      {
+        "id": "2612.03276",
+        "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+        "url": "https://huggingface.co/papers/2612.03276",
+        "score": 2.15,
+        "terms": [
+          "self_improvement:self-improv"
+        ],
+        "upvotes": 3
+      },
+      {
+        "id": "2612.03336",
+        "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+        "url": "https://huggingface.co/papers/2612.03336",
+        "score": 2.067,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "upvotes": 8
+      },
+      {
+        "id": "2612.06455",
+        "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+        "url": "https://huggingface.co/papers/2612.06455",
+        "score": 2.067,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "upvotes": 8
+      },
+      {
+        "id": "2610.10703",
+        "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+        "url": "https://huggingface.co/papers/2610.10703",
+        "score": 2.0,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "upvotes": 0
+      },
+      {
+        "id": "2612.06161",
+        "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+        "url": "https://huggingface.co/papers/2612.06161",
+        "score": 1.967,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "upvotes": 6
+      },
+      {
+        "id": "2612.04567",
+        "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+        "url": "https://huggingface.co/papers/2612.04567",
+        "score": 1.383,
+        "terms": [
+          "memory:retrieval"
+        ],
+        "upvotes": 1
+      },
+      {
+        "id": "2603.26738",
+        "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+        "url": "https://huggingface.co/papers/2603.26738",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 3
+      },
+      {
+        "id": "2611.31397",
+        "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+        "url": "https://huggingface.co/papers/2611.31397",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 12
+      },
+      {
+        "id": "2611.33145",
+        "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+        "url": "https://huggingface.co/papers/2611.33145",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 4
+      }
+    ],
+    "github_trending": [
+      {
+        "id": "okimesem1983/blender-ai-mcp-addon",
+        "title": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "score": 6.793,
+        "terms": [
+          "mcp_security:mcp",
+          "multi_agent:multi-agent"
+        ],
+        "stars": 1580
+      },
+      {
+        "id": "wrong-nebula/forma",
+        "title": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+        "url": "https://github.com/wrong-nebula/forma",
+        "score": 3.22,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 11620
+      },
+      {
+        "id": "mxhm11cr/WSM",
+        "title": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "score": 2.099,
+        "terms": [
+          "harness:runtime"
+        ],
+        "stars": 4588
+      },
+      {
+        "id": "openai/mcpfs",
+        "title": "MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs",
+        "score": 2.027,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 2658
+      },
+      {
+        "id": "3kh0/portal-2",
+        "title": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+        "url": "https://github.com/3kh0/portal-2",
+        "score": 0.0,
+        "terms": [],
+        "stars": 671
+      },
+      {
+        "id": "DimitriFourny/vibeOS",
+        "title": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+        "url": "https://github.com/DimitriFourny/vibeOS",
+        "score": 0.0,
+        "terms": [],
+        "stars": 786
+      },
+      {
+        "id": "EchoStretch/kstuff-ng",
+        "title": "",
+        "url": "https://github.com/EchoStretch/kstuff-ng",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1221
+      },
+      {
+        "id": "Futureppo/fuck_baidunetdisk",
+        "title": "\u53bb\u4f60\u5988\u7684\u9650\u901f\uff0c\u767e\u5ea6\u7f51\u76d8\u4e0d\u9650\u901f\u4e0b\u8f7d\uff01",
+        "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1315
+      },
+      {
+        "id": "HKUDS/Game-Anything",
+        "title": "Game-Anything: Play Games. Learn Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1061
+      },
+      {
+        "id": "LumineResearch/Lumine2",
+        "title": "",
+        "url": "https://github.com/LumineResearch/Lumine2",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1073
+      }
+    ]
+  },
+  "security": {
+    "new_count": 1,
+    "items": [
+      {
+        "source": "osv",
+        "kind": "watch",
+        "id": "GHSA-69x8-hrgq-fjj8",
+        "packages": [
+          "litellm"
+        ],
+        "modified": "2026-12-06T02:11:21.355631Z",
+        "url": "https://osv.dev/vulnerability/GHSA-69x8-hrgq-fjj8",
+        "summary": "LiteLLM: Password hash exposure and pass-the-hash authentication bypass",
+        "aliases": [
+          "CVE-2026-145676"
+        ]
+      }
+    ],
+    "cold_start": true,
+    "all_checks_ok": true,
+    "checks": {
+      "ghsa_pip": {
+        "status": 200,
+        "error": null
+      },
+      "ghsa_npm": {
+        "status": 200,
+        "error": null
+      },
+      "ghsa_go": {
+        "status": 200,
+        "error": null
+      },
+      "ghsa_recent_keyword": {
+        "status": 200,
+        "error": null
+      },
+      "osv": {
+        "status": 200,
+        "error": null
+      },
+      "kev": {
+        "status": 200,
+        "error": null
+      }
+    }
+  }
+}

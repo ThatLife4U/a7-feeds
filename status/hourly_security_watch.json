@@ -1,0 +1,26 @@
+{
+ "source": "hourly_security_watch",
+ "cadence": "hourly",
+ "status": "ok",
+ "n": 1,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 1,
+ "changes": [
+  {
+   "kind": "advisory",
+   "key": "GHSA-69x8-hrgq-fjj8",
+   "title": "LiteLLM: Password hash exposure and pass-the-hash authentication bypass"
+  }
+ ],
+ "extra": {
+  "n_new": 1,
+  "rolling_72h": 1,
+  "cold_start": true
+ },
+ "regressed": false,
+ "secs": null,
+ "at_utc": "2026-12-07T05:59:49Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760323293"
+}
