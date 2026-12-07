@@ -1,11 +1,21 @@
-# a7-feeds digest 2026-12-07T05:54:47Z
+# a7-feeds digest 2026-12-07T05:55:52Z
 
-Sources ok: 2/2
+Sources ok: 12/12
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
+| aider_polyglot | daily | ok | 69 | NOT_FOUND | 69 | 2026-12-07T05:55:13Z |
+| gh_repos | daily | ok | 45 | NOT_FOUND | 0 | 2026-12-07T05:55:46Z |
+| hf_agent_models | daily | ok | 155 | NOT_FOUND | 155 | 2026-12-07T05:55:46Z |
+| hf_daily_papers | daily | ok | 100 | NOT_FOUND | 100 | 2026-12-07T05:55:46Z |
+| hf_trending | daily | ok | 90 | NOT_FOUND | 90 | 2026-12-07T05:55:46Z |
 | hn | 6h | ok | 10 | NOT_FOUND | 10 | 2026-12-07T05:54:47Z |
+| lmarena | daily | ok | 423 | NOT_FOUND | 423 | 2026-12-07T05:55:13Z |
 | lobsters | 6h | ok | 52 | NOT_FOUND | 52 | 2026-12-07T05:54:47Z |
+| npm | daily | ok | 14 | NOT_FOUND | 14 | 2026-12-07T05:55:52Z |
+| openrouter | daily | ok | 464 | NOT_FOUND | 464 | 2026-12-07T05:55:13Z |
+| pypi | daily | ok | 27 | NOT_FOUND | 27 | 2026-12-07T05:55:50Z |
+| swebench | daily | ok | 323 | NOT_FOUND | 313 | 2026-12-07T05:55:12Z |
 
 ## Top changes
 

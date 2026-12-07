@@ -1,0 +1,24 @@
+{
+ "source": "openrouter",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 464,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 464,
+ "changes": [],
+ "extra": {
+  "newest": [
+   "stealth/tinsel-alpha",
+   "qwen/qwen4-35b-a3b",
+   "minimax/minimax-m4",
+   "~recursive/flint-latest:free",
+   "recursive/flint-v1.1:free"
+  ]
+ },
+ "regressed": false,
+ "secs": 0.1,
+ "at_utc": "2026-12-07T05:55:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+}

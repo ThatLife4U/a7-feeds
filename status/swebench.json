@@ -1,0 +1,44 @@
+{
+ "source": "swebench",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 323,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 313,
+ "changes": [],
+ "extra": {
+  "top_verified": [
+   [
+    "Sonar Foundation Agent + Claude 4.5 Opus",
+    79.2,
+    "2025-12-05"
+   ],
+   [
+    "live-SWE-agent + Claude 4.5 Opus medium (20251101)",
+    79.2,
+    "2025-12-15"
+   ],
+   [
+    "TRAE + Doubao-Seed-Code",
+    78.8,
+    "2025-09-28"
+   ],
+   [
+    "live-SWE-agent + Gemini 3 Pro Preview (2025-11-18)",
+    77.4,
+    "2025-11-20"
+   ],
+   [
+    "EPAM AI/Run Developer Agent v20250719 + Claude 4 Sonnet",
+    76.8,
+    "2025-08-04"
+   ]
+  ]
+ },
+ "regressed": false,
+ "secs": 0.2,
+ "at_utc": "2026-12-07T05:55:12Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+}

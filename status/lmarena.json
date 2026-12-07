@@ -1,0 +1,44 @@
+{
+ "source": "lmarena",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 423,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 423,
+ "changes": [],
+ "extra": {
+  "top3": {
+   "text": [
+    "Gemini 4 Carbon (High)",
+    "Gemini 4 Argon (High)",
+    "Gemini 4 Neon (High)"
+   ],
+   "webdev": [
+    "Claude Opus 5.5 (Max)",
+    "Claude Fable 5.2 (xHigh)",
+    "Claude Sonnet 5.5 (xHigh)"
+   ],
+   "vision": [
+    "Claude Fable 5 (High)",
+    "Claude Fable 5.1 (Max)",
+    "Claude Opus 5.5 (High)"
+   ],
+   "search": [
+    "Amazon-Web-Search-Agent",
+    "Qwen3.8-Max",
+    "GPT-5.6 Sol (xHigh)"
+   ],
+   "agent": [
+    "Claude Fable 5.2 (Max)",
+    "Claude Opus 5.5 (Max)",
+    "Gemini 4 Neon (xHigh)"
+   ]
+  }
+ },
+ "regressed": false,
+ "secs": 0.7,
+ "at_utc": "2026-12-07T05:55:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+}

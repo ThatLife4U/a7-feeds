@@ -1,0 +1,39 @@
+{
+ "source": "aider_polyglot",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 69,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 69,
+ "changes": [],
+ "extra": {
+  "top": [
+   [
+    "gpt-5 (high)",
+    88.0
+   ],
+   [
+    "gpt-5 (medium)",
+    86.7
+   ],
+   [
+    "o3-pro (high)",
+    84.9
+   ],
+   [
+    "gemini-2.5-pro-preview-06-05 (32k think)",
+    83.1
+   ],
+   [
+    "o3 (high)",
+    81.3
+   ]
+  ]
+ },
+ "regressed": false,
+ "secs": 0.2,
+ "at_utc": "2026-12-07T05:55:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+}
