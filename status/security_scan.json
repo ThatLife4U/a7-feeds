@@ -1,0 +1,27 @@
+{
+ "source": "security_scan",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 9,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": "NOT_FOUND",
+ "changes": [],
+ "extra": {
+  "metrics": {
+   "osv_packages": 50,
+   "osv_vulns": 9,
+   "osv_pkgs_with_vulns": 1,
+   "mcp_live_servers": 2,
+   "mcp_live_tools": 4,
+   "mcp_live_unsafe": 0,
+   "mcp_canary_unsafe": 1
+  },
+  "files": 8
+ },
+ "regressed": false,
+ "secs": null,
+ "at_utc": "2026-12-07T06:03:56Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760766348"
+}
