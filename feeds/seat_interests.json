@@ -1,0 +1,16 @@
+{
+  "schema": "a7-seat-interests-v1",
+  "note": "Deterministic keyword scoring. score = sum over groups of weight * (2*title_hits + body_hits, each capped), plus small popularity boost.",
+  "groups": {
+    "agent_evals":      {"weight": 3.0, "terms": ["agent eval", "agentic eval", "benchmark", "swe-bench", "terminal-bench", "evaluation harness", "evals", "leaderboard", "held-out", "contamination", "pass@k", "agent benchmark"]},
+    "harness":          {"weight": 3.0, "terms": ["harness", "scaffold", "agent loop", "orchestration", "sandbox", "runtime", "context engineering", "agent framework", "coding agent"]},
+    "tool_use":         {"weight": 2.5, "terms": ["tool use", "tool calling", "tool-use", "function calling", "tool learning", "computer use", "browser agent", "api calls"]},
+    "self_improvement": {"weight": 3.0, "terms": ["self-improv", "recursive self", "self-evolv", "self-refine", "rsi", "self-play", "auto-research", "autoresearch", "hill climbing", "co-evolution"]},
+    "memory":           {"weight": 2.0, "terms": ["agent memory", "long-term memory", "episodic memory", "memory retrieval", "memory bank", "context window", "long context", "retrieval"]},
+    "mcp_security":     {"weight": 3.0, "terms": ["mcp", "model context protocol", "prompt injection", "jailbreak", "agent security", "red team", "tool poisoning", "supply chain", "exfiltration", "guardrail"]},
+    "multi_agent":      {"weight": 2.5, "terms": ["multi-agent", "multi agent", "agent swarm", "debate", "agent communication", "a2a", "agent protocol", "collaboration among agents"]},
+    "time_horizon":     {"weight": 2.5, "terms": ["time horizon", "long-horizon", "long horizon", "horizon length", "task length", "autonomy duration", "metr", "multi-step", "extended tasks"]}
+  },
+  "popularity": {"hf_upvotes_per_point": 0.05, "hf_cap": 1.5, "gh_stars_log10_per_point": 0.3, "gh_cap": 1.5},
+  "top_n": 10
+}
