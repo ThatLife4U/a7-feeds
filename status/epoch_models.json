@@ -1,0 +1,39 @@
+{
+ "source": "epoch_models",
+ "cadence": "weekly",
+ "status": "ok",
+ "n": 1103,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 1103,
+ "changes": [],
+ "extra": {
+  "latest": [
+   [
+    "Gemini 4 Carbon",
+    "2026-11-10"
+   ],
+   [
+    "Claude Mythos 5.2",
+    "2026-11-09"
+   ],
+   [
+    "Claude Fable 5.2",
+    "2026-11-09"
+   ],
+   [
+    "Inkling 2 Small",
+    "2026-11-05"
+   ],
+   [
+    "Ripple-65B Preview",
+    "2026-11-04"
+   ]
+  ]
+ },
+ "regressed": false,
+ "secs": 0.2,
+ "at_utc": "2026-12-07T05:58:37Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760100638"
+}

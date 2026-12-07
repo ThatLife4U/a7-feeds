@@ -1,0 +1,18 @@
+{
+ "source": "s2_citations",
+ "cadence": "weekly",
+ "status": "ok",
+ "n": 59,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 0,
+ "changes": [],
+ "extra": {
+  "queried": 62
+ },
+ "regressed": false,
+ "secs": 50.4,
+ "at_utc": "2026-12-07T05:58:37Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760100638"
+}

@@ -1,0 +1,16 @@
+{
+ "source": "openreview",
+ "cadence": "weekly",
+ "status": "ok",
+ "n": 300,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 300,
+ "changes": [],
+ "extra": {},
+ "regressed": false,
+ "secs": 1.2,
+ "at_utc": "2026-12-07T05:58:38Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760100638"
+}

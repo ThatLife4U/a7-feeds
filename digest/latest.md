@@ -1,10 +1,11 @@
-# a7-feeds digest 2026-12-07T05:55:52Z
+# a7-feeds digest 2026-12-07T05:58:38Z
 
-Sources ok: 12/12
+Sources ok: 15/15
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
 | aider_polyglot | daily | ok | 69 | NOT_FOUND | 69 | 2026-12-07T05:55:13Z |
+| epoch_models | weekly | ok | 1103 | NOT_FOUND | 1103 | 2026-12-07T05:58:37Z |
 | gh_repos | daily | ok | 45 | NOT_FOUND | 0 | 2026-12-07T05:55:46Z |
 | hf_agent_models | daily | ok | 155 | NOT_FOUND | 155 | 2026-12-07T05:55:46Z |
 | hf_daily_papers | daily | ok | 100 | NOT_FOUND | 100 | 2026-12-07T05:55:46Z |
@@ -13,8 +14,10 @@ Sources ok: 12/12
 | lmarena | daily | ok | 423 | NOT_FOUND | 423 | 2026-12-07T05:55:13Z |
 | lobsters | 6h | ok | 52 | NOT_FOUND | 52 | 2026-12-07T05:54:47Z |
 | npm | daily | ok | 14 | NOT_FOUND | 14 | 2026-12-07T05:55:52Z |
+| openreview | weekly | ok | 300 | NOT_FOUND | 300 | 2026-12-07T05:58:38Z |
 | openrouter | daily | ok | 464 | NOT_FOUND | 464 | 2026-12-07T05:55:13Z |
 | pypi | daily | ok | 27 | NOT_FOUND | 27 | 2026-12-07T05:55:50Z |
+| s2_citations | weekly | ok | 59 | NOT_FOUND | 0 | 2026-12-07T05:58:37Z |
 | swebench | daily | ok | 323 | NOT_FOUND | 313 | 2026-12-07T05:55:12Z |
 
 ## Top changes
