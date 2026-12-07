@@ -1,0 +1,100 @@
+name: security scan (osv-scanner + mcp-scanner, no keys) - migrated from a7-runner
+
+on:
+  schedule:
+    - cron: "35 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Build SBOM from security/watch.json (latest registry versions)
+        run: python security/build_manifest.py --out out/scan
+
+      - name: osv-scanner (pinned v2.7.1, checksum verified)
+        run: |
+          set -u
+          V=v2.7.1
+          curl -fsSL -o osv-scanner "https://github.com/google/osv-scanner/releases/download/${V}/osv-scanner_linux_amd64"
+          curl -fsSL -o osv.sums "https://github.com/google/osv-scanner/releases/download/${V}/osv-scanner_SHA256SUMS"
+          grep ' osv-scanner_linux_amd64$' osv.sums | sed 's/osv-scanner_linux_amd64/osv-scanner/' | sha256sum -c -
+          chmod +x osv-scanner
+          set +e
+          ./osv-scanner scan source -L out/scan/sbom.cdx.json --all-packages --format json --output-file out/scan/osv.json --verbosity warn
+          rc=$?
+          set -e
+          echo "osv-scanner exit code ${rc} (0 = clean, 1 = vulnerabilities found)"
+          [ "$rc" -le 1 ] || exit "$rc"
+          echo "{\"osv-scanner\": \"${V}\"}" > out/scan/versions.json
+
+      - name: Install Cisco mcp-scanner (YARA analyzer, no keys)
+        run: |
+          pip install --quiet uv cisco-ai-mcp-scanner
+          python - <<'PY'
+          import json, importlib.metadata as m
+          p = "out/scan/versions.json"
+          d = json.load(open(p))
+          d["cisco-ai-mcp-scanner"] = m.version("cisco-ai-mcp-scanner")
+          d["uv"] = m.version("uv")
+          json.dump(d, open(p, "w"))
+          PY
+
+      - name: mcp-scanner static canary (poisoned fixture must be flagged)
+        run: |
+          mcp-scanner --analyzers yara --format raw static --tools security/fixtures/poisoned-tools.json > out/scan/mcp-static-poisoned.json
+
+      - name: mcp-scanner live stdio scan of pinned targets (no repo token in this step)
+        env:
+          GITHUB_TOKEN: ""
+        run: |
+          python - <<'PY'
+          import json, subprocess, sys
+          t = json.load(open("security/mcp-targets.json"))["targets"]
+          for x in t:
+              spec = f'{x["pypi"]}=={x["version"]}'
+              out = f'out/scan/mcp-live-{x["name"]}.json'
+              cmd = ["mcp-scanner", "--stdio-timeout", "240", "--analyzers", "yara", "--format", "raw", "stdio",
+                     "--stdio-command", "uvx", "--stdio-arg=--from", f"--stdio-arg={spec}", f"--stdio-arg={x['pypi']}"]
+              r = subprocess.run(cmd, capture_output=True, text=True, timeout=420)
+              open(out, "w").write(r.stdout)
+              print(x["name"], "rc", r.returncode, "stdout bytes", len(r.stdout), file=sys.stderr)
+              if r.returncode != 0:
+                  print(r.stderr[-1500:], file=sys.stderr)
+          PY
+
+      - name: Summarize
+        run: python security/scan_summarize.py --dir out/scan
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scan
+          path: out/scan/
+          retention-days: 14
+
+      - name: Publish to data/security-scan + status
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          bash collect/data_branch.sh checkout
+          python collect/scan_publish.py out/scan data
+          python collect/collect.py --digest-only --data data
+          bash collect/data_branch.sh push "security-scan ${{ github.run_id }}"
