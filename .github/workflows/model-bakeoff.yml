@@ -1,0 +1,58 @@
+name: model-bakeoff
+# Public repo => free Actions minutes. Same harness for every model: llama-bench, load time, peak RSS, inspect_evals gsm8k + ifeval, JSON reliability.
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: "comma list of model names to run (default all)"
+        default: "all"
+      n_gsm:
+        default: "30"
+      n_ife:
+        default: "30"
+permissions:
+  contents: write
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.s.outputs.m }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {persist-credentials: false}
+      - id: s
+        run: |
+          python3 - <<'PY' >> $GITHUB_OUTPUT
+          import json,os
+          allm=json.load(open("bakeoff/models.json"))
+          sel="${{ inputs.models }}"
+          if sel not in ("all",""): allm=[m for m in allm if m["name"] in sel.split(",")]
+          print("m="+json.dumps({"include":allm}))
+          PY
+  bench:
+    needs: matrix
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.matrix.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: deps
+        run: |
+          pip install --quiet inspect-ai==0.3.295 inspect-evals==0.30.0 openai langdetect nltk immutabledict
+          python -c "import nltk; [nltk.download(x, quiet=True) for x in ('punkt','punkt_tab')]"
+      - name: run
+        env:
+          N_GSM: ${{ inputs.n_gsm }}
+          N_IFE: ${{ inputs.n_ife }}
+        run: python3 bakeoff/run_model.py "${{ matrix.name }}" "${{ matrix.repo }}" "${{ matrix.file }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-${{ matrix.name }}
+          path: out/${{ matrix.name }}/
+          retention-days: 30
