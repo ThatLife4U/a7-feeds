@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 33,
+ "n_changes": 25,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.06252",
-   "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"
+   "key": "2612.09018",
+   "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning"
   },
   {
    "kind": "new",
-   "key": "2612.07598",
-   "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears"
+   "key": "2611.28836",
+   "title": "Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration"
   },
   {
    "kind": "new",
-   "key": "2612.06478",
-   "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding"
+   "key": "2612.10365",
+   "title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons"
   },
   {
    "kind": "new",
-   "key": "2612.06945",
-   "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems"
+   "key": "2612.10066",
+   "title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation"
   },
   {
    "kind": "new",
-   "key": "2612.07837",
-   "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information"
+   "key": "2612.10424",
+   "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration"
   },
   {
    "kind": "new",
-   "key": "2612.07857",
-   "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents"
+   "key": "2612.10354",
+   "title": "Nanolize Code with Agents"
   },
   {
    "kind": "new",
-   "key": "2612.07718",
-   "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces"
+   "key": "2612.00957",
+   "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?"
   },
   {
    "kind": "new",
-   "key": "2612.07331",
-   "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models"
+   "key": "2612.09015",
+   "title": "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment"
   },
   {
    "kind": "new",
-   "key": "2611.02509",
-   "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open"
+   "key": "2612.08340",
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?"
   },
   {
    "kind": "new",
-   "key": "2612.06851",
-   "title": "Asynchronous Agentic Poisoning"
+   "key": "2612.05684",
+   "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection"
   }
  ],
  "extra": {
-  "n_new": 33,
-  "rolling_72h": 83
+  "n_new": 25,
+  "rolling_72h": 108
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-07T18:59:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47896961885"
+ "at_utc": "2026-12-08T06:24:53Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48001984795"
 }

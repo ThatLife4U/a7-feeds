@@ -6,25 +6,60 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "wrong-nebula/sculta",
-   "title": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+   "key": "datawhalechina/how-agentic",
+   "title": "📚 《从零开始设计智能体》"
   },
   {
    "kind": "new",
-   "key": "MiniMax-AI/MFlashKV",
-   "title": ""
+   "key": "EL4CTEO/rust-blender-mcp",
+   "title": "Blender MCP, in Rust. 20x faster tool calls."
+  },
+  {
+   "kind": "new",
+   "key": "nvdriver/nvdriver-windows",
+   "title": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"
+  },
+  {
+   "kind": "new",
+   "key": "VRonGitHub/RustCord",
+   "title": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."
+  },
+  {
+   "kind": "new",
+   "key": "huladabang/luci-theme-maofan",
+   "title": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘"
+  },
+  {
+   "kind": "new",
+   "key": "BilibiliSponsorBlock/plugin",
+   "title": "小电视空降助手（Re 复活版？）"
+  },
+  {
+   "kind": "new",
+   "key": "vercel-labs/tui",
+   "title": "Fast terminal apps in TypeScript, compiled to native"
+  },
+  {
+   "kind": "new",
+   "key": "l0K1ngg/how-to-train-your-gpt-zh",
+   "title": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
+  },
+  {
+   "kind": "new",
+   "key": "sai2fast/zword",
+   "title": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 27
+  "n_new": 9,
+  "rolling_72h": 36
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-07T18:59:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47896961885"
+ "at_utc": "2026-12-08T06:24:53Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48001984795"
 }

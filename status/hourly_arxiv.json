@@ -6,14 +6,65 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 40,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.10972v1",
+   "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning"
+  },
+  {
+   "kind": "new",
+   "key": "2612.10971v1",
+   "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories"
+  },
+  {
+   "kind": "new",
+   "key": "2612.10968v1",
+   "title": "Relaxing the Equal-Weight Assumption: A Citation Intent-Framework for Novelty Measurement of Academic Papers"
+  },
+  {
+   "kind": "new",
+   "key": "2612.10967v1",
+   "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.10965v1",
+   "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs"
+  },
+  {
+   "kind": "new",
+   "key": "2612.10964v1",
+   "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling"
+  },
+  {
+   "kind": "new",
+   "key": "2612.10963v1",
+   "title": "Double-Ended Queues Based on Software Combining"
+  },
+  {
+   "kind": "new",
+   "key": "2612.10961v1",
+   "title": "GUAVA: GUiding Adaptation to Virtually Any Modality"
+  },
+  {
+   "kind": "new",
+   "key": "2612.10955v1",
+   "title": "CrossReplay: Prefix Caching Across Hybrid Language Models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.10951v1",
+   "title": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 40
+  "n_new": 40,
+  "rolling_72h": 80
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-07T18:59:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47896961885"
+ "at_utc": "2026-12-08T06:24:53Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48001984795"
 }

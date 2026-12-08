@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-08T02:38:41Z
+# a7-feeds digest 2026-12-08T06:24:53Z
 
 Sources ok: 20/20
 
@@ -11,10 +11,10 @@ Sources ok: 20/20
 | hf_daily_papers | daily | ok | 100 | 100 | 36 | 2026-12-08T00:46:01Z |
 | hf_trending | daily | ok | 90 | 90 | 19 | 2026-12-08T00:46:01Z |
 | hn | 6h | ok | 16 | 10 | 11 | 2026-12-07T19:51:47Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-07T18:59:00Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-07T18:59:00Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 33 | 2026-12-07T18:59:00Z |
-| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-07T18:59:00Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-08T06:24:53Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 9 | 2026-12-08T06:24:53Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 25 | 2026-12-08T06:24:53Z |
+| hourly_security_watch | hourly | ok | 1 | 0 | 1 | 2026-12-08T06:24:53Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-08T00:45:32Z |
 | lobsters | 6h | ok | 51 | 52 | 1 | 2026-12-07T19:51:48Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-08T00:46:06Z |
@@ -56,15 +56,26 @@ Sources ok: 20/20
 - {"kind": "new", "key": "50792703", "points": 105, "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s"}
 - {"kind": "new", "key": "50798847", "points": 77, "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'"}
 - {"kind": "new", "key": "50792833", "points": 31, "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.10972v1", "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning"}
+- {"kind": "new", "key": "2612.10971v1", "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories"}
+- {"kind": "new", "key": "2612.10968v1", "title": "Relaxing the Equal-Weight Assumption: A Citation Intent-Framework for Novelty Measurement of Academic Papers"}
+- {"kind": "new", "key": "2612.10967v1", "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation"}
+- {"kind": "new", "key": "2612.10965v1", "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs"}
 ### hourly_github_trending
-- {"kind": "new", "key": "wrong-nebula/sculta", "title": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"}
-- {"kind": "new", "key": "MiniMax-AI/MFlashKV", "title": ""}
+- {"kind": "new", "key": "datawhalechina/how-agentic", "title": "📚 《从零开始设计智能体》"}
+- {"kind": "new", "key": "EL4CTEO/rust-blender-mcp", "title": "Blender MCP, in Rust. 20x faster tool calls."}
+- {"kind": "new", "key": "nvdriver/nvdriver-windows", "title": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"}
+- {"kind": "new", "key": "VRonGitHub/RustCord", "title": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."}
+- {"kind": "new", "key": "huladabang/luci-theme-maofan", "title": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.06252", "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"}
-- {"kind": "new", "key": "2612.07598", "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears"}
-- {"kind": "new", "key": "2612.06478", "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding"}
-- {"kind": "new", "key": "2612.06945", "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems"}
-- {"kind": "new", "key": "2612.07837", "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information"}
+- {"kind": "new", "key": "2612.09018", "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning"}
+- {"kind": "new", "key": "2611.28836", "title": "Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration"}
+- {"kind": "new", "key": "2612.10365", "title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons"}
+- {"kind": "new", "key": "2612.10066", "title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation"}
+- {"kind": "new", "key": "2612.10424", "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration"}
+### hourly_security_watch
+- {"kind": "advisory", "key": "GHSA-x88r-fhx7-52h6", "title": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)"}
 ### lobsters
 - {"kind": "new", "key": "zvdlk0", "score": 31}
 ### npm

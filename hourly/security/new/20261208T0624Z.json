@@ -1,0 +1,21 @@
+{
+  "as_of_utc": "2026-12-08T06:24:53Z",
+  "items": [
+    {
+      "source": "ghsa",
+      "kind": "keyword",
+      "id": "GHSA-x88r-fhx7-52h6",
+      "cve": "CVE-2026-62970",
+      "severity": "high",
+      "keywords": [
+        "mcp"
+      ],
+      "packages": [
+        "nextcloud-mcp-server"
+      ],
+      "summary": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+      "published_at": "2026-12-07T22:54:18Z",
+      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6"
+    }
+  ]
+}

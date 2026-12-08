@@ -2,19 +2,25 @@
  "source": "hourly_security_watch",
  "cadence": "hourly",
  "status": "ok",
- "n": 0,
- "prev_n": 1,
+ "n": 1,
+ "prev_n": 0,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 1,
+ "changes": [
+  {
+   "kind": "advisory",
+   "key": "GHSA-x88r-fhx7-52h6",
+   "title": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 1,
+  "n_new": 1,
+  "rolling_72h": 2,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-07T18:59:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47896961885"
+ "at_utc": "2026-12-08T06:24:53Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48001984795"
 }
