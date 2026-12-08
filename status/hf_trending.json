@@ -3,14 +3,90 @@
  "cadence": "daily",
  "status": "ok",
  "n": 90,
- "prev_n": "NOT_FOUND",
+ "prev_n": 90,
  "error": null,
- "first_run": true,
- "n_changes": 90,
- "changes": [],
+ "first_run": false,
+ "n_changes": 19,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "models|CohereLabs/cohere-transcribe-2.0",
+   "pos": 17
+  },
+  {
+   "kind": "new",
+   "key": "models|Cactus-Compute/mirage",
+   "pos": 28
+  },
+  {
+   "kind": "new",
+   "key": "datasets|Vinyeh/AutoOntologyBench",
+   "pos": 54
+  },
+  {
+   "kind": "new",
+   "key": "datasets|Rapidata/llm-to-animation-human-feedback-benchmark",
+   "pos": 55
+  },
+  {
+   "kind": "new",
+   "key": "datasets|avbiswas/gta-6-driving-84K",
+   "pos": 56
+  },
+  {
+   "kind": "new",
+   "key": "datasets|bosonai/Higgs-Multilingual-Eval",
+   "pos": 58
+  },
+  {
+   "kind": "new",
+   "key": "datasets|Einsia/InsightPro",
+   "pos": 59
+  },
+  {
+   "kind": "new",
+   "key": "spaces|CohereLabs/cohere-transcribe-2.0",
+   "pos": 73
+  },
+  {
+   "kind": "new",
+   "key": "spaces|aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+   "pos": 75
+  },
+  {
+   "kind": "new",
+   "key": "spaces|nvidia/simready-central",
+   "pos": 76
+  },
+  {
+   "kind": "new",
+   "key": "spaces|huggingface/moe-blogpost",
+   "pos": 77
+  },
+  {
+   "kind": "new",
+   "key": "spaces|baidu/ernie-5.5-flash-preview",
+   "pos": 80
+  },
+  {
+   "kind": "new",
+   "key": "spaces|FrameAI4687/Omni-Video-Factory",
+   "pos": 81
+  },
+  {
+   "kind": "new",
+   "key": "spaces|thomwolf/hub-galaxy",
+   "pos": 82
+  },
+  {
+   "kind": "new",
+   "key": "spaces|webml-community/Qwen4-WebGPU",
+   "pos": 83
+  }
+ ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-07T05:55:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+ "secs": 0.1,
+ "at_utc": "2026-12-08T00:46:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47956593098"
 }

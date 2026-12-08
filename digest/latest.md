@@ -1,31 +1,55 @@
-# a7-feeds digest 2026-12-07T19:51:48Z
+# a7-feeds digest 2026-12-08T00:46:06Z
 
 Sources ok: 20/20
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
-| aider_polyglot | daily | ok | 69 | NOT_FOUND | 69 | 2026-12-07T05:55:13Z |
+| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-08T00:45:31Z |
 | epoch_models | weekly | ok | 1103 | NOT_FOUND | 1103 | 2026-12-07T05:58:37Z |
-| gh_repos | daily | ok | 45 | NOT_FOUND | 0 | 2026-12-07T05:55:46Z |
-| hf_agent_models | daily | ok | 155 | NOT_FOUND | 155 | 2026-12-07T05:55:46Z |
-| hf_daily_papers | daily | ok | 100 | NOT_FOUND | 100 | 2026-12-07T05:55:46Z |
-| hf_trending | daily | ok | 90 | NOT_FOUND | 90 | 2026-12-07T05:55:46Z |
+| gh_repos | daily | ok | 45 | 45 | 52 | 2026-12-08T00:46:01Z |
+| hf_agent_models | daily | ok | 154 | 155 | 10 | 2026-12-08T00:46:01Z |
+| hf_daily_papers | daily | ok | 100 | 100 | 36 | 2026-12-08T00:46:01Z |
+| hf_trending | daily | ok | 90 | 90 | 19 | 2026-12-08T00:46:01Z |
 | hn | 6h | ok | 16 | 10 | 11 | 2026-12-07T19:51:47Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-07T18:59:00Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-07T18:59:00Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 33 | 2026-12-07T18:59:00Z |
 | hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-07T18:59:00Z |
-| lmarena | daily | ok | 423 | NOT_FOUND | 423 | 2026-12-07T05:55:13Z |
+| lmarena | daily | ok | 423 | 423 | 0 | 2026-12-08T00:45:32Z |
 | lobsters | 6h | ok | 51 | 52 | 1 | 2026-12-07T19:51:48Z |
-| npm | daily | ok | 14 | NOT_FOUND | 14 | 2026-12-07T05:55:52Z |
+| npm | daily | ok | 14 | 14 | 3 | 2026-12-08T00:46:06Z |
 | openreview | weekly | ok | 300 | NOT_FOUND | 300 | 2026-12-07T05:58:38Z |
-| openrouter | daily | ok | 464 | NOT_FOUND | 464 | 2026-12-07T05:55:13Z |
-| pypi | daily | ok | 27 | NOT_FOUND | 27 | 2026-12-07T05:55:50Z |
+| openrouter | daily | ok | 470 | 464 | 17 | 2026-12-08T00:45:31Z |
+| pypi | daily | ok | 27 | 27 | 2 | 2026-12-08T00:46:04Z |
 | s2_citations | weekly | ok | 59 | NOT_FOUND | 0 | 2026-12-07T05:58:37Z |
 | security_scan | daily | ok | 9 | NOT_FOUND | NOT_FOUND | 2026-12-07T06:03:56Z |
-| swebench | daily | ok | 323 | NOT_FOUND | 313 | 2026-12-07T05:55:12Z |
+| swebench | daily | ok | 323 | 323 | 0 | 2026-12-08T00:45:31Z |
 
 ## Top changes
+### gh_repos
+- {"kind": "release", "key": "langchain-ai/langgraph", "from": "1.2.25", "to": "cli==0.5.0"}
+- {"kind": "release", "key": "langchain-ai/langchain", "from": "langchain-core==1.9.2", "to": "langchain-openai==1.8.8"}
+- {"kind": "release", "key": "All-Hands-AI/OpenHands", "from": "v1.49.0", "to": "v1.50.0"}
+- {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13043", "to": "b13056"}
+- {"kind": "release", "key": "openai/openai-agents-python", "from": "v1.0.0-alpha.4", "to": "v1.0.0-alpha.5"}
+### hf_agent_models
+- {"kind": "new", "key": "agent-distillation-hf/qwen35-4b-think-babyai-repl-glm-53-flash-pi-160-lora", "created": "2026-12-07T23:51:10.000Z"}
+- {"kind": "new", "key": "chin1707/eee598-dsrl-agents", "created": "2026-12-07T22:42:58.000Z"}
+- {"kind": "new", "key": "minicx/MiniCPM5-15B-A2.5B-agent-harness-lora-GGUF", "created": "2026-12-07T20:41:04.000Z"}
+- {"kind": "new", "key": "agent-org-b1/org-gated-model", "created": "2026-12-07T19:24:31.000Z"}
+- {"kind": "new", "key": "patronus-studio/wolf-defender-agent-trace-small", "created": "2026-12-07T14:52:40.000Z"}
+### hf_daily_papers
+- {"kind": "new", "key": "2612.06721", "upvotes": 1}
+- {"kind": "new", "key": "2612.06330", "upvotes": 5}
+- {"kind": "new", "key": "2612.04896", "upvotes": 1}
+- {"kind": "new", "key": "2612.06252", "upvotes": 4}
+- {"kind": "new", "key": "2612.07598", "upvotes": 1}
+### hf_trending
+- {"kind": "new", "key": "models|CohereLabs/cohere-transcribe-2.0", "pos": 17}
+- {"kind": "new", "key": "models|Cactus-Compute/mirage", "pos": 28}
+- {"kind": "new", "key": "datasets|Vinyeh/AutoOntologyBench", "pos": 54}
+- {"kind": "new", "key": "datasets|Rapidata/llm-to-animation-human-feedback-benchmark", "pos": 55}
+- {"kind": "new", "key": "datasets|avbiswas/gta-6-driving-84K", "pos": 56}
 ### hn
 - {"kind": "new", "key": "50792109", "points": 225, "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"}
 - {"kind": "new", "key": "50795092", "points": 134, "title": "The Flattening of Culture Enters the A.I. Era"}
@@ -43,6 +67,19 @@ Sources ok: 20/20
 - {"kind": "new", "key": "2612.07837", "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information"}
 ### lobsters
 - {"kind": "new", "key": "zvdlk0", "score": 31}
+### npm
+- {"kind": "moved", "key": "@google/gemini-cli", "from": "0.72.0", "to": "0.72.1"}
+- {"kind": "moved", "key": "mcp-remote", "from": "0.17.4", "to": "0.18.0"}
+- {"kind": "moved", "key": "fastmcp", "from": "4.30.10", "to": "4.30.12"}
+### openrouter
+- {"kind": "new", "key": "qwen/qwen4-35b-a3b:tee", "price": "0.000000039/0.00000029"}
+- {"kind": "price_change", "key": "inclusionai/lingsante-3.1-air-vl", "from": "0.00000006/0.00000018", "to": "0.00000012/0.00000036"}
+- {"kind": "price_change", "key": "xiaomi/mimo-v2.6-flash-mopd", "from": "0.00000025/0.0000005", "to": "0.0000005/0.000001"}
+- {"kind": "price_change", "key": "thinkingmachines/inkling-2-mini", "from": "0.00000006/0.00000024", "to": "0.00000002475/0.000000099"}
+- {"kind": "new", "key": "thinkingmachines/inkling-2-mini:tee", "price": "0.000000025/0.0000001"}
+### pypi
+- {"kind": "moved", "key": "agno", "from": "3.3.0", "to": "3.3.1"}
+- {"kind": "moved", "key": "litellm", "from": "1.112.2", "to": "1.112.3"}
 
 ## Skipped
 - hf_open_llm_leaderboard: Open LLM Leaderboard is archived (static since 2025); 4,576 frozen rows, no new data

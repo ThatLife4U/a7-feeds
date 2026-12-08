@@ -3,16 +3,29 @@
  "cadence": "daily",
  "status": "ok",
  "n": 27,
- "prev_n": "NOT_FOUND",
+ "prev_n": 27,
  "error": null,
- "first_run": true,
- "n_changes": 27,
- "changes": [],
+ "first_run": false,
+ "n_changes": 2,
+ "changes": [
+  {
+   "kind": "moved",
+   "key": "agno",
+   "from": "3.3.0",
+   "to": "3.3.1"
+  },
+  {
+   "kind": "moved",
+   "key": "litellm",
+   "from": "1.112.2",
+   "to": "1.112.3"
+  }
+ ],
  "extra": {
   "watched": 27
  },
  "regressed": false,
- "secs": 4.0,
- "at_utc": "2026-12-07T05:55:50Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+ "secs": 2.6,
+ "at_utc": "2026-12-08T00:46:04Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47956593098"
 }

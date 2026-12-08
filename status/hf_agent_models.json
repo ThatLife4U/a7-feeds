@@ -2,15 +2,66 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 155,
- "prev_n": "NOT_FOUND",
+ "n": 154,
+ "prev_n": 155,
  "error": null,
- "first_run": true,
- "n_changes": 155,
- "changes": [],
+ "first_run": false,
+ "n_changes": 10,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "agent-distillation-hf/qwen35-4b-think-babyai-repl-glm-53-flash-pi-160-lora",
+   "created": "2026-12-07T23:51:10.000Z"
+  },
+  {
+   "kind": "new",
+   "key": "chin1707/eee598-dsrl-agents",
+   "created": "2026-12-07T22:42:58.000Z"
+  },
+  {
+   "kind": "new",
+   "key": "minicx/MiniCPM5-15B-A2.5B-agent-harness-lora-GGUF",
+   "created": "2026-12-07T20:41:04.000Z"
+  },
+  {
+   "kind": "new",
+   "key": "agent-org-b1/org-gated-model",
+   "created": "2026-12-07T19:24:31.000Z"
+  },
+  {
+   "kind": "new",
+   "key": "patronus-studio/wolf-defender-agent-trace-small",
+   "created": "2026-12-07T14:52:40.000Z"
+  },
+  {
+   "kind": "new",
+   "key": "yagyu77/Omni-Core-Agent-Q6_K-GGUF",
+   "created": "2026-12-07T12:11:07.000Z"
+  },
+  {
+   "kind": "new",
+   "key": "Nk107/Llama-3.1-8B-Apollo13-search-agent-lora",
+   "created": "2026-12-07T10:55:19.000Z"
+  },
+  {
+   "kind": "new",
+   "key": "agentionai/ERNIE-5.5-Flash-Preview-Gyro-GGUF",
+   "created": "2026-12-07T08:39:06.000Z"
+  },
+  {
+   "kind": "new",
+   "key": "Synodic-AI/qwythos-9b-agent-round3",
+   "created": "2026-12-07T06:37:31.000Z"
+  },
+  {
+   "kind": "new",
+   "key": "giux78/zagreus-3B-sft-v4-rl-tooluse-v3",
+   "created": "2026-12-07T09:30:53.000Z"
+  }
+ ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-07T05:55:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+ "secs": 0.2,
+ "at_utc": "2026-12-08T00:46:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47956593098"
 }

@@ -3,16 +3,107 @@
  "cadence": "daily",
  "status": "ok",
  "n": 45,
- "prev_n": "NOT_FOUND",
+ "prev_n": 45,
  "error": null,
- "first_run": true,
- "n_changes": 0,
- "changes": [],
+ "first_run": false,
+ "n_changes": 52,
+ "changes": [
+  {
+   "kind": "release",
+   "key": "langchain-ai/langgraph",
+   "from": "1.2.25",
+   "to": "cli==0.5.0"
+  },
+  {
+   "kind": "release",
+   "key": "langchain-ai/langchain",
+   "from": "langchain-core==1.9.2",
+   "to": "langchain-openai==1.8.8"
+  },
+  {
+   "kind": "release",
+   "key": "All-Hands-AI/OpenHands",
+   "from": "v1.49.0",
+   "to": "v1.50.0"
+  },
+  {
+   "kind": "release",
+   "key": "ggml-org/llama.cpp",
+   "from": "b13043",
+   "to": "b13056"
+  },
+  {
+   "kind": "release",
+   "key": "openai/openai-agents-python",
+   "from": "v1.0.0-alpha.4",
+   "to": "v1.0.0-alpha.5"
+  },
+  {
+   "kind": "release",
+   "key": "openai/codex",
+   "from": "rust-v0.176.0-alpha.30",
+   "to": "rust-v0.176.0-alpha.37"
+  },
+  {
+   "kind": "release",
+   "key": "anthropics/claude-code",
+   "from": "v2.1.337",
+   "to": "v2.1.339"
+  },
+  {
+   "kind": "release",
+   "key": "agno-agi/agno",
+   "from": "v3.3.0",
+   "to": "v3.3.1"
+  },
+  {
+   "kind": "release",
+   "key": "BerriAI/litellm",
+   "from": "v1.114.0-dev.2",
+   "to": "v1.112.3"
+  },
+  {
+   "kind": "stars",
+   "key": "sst/opencode",
+   "delta": 174,
+   "stars": 231636
+  },
+  {
+   "kind": "stars",
+   "key": "ollama/ollama",
+   "delta": 107,
+   "stars": 189515
+  },
+  {
+   "kind": "stars",
+   "key": "ggml-org/llama.cpp",
+   "delta": 96,
+   "stars": 138071
+  },
+  {
+   "kind": "stars",
+   "key": "anthropics/claude-code",
+   "delta": 80,
+   "stars": 158444
+  },
+  {
+   "kind": "stars",
+   "key": "vllm-project/vllm",
+   "delta": 69,
+   "stars": 98422
+  },
+  {
+   "kind": "stars",
+   "key": "All-Hands-AI/OpenHands",
+   "delta": 61,
+   "stars": 95095
+  }
+ ],
  "extra": {
   "errors": []
  },
  "regressed": false,
- "secs": 32.2,
- "at_utc": "2026-12-07T05:55:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+ "secs": 29.1,
+ "at_utc": "2026-12-08T00:46:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47956593098"
 }

@@ -3,14 +3,90 @@
  "cadence": "daily",
  "status": "ok",
  "n": 100,
- "prev_n": "NOT_FOUND",
+ "prev_n": 100,
  "error": null,
- "first_run": true,
- "n_changes": 100,
- "changes": [],
+ "first_run": false,
+ "n_changes": 36,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.06721",
+   "upvotes": 1
+  },
+  {
+   "kind": "new",
+   "key": "2612.06330",
+   "upvotes": 5
+  },
+  {
+   "kind": "new",
+   "key": "2612.04896",
+   "upvotes": 1
+  },
+  {
+   "kind": "new",
+   "key": "2612.06252",
+   "upvotes": 4
+  },
+  {
+   "kind": "new",
+   "key": "2612.07598",
+   "upvotes": 1
+  },
+  {
+   "kind": "new",
+   "key": "2612.06478",
+   "upvotes": 2
+  },
+  {
+   "kind": "new",
+   "key": "2612.06945",
+   "upvotes": 2
+  },
+  {
+   "kind": "new",
+   "key": "2612.07837",
+   "upvotes": 1
+  },
+  {
+   "kind": "new",
+   "key": "2612.07857",
+   "upvotes": 0
+  },
+  {
+   "kind": "new",
+   "key": "2612.07718",
+   "upvotes": 2
+  },
+  {
+   "kind": "new",
+   "key": "2612.07331",
+   "upvotes": 8
+  },
+  {
+   "kind": "new",
+   "key": "2611.02509",
+   "upvotes": 8
+  },
+  {
+   "kind": "new",
+   "key": "2612.06851",
+   "upvotes": 14
+  },
+  {
+   "kind": "new",
+   "key": "2612.04585",
+   "upvotes": 2
+  },
+  {
+   "kind": "new",
+   "key": "2612.05419",
+   "upvotes": 1
+  }
+ ],
  "extra": {},
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-07T05:55:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+ "secs": 0.1,
+ "at_utc": "2026-12-08T00:46:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47956593098"
 }

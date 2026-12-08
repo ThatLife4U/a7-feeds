@@ -3,10 +3,10 @@
  "cadence": "daily",
  "status": "ok",
  "n": 323,
- "prev_n": "NOT_FOUND",
+ "prev_n": 323,
  "error": null,
- "first_run": true,
- "n_changes": 313,
+ "first_run": false,
+ "n_changes": 0,
  "changes": [],
  "extra": {
   "top_verified": [
@@ -39,6 +39,6 @@
  },
  "regressed": false,
  "secs": 0.2,
- "at_utc": "2026-12-07T05:55:12Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47759799076"
+ "at_utc": "2026-12-08T00:45:31Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47956593098"
 }
