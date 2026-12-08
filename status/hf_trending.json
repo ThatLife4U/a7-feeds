@@ -6,87 +6,72 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 19,
+ "n_changes": 12,
  "changes": [
   {
    "kind": "new",
-   "key": "models|CohereLabs/cohere-transcribe-2.0",
-   "pos": 17
+   "key": "models|GensPI/Vidu-S3",
+   "pos": 16
   },
   {
    "kind": "new",
-   "key": "models|Cactus-Compute/mirage",
-   "pos": 28
+   "key": "models|CohereLabs/cohere-transcribe-2.0-nano",
+   "pos": 23
   },
   {
    "kind": "new",
-   "key": "datasets|Vinyeh/AutoOntologyBench",
-   "pos": 54
+   "key": "models|LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+   "pos": 26
   },
   {
    "kind": "new",
-   "key": "datasets|Rapidata/llm-to-animation-human-feedback-benchmark",
-   "pos": 55
+   "key": "models|dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+   "pos": 29
   },
   {
    "kind": "new",
-   "key": "datasets|avbiswas/gta-6-driving-84K",
-   "pos": 56
+   "key": "datasets|r3nzsec/air-ds-2026-001-artex-mizan-chain",
+   "pos": 41
   },
   {
    "kind": "new",
-   "key": "datasets|bosonai/Higgs-Multilingual-Eval",
-   "pos": 58
+   "key": "datasets|actava/verticalexploit",
+   "pos": 51
   },
   {
    "kind": "new",
-   "key": "datasets|Einsia/InsightPro",
+   "key": "datasets|ZijunCui/IsaacWave",
    "pos": 59
   },
   {
    "kind": "new",
-   "key": "spaces|CohereLabs/cohere-transcribe-2.0",
-   "pos": 73
-  },
-  {
-   "kind": "new",
-   "key": "spaces|aet256/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
-   "pos": 75
-  },
-  {
-   "kind": "new",
-   "key": "spaces|nvidia/simready-central",
+   "key": "spaces|zerogpu-aoti/wan2-2-fp8da-aoti-faster",
    "pos": 76
   },
   {
    "kind": "new",
-   "key": "spaces|huggingface/moe-blogpost",
+   "key": "spaces|HikariDawn/CodecOPSD-H3-Ref2VA",
    "pos": 77
   },
   {
    "kind": "new",
-   "key": "spaces|baidu/ernie-5.5-flash-preview",
+   "key": "spaces|alesha-pro/moe-blogpost-ru",
    "pos": 80
   },
   {
    "kind": "new",
-   "key": "spaces|FrameAI4687/Omni-Video-Factory",
-   "pos": 81
-  },
-  {
-   "kind": "new",
-   "key": "spaces|thomwolf/hub-galaxy",
+   "key": "spaces|X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras",
    "pos": 82
   },
   {
    "kind": "new",
-   "key": "spaces|webml-community/Qwen4-WebGPU",
-   "pos": 83
+   "key": "spaces|akhaliq/Unlimited-SVG-ZeroGPU",
+   "pos": 86
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-08T00:46:01Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47956593098"
+ "at_utc": "2026-12-08T22:40:03Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48178307992"
 }

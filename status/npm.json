@@ -6,25 +6,31 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "moved",
-   "key": "@google/gemini-cli",
-   "from": "0.72.0",
-   "to": "0.72.1"
+   "key": "@langchain/core",
+   "from": "1.5.2",
+   "to": "1.5.3"
+  },
+  {
+   "kind": "moved",
+   "key": "ai",
+   "from": "7.1.1",
+   "to": "7.1.2"
   },
   {
    "kind": "moved",
    "key": "mcp-remote",
-   "from": "0.17.4",
-   "to": "0.18.0"
+   "from": "0.18.0",
+   "to": "0.18.1"
   },
   {
    "kind": "moved",
    "key": "fastmcp",
-   "from": "4.30.10",
-   "to": "4.30.12"
+   "from": "4.30.12",
+   "to": "4.30.15"
   }
  ],
  "extra": {
@@ -32,6 +38,6 @@
  },
  "regressed": false,
  "secs": 1.9,
- "at_utc": "2026-12-08T00:46:06Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47956593098"
+ "at_utc": "2026-12-08T22:40:08Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48178307992"
 }
