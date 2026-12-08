@@ -3,14 +3,30 @@
  "cadence": "weekly",
  "status": "ok",
  "n": 300,
- "prev_n": "NOT_FOUND",
+ "prev_n": 300,
  "error": null,
- "first_run": true,
- "n_changes": 300,
- "changes": [],
+ "first_run": false,
+ "n_changes": 3,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "hbhcjhNBmc",
+   "cdate": 1746057600000
+  },
+  {
+   "kind": "new",
+   "key": "D6PwC6Xogv",
+   "cdate": 1745940234535
+  },
+  {
+   "kind": "new",
+   "key": "CCDBXFONXd",
+   "cdate": 1758806567956
+  }
+ ],
  "extra": {},
  "regressed": false,
- "secs": 1.2,
- "at_utc": "2026-12-07T05:58:38Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760100638"
+ "secs": 1.5,
+ "at_utc": "2026-12-08T02:38:41Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47972362059"
 }

@@ -2,17 +2,108 @@
  "source": "s2_citations",
  "cadence": "weekly",
  "status": "ok",
- "n": 59,
- "prev_n": "NOT_FOUND",
+ "n": 62,
+ "prev_n": 59,
  "error": null,
- "first_run": true,
- "n_changes": 0,
- "changes": [],
+ "first_run": false,
+ "n_changes": 19,
+ "changes": [
+  {
+   "kind": "citations",
+   "key": "2210.03629",
+   "delta": 57,
+   "to": 14969
+  },
+  {
+   "kind": "citations",
+   "key": "2303.11366",
+   "delta": 28,
+   "to": 7307
+  },
+  {
+   "kind": "citations",
+   "key": "2302.04761",
+   "delta": 24,
+   "to": 7124
+  },
+  {
+   "kind": "citations",
+   "key": "2405.15793",
+   "delta": 17,
+   "to": 2819
+  },
+  {
+   "kind": "citations",
+   "key": "2305.16291",
+   "delta": 17,
+   "to": 3121
+  },
+  {
+   "kind": "citations",
+   "key": "2310.06770",
+   "delta": 16,
+   "to": 5369
+  },
+  {
+   "kind": "citations",
+   "key": "2310.08560",
+   "delta": 15,
+   "to": 2061
+  },
+  {
+   "kind": "citations",
+   "key": "2406.12045",
+   "delta": 13,
+   "to": 1986
+  },
+  {
+   "kind": "citations",
+   "key": "2305.10601",
+   "delta": 11,
+   "to": 5560
+  },
+  {
+   "kind": "citations",
+   "key": "2308.08155",
+   "delta": 10,
+   "to": 3497
+  },
+  {
+   "kind": "citations",
+   "key": "2307.13854",
+   "delta": 8,
+   "to": 2696
+  },
+  {
+   "kind": "citations",
+   "key": "2407.16741",
+   "delta": 6,
+   "to": 1493
+  },
+  {
+   "kind": "citations",
+   "key": "2308.03688",
+   "delta": 4,
+   "to": 1789
+  },
+  {
+   "kind": "citations",
+   "key": "2303.17760",
+   "delta": 3,
+   "to": 2301
+  },
+  {
+   "kind": "citations",
+   "key": "2404.07972",
+   "delta": 3,
+   "to": 1663
+  }
+ ],
  "extra": {
   "queried": 62
  },
  "regressed": false,
- "secs": 50.4,
- "at_utc": "2026-12-07T05:58:37Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47760100638"
+ "secs": 50.6,
+ "at_utc": "2026-12-08T02:38:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47972362059"
 }
