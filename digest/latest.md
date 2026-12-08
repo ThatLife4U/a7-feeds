@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-08T00:46:06Z
+# a7-feeds digest 2026-12-08T02:31:47Z
 
 Sources ok: 20/20
 
@@ -22,7 +22,7 @@ Sources ok: 20/20
 | openrouter | daily | ok | 470 | 464 | 17 | 2026-12-08T00:45:31Z |
 | pypi | daily | ok | 27 | 27 | 2 | 2026-12-08T00:46:04Z |
 | s2_citations | weekly | ok | 59 | NOT_FOUND | 0 | 2026-12-07T05:58:37Z |
-| security_scan | daily | ok | 9 | NOT_FOUND | NOT_FOUND | 2026-12-07T06:03:56Z |
+| security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-08T02:31:47Z |
 | swebench | daily | ok | 323 | 323 | 0 | 2026-12-08T00:45:31Z |
 
 ## Top changes

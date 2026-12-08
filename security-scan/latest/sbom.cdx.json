@@ -90,9 +90,9 @@
   {
    "type": "library",
    "name": "agno",
-   "version": "3.3.0",
-   "purl": "pkg:pypi/agno@3.3.0",
-   "bom-ref": "pkg:pypi/agno@3.3.0"
+   "version": "3.3.1",
+   "purl": "pkg:pypi/agno@3.3.1",
+   "bom-ref": "pkg:pypi/agno@3.3.1"
   },
   {
    "type": "library",
@@ -104,9 +104,9 @@
   {
    "type": "library",
    "name": "litellm",
-   "version": "1.112.2",
-   "purl": "pkg:pypi/litellm@1.112.2",
-   "bom-ref": "pkg:pypi/litellm@1.112.2"
+   "version": "1.112.3",
+   "purl": "pkg:pypi/litellm@1.112.3",
+   "bom-ref": "pkg:pypi/litellm@1.112.3"
   },
   {
    "type": "library",
@@ -258,9 +258,9 @@
   {
    "type": "library",
    "name": "@google/gemini-cli",
-   "version": "0.72.0",
-   "purl": "pkg:npm/%40google/gemini-cli@0.72.0",
-   "bom-ref": "pkg:npm/%40google/gemini-cli@0.72.0"
+   "version": "0.72.1",
+   "purl": "pkg:npm/%40google/gemini-cli@0.72.1",
+   "bom-ref": "pkg:npm/%40google/gemini-cli@0.72.1"
   },
   {
    "type": "library",
@@ -314,9 +314,9 @@
   {
    "type": "library",
    "name": "n8n",
-   "version": "2.50.7",
-   "purl": "pkg:npm/n8n@2.50.7",
-   "bom-ref": "pkg:npm/n8n@2.50.7"
+   "version": "2.50.8",
+   "purl": "pkg:npm/n8n@2.50.8",
+   "bom-ref": "pkg:npm/n8n@2.50.8"
   },
   {
    "type": "library",
@@ -335,9 +335,9 @@
   {
    "type": "library",
    "name": "mcp-remote",
-   "version": "0.17.4",
-   "purl": "pkg:npm/mcp-remote@0.17.4",
-   "bom-ref": "pkg:npm/mcp-remote@0.17.4"
+   "version": "0.18.0",
+   "purl": "pkg:npm/mcp-remote@0.18.0",
+   "bom-ref": "pkg:npm/mcp-remote@0.18.0"
   },
   {
    "type": "library",
@@ -349,9 +349,9 @@
   {
    "type": "library",
    "name": "github.com/modelcontextprotocol/go-sdk",
-   "version": "v1.9.0",
-   "purl": "pkg:golang/github.com/modelcontextprotocol/go-sdk@v1.9.0",
-   "bom-ref": "pkg:golang/github.com/modelcontextprotocol/go-sdk@v1.9.0"
+   "version": "v1.9.1",
+   "purl": "pkg:golang/github.com/modelcontextprotocol/go-sdk@v1.9.1",
+   "bom-ref": "pkg:golang/github.com/modelcontextprotocol/go-sdk@v1.9.1"
   }
  ]
 }
