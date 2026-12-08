@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-08T06:24:53Z
+# a7-feeds digest 2026-12-08T10:59:58Z
 
 Sources ok: 20/20
 
@@ -10,13 +10,13 @@ Sources ok: 20/20
 | hf_agent_models | daily | ok | 154 | 155 | 10 | 2026-12-08T00:46:01Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 36 | 2026-12-08T00:46:01Z |
 | hf_trending | daily | ok | 90 | 90 | 19 | 2026-12-08T00:46:01Z |
-| hn | 6h | ok | 16 | 10 | 11 | 2026-12-07T19:51:47Z |
+| hn | 6h | ok | 15 | 16 | 9 | 2026-12-08T10:59:57Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-08T06:24:53Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 9 | 2026-12-08T06:24:53Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 25 | 2026-12-08T06:24:53Z |
 | hourly_security_watch | hourly | ok | 1 | 0 | 1 | 2026-12-08T06:24:53Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-08T00:45:32Z |
-| lobsters | 6h | ok | 51 | 52 | 1 | 2026-12-07T19:51:48Z |
+| lobsters | 6h | ok | 51 | 51 | 4 | 2026-12-08T10:59:58Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-08T00:46:06Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | ok | 470 | 464 | 17 | 2026-12-08T00:45:31Z |
@@ -51,11 +51,11 @@ Sources ok: 20/20
 - {"kind": "new", "key": "datasets|Rapidata/llm-to-animation-human-feedback-benchmark", "pos": 55}
 - {"kind": "new", "key": "datasets|avbiswas/gta-6-driving-84K", "pos": 56}
 ### hn
-- {"kind": "new", "key": "50792109", "points": 225, "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"}
-- {"kind": "new", "key": "50795092", "points": 134, "title": "The Flattening of Culture Enters the A.I. Era"}
-- {"kind": "new", "key": "50792703", "points": 105, "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s"}
-- {"kind": "new", "key": "50798847", "points": 77, "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'"}
-- {"kind": "new", "key": "50792833", "points": 31, "title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?"}
+- {"kind": "new", "key": "50796504", "points": 377, "title": "Ask HN: Is AI \"Skill\" Irrelevant?"}
+- {"kind": "new", "key": "50802529", "points": 55, "title": "AI circular financing, mapped: is there an AI bubble?"}
+- {"kind": "new", "key": "50802246", "points": 42, "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"}
+- {"kind": "new", "key": "50801291", "points": 39, "title": "Is Amazon's writing culture collapsing because of AI?"}
+- {"kind": "new", "key": "50805459", "points": 31, "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.10972v1", "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning"}
 - {"kind": "new", "key": "2612.10971v1", "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories"}
@@ -77,7 +77,10 @@ Sources ok: 20/20
 ### hourly_security_watch
 - {"kind": "advisory", "key": "GHSA-x88r-fhx7-52h6", "title": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)"}
 ### lobsters
-- {"kind": "new", "key": "zvdlk0", "score": 31}
+- {"kind": "new", "key": "fh9tjl", "score": 2}
+- {"kind": "new", "key": "hrz9tm", "score": 6}
+- {"kind": "new", "key": "biy6xo", "score": 2}
+- {"kind": "new", "key": "l0g9fr", "score": 0}
 ### npm
 - {"kind": "moved", "key": "@google/gemini-cli", "from": "0.72.0", "to": "0.72.1"}
 - {"kind": "moved", "key": "mcp-remote", "from": "0.17.4", "to": "0.18.0"}
