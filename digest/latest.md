@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-08T22:40:08Z
+# a7-feeds digest 2026-12-08T23:37:51Z
 
 Sources ok: 19/20
 
@@ -10,13 +10,13 @@ Sources ok: 19/20
 | hf_agent_models | daily | ok | 157 | 154 | 17 | 2026-12-08T22:40:03Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 73 | 2026-12-08T22:40:03Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-08T22:40:03Z |
-| hn | 6h | ok | 15 | 16 | 9 | 2026-12-08T10:59:57Z |
+| hn | 6h | ok | 18 | 15 | 14 | 2026-12-08T23:37:50Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-08T19:26:45Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2026-12-08T19:26:45Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 45 | 2026-12-08T19:26:45Z |
 | hourly_security_watch | hourly | ok | 1 | 1 | 1 | 2026-12-08T19:26:45Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-08T22:39:34Z |
-| lobsters | 6h | ok | 51 | 51 | 4 | 2026-12-08T10:59:58Z |
+| lobsters | 6h | ok | 51 | 51 | 2 | 2026-12-08T23:37:51Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-08T22:40:08Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | error | NOT_FOUND | 470 | NOT_FOUND | 2026-12-08T22:39:33Z |
@@ -51,11 +51,11 @@ Sources ok: 19/20
 - {"kind": "new", "key": "models|dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF", "pos": 29}
 - {"kind": "new", "key": "datasets|r3nzsec/air-ds-2026-001-artex-mizan-chain", "pos": 41}
 ### hn
-- {"kind": "new", "key": "50796504", "points": 377, "title": "Ask HN: Is AI \"Skill\" Irrelevant?"}
-- {"kind": "new", "key": "50802529", "points": 55, "title": "AI circular financing, mapped: is there an AI bubble?"}
-- {"kind": "new", "key": "50802246", "points": 42, "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"}
-- {"kind": "new", "key": "50801291", "points": 39, "title": "Is Amazon's writing culture collapsing because of AI?"}
-- {"kind": "new", "key": "50805459", "points": 31, "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision"}
+- {"kind": "new", "key": "50809071", "points": 593, "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"}
+- {"kind": "new", "key": "50812001", "points": 534, "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations"}
+- {"kind": "new", "key": "50810899", "points": 262, "title": "State of AI, 2026"}
+- {"kind": "new", "key": "50806994", "points": 208, "title": "Local LLM development is here?"}
+- {"kind": "new", "key": "50809692", "points": 142, "title": "Anthropic makes first payment in record £1.1B settlement"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.11716v1", "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders"}
 - {"kind": "new", "key": "2612.11717v1", "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"}
@@ -76,10 +76,8 @@ Sources ok: 19/20
 ### hourly_security_watch
 - {"kind": "advisory", "key": "GHSA-7fcv-4hr6-54fw", "title": "Mobile Next: HTTP server mode is reachable from the network without authentication"}
 ### lobsters
-- {"kind": "new", "key": "fh9tjl", "score": 2}
-- {"kind": "new", "key": "hrz9tm", "score": 6}
-- {"kind": "new", "key": "biy6xo", "score": 2}
-- {"kind": "new", "key": "l0g9fr", "score": 0}
+- {"kind": "new", "key": "rlmrfy", "score": 0}
+- {"kind": "new", "key": "nx1gyj", "score": 12}
 ### npm
 - {"kind": "moved", "key": "@langchain/core", "from": "1.5.2", "to": "1.5.3"}
 - {"kind": "moved", "key": "ai", "from": "7.1.1", "to": "7.1.2"}

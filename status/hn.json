@@ -2,70 +2,100 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 15,
- "prev_n": 16,
+ "n": 18,
+ "prev_n": 15,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 14,
  "changes": [
   {
    "kind": "new",
-   "key": "50796504",
-   "points": 377,
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?"
+   "key": "50809071",
+   "points": 593,
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
   },
   {
    "kind": "new",
-   "key": "50802529",
-   "points": 55,
-   "title": "AI circular financing, mapped: is there an AI bubble?"
+   "key": "50812001",
+   "points": 534,
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations"
   },
   {
    "kind": "new",
-   "key": "50802246",
+   "key": "50810899",
+   "points": 262,
+   "title": "State of AI, 2026"
+  },
+  {
+   "kind": "new",
+   "key": "50806994",
+   "points": 208,
+   "title": "Local LLM development is here?"
+  },
+  {
+   "kind": "new",
+   "key": "50809692",
+   "points": 142,
+   "title": "Anthropic makes first payment in record £1.1B settlement"
+  },
+  {
+   "kind": "new",
+   "key": "50811663",
+   "points": 138,
+   "title": "Copilot Fusion"
+  },
+  {
+   "kind": "new",
+   "key": "50813672",
+   "points": 127,
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
+  },
+  {
+   "kind": "new",
+   "key": "50805448",
+   "points": 48,
+   "title": "Asked coding agents to record the problems while working, they recorded nothing"
+  },
+  {
+   "kind": "new",
+   "key": "50813038",
    "points": 42,
-   "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"
+   "title": "Why I worry about superhuman AI persuasion"
   },
   {
    "kind": "new",
-   "key": "50801291",
-   "points": 39,
-   "title": "Is Amazon's writing culture collapsing because of AI?"
+   "key": "50812735",
+   "points": 33,
+   "title": "A.I. may threaten vital tool for digital security, NSA fears"
   },
   {
    "kind": "new",
-   "key": "50805459",
-   "points": 31,
-   "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision"
+   "key": "50807502",
+   "points": 28,
+   "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents"
   },
   {
    "kind": "new",
-   "key": "50799329",
+   "key": "50814500",
+   "points": 25,
+   "title": "Anthropic bans cryptography research using Claude"
+  },
+  {
+   "kind": "new",
+   "key": "50812926",
    "points": 23,
-   "title": "Privacy Violations in LLMs"
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography"
   },
   {
    "kind": "new",
-   "key": "50799648",
-   "points": 21,
-   "title": "Amodei walks back AI Pacing"
-  },
-  {
-   "kind": "new",
-   "key": "50796130",
-   "points": 17,
-   "title": "Ask HN: Is there a real need for agentic transactions?"
-  },
-  {
-   "kind": "new",
-   "key": "50802465",
+   "key": "50809711",
    "points": 16,
-   "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up"
+   "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-08T10:59:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48045306390"
+ "secs": 0.5,
+ "at_utc": "2026-12-08T23:37:50Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48188504899"
 }

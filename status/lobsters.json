@@ -6,32 +6,22 @@
  "prev_n": 51,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "fh9tjl",
-   "score": 2
-  },
-  {
-   "kind": "new",
-   "key": "hrz9tm",
-   "score": 6
-  },
-  {
-   "kind": "new",
-   "key": "biy6xo",
-   "score": 2
-  },
-  {
-   "kind": "new",
-   "key": "l0g9fr",
+   "key": "rlmrfy",
    "score": 0
+  },
+  {
+   "kind": "new",
+   "key": "nx1gyj",
+   "score": 12
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-08T10:59:58Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48045306390"
+ "secs": 0.4,
+ "at_utc": "2026-12-08T23:37:51Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48188504899"
 }
