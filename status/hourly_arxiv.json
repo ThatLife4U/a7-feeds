@@ -10,61 +10,61 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.10972v1",
-   "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning"
+   "key": "2612.11716v1",
+   "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders"
   },
   {
    "kind": "new",
-   "key": "2612.10971v1",
-   "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories"
+   "key": "2612.11717v1",
+   "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"
   },
   {
    "kind": "new",
-   "key": "2612.10968v1",
-   "title": "Relaxing the Equal-Weight Assumption: A Citation Intent-Framework for Novelty Measurement of Academic Papers"
+   "key": "2612.11711v1",
+   "title": "Action Decision Models for Computer Use"
   },
   {
    "kind": "new",
-   "key": "2612.10967v1",
-   "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation"
+   "key": "2612.11710v1",
+   "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies"
   },
   {
    "kind": "new",
-   "key": "2612.10965v1",
-   "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs"
+   "key": "2612.11707v1",
+   "title": "StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits"
   },
   {
    "kind": "new",
-   "key": "2612.10964v1",
-   "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling"
+   "key": "2612.11704v1",
+   "title": "Data-Aware Inductive Miner (Extended Version)"
   },
   {
    "kind": "new",
-   "key": "2612.10963v1",
-   "title": "Double-Ended Queues Based on Software Combining"
+   "key": "2612.11697v1",
+   "title": "FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access"
   },
   {
    "kind": "new",
-   "key": "2612.10961v1",
-   "title": "GUAVA: GUiding Adaptation to Virtually Any Modality"
+   "key": "2612.11692v1",
+   "title": "When Do Library Optimizations Speed Up Applications? A Historical Study with Retrobench"
   },
   {
    "kind": "new",
-   "key": "2612.10955v1",
-   "title": "CrossReplay: Prefix Caching Across Hybrid Language Models"
+   "key": "2612.11691v1",
+   "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own"
   },
   {
    "kind": "new",
-   "key": "2612.10951v1",
-   "title": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting"
+   "key": "2612.11688v1",
+   "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL"
   }
  ],
  "extra": {
   "n_new": 40,
-  "rolling_72h": 80
+  "rolling_72h": 120
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-08T06:24:53Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48001984795"
+ "at_utc": "2026-12-08T19:26:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48142074206"
 }

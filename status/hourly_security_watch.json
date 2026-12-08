@@ -3,24 +3,24 @@
  "cadence": "hourly",
  "status": "ok",
  "n": 1,
- "prev_n": 0,
+ "prev_n": 1,
  "error": null,
  "first_run": false,
  "n_changes": 1,
  "changes": [
   {
    "kind": "advisory",
-   "key": "GHSA-x88r-fhx7-52h6",
-   "title": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)"
+   "key": "GHSA-7fcv-4hr6-54fw",
+   "title": "Mobile Next: HTTP server mode is reachable from the network without authentication"
   }
  ],
  "extra": {
   "n_new": 1,
-  "rolling_72h": 2,
+  "rolling_72h": 3,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-08T06:24:53Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48001984795"
+ "at_utc": "2026-12-08T19:26:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48142074206"
 }

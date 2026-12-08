@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-08T10:59:58Z
+# a7-feeds digest 2026-12-08T19:26:45Z
 
 Sources ok: 20/20
 
@@ -11,10 +11,10 @@ Sources ok: 20/20
 | hf_daily_papers | daily | ok | 100 | 100 | 36 | 2026-12-08T00:46:01Z |
 | hf_trending | daily | ok | 90 | 90 | 19 | 2026-12-08T00:46:01Z |
 | hn | 6h | ok | 15 | 16 | 9 | 2026-12-08T10:59:57Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-08T06:24:53Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 9 | 2026-12-08T06:24:53Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 25 | 2026-12-08T06:24:53Z |
-| hourly_security_watch | hourly | ok | 1 | 0 | 1 | 2026-12-08T06:24:53Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-08T19:26:45Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2026-12-08T19:26:45Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 45 | 2026-12-08T19:26:45Z |
+| hourly_security_watch | hourly | ok | 1 | 1 | 1 | 2026-12-08T19:26:45Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-08T00:45:32Z |
 | lobsters | 6h | ok | 51 | 51 | 4 | 2026-12-08T10:59:58Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-08T00:46:06Z |
@@ -57,25 +57,24 @@ Sources ok: 20/20
 - {"kind": "new", "key": "50801291", "points": 39, "title": "Is Amazon's writing culture collapsing because of AI?"}
 - {"kind": "new", "key": "50805459", "points": 31, "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.10972v1", "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning"}
-- {"kind": "new", "key": "2612.10971v1", "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories"}
-- {"kind": "new", "key": "2612.10968v1", "title": "Relaxing the Equal-Weight Assumption: A Citation Intent-Framework for Novelty Measurement of Academic Papers"}
-- {"kind": "new", "key": "2612.10967v1", "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation"}
-- {"kind": "new", "key": "2612.10965v1", "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs"}
+- {"kind": "new", "key": "2612.11716v1", "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders"}
+- {"kind": "new", "key": "2612.11717v1", "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"}
+- {"kind": "new", "key": "2612.11711v1", "title": "Action Decision Models for Computer Use"}
+- {"kind": "new", "key": "2612.11710v1", "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies"}
+- {"kind": "new", "key": "2612.11707v1", "title": "StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits"}
 ### hourly_github_trending
-- {"kind": "new", "key": "datawhalechina/how-agentic", "title": "📚 《从零开始设计智能体》"}
-- {"kind": "new", "key": "EL4CTEO/rust-blender-mcp", "title": "Blender MCP, in Rust. 20x faster tool calls."}
-- {"kind": "new", "key": "nvdriver/nvdriver-windows", "title": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"}
-- {"kind": "new", "key": "VRonGitHub/RustCord", "title": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."}
-- {"kind": "new", "key": "huladabang/luci-theme-maofan", "title": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘"}
+- {"kind": "new", "key": "Covex-Code/covex-neuron", "title": ""}
+- {"kind": "new", "key": "shengshu-ai/Vidu-S3", "title": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."}
+- {"kind": "new", "key": "QwinkleTee/fastsh", "title": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"}
+- {"kind": "new", "key": "liebridunin1973/meshmuse", "title": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.09018", "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning"}
-- {"kind": "new", "key": "2611.28836", "title": "Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration"}
-- {"kind": "new", "key": "2612.10365", "title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons"}
-- {"kind": "new", "key": "2612.10066", "title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation"}
-- {"kind": "new", "key": "2612.10424", "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration"}
+- {"kind": "new", "key": "2612.11686", "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy"}
+- {"kind": "new", "key": "2612.10113", "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions"}
+- {"kind": "new", "key": "2612.10511", "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?"}
+- {"kind": "new", "key": "2612.11484", "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"}
+- {"kind": "new", "key": "2612.10013", "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning"}
 ### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-x88r-fhx7-52h6", "title": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)"}
+- {"kind": "advisory", "key": "GHSA-7fcv-4hr6-54fw", "title": "Mobile Next: HTTP server mode is reachable from the network without authentication"}
 ### lobsters
 - {"kind": "new", "key": "fh9tjl", "score": 2}
 - {"kind": "new", "key": "hrz9tm", "score": 6}

@@ -6,60 +6,35 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "datawhalechina/how-agentic",
-   "title": "📚 《从零开始设计智能体》"
+   "key": "Covex-Code/covex-neuron",
+   "title": ""
   },
   {
    "kind": "new",
-   "key": "EL4CTEO/rust-blender-mcp",
-   "title": "Blender MCP, in Rust. 20x faster tool calls."
+   "key": "shengshu-ai/Vidu-S3",
+   "title": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
   },
   {
    "kind": "new",
-   "key": "nvdriver/nvdriver-windows",
-   "title": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"
+   "key": "QwinkleTee/fastsh",
+   "title": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
   },
   {
    "kind": "new",
-   "key": "VRonGitHub/RustCord",
-   "title": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."
-  },
-  {
-   "kind": "new",
-   "key": "huladabang/luci-theme-maofan",
-   "title": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘"
-  },
-  {
-   "kind": "new",
-   "key": "BilibiliSponsorBlock/plugin",
-   "title": "小电视空降助手（Re 复活版？）"
-  },
-  {
-   "kind": "new",
-   "key": "vercel-labs/tui",
-   "title": "Fast terminal apps in TypeScript, compiled to native"
-  },
-  {
-   "kind": "new",
-   "key": "l0K1ngg/how-to-train-your-gpt-zh",
-   "title": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
-  },
-  {
-   "kind": "new",
-   "key": "sai2fast/zword",
-   "title": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+   "key": "liebridunin1973/meshmuse",
+   "title": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e"
   }
  ],
  "extra": {
-  "n_new": 9,
-  "rolling_72h": 36
+  "n_new": 4,
+  "rolling_72h": 40
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-08T06:24:53Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48001984795"
+ "at_utc": "2026-12-08T19:26:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48142074206"
 }

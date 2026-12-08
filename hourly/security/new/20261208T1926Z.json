@@ -1,0 +1,21 @@
+{
+  "as_of_utc": "2026-12-08T19:26:45Z",
+  "items": [
+    {
+      "source": "ghsa",
+      "kind": "keyword",
+      "id": "GHSA-7fcv-4hr6-54fw",
+      "cve": "CVE-2026-108391",
+      "severity": "high",
+      "keywords": [
+        "mcp"
+      ],
+      "packages": [
+        "@mobilenext/mobile-mcp"
+      ],
+      "summary": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+      "published_at": "2026-12-08T16:32:18Z",
+      "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw"
+    }
+  ]
+}
