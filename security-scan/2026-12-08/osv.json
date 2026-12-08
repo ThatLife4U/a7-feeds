@@ -17,17 +17,17 @@
         {
           "package": {
             "name": "@google/gemini-cli",
-            "version": "0.72.1",
+            "version": "0.73.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40google/gemini-cli@0.72.1"
+            "purl": "pkg:npm/%40google/gemini-cli@0.73.0"
           }
         },
         {
           "package": {
             "name": "@langchain/core",
-            "version": "1.5.2",
+            "version": "1.5.3",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40langchain/core@1.5.2"
+            "purl": "pkg:npm/%40langchain/core@1.5.3"
           }
         },
         {
@@ -89,17 +89,17 @@
         {
           "package": {
             "name": "agno",
-            "version": "3.3.1",
+            "version": "3.3.2",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/agno@3.3.1"
+            "purl": "pkg:pypi/agno@3.3.2"
           }
         },
         {
           "package": {
             "name": "ai",
-            "version": "7.1.1",
+            "version": "7.1.2",
             "ecosystem": "npm",
-            "purl": "pkg:npm/ai@7.1.1"
+            "purl": "pkg:npm/ai@7.1.2"
           }
         },
         {
@@ -113,9 +113,9 @@
         {
           "package": {
             "name": "browser-use",
-            "version": "1.0.9",
+            "version": "1.0.12",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/browser-use@1.0.9"
+            "purl": "pkg:pypi/browser-use@1.0.12"
           }
         },
         {
@@ -129,9 +129,9 @@
         {
           "package": {
             "name": "crewai",
-            "version": "1.15.50",
+            "version": "1.15.51",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/crewai@1.15.50"
+            "purl": "pkg:pypi/crewai@1.15.51"
           }
         },
         {
@@ -803,9 +803,9 @@
         {
           "package": {
             "name": "langchain",
-            "version": "1.6.10",
+            "version": "1.6.11",
             "ecosystem": "npm",
-            "purl": "pkg:npm/langchain@1.6.10"
+            "purl": "pkg:npm/langchain@1.6.11"
           }
         },
         {
@@ -835,9 +835,9 @@
         {
           "package": {
             "name": "langgraph",
-            "version": "1.2.25",
+            "version": "1.3.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/langgraph@1.2.25"
+            "purl": "pkg:pypi/langgraph@1.3.0"
           }
         },
         {
@@ -851,9 +851,9 @@
         {
           "package": {
             "name": "litellm",
-            "version": "1.112.3",
+            "version": "1.113.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/litellm@1.112.3"
+            "purl": "pkg:pypi/litellm@1.113.0"
           }
         },
         {
@@ -875,9 +875,9 @@
         {
           "package": {
             "name": "mcp-remote",
-            "version": "0.18.0",
+            "version": "0.18.1",
             "ecosystem": "npm",
-            "purl": "pkg:npm/mcp-remote@0.18.0"
+            "purl": "pkg:npm/mcp-remote@0.18.1"
           }
         },
         {
@@ -955,9 +955,9 @@
         {
           "package": {
             "name": "semantic-kernel",
-            "version": "1.47.0",
+            "version": "1.48.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/semantic-kernel@1.47.0"
+            "purl": "pkg:pypi/semantic-kernel@1.48.0"
           }
         },
         {
@@ -995,9 +995,9 @@
         {
           "package": {
             "name": "vllm",
-            "version": "0.34.0",
+            "version": "0.35.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/vllm@0.34.0"
+            "purl": "pkg:pypi/vllm@0.35.0"
           }
         }
       ]
