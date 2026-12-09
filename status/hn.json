@@ -2,100 +2,70 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 18,
- "prev_n": 15,
+ "n": 22,
+ "prev_n": 18,
  "error": null,
  "first_run": false,
- "n_changes": 14,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "50809071",
-   "points": 593,
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
+   "key": "50812260",
+   "points": 192,
+   "title": "I am curious about the anti-AI motivations"
   },
   {
    "kind": "new",
-   "key": "50812001",
-   "points": 534,
-   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations"
+   "key": "50816789",
+   "points": 88,
+   "title": "AI made me quit my developer career"
   },
   {
    "kind": "new",
-   "key": "50810899",
-   "points": 262,
-   "title": "State of AI, 2026"
+   "key": "50819079",
+   "points": 51,
+   "title": "Our policy now prohibits using Claude to research ways to break cryptography"
   },
   {
    "kind": "new",
-   "key": "50806994",
-   "points": 208,
-   "title": "Local LLM development is here?"
-  },
-  {
-   "kind": "new",
-   "key": "50809692",
-   "points": 142,
-   "title": "Anthropic makes first payment in record £1.1B settlement"
-  },
-  {
-   "kind": "new",
-   "key": "50811663",
-   "points": 138,
-   "title": "Copilot Fusion"
-  },
-  {
-   "kind": "new",
-   "key": "50813672",
-   "points": 127,
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
-  },
-  {
-   "kind": "new",
-   "key": "50805448",
-   "points": 48,
-   "title": "Asked coding agents to record the problems while working, they recorded nothing"
-  },
-  {
-   "kind": "new",
-   "key": "50813038",
-   "points": 42,
-   "title": "Why I worry about superhuman AI persuasion"
-  },
-  {
-   "kind": "new",
-   "key": "50812735",
+   "key": "50816886",
    "points": 33,
-   "title": "A.I. may threaten vital tool for digital security, NSA fears"
+   "title": "CIA is sharing secret economic intelligence with top AI companies officials say"
   },
   {
    "kind": "new",
-   "key": "50807502",
-   "points": 28,
-   "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents"
+   "key": "50815648",
+   "points": 29,
+   "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats"
   },
   {
    "kind": "new",
-   "key": "50814500",
-   "points": 25,
-   "title": "Anthropic bans cryptography research using Claude"
+   "key": "50816010",
+   "points": 21,
+   "title": "People threatened Anthropic in Claude, Anthropic gave their information to SFPD"
   },
   {
    "kind": "new",
-   "key": "50812926",
-   "points": 23,
-   "title": "Anthropic restricts Claude AI models from being used to break cryptography"
+   "key": "50808212",
+   "points": 18,
+   "title": "AI Safety Can't Wait"
   },
   {
    "kind": "new",
-   "key": "50809711",
+   "key": "50818043",
+   "points": 17,
+   "title": "Microsoft says 'humanity has lost control' of AI"
+  },
+  {
+   "kind": "new",
+   "key": "50814050",
    "points": 16,
-   "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB"
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-08T23:37:50Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48188504899"
+ "secs": 0.4,
+ "at_utc": "2026-12-09T11:39:15Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48293543401"
 }

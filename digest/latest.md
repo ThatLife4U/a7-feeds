@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-09T04:39:45Z
+# a7-feeds digest 2026-12-09T11:39:16Z
 
 Sources ok: 19/20
 
@@ -10,13 +10,13 @@ Sources ok: 19/20
 | hf_agent_models | daily | ok | 157 | 154 | 17 | 2026-12-08T22:40:03Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 73 | 2026-12-08T22:40:03Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-08T22:40:03Z |
-| hn | 6h | ok | 18 | 15 | 14 | 2026-12-08T23:37:50Z |
+| hn | 6h | ok | 22 | 18 | 9 | 2026-12-09T11:39:15Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-09T04:39:45Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-09T04:39:45Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 29 | 2026-12-09T04:39:45Z |
 | hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-09T04:39:45Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-08T22:39:34Z |
-| lobsters | 6h | ok | 51 | 51 | 2 | 2026-12-08T23:37:51Z |
+| lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-09T11:39:15Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-08T22:40:08Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | error | NOT_FOUND | 470 | NOT_FOUND | 2026-12-08T22:39:33Z |
@@ -51,11 +51,11 @@ Sources ok: 19/20
 - {"kind": "new", "key": "models|dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF", "pos": 29}
 - {"kind": "new", "key": "datasets|r3nzsec/air-ds-2026-001-artex-mizan-chain", "pos": 41}
 ### hn
-- {"kind": "new", "key": "50809071", "points": 593, "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"}
-- {"kind": "new", "key": "50812001", "points": 534, "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations"}
-- {"kind": "new", "key": "50810899", "points": 262, "title": "State of AI, 2026"}
-- {"kind": "new", "key": "50806994", "points": 208, "title": "Local LLM development is here?"}
-- {"kind": "new", "key": "50809692", "points": 142, "title": "Anthropic makes first payment in record £1.1B settlement"}
+- {"kind": "new", "key": "50812260", "points": 192, "title": "I am curious about the anti-AI motivations"}
+- {"kind": "new", "key": "50816789", "points": 88, "title": "AI made me quit my developer career"}
+- {"kind": "new", "key": "50819079", "points": 51, "title": "Our policy now prohibits using Claude to research ways to break cryptography"}
+- {"kind": "new", "key": "50816886", "points": 33, "title": "CIA is sharing secret economic intelligence with top AI companies officials say"}
+- {"kind": "new", "key": "50815648", "points": 29, "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.13581v1", "title": "Label noise improves implicit regularization in linear networks for matrix sensing"}
 - {"kind": "new", "key": "2612.13578v1", "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency"}
@@ -72,8 +72,7 @@ Sources ok: 19/20
 - {"kind": "new", "key": "2612.12838", "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"}
 - {"kind": "new", "key": "2612.08857", "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost"}
 ### lobsters
-- {"kind": "new", "key": "rlmrfy", "score": 0}
-- {"kind": "new", "key": "nx1gyj", "score": 12}
+- {"kind": "new", "key": "fibogi", "score": 6}
 ### npm
 - {"kind": "moved", "key": "@langchain/core", "from": "1.5.2", "to": "1.5.3"}
 - {"kind": "moved", "key": "ai", "from": "7.1.1", "to": "7.1.2"}

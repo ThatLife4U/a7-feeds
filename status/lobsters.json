@@ -6,22 +6,17 @@
  "prev_n": 51,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "rlmrfy",
-   "score": 0
-  },
-  {
-   "kind": "new",
-   "key": "nx1gyj",
-   "score": 12
+   "key": "fibogi",
+   "score": 6
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.4,
- "at_utc": "2026-12-08T23:37:51Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48188504899"
+ "at_utc": "2026-12-09T11:39:15Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48293543401"
 }
