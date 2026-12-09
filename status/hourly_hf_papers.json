@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 29,
+ "n_changes": 38,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.05657",
-   "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?"
+   "key": "2612.12957",
+   "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving"
   },
   {
    "kind": "new",
-   "key": "2612.11567",
-   "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure"
+   "key": "2612.12068",
+   "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens"
   },
   {
    "kind": "new",
-   "key": "2612.13684",
-   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"
+   "key": "2612.07966",
+   "title": "A Simple World Action Model"
   },
   {
    "kind": "new",
-   "key": "2612.12838",
-   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"
+   "key": "2612.11879",
+   "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation"
   },
   {
    "kind": "new",
-   "key": "2612.08857",
-   "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost"
+   "key": "2612.11416",
+   "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments"
   },
   {
    "kind": "new",
-   "key": "2612.02194",
-   "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting"
+   "key": "2612.13358",
+   "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3"
   },
   {
    "kind": "new",
-   "key": "2612.10316",
-   "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models"
+   "key": "2612.13564",
+   "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation"
   },
   {
    "kind": "new",
-   "key": "2612.01887",
-   "title": "ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement"
+   "key": "2612.11873",
+   "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning"
   },
   {
    "kind": "new",
-   "key": "2611.38753",
-   "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars"
+   "key": "2610.37599",
+   "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices"
   },
   {
    "kind": "new",
-   "key": "2612.12517",
-   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model"
+   "key": "2612.13496",
+   "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions"
   }
  ],
  "extra": {
-  "n_new": 29,
-  "rolling_72h": 182
+  "n_new": 38,
+  "rolling_72h": 220
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-09T04:39:45Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48230112031"
+ "at_utc": "2026-12-09T18:47:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48378030658"
 }

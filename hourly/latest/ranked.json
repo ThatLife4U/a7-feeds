@@ -3,57 +3,6 @@
   "top": {
     "arxiv": [
       {
-        "id": "2612.13449v1",
-        "title": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale",
-        "url": "http://arxiv.org/abs/2612.13449v1",
-        "score": 2.0,
-        "terms": [
-          "memory:retrieval"
-        ],
-        "published": "2026-12-08T16:17:27Z"
-      },
-      {
-        "id": "2612.13520v1",
-        "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
-        "url": "http://arxiv.org/abs/2612.13520v1",
-        "score": 2.0,
-        "terms": [
-          "self_improvement:self-evolv"
-        ],
-        "published": "2026-12-08T17:09:03Z"
-      },
-      {
-        "id": "2612.13402v1",
-        "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
-        "url": "http://arxiv.org/abs/2612.13402v1",
-        "score": 1.667,
-        "terms": [
-          "tool_use:api calls",
-          "multi_agent:multi-agent"
-        ],
-        "published": "2026-12-08T15:50:18Z"
-      },
-      {
-        "id": "2612.13458v1",
-        "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
-        "url": "http://arxiv.org/abs/2612.13458v1",
-        "score": 1.0,
-        "terms": [
-          "harness:harness"
-        ],
-        "published": "2026-12-08T16:20:07Z"
-      },
-      {
-        "id": "2612.13502v1",
-        "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
-        "url": "http://arxiv.org/abs/2612.13502v1",
-        "score": 1.0,
-        "terms": [
-          "agent_evals:benchmark"
-        ],
-        "published": "2026-12-08T16:58:42Z"
-      },
-      {
         "id": "2612.13547v1",
         "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
         "url": "http://arxiv.org/abs/2612.13547v1",
@@ -62,6 +11,26 @@
           "harness:runtime"
         ],
         "published": "2026-12-08T17:22:37Z"
+      },
+      {
+        "id": "2612.13614v1",
+        "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+        "url": "http://arxiv.org/abs/2612.13614v1",
+        "score": 1.0,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "published": "2026-12-08T18:04:59Z"
+      },
+      {
+        "id": "2612.13684v1",
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+        "url": "http://arxiv.org/abs/2612.13684v1",
+        "score": 1.0,
+        "terms": [
+          "harness:harness"
+        ],
+        "published": "2026-12-08T18:56:50Z"
       },
       {
         "id": "2612.13578v1",
@@ -74,38 +43,63 @@
         "published": "2026-12-08T17:41:03Z"
       },
       {
-        "id": "2612.13395v1",
-        "title": "Atmospheric graph for wind power forecasting",
-        "url": "http://arxiv.org/abs/2612.13395v1",
+        "id": "2612.13544v1",
+        "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+        "url": "http://arxiv.org/abs/2612.13544v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-08T15:47:45Z"
+        "published": "2026-12-08T17:20:56Z"
       },
       {
-        "id": "2612.13403v1",
-        "title": "Identifiability of counterfactual physical responses under partial observation",
-        "url": "http://arxiv.org/abs/2612.13403v1",
+        "id": "2612.13548v1",
+        "title": "Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics",
+        "url": "http://arxiv.org/abs/2612.13548v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-08T15:51:12Z"
+        "published": "2026-12-08T17:22:57Z"
       },
       {
-        "id": "2612.13404v1",
-        "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
-        "url": "http://arxiv.org/abs/2612.13404v1",
+        "id": "2612.13552v1",
+        "title": "Training Language Models to Orchestrate Their Own Exploration",
+        "url": "http://arxiv.org/abs/2612.13552v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-08T15:52:05Z"
+        "published": "2026-12-08T17:24:48Z"
+      },
+      {
+        "id": "2612.13554v1",
+        "title": "PBKDF2 Inherits HMAC Key Collisions",
+        "url": "http://arxiv.org/abs/2612.13554v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-08T17:25:35Z"
+      },
+      {
+        "id": "2612.13565v1",
+        "title": "W\u00fcNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
+        "url": "http://arxiv.org/abs/2612.13565v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-08T17:33:00Z"
+      },
+      {
+        "id": "2612.13575v1",
+        "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings",
+        "url": "http://arxiv.org/abs/2612.13575v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-08T17:40:04Z"
       }
     ],
     "hf_papers": [
       {
-        "id": "2612.12838",
-        "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-        "url": "https://huggingface.co/papers/2612.12838",
-        "score": 4.15,
+        "id": "2612.10395",
+        "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+        "url": "https://huggingface.co/papers/2612.10395",
+        "score": 6.15,
         "terms": [
-          "self_improvement:self-improv|recursive self|rsi"
+          "agent_evals:benchmark",
+          "self_improvement:auto-research|autoresearch"
         ],
         "upvotes": 3
       },
@@ -113,21 +107,21 @@
         "id": "2612.11567",
         "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
         "url": "https://huggingface.co/papers/2612.11567",
-        "score": 4.05,
+        "score": 5.5,
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 1
+        "upvotes": 69
       },
       {
-        "id": "2611.40749",
-        "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
-        "url": "https://huggingface.co/papers/2611.40749",
-        "score": 4.0,
+        "id": "2612.12838",
+        "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+        "url": "https://huggingface.co/papers/2612.12838",
+        "score": 5.5,
         "terms": [
-          "self_improvement:self-improv|recursive self"
+          "self_improvement:self-improv|recursive self|rsi"
         ],
-        "upvotes": 0
+        "upvotes": 65
       },
       {
         "id": "2612.05657",
@@ -137,17 +131,7 @@
         "terms": [
           "harness:harness"
         ],
-        "upvotes": 61
-      },
-      {
-        "id": "2612.11333",
-        "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
-        "url": "https://huggingface.co/papers/2612.11333",
-        "score": 2.35,
-        "terms": [
-          "self_improvement:self-improv"
-        ],
-        "upvotes": 7
+        "upvotes": 63
       },
       {
         "id": "2612.10316",
@@ -160,27 +144,13 @@
         "upvotes": 1
       },
       {
-        "id": "2609.33066",
-        "title": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
-        "url": "https://huggingface.co/papers/2609.33066",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 1
-      },
-      {
-        "id": "2611.35512",
-        "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
-        "url": "https://huggingface.co/papers/2611.35512",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 0
-      },
-      {
-        "id": "2611.35666",
-        "title": "How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost",
-        "url": "https://huggingface.co/papers/2611.35666",
-        "score": 0.0,
-        "terms": [],
+        "id": "2610.37599",
+        "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+        "url": "https://huggingface.co/papers/2610.37599",
+        "score": 2.0,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
         "upvotes": 0
       },
       {
@@ -189,7 +159,31 @@
         "url": "https://huggingface.co/papers/2611.38753",
         "score": 0.0,
         "terms": [],
-        "upvotes": 0
+        "upvotes": 5
+      },
+      {
+        "id": "2612.01887",
+        "title": "ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement",
+        "url": "https://huggingface.co/papers/2612.01887",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 14
+      },
+      {
+        "id": "2612.02194",
+        "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+        "url": "https://huggingface.co/papers/2612.02194",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
+      },
+      {
+        "id": "2612.05042",
+        "title": "Objects Have Consequences: Effect-Aware Image Layered Decomposition for Object Removal and Insertion",
+        "url": "https://huggingface.co/papers/2612.05042",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 2
       }
     ],
     "github_trending": [
@@ -197,61 +191,69 @@
         "id": "EL4CTEO/rust-blender-mcp",
         "title": "Blender MCP, in Rust. 20x faster tool calls.",
         "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-        "score": 5.905,
+        "score": 5.916,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1042
+        "stars": 1134
       },
       {
         "id": "wrong-nebula/sculta",
         "title": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "url": "https://github.com/wrong-nebula/sculta",
-        "score": 3.246,
+        "score": 3.257,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 14206
+        "stars": 15443
       },
       {
         "id": "mxhm11cr/WSM",
         "title": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
         "url": "https://github.com/mxhm11cr/WSM",
-        "score": 2.131,
+        "score": 2.142,
         "terms": [
           "harness:runtime"
         ],
-        "stars": 5874
+        "stars": 6415
       },
       {
         "id": "QwinkleTee/fastsh",
         "title": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
         "url": "https://github.com/QwinkleTee/fastsh",
-        "score": 1.89,
+        "score": 1.951,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 922
-      },
-      {
-        "id": "sarvarbekabdupattoyev/dictator-win",
-        "title": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-        "score": 1.874,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 819
+        "stars": 1483
       },
       {
         "id": "liebridunin1973/meshmuse",
         "title": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
         "url": "https://github.com/liebridunin1973/meshmuse",
-        "score": 1.872,
+        "score": 1.93,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 808
+        "stars": 1254
+      },
+      {
+        "id": "mrnote-ai/MRNote",
+        "title": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative an",
+        "url": "https://github.com/mrnote-ai/MRNote",
+        "score": 1.922,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 1183
+      },
+      {
+        "id": "Aditya1404Sal/wasmdroid",
+        "title": "\ud83d\udcf1 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+        "url": "https://github.com/Aditya1404Sal/wasmdroid",
+        "score": 0.0,
+        "terms": [],
+        "stars": 857
       },
       {
         "id": "BilibiliSponsorBlock/plugin",
@@ -259,7 +261,7 @@
         "url": "https://github.com/BilibiliSponsorBlock/plugin",
         "score": 0.0,
         "terms": [],
-        "stars": 796
+        "stars": 901
       },
       {
         "id": "Covex-Code/covex-neuron",
@@ -267,7 +269,7 @@
         "url": "https://github.com/Covex-Code/covex-neuron",
         "score": 0.0,
         "terms": [],
-        "stars": 1258
+        "stars": 2379
       },
       {
         "id": "DimitriFourny/vibeOS",
@@ -275,15 +277,7 @@
         "url": "https://github.com/DimitriFourny/vibeOS",
         "score": 0.0,
         "terms": [],
-        "stars": 910
-      },
-      {
-        "id": "HKUDS/Game-Anything",
-        "title": "Game-Anything: Play Games. Learn Anything",
-        "url": "https://github.com/HKUDS/Game-Anything",
-        "score": 0.0,
-        "terms": [],
-        "stars": 3672
+        "stars": 961
       }
     ]
   },
@@ -293,7 +287,7 @@
     "github_trending": 25
   },
   "n_nonzero": {
-    "arxiv": 7,
+    "arxiv": 4,
     "hf_papers": 6,
     "github_trending": 6
   }

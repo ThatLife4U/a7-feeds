@@ -1,11 +1,575 @@
 {
   "source": "arxiv",
-  "fetched_at_pt": "2026-12-08 20:39:37 PT",
-  "fetched_at_utc": "2026-12-09T04:39:37Z",
+  "fetched_at_pt": "2026-12-09 10:47:16 PT",
+  "fetched_at_utc": "2026-12-09T18:47:16Z",
   "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.MA+OR+cat%3Acs.CR+OR+cat%3Acs.SE+OR+cat%3Acs.DC+OR+cat%3Astat.ML&sortBy=submittedDate&sortOrder=descending&max_results=40",
   "http_status": 200,
   "n_items": 40,
   "items": [
+    {
+      "arxiv_id": "2612.13684v1",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "published": "2026-12-08T18:56:50Z",
+      "updated": "2026-12-08T18:56:50Z",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang",
+        "Wancheng Niu",
+        "Luoyuan Zhang",
+        "Junjie Ma",
+        "Yingda Shen"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "summary_head": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direc",
+      "link": "http://arxiv.org/abs/2612.13684v1"
+    },
+    {
+      "arxiv_id": "2612.13683v1",
+      "title": "Streaming Speech Generation over CXL Shared Memory",
+      "published": "2026-12-08T18:56:01Z",
+      "updated": "2026-12-08T18:56:01Z",
+      "authors": [
+        "Mujahid Al Rafi",
+        "Lihan Hu",
+        "Younghoon Min",
+        "Jongryool Kim"
+      ],
+      "categories": [
+        "cs.DC"
+      ],
+      "summary_head": "Streaming speech generation on separate hosts requires model stages to exchange intermediate data throughout each request. Our trace-driven experiment shows that initialization objects account for only 2.39% of transfers from the reasoning stage to the audio-code generation stage",
+      "link": "http://arxiv.org/abs/2612.13683v1"
+    },
+    {
+      "arxiv_id": "2612.13678v1",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "published": "2026-12-08T18:55:21Z",
+      "updated": "2026-12-08T18:55:21Z",
+      "authors": [
+        "Niladri Shekhar Dutt",
+        "Hyeonho Jeong",
+        "Niloy J. Mitra",
+        "Jakub Fiser"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "summary_head": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects",
+      "link": "http://arxiv.org/abs/2612.13678v1"
+    },
+    {
+      "arxiv_id": "2612.13675v1",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "published": "2026-12-08T18:54:25Z",
+      "updated": "2026-12-08T18:54:25Z",
+      "authors": [
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "Wei Cheng",
+        "Shuang Li",
+        "Difan Zou",
+        "Gang Yu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "summary_head": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent",
+      "link": "http://arxiv.org/abs/2612.13675v1"
+    },
+    {
+      "arxiv_id": "2612.13674v1",
+      "title": "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks",
+      "published": "2026-12-08T18:53:55Z",
+      "updated": "2026-12-08T18:53:55Z",
+      "authors": [
+        "Junfei Zhan",
+        "Hanlin Cai",
+        "Tengjiao He",
+        "Ozgur B. Akan"
+      ],
+      "categories": [
+        "cs.NI",
+        "cs.DC"
+      ],
+      "summary_head": "Future Low Earth Orbit (LEO) satellites will pro- cess imagery in orbit to deliver near-real-time analysis without downlinking raw data. Vision-language models (VLMs) provide broad visual recognition through large-scale image-text pretrain- ing, but their quality and resource cos",
+      "link": "http://arxiv.org/abs/2612.13674v1"
+    },
+    {
+      "arxiv_id": "2612.13673v1",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "published": "2026-12-08T18:53:15Z",
+      "updated": "2026-12-08T18:53:15Z",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "summary_head": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large langua",
+      "link": "http://arxiv.org/abs/2612.13673v1"
+    },
+    {
+      "arxiv_id": "2612.13667v1",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "published": "2026-12-08T18:46:57Z",
+      "updated": "2026-12-08T18:46:57Z",
+      "authors": [
+        "Mina Mikhael"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "summary_head": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause",
+      "link": "http://arxiv.org/abs/2612.13667v1"
+    },
+    {
+      "arxiv_id": "2612.13660v1",
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "published": "2026-12-08T18:41:26Z",
+      "updated": "2026-12-08T18:41:26Z",
+      "authors": [
+        "Takuo Hamaguchi"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "summary_head": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas ",
+      "link": "http://arxiv.org/abs/2612.13660v1"
+    },
+    {
+      "arxiv_id": "2612.13658v1",
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "published": "2026-12-08T18:40:24Z",
+      "updated": "2026-12-08T18:40:24Z",
+      "authors": [
+        "Stephen Kiilu",
+        "Kimberly L. Ray",
+        "Austin J. Leigh",
+        "Franco Pestilli"
+      ],
+      "categories": [
+        "q-bio.NC",
+        "cs.CL",
+        "q-bio.QM"
+      ],
+      "summary_head": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mappin",
+      "link": "http://arxiv.org/abs/2612.13658v1"
+    },
+    {
+      "arxiv_id": "2612.13657v1",
+      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+      "published": "2026-12-08T18:38:55Z",
+      "updated": "2026-12-08T18:38:55Z",
+      "authors": [
+        "Yong Sheng Koay",
+        "Thorsten Glüsenkamp",
+        "Stefano Moretti",
+        "Prashant Singh"
+      ],
+      "categories": [
+        "hep-ph",
+        "cs.LG"
+      ],
+      "summary_head": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for",
+      "link": "http://arxiv.org/abs/2612.13657v1"
+    },
+    {
+      "arxiv_id": "2612.13652v1",
+      "title": "Bound-Optimized Randomized Kaczmarz for Least-Squares Problems",
+      "published": "2026-12-08T18:35:25Z",
+      "updated": "2026-12-08T18:35:25Z",
+      "authors": [
+        "Wyatt Whiting"
+      ],
+      "categories": [
+        "math.NA",
+        "math.PR",
+        "stat.ML"
+      ],
+      "summary_head": "We study a relaxed Randomized Kaczmarz (RK) method for inconsistent least-squares problems whose learning rate is chosen at each step to minimize an upper bound on the expected squared error. The resulting method converges in expectation to the least-squares solution: its error b",
+      "link": "http://arxiv.org/abs/2612.13652v1"
+    },
+    {
+      "arxiv_id": "2612.13651v1",
+      "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+      "published": "2026-12-08T18:35:11Z",
+      "updated": "2026-12-08T18:35:11Z",
+      "authors": [
+        "Zhijie Liu",
+        "Xinyou Huang",
+        "Linxi Jiang",
+        "Haotian Luo",
+        "Zhiqiang Lin"
+      ],
+      "categories": [
+        "cs.CR"
+      ],
+      "summary_head": "Large language model (LLM) agents are reshaping automated vulnerability discovery, as they can understand code semantics to audit like human experts. However, existing LLM-based approaches are less capable of flexibly applying their security knowledge and reasoning to target repo",
+      "link": "http://arxiv.org/abs/2612.13651v1"
+    },
+    {
+      "arxiv_id": "2612.13650v1",
+      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+      "published": "2026-12-08T18:35:04Z",
+      "updated": "2026-12-08T18:35:04Z",
+      "authors": [
+        "Zhe Dong"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.IR"
+      ],
+      "summary_head": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had th",
+      "link": "http://arxiv.org/abs/2612.13650v1"
+    },
+    {
+      "arxiv_id": "2612.13645v1",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "published": "2026-12-08T18:28:55Z",
+      "updated": "2026-12-08T18:28:55Z",
+      "authors": [
+        "Sweta Jena",
+        "Shruthi Muthukumar",
+        "Adithya Casichetty Addepalli",
+        "Likhit Bhogadi",
+        "Ronit Jalihal",
+        "Hemang Jain",
+        "Ponnurangam Kumaraguru"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "summary_head": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains convention",
+      "link": "http://arxiv.org/abs/2612.13645v1"
+    },
+    {
+      "arxiv_id": "2612.13644v1",
+      "title": "The $G$--Equivariant Gromov--Wasserstein distance",
+      "published": "2026-12-08T18:28:40Z",
+      "updated": "2026-12-08T18:28:40Z",
+      "authors": [
+        "Facundo Mémoli",
+        "Tom Needham",
+        "Trung Nghia Nguyen"
+      ],
+      "categories": [
+        "math.MG",
+        "cs.CG",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "summary_head": "For $p\\in[1,\\infty]$, we introduce the $G$--Equivariant Gromov--Wasserstein distance on metric measure spaces with a continuous $G$--action of a fixed topological group $G$ and a $G$--invariant probability measure, by restricting the Gromov--Wasserstein problem to couplings invar",
+      "link": "http://arxiv.org/abs/2612.13644v1"
+    },
+    {
+      "arxiv_id": "2612.13637v1",
+      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "published": "2026-12-08T18:24:07Z",
+      "updated": "2026-12-08T18:24:07Z",
+      "authors": [
+        "Donggang Li",
+        "Yifan Zhou",
+        "Peiyuan Zhang",
+        "Mingxin Liu",
+        "Xuanyi Zhou",
+        "Qibing Ren",
+        "Xue Yang"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "summary_head": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integ",
+      "link": "http://arxiv.org/abs/2612.13637v1"
+    },
+    {
+      "arxiv_id": "2612.13635v1",
+      "title": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs",
+      "published": "2026-12-08T18:23:20Z",
+      "updated": "2026-12-08T18:23:20Z",
+      "authors": [
+        "Eashvar Srinivasan",
+        "Souvik Dhara",
+        "Harsha Honnappa"
+      ],
+      "categories": [
+        "math.PR",
+        "astro-ph.EP",
+        "stat.ML"
+      ],
+      "summary_head": "How does information spread through a dynamic network of moving particles? We study this question for a system of $N$ interacting diffusions on a compact $d$-dimensional Riemannian manifold of unit volume without boundary, with $d\\ge2$. The particles start from independent unifor",
+      "link": "http://arxiv.org/abs/2612.13635v1"
+    },
+    {
+      "arxiv_id": "2612.13633v1",
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "published": "2026-12-08T18:23:03Z",
+      "updated": "2026-12-08T18:23:03Z",
+      "authors": [
+        "Derda Kaymak",
+        "Bing Liu"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "summary_head": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a",
+      "link": "http://arxiv.org/abs/2612.13633v1"
+    },
+    {
+      "arxiv_id": "2612.13634v1",
+      "title": "Noise Schedule Tuning for Flow Matching",
+      "published": "2026-12-08T18:23:03Z",
+      "updated": "2026-12-08T18:23:03Z",
+      "authors": [
+        "Maria-Florina Balcan",
+        "Nicholas M. Boffi",
+        "Andreas Kalavas",
+        "Weina Wang"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "summary_head": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming a Gaussian distribution into the data distribution through a",
+      "link": "http://arxiv.org/abs/2612.13634v1"
+    },
+    {
+      "arxiv_id": "2612.13629v1",
+      "title": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
+      "published": "2026-12-08T18:15:34Z",
+      "updated": "2026-12-08T18:15:34Z",
+      "authors": [
+        "Cumhur Erkut",
+        "Daniel Zielasko"
+      ],
+      "categories": [
+        "cs.HC",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "summary_head": "Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a general computational interaction model for auditing interactive scheduling artifacts",
+      "link": "http://arxiv.org/abs/2612.13629v1"
+    },
+    {
+      "arxiv_id": "2612.13627v1",
+      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+      "published": "2026-12-08T18:14:05Z",
+      "updated": "2026-12-08T18:14:05Z",
+      "authors": [
+        "Manjeet Singh"
+      ],
+      "categories": [
+        "cs.PL",
+        "cs.AR",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "summary_head": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile ",
+      "link": "http://arxiv.org/abs/2612.13627v1"
+    },
+    {
+      "arxiv_id": "2612.13623v1",
+      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+      "published": "2026-12-08T18:12:27Z",
+      "updated": "2026-12-08T18:12:27Z",
+      "authors": [
+        "David Hartmann",
+        "Anna Ricarda Luther",
+        "LK Seiling",
+        "Dimitri Staufer",
+        "Manuel Tonneau",
+        "Jan Batzner"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "summary_head": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet publishe",
+      "link": "http://arxiv.org/abs/2612.13623v1"
+    },
+    {
+      "arxiv_id": "2612.13621v1",
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "published": "2026-12-08T18:09:38Z",
+      "updated": "2026-12-08T18:09:38Z",
+      "authors": [
+        "Quan Meng",
+        "Snehal Jauhri",
+        "Angela Dai"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "summary_head": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in the",
+      "link": "http://arxiv.org/abs/2612.13621v1"
+    },
+    {
+      "arxiv_id": "2612.13614v1",
+      "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "published": "2026-12-08T18:04:59Z",
+      "updated": "2026-12-08T18:04:59Z",
+      "authors": [
+        "Umair Mehmood Imam"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.CR"
+      ],
+      "summary_head": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data char",
+      "link": "http://arxiv.org/abs/2612.13614v1"
+    },
+    {
+      "arxiv_id": "2612.13610v1",
+      "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+      "published": "2026-12-08T18:02:52Z",
+      "updated": "2026-12-08T18:02:52Z",
+      "authors": [
+        "Etienne Le Naour",
+        "Tahar Nabil",
+        "Nicolas Vautier"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "summary_head": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. This ",
+      "link": "http://arxiv.org/abs/2612.13610v1"
+    },
+    {
+      "arxiv_id": "2612.13607v1",
+      "title": "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale",
+      "published": "2026-12-08T18:01:46Z",
+      "updated": "2026-12-08T18:01:46Z",
+      "authors": [
+        "Dongha Yoon",
+        "Junesoo Kang",
+        "Younghoon Min",
+        "Hoshik Kim",
+        "Sam H. Noh",
+        "Jongryool Kim"
+      ],
+      "categories": [
+        "cs.DC"
+      ],
+      "summary_head": "Disaggregated LLM serving improves resource efficiency by separating prefill and decode, but requires transferring key/value (KV) cache tensors between workers, typically through the network stack. CXL shared memory can eliminate this transfer while enabling rack-scale prefix reu",
+      "link": "http://arxiv.org/abs/2612.13607v1"
+    },
+    {
+      "arxiv_id": "2612.13598v1",
+      "title": "A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics",
+      "published": "2026-12-08T17:58:01Z",
+      "updated": "2026-12-08T17:58:01Z",
+      "authors": [
+        "Seyed Ali Eshtehardian",
+        "Jason Moore",
+        "Christoph Adami"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "summary_head": "Distinguishing genuine from posed smiles is a challenging aspect of facial behavior recognition in socially aware robotics. We propose Temporal Geometric Information Coordination (T-GIC), a compact feature extraction framework that augments conventional facial geometry with signe",
+      "link": "http://arxiv.org/abs/2612.13598v1"
+    },
+    {
+      "arxiv_id": "2612.13597v1",
+      "title": "TimeH2O: A Foundation Model for Time Series Forecasting",
+      "published": "2026-12-08T17:57:48Z",
+      "updated": "2026-12-08T17:57:48Z",
+      "authors": [
+        "Branden Murray",
+        "Brendan Artley",
+        "Fatih Ozturk",
+        "Laura Fink",
+        "Mark Landry",
+        "Mathias Müller",
+        "Olivier Grellier",
+        "Pascal Pfeiffer"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "summary_head": "We present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a s",
+      "link": "http://arxiv.org/abs/2612.13597v1"
+    },
+    {
+      "arxiv_id": "2612.13589v1",
+      "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+      "published": "2026-12-08T17:48:11Z",
+      "updated": "2026-12-08T17:48:11Z",
+      "authors": [
+        "Sike Xiang",
+        "Yuqicheng Zhu",
+        "Bohang Sun",
+        "Amir Atapour-Abarghouei",
+        "Jialin Yu"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "summary_head": "Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachability analysis on Dream shows that the reference answer remains",
+      "link": "http://arxiv.org/abs/2612.13589v1"
+    },
+    {
+      "arxiv_id": "2612.13587v1",
+      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+      "published": "2026-12-08T17:45:43Z",
+      "updated": "2026-12-08T17:45:43Z",
+      "authors": [
+        "Ziru Chen",
+        "Ramya Sree Boppana",
+        "Linfeng Song",
+        "Mehran Khodabandeh",
+        "Nanyun Peng",
+        "Huan Sun",
+        "Florian Luisier",
+        "Honglong Cai"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "summary_head": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks down for many real-world professional tasks, where success i",
+      "link": "http://arxiv.org/abs/2612.13587v1"
+    },
+    {
+      "arxiv_id": "2612.13583v1",
+      "title": "Tight Round-Trip Loss Bounds for Metric and Asymmetric TSP with Heatmap Predictions",
+      "published": "2026-12-08T17:42:49Z",
+      "updated": "2026-12-08T17:42:49Z",
+      "authors": [
+        "Hong Li"
+      ],
+      "categories": [
+        "cs.DS",
+        "cs.LG",
+        "math.OC"
+      ],
+      "summary_head": "Neural solvers for the traveling salesperson problem (TSP) often output a heatmap, a score in $[0,1]$ for every pair of cities, and a decoder turns the scores into a tour. We ask how much extra cost imperfect scores force on a decoder. Fix any tour $T$ as a reference, and give a ",
+      "link": "http://arxiv.org/abs/2612.13583v1"
+    },
     {
       "arxiv_id": "2612.13581v1",
       "title": "Label noise improves implicit regularization in linear networks for matrix sensing",
@@ -161,553 +725,6 @@
       ],
       "summary_head": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers.   Yet little is known about what a student actual",
       "link": "http://arxiv.org/abs/2612.13544v1"
-    },
-    {
-      "arxiv_id": "2612.13543v1",
-      "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
-      "published": "2026-12-08T17:20:20Z",
-      "updated": "2026-12-08T17:20:20Z",
-      "authors": [
-        "Ziqi Wang",
-        "Boyan Han",
-        "Yiwei Wang",
-        "Junsong Yuan",
-        "Yujun Cai"
-      ],
-      "categories": [
-        "cs.SD",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "summary_head": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio",
-      "link": "http://arxiv.org/abs/2612.13543v1"
-    },
-    {
-      "arxiv_id": "2612.13541v1",
-      "title": "dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving",
-      "published": "2026-12-08T17:19:50Z",
-      "updated": "2026-12-08T17:19:50Z",
-      "authors": [
-        "Mona Moghadampanah",
-        "Adib Rezaei Shahmirzadi",
-        "Farhana Amin",
-        "Dimitrios S. Nikolopoulos"
-      ],
-      "categories": [
-        "cs.DC"
-      ],
-      "summary_head": "Diffusion large language models (dLLMs) generate text through iterative token refinement. With block-wise key-value (KV) caching, inference alternates between expensive full-context Refresh operations and lightweight Reuse steps. Existing serving systems share a GPU temporally be",
-      "link": "http://arxiv.org/abs/2612.13541v1"
-    },
-    {
-      "arxiv_id": "2612.13531v1",
-      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
-      "published": "2026-12-08T17:12:32Z",
-      "updated": "2026-12-08T17:12:32Z",
-      "authors": [
-        "Zhicheng Zheng",
-        "Cheng Zhang",
-        "Shengping Yu",
-        "Tianxiang Zhao"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "summary_head": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the rev",
-      "link": "http://arxiv.org/abs/2612.13531v1"
-    },
-    {
-      "arxiv_id": "2612.13521v1",
-      "title": "LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution",
-      "published": "2026-12-08T17:09:08Z",
-      "updated": "2026-12-08T17:09:08Z",
-      "authors": [
-        "Jihao Zhao",
-        "Shuaishuai Zu",
-        "Chunlai Zhou",
-        "Peng Liu",
-        "Biao Qin"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "summary_head": "Generative writing requires models to infer objectives and constraints that are only partially expressed in a prompt and that vary across contexts while recurring across related tasks. Direct generation leaves these requirements implicit, while existing guidance commonly remains ",
-      "link": "http://arxiv.org/abs/2612.13521v1"
-    },
-    {
-      "arxiv_id": "2612.13520v1",
-      "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
-      "published": "2026-12-08T17:09:03Z",
-      "updated": "2026-12-08T17:09:03Z",
-      "authors": [
-        "Ali Saeizadeh",
-        "Pedram Johari",
-        "Tommaso Melodia"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.NI"
-      ],
-      "summary_head": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen. Wireless network digital twins (DTs) give the agent a ",
-      "link": "http://arxiv.org/abs/2612.13520v1"
-    },
-    {
-      "arxiv_id": "2612.13518v1",
-      "title": "OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams",
-      "published": "2026-12-08T17:07:31Z",
-      "updated": "2026-12-08T17:07:31Z",
-      "authors": [
-        "Jianxin Zhao",
-        "Mohammad Khoshkdahan",
-        "Jiawen Meng",
-        "Lei Wan",
-        "Jon Crowcroft",
-        "Alexey Vinel"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.DC",
-        "cs.RO"
-      ],
-      "summary_head": "Vision-language models are becoming the reasoning core of autonomous driving, e.g., in trajectory planning programs. However, serving these VLM programs efficiently on a vehicle in real time is challenging. Unlike a traditional batch-oriented model serving scenario, a driving pro",
-      "link": "http://arxiv.org/abs/2612.13518v1"
-    },
-    {
-      "arxiv_id": "2612.13513v1",
-      "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
-      "published": "2026-12-08T17:04:37Z",
-      "updated": "2026-12-08T17:04:37Z",
-      "authors": [
-        "Akash Karthikeyan",
-        "Tianwei Ni",
-        "Pierre-Luc Bacon"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.RO"
-      ],
-      "summary_head": "Behavioral foundation models (BFMs) learn general-purpose policies and successor features from reward-free offline data, enabling agents to retrieve a policy for a given reward function without additional learning or planning. However, this policy can fail when test-time dynamics",
-      "link": "http://arxiv.org/abs/2612.13513v1"
-    },
-    {
-      "arxiv_id": "2612.13505v1",
-      "title": "Open-ended and auditable chemical discovery with AI agents",
-      "published": "2026-12-08T17:00:26Z",
-      "updated": "2026-12-08T17:00:26Z",
-      "authors": [
-        "Nicholas T. Runcie",
-        "Andrew S. Hackett",
-        "Jeremy Robertson",
-        "Angela J. Russell",
-        "Charlotte M. Deane",
-        "Fergus Imrie"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "summary_head": "Chemistry is investigated using analytical techniques, which measure signals that reveal the structure and properties of molecules. Interpreting these measurements takes significant effort, and their automated analysis has been a long-standing goal. Here we introduce SpecDeck, an",
-      "link": "http://arxiv.org/abs/2612.13505v1"
-    },
-    {
-      "arxiv_id": "2612.13504v1",
-      "title": "What Memory Do World Models Need?",
-      "published": "2026-12-08T16:59:29Z",
-      "updated": "2026-12-08T16:59:29Z",
-      "authors": [
-        "Mingxuan Cui",
-        "Shihua Zhang",
-        "Haiquan Lu",
-        "Xinchao Wang"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "summary_head": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into ",
-      "link": "http://arxiv.org/abs/2612.13504v1"
-    },
-    {
-      "arxiv_id": "2612.13503v1",
-      "title": "CISMix: Channel-Independent Encoding and Support-Aware Channel Mixing for Irregular Time Series Forecasting",
-      "published": "2026-12-08T16:59:28Z",
-      "updated": "2026-12-08T16:59:28Z",
-      "authors": [
-        "Shusen Ma",
-        "Yingjie Shen",
-        "Haizhou Liang",
-        "Yun-Bo Zhao"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "summary_head": "In irregularly sampled multivariate time series, closely spaced measurements can reveal a variable's current level while leaving its rate of change uncertain. We propose Channel-Independent Encoding and Support-Aware Channel Mixing (CISMix), a forecasting model that uses observat",
-      "link": "http://arxiv.org/abs/2612.13503v1"
-    },
-    {
-      "arxiv_id": "2612.13502v1",
-      "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
-      "published": "2026-12-08T16:58:42Z",
-      "updated": "2026-12-08T16:58:42Z",
-      "authors": [
-        "Guangze Luo",
-        "Weijun Luo",
-        "Ying Wang",
-        "Rui Duan",
-        "Zhi Yu",
-        "Liangbo Liang",
-        "Jikai Liu",
-        "Chen Yang"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "summary_head": "We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks",
-      "link": "http://arxiv.org/abs/2612.13502v1"
-    },
-    {
-      "arxiv_id": "2612.13498v1",
-      "title": "Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component Boundaries",
-      "published": "2026-12-08T16:57:13Z",
-      "updated": "2026-12-08T16:57:13Z",
-      "authors": [
-        "Ryan Williams"
-      ],
-      "categories": [
-        "cs.PL",
-        "cs.SE"
-      ],
-      "summary_head": "The Wasm Interface Type (WIT) language lets separately compiled components agree on the shape of exchanged values. How can an interface owner enforce rules about which values are acceptable while preserving the provider's signature? We built LiquidWasm, which compiles refinement ",
-      "link": "http://arxiv.org/abs/2612.13498v1"
-    },
-    {
-      "arxiv_id": "2612.13497v1",
-      "title": "Detection of AI-generated text in titles and abstracts of fifteen rheumatology journals (2021-2026)",
-      "published": "2026-12-08T16:56:09Z",
-      "updated": "2026-12-08T16:56:09Z",
-      "authors": [
-        "Alfredo Madrid-García",
-        "Beatriz Merino-Barbancho"
-      ],
-      "categories": [
-        "cs.DL",
-        "cs.AI"
-      ],
-      "summary_head": "To estimate the annual proportion of abstracts classified as containing AI-generated text in rheumatology journals from 2021 to 2026, and to compare first-, second- and third-quartile journals. We analyzed a stratified random sample of 3,150 English abstracts of at least 150 word",
-      "link": "http://arxiv.org/abs/2612.13497v1"
-    },
-    {
-      "arxiv_id": "2612.13495v1",
-      "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
-      "published": "2026-12-08T16:56:05Z",
-      "updated": "2026-12-08T16:56:05Z",
-      "authors": [
-        "Tardelli Ronan Coelho Stekel"
-      ],
-      "categories": [
-        "astro-ph.SR",
-        "cs.LG",
-        "physics.space-ph"
-      ],
-      "summary_head": "Data-driven forecasts of solar activity indices are often scored on centred-smoothed targets, and many use a signal decomposition. Using a rolling origin over 13 solar cycles and a protocol written before the final runs, we show how both choices change the reported error. First, ",
-      "link": "http://arxiv.org/abs/2612.13495v1"
-    },
-    {
-      "arxiv_id": "2612.13490v1",
-      "title": "Approximate Bayesian inversion of geophysical data using flow maps",
-      "published": "2026-12-08T16:50:28Z",
-      "updated": "2026-12-08T16:50:28Z",
-      "authors": [
-        "Lin Zhou",
-        "Roberto Miele",
-        "Zhaoqi Gao",
-        "Jinghuai Gao",
-        "Niklas Linde"
-      ],
-      "categories": [
-        "cs.LG",
-        "physics.geo-ph"
-      ],
-      "summary_head": "Probabilistic geophysical inversion using deep generative models that sample from a learned prior probability density function (pdf) has been investigated extensively. Diffusion models are state-of-the-art generative models that progressively denoise a noise vector. Recently, Cor",
-      "link": "http://arxiv.org/abs/2612.13490v1"
-    },
-    {
-      "arxiv_id": "2612.13486v1",
-      "title": "Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs",
-      "published": "2026-12-08T16:46:38Z",
-      "updated": "2026-12-08T16:46:38Z",
-      "authors": [
-        "Jing Xu",
-        "Hanwei Zhang",
-        "Ibrahim Habli"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "summary_head": "Large language models (LLMs) often abandon a correct answer once a user asserts a wrong one. How often they do so varies sharply with the subject of the question. Across 57 MMLU subjects and 8 open-weight chat models, the rate at which models give up correct answers ranges from 3",
-      "link": "http://arxiv.org/abs/2612.13486v1"
-    },
-    {
-      "arxiv_id": "2612.13471v1",
-      "title": "nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction",
-      "published": "2026-12-08T16:30:08Z",
-      "updated": "2026-12-08T16:30:08Z",
-      "authors": [
-        "Jeremiah Adepoju",
-        "Thanni Adewuyi",
-        "Qahhar Okenla",
-        "Sandra Oko-Oba",
-        "Lily Aimas-Love",
-        "Ephraim Usani",
-        "Azeemah Bayero",
-        "Abiodun Adereni"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "summary_head": "Maternal and perinatal prediction in low-resource settings often has few labeled records to learn from and limited compute to deploy on. We present nanoMaternalPFN, a family of lightweight tabular foundation models with three configurations of 357K, 830K and 2.75M parameters, pre",
-      "link": "http://arxiv.org/abs/2612.13471v1"
-    },
-    {
-      "arxiv_id": "2612.13458v1",
-      "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
-      "published": "2026-12-08T16:20:07Z",
-      "updated": "2026-12-08T16:20:07Z",
-      "authors": [
-        "Yiyi Wang",
-        "Xinming Xu",
-        "Zhao-Rui Peng",
-        "Xin-Rong Zhang"
-      ],
-      "categories": [
-        "cs.CR"
-      ],
-      "summary_head": "While global industry and academia are racing to harness artificial intelligence to accelerate scientific discovery and productivity, AI Agents are quietly acquiring unprecedented operational privileges. When such immense power is granted to Agents by users lacking relevant exper",
-      "link": "http://arxiv.org/abs/2612.13458v1"
-    },
-    {
-      "arxiv_id": "2612.13449v1",
-      "title": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale",
-      "published": "2026-12-08T16:17:27Z",
-      "updated": "2026-12-08T16:17:27Z",
-      "authors": [
-        "Nicola Cogotti"
-      ],
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "summary_head": "We evaluate Noesis, a production deterministic-first retrieval system, on the four regimes where enterprise RAG actually runs: multi-turn conversations, cross-domain synthesis across separately maintained knowledge bases, numerical reasoning over financial documents, and grounded",
-      "link": "http://arxiv.org/abs/2612.13449v1"
-    },
-    {
-      "arxiv_id": "2612.13448v1",
-      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
-      "published": "2026-12-08T16:15:42Z",
-      "updated": "2026-12-08T16:15:42Z",
-      "authors": [
-        "Mingxuan Li",
-        "Jingbo Zhou",
-        "Le Zhang",
-        "Dejing Dou",
-        "Hua Wu"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.HC"
-      ],
-      "summary_head": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing sprea",
-      "link": "http://arxiv.org/abs/2612.13448v1"
-    },
-    {
-      "arxiv_id": "2612.13444v1",
-      "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
-      "published": "2026-12-08T16:11:16Z",
-      "updated": "2026-12-08T16:11:16Z",
-      "authors": [
-        "Tardelli Ronan Coelho Stekel"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.IR"
-      ],
-      "summary_head": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views: a mean-pooled single vector for classification, clustering ",
-      "link": "http://arxiv.org/abs/2612.13444v1"
-    },
-    {
-      "arxiv_id": "2612.13437v1",
-      "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
-      "published": "2026-12-08T16:09:03Z",
-      "updated": "2026-12-08T16:09:03Z",
-      "authors": [
-        "Guoshenghui Zhao",
-        "Jinting Liu",
-        "Tan Yu",
-        "Weijie Zhao"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "summary_head": "Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them through verified replay from ",
-      "link": "http://arxiv.org/abs/2612.13437v1"
-    },
-    {
-      "arxiv_id": "2612.13434v1",
-      "title": "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation",
-      "published": "2026-12-08T16:07:39Z",
-      "updated": "2026-12-08T16:07:39Z",
-      "authors": [
-        "Kouhei Nakaji",
-        "Alex Zook",
-        "Jérôme F. Gonthier",
-        "Alán Aspuru-Guzik"
-      ],
-      "categories": [
-        "quant-ph",
-        "cs.LG",
-        "physics.chem-ph"
-      ],
-      "summary_head": "Fault-tolerant quantum algorithms for chemistry need an initial state with high overlap with the target state. Current methods build that state for one molecule at a time, from a classical solution of that same molecule or from a per-molecule quantum optimization. In this paper, ",
-      "link": "http://arxiv.org/abs/2612.13434v1"
-    },
-    {
-      "arxiv_id": "2612.13427v1",
-      "title": "When the Best Items Disappear First: Availability Bias in Recommender Systems",
-      "published": "2026-12-08T16:05:13Z",
-      "updated": "2026-12-08T16:05:13Z",
-      "authors": [
-        "Wenjun Zhou",
-        "Pan Li",
-        "D. J. Wu"
-      ],
-      "categories": [
-        "cs.IR",
-        "cs.LG",
-        "econ.EM"
-      ],
-      "summary_head": "Many digital platforms, such as crowdfunding, job, and housing marketplaces, are demand-depleted, in that the most attractive items draw the most demand and close first. Recommender systems learn by contrasting each chosen item with items sampled from the catalog (i.e., negative ",
-      "link": "http://arxiv.org/abs/2612.13427v1"
-    },
-    {
-      "arxiv_id": "2612.13424v1",
-      "title": "Synthetic Identities as Demographic Priors: Anchoring Digital Twins to Estimate Subgroup Opinion",
-      "published": "2026-12-08T16:03:12Z",
-      "updated": "2026-12-08T16:03:12Z",
-      "authors": [
-        "Virgile Rennard",
-        "Christos Xypolopoulos"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "summary_head": "Surveys serve a democratic purpose, letting the citizens express their opinion on a variety of topics, and giving a voice to minority groups that seldom have the opportunity to express themselves. However, small surveys often reach too few members of a demographic subgroup to est",
-      "link": "http://arxiv.org/abs/2612.13424v1"
-    },
-    {
-      "arxiv_id": "2612.13423v1",
-      "title": "Sample Frequencies Are Not Probabilities: Label-Free Thresholds for Set-Valued Self-Consistency",
-      "published": "2026-12-08T16:02:26Z",
-      "updated": "2026-12-08T16:02:26Z",
-      "authors": [
-        "Varun Kotte"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "summary_head": "Drawing several samples and combining them is standard test-time practice. When outputs are sets (entity mentions, relation triples, labels, keyphrases), combining means keeping the candidates that appear in more than a fraction $θ$ of samples, and practice defaults to $θ= 1/2$. ",
-      "link": "http://arxiv.org/abs/2612.13423v1"
-    },
-    {
-      "arxiv_id": "2612.13412v1",
-      "title": "Order, Exposure, or Support? Disentangling Curriculum Effects on Grokking",
-      "published": "2026-12-08T15:55:40Z",
-      "updated": "2026-12-08T15:55:40Z",
-      "authors": [
-        "Varun Kotte"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "summary_head": "Grokking is when a network generalizes abruptly, long after it has fit its training set, and curricula can delay it by orders of magnitude. A curriculum changes, at once, the order of examples, how often each is seen (exposure), and which examples the optimizer has seen recently ",
-      "link": "http://arxiv.org/abs/2612.13412v1"
-    },
-    {
-      "arxiv_id": "2612.13404v1",
-      "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
-      "published": "2026-12-08T15:52:05Z",
-      "updated": "2026-12-08T15:52:05Z",
-      "authors": [
-        "Guoyang Xia",
-        "Kun Peng",
-        "Zeyu Liao",
-        "Chenbo Lü",
-        "Haofu Yu",
-        "Shuwen Zhang",
-        "Yueyan Li",
-        "Haibo Wang"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "summary_head": "Reliable real-world benchmarking of vision-language-action (VLA) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment. We present PrototypeBench (PBench), a manipulation benchmarking platform integrating ",
-      "link": "http://arxiv.org/abs/2612.13404v1"
-    },
-    {
-      "arxiv_id": "2612.13403v1",
-      "title": "Identifiability of counterfactual physical responses under partial observation",
-      "published": "2026-12-08T15:51:12Z",
-      "updated": "2026-12-08T15:51:12Z",
-      "authors": [
-        "Tianyi Yu",
-        "Lilin Wang"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.CE"
-      ],
-      "summary_head": "When an intervention alters a physical system's governing law, nature follows only one trajectory, leaving the alternative unseen. Predicting the difference between those two futures from sparse, noisy pre-intervention measurements depends first on what the observations themselve",
-      "link": "http://arxiv.org/abs/2612.13403v1"
-    },
-    {
-      "arxiv_id": "2612.13402v1",
-      "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
-      "published": "2026-12-08T15:50:18Z",
-      "updated": "2026-12-08T15:50:18Z",
-      "authors": [
-        "Haoxuan Zhu",
-        "Guofeng He",
-        "Ruolin Peng",
-        "Ziyue Tang",
-        "Xuan Zhang",
-        "Yi Chang",
-        "Zhenkun Zhou"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "summary_head": "Voting, multi-agent discussion, and cheap-first cascades trade API cost for accuracy in large language model (LLM) applications. Prior comparisons count calls or tokens, or price errors only for model and cascade choice, yet a deployment pays both for API calls and for fixing rem",
-      "link": "http://arxiv.org/abs/2612.13402v1"
-    },
-    {
-      "arxiv_id": "2612.13395v1",
-      "title": "Atmospheric graph for wind power forecasting",
-      "published": "2026-12-08T15:47:45Z",
-      "updated": "2026-12-08T15:47:45Z",
-      "authors": [
-        "Abdourahman Khaireh-Walieh",
-        "Seifeddine Ben Elghali"
-      ],
-      "categories": [
-        "eess.SY",
-        "cs.LG"
-      ],
-      "summary_head": "Graph neural networks (GNNs) have emerged as a powerful approach for wind power forecasting, with state-of-the-art methods typically representing the wind farm as a graph. However, these approaches generally require turbine-level sensing, where each turbine is equipped with dedic",
-      "link": "http://arxiv.org/abs/2612.13395v1"
     }
   ],
   "error": null,

@@ -6,65 +6,65 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
+ "n_changes": 31,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.13581v1",
-   "title": "Label noise improves implicit regularization in linear networks for matrix sensing"
+   "key": "2612.13684v1",
+   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"
   },
   {
    "kind": "new",
-   "key": "2612.13578v1",
-   "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency"
+   "key": "2612.13683v1",
+   "title": "Streaming Speech Generation over CXL Shared Memory"
   },
   {
    "kind": "new",
-   "key": "2612.13575v1",
-   "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings"
+   "key": "2612.13678v1",
+   "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation"
   },
   {
    "kind": "new",
-   "key": "2612.13565v1",
-   "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization"
+   "key": "2612.13675v1",
+   "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents"
   },
   {
    "kind": "new",
-   "key": "2612.13554v1",
-   "title": "PBKDF2 Inherits HMAC Key Collisions"
+   "key": "2612.13674v1",
+   "title": "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks"
   },
   {
    "kind": "new",
-   "key": "2612.13552v1",
-   "title": "Training Language Models to Orchestrate Their Own Exploration"
+   "key": "2612.13673v1",
+   "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue"
   },
   {
    "kind": "new",
-   "key": "2612.13548v1",
-   "title": "Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics"
+   "key": "2612.13667v1",
+   "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?"
   },
   {
    "kind": "new",
-   "key": "2612.13547v1",
-   "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction"
+   "key": "2612.13660v1",
+   "title": "Why Does Deep Learning Generalize? Coherent Fitting"
   },
   {
    "kind": "new",
-   "key": "2612.13544v1",
-   "title": "Recovery, Transfer and Forgetting with On-Policy Distillation"
+   "key": "2612.13658v1",
+   "title": "A standardized schema for automated meta-analysis of white-matter tracts literature"
   },
   {
    "kind": "new",
-   "key": "2612.13543v1",
-   "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models"
+   "key": "2612.13657v1",
+   "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders"
   }
  ],
  "extra": {
-  "n_new": 40,
-  "rolling_72h": 160
+  "n_new": 31,
+  "rolling_72h": 191
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-09T04:39:45Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48230112031"
+ "at_utc": "2026-12-09T18:47:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48378030658"
 }

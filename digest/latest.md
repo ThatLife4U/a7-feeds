@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-09T11:39:16Z
+# a7-feeds digest 2026-12-09T18:47:24Z
 
 Sources ok: 19/20
 
@@ -11,10 +11,10 @@ Sources ok: 19/20
 | hf_daily_papers | daily | ok | 100 | 100 | 73 | 2026-12-08T22:40:03Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-08T22:40:03Z |
 | hn | 6h | ok | 22 | 18 | 9 | 2026-12-09T11:39:15Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-09T04:39:45Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-09T04:39:45Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 29 | 2026-12-09T04:39:45Z |
-| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-09T04:39:45Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 31 | 2026-12-09T18:47:24Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-09T18:47:24Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 38 | 2026-12-09T18:47:24Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-09T18:47:24Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-08T22:39:34Z |
 | lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-09T11:39:15Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-08T22:40:08Z |
@@ -57,20 +57,21 @@ Sources ok: 19/20
 - {"kind": "new", "key": "50816886", "points": 33, "title": "CIA is sharing secret economic intelligence with top AI companies officials say"}
 - {"kind": "new", "key": "50815648", "points": 29, "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.13581v1", "title": "Label noise improves implicit regularization in linear networks for matrix sensing"}
-- {"kind": "new", "key": "2612.13578v1", "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency"}
-- {"kind": "new", "key": "2612.13575v1", "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings"}
-- {"kind": "new", "key": "2612.13565v1", "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization"}
-- {"kind": "new", "key": "2612.13554v1", "title": "PBKDF2 Inherits HMAC Key Collisions"}
+- {"kind": "new", "key": "2612.13684v1", "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"}
+- {"kind": "new", "key": "2612.13683v1", "title": "Streaming Speech Generation over CXL Shared Memory"}
+- {"kind": "new", "key": "2612.13678v1", "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation"}
+- {"kind": "new", "key": "2612.13675v1", "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents"}
+- {"kind": "new", "key": "2612.13674v1", "title": "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks"}
 ### hourly_github_trending
-- {"kind": "new", "key": "RitOnchain/awesome-claude-trading", "title": "Curated list of awesome Claude trading resources."}
-- {"kind": "new", "key": "bunnymarcus/nano-banana-3-api", "title": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers,"}
+- {"kind": "new", "key": "mrnote-ai/MRNote", "title": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real "}
+- {"kind": "new", "key": "tiann/iDroid", "title": ""}
+- {"kind": "new", "key": "Aditya1404Sal/wasmdroid", "title": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: o"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.05657", "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?"}
-- {"kind": "new", "key": "2612.11567", "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure"}
-- {"kind": "new", "key": "2612.13684", "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"}
-- {"kind": "new", "key": "2612.12838", "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"}
-- {"kind": "new", "key": "2612.08857", "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost"}
+- {"kind": "new", "key": "2612.12957", "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving"}
+- {"kind": "new", "key": "2612.12068", "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens"}
+- {"kind": "new", "key": "2612.07966", "title": "A Simple World Action Model"}
+- {"kind": "new", "key": "2612.11879", "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation"}
+- {"kind": "new", "key": "2612.11416", "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments"}
 ### lobsters
 - {"kind": "new", "key": "fibogi", "score": 6}
 ### npm

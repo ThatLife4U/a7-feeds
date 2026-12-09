@@ -1,6 +1,6 @@
 {
   "kind": "security-watch",
-  "as_of_utc": "2026-12-09T04:39:45Z",
+  "as_of_utc": "2026-12-09T18:47:24Z",
   "cold_start": false,
   "state_load_error": null,
   "new_count": 0,
@@ -34,8 +34,8 @@
     },
     "kev": {
       "status": 200,
-      "n_total": 1815,
-      "new_since_last_run_all_vendors": 0,
+      "n_total": 1819,
+      "new_since_last_run_all_vendors": 4,
       "error": null
     }
   },
