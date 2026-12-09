@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-08T23:45:21Z
+# a7-feeds digest 2026-12-09T04:39:45Z
 
 Sources ok: 19/20
 
@@ -11,10 +11,10 @@ Sources ok: 19/20
 | hf_daily_papers | daily | ok | 100 | 100 | 73 | 2026-12-08T22:40:03Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-08T22:40:03Z |
 | hn | 6h | ok | 18 | 15 | 14 | 2026-12-08T23:37:50Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-08T19:26:45Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2026-12-08T19:26:45Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 45 | 2026-12-08T19:26:45Z |
-| hourly_security_watch | hourly | ok | 1 | 1 | 1 | 2026-12-08T19:26:45Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-09T04:39:45Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-09T04:39:45Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 29 | 2026-12-09T04:39:45Z |
+| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-09T04:39:45Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-08T22:39:34Z |
 | lobsters | 6h | ok | 51 | 51 | 2 | 2026-12-08T23:37:51Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-08T22:40:08Z |
@@ -57,24 +57,20 @@ Sources ok: 19/20
 - {"kind": "new", "key": "50806994", "points": 208, "title": "Local LLM development is here?"}
 - {"kind": "new", "key": "50809692", "points": 142, "title": "Anthropic makes first payment in record £1.1B settlement"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.11716v1", "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders"}
-- {"kind": "new", "key": "2612.11717v1", "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"}
-- {"kind": "new", "key": "2612.11711v1", "title": "Action Decision Models for Computer Use"}
-- {"kind": "new", "key": "2612.11710v1", "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies"}
-- {"kind": "new", "key": "2612.11707v1", "title": "StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits"}
+- {"kind": "new", "key": "2612.13581v1", "title": "Label noise improves implicit regularization in linear networks for matrix sensing"}
+- {"kind": "new", "key": "2612.13578v1", "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency"}
+- {"kind": "new", "key": "2612.13575v1", "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings"}
+- {"kind": "new", "key": "2612.13565v1", "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization"}
+- {"kind": "new", "key": "2612.13554v1", "title": "PBKDF2 Inherits HMAC Key Collisions"}
 ### hourly_github_trending
-- {"kind": "new", "key": "Covex-Code/covex-neuron", "title": ""}
-- {"kind": "new", "key": "shengshu-ai/Vidu-S3", "title": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."}
-- {"kind": "new", "key": "QwinkleTee/fastsh", "title": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"}
-- {"kind": "new", "key": "liebridunin1973/meshmuse", "title": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e"}
+- {"kind": "new", "key": "RitOnchain/awesome-claude-trading", "title": "Curated list of awesome Claude trading resources."}
+- {"kind": "new", "key": "bunnymarcus/nano-banana-3-api", "title": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers,"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.11686", "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy"}
-- {"kind": "new", "key": "2612.10113", "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions"}
-- {"kind": "new", "key": "2612.10511", "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?"}
-- {"kind": "new", "key": "2612.11484", "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"}
-- {"kind": "new", "key": "2612.10013", "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning"}
-### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-7fcv-4hr6-54fw", "title": "Mobile Next: HTTP server mode is reachable from the network without authentication"}
+- {"kind": "new", "key": "2612.05657", "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?"}
+- {"kind": "new", "key": "2612.11567", "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure"}
+- {"kind": "new", "key": "2612.13684", "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"}
+- {"kind": "new", "key": "2612.12838", "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"}
+- {"kind": "new", "key": "2612.08857", "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost"}
 ### lobsters
 - {"kind": "new", "key": "rlmrfy", "score": 0}
 - {"kind": "new", "key": "nx1gyj", "score": 12}

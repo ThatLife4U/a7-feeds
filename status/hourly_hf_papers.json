@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 45,
+ "n_changes": 29,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.11686",
-   "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy"
+   "key": "2612.05657",
+   "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?"
   },
   {
    "kind": "new",
-   "key": "2612.10113",
-   "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions"
+   "key": "2612.11567",
+   "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure"
   },
   {
    "kind": "new",
-   "key": "2612.10511",
-   "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?"
+   "key": "2612.13684",
+   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"
   },
   {
    "kind": "new",
-   "key": "2612.11484",
-   "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
+   "key": "2612.12838",
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"
   },
   {
    "kind": "new",
-   "key": "2612.10013",
-   "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning"
+   "key": "2612.08857",
+   "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost"
   },
   {
    "kind": "new",
-   "key": "2612.10781",
-   "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies"
+   "key": "2612.02194",
+   "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting"
   },
   {
    "kind": "new",
-   "key": "2612.08354",
-   "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment"
+   "key": "2612.10316",
+   "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models"
   },
   {
    "kind": "new",
-   "key": "2612.11421",
-   "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training"
+   "key": "2612.01887",
+   "title": "ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement"
   },
   {
    "kind": "new",
-   "key": "2612.11691",
-   "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own"
+   "key": "2611.38753",
+   "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars"
   },
   {
    "kind": "new",
-   "key": "2611.40749",
-   "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models"
+   "key": "2612.12517",
+   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model"
   }
  ],
  "extra": {
-  "n_new": 45,
-  "rolling_72h": 153
+  "n_new": 29,
+  "rolling_72h": 182
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-08T19:26:45Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48142074206"
+ "at_utc": "2026-12-09T04:39:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48230112031"
 }

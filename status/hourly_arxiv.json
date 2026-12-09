@@ -10,61 +10,61 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.11716v1",
-   "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders"
+   "key": "2612.13581v1",
+   "title": "Label noise improves implicit regularization in linear networks for matrix sensing"
   },
   {
    "kind": "new",
-   "key": "2612.11717v1",
-   "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"
+   "key": "2612.13578v1",
+   "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency"
   },
   {
    "kind": "new",
-   "key": "2612.11711v1",
-   "title": "Action Decision Models for Computer Use"
+   "key": "2612.13575v1",
+   "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings"
   },
   {
    "kind": "new",
-   "key": "2612.11710v1",
-   "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies"
+   "key": "2612.13565v1",
+   "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization"
   },
   {
    "kind": "new",
-   "key": "2612.11707v1",
-   "title": "StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits"
+   "key": "2612.13554v1",
+   "title": "PBKDF2 Inherits HMAC Key Collisions"
   },
   {
    "kind": "new",
-   "key": "2612.11704v1",
-   "title": "Data-Aware Inductive Miner (Extended Version)"
+   "key": "2612.13552v1",
+   "title": "Training Language Models to Orchestrate Their Own Exploration"
   },
   {
    "kind": "new",
-   "key": "2612.11697v1",
-   "title": "FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access"
+   "key": "2612.13548v1",
+   "title": "Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics"
   },
   {
    "kind": "new",
-   "key": "2612.11692v1",
-   "title": "When Do Library Optimizations Speed Up Applications? A Historical Study with Retrobench"
+   "key": "2612.13547v1",
+   "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction"
   },
   {
    "kind": "new",
-   "key": "2612.11691v1",
-   "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own"
+   "key": "2612.13544v1",
+   "title": "Recovery, Transfer and Forgetting with On-Policy Distillation"
   },
   {
    "kind": "new",
-   "key": "2612.11688v1",
-   "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL"
+   "key": "2612.13543v1",
+   "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models"
   }
  ],
  "extra": {
   "n_new": 40,
-  "rolling_72h": 120
+  "rolling_72h": 160
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-08T19:26:45Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48142074206"
+ "at_utc": "2026-12-09T04:39:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48230112031"
 }
