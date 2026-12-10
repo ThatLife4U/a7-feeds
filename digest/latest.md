@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-10T01:44:15Z
+# a7-feeds digest 2026-12-10T03:17:27Z
 
 Sources ok: 20/20
 
@@ -10,13 +10,13 @@ Sources ok: 20/20
 | hf_agent_models | daily | ok | 157 | 157 | 35 | 2026-12-10T01:44:10Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 61 | 2026-12-10T01:44:10Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-10T01:44:10Z |
-| hn | 6h | ok | 22 | 18 | 9 | 2026-12-09T11:39:15Z |
+| hn | 6h | ok | 18 | 22 | 16 | 2026-12-10T03:17:27Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 31 | 2026-12-09T18:47:24Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-09T18:47:24Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 38 | 2026-12-09T18:47:24Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-09T18:47:24Z |
 | lmarena | daily | ok | 420 | 423 | 140 | 2026-12-10T01:43:43Z |
-| lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-09T11:39:15Z |
+| lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-10T03:17:27Z |
 | npm | daily | ok | 14 | 14 | 8 | 2026-12-10T01:44:15Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | ok | 475 | 470 | 39 | 2026-12-10T01:43:42Z |
@@ -51,11 +51,11 @@ Sources ok: 20/20
 - {"kind": "new", "key": "datasets|ACERobotics/Kairos-Data", "pos": 39}
 - {"kind": "new", "key": "datasets|weightspacelabs/theta-embeddings", "pos": 45}
 ### hn
-- {"kind": "new", "key": "50812260", "points": 192, "title": "I am curious about the anti-AI motivations"}
-- {"kind": "new", "key": "50816789", "points": 88, "title": "AI made me quit my developer career"}
-- {"kind": "new", "key": "50819079", "points": 51, "title": "Our policy now prohibits using Claude to research ways to break cryptography"}
-- {"kind": "new", "key": "50816886", "points": 33, "title": "CIA is sharing secret economic intelligence with top AI companies officials say"}
-- {"kind": "new", "key": "50815648", "points": 29, "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats"}
+- {"kind": "new", "key": "50822944", "points": 751, "title": "Why are we taking AI executives seriously?"}
+- {"kind": "new", "key": "50828982", "points": 425, "title": "After Oakland installed classroom air purifiers, kids missed less school"}
+- {"kind": "new", "key": "50826435", "points": 351, "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"}
+- {"kind": "new", "key": "50825328", "points": 213, "title": "Anthropic tries to block Claude from being used to crack security systems"}
+- {"kind": "new", "key": "50828791", "points": 197, "title": "How much water and electricity does AI use?"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.13684v1", "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"}
 - {"kind": "new", "key": "2612.13683v1", "title": "Streaming Speech Generation over CXL Shared Memory"}
@@ -79,7 +79,7 @@ Sources ok: 20/20
 - {"kind": "moved", "key": "webdev|Gemini 4 Carbon (High)", "from": 6, "to": 7}
 - {"kind": "moved", "key": "webdev|GPT-6.1 Sol (Max)", "from": 10, "to": 9}
 ### lobsters
-- {"kind": "new", "key": "fibogi", "score": 6}
+- {"kind": "new", "key": "caqnj4", "score": 37}
 ### npm
 - {"kind": "moved", "key": "@openai/codex", "from": "0.174.0", "to": "0.175.0"}
 - {"kind": "moved", "key": "@google/gemini-cli", "from": "0.72.1", "to": "0.73.0"}

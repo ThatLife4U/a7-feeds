@@ -2,70 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 22,
- "prev_n": 18,
+ "n": 18,
+ "prev_n": 22,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 16,
  "changes": [
   {
    "kind": "new",
-   "key": "50812260",
-   "points": 192,
-   "title": "I am curious about the anti-AI motivations"
+   "key": "50822944",
+   "points": 751,
+   "title": "Why are we taking AI executives seriously?"
   },
   {
    "kind": "new",
-   "key": "50816789",
-   "points": 88,
-   "title": "AI made me quit my developer career"
+   "key": "50828982",
+   "points": 425,
+   "title": "After Oakland installed classroom air purifiers, kids missed less school"
   },
   {
    "kind": "new",
-   "key": "50819079",
-   "points": 51,
-   "title": "Our policy now prohibits using Claude to research ways to break cryptography"
-  },
-  {
-   "kind": "new",
-   "key": "50816886",
-   "points": 33,
-   "title": "CIA is sharing secret economic intelligence with top AI companies officials say"
-  },
-  {
-   "kind": "new",
-   "key": "50815648",
-   "points": 29,
-   "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats"
-  },
-  {
-   "kind": "new",
-   "key": "50816010",
-   "points": 21,
-   "title": "People threatened Anthropic in Claude, Anthropic gave their information to SFPD"
-  },
-  {
-   "kind": "new",
-   "key": "50808212",
-   "points": 18,
-   "title": "AI Safety Can't Wait"
-  },
-  {
-   "kind": "new",
-   "key": "50818043",
-   "points": 17,
-   "title": "Microsoft says 'humanity has lost control' of AI"
-  },
-  {
-   "kind": "new",
-   "key": "50814050",
-   "points": 16,
+   "key": "50826435",
+   "points": 351,
    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+  },
+  {
+   "kind": "new",
+   "key": "50825328",
+   "points": 213,
+   "title": "Anthropic tries to block Claude from being used to crack security systems"
+  },
+  {
+   "kind": "new",
+   "key": "50828791",
+   "points": 197,
+   "title": "How much water and electricity does AI use?"
+  },
+  {
+   "kind": "new",
+   "key": "50827147",
+   "points": 166,
+   "title": "GPUI Has Its Own Repository"
+  },
+  {
+   "kind": "new",
+   "key": "50823054",
+   "points": 117,
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds"
+  },
+  {
+   "kind": "new",
+   "key": "50830140",
+   "points": 74,
+   "title": "Google AI Ultra plan in eligible coding agents"
+  },
+  {
+   "kind": "new",
+   "key": "50829443",
+   "points": 68,
+   "title": "Anthropic announces Explore, a Claude artifacts app store"
+  },
+  {
+   "kind": "new",
+   "key": "50824941",
+   "points": 53,
+   "title": "AI's water use is colossal – scientists are now revealing just how big"
+  },
+  {
+   "kind": "new",
+   "key": "50825719",
+   "points": 26,
+   "title": "Airband: Keep AirPods in 48 kHz Stereo HFP while the microphone is active"
+  },
+  {
+   "kind": "new",
+   "key": "50829799",
+   "points": 24,
+   "title": "Zerostack Client SDK – the Unix-like library for building agents"
+  },
+  {
+   "kind": "new",
+   "key": "50824844",
+   "points": 20,
+   "title": "Musk's AI data center pollution visible from space: 69 turbines, 19x the limit"
+  },
+  {
+   "kind": "new",
+   "key": "50820622",
+   "points": 20,
+   "title": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine"
+  },
+  {
+   "kind": "new",
+   "key": "50828418",
+   "points": 17,
+   "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.4,
- "at_utc": "2026-12-09T11:39:15Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48293543401"
+ "at_utc": "2026-12-10T03:17:27Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48463190966"
 }

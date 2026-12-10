@@ -10,13 +10,13 @@
  "changes": [
   {
    "kind": "new",
-   "key": "fibogi",
-   "score": 6
+   "key": "caqnj4",
+   "score": 37
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-09T11:39:15Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48293543401"
+ "secs": 0.5,
+ "at_utc": "2026-12-10T03:17:27Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48463190966"
 }
