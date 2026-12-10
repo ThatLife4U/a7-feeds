@@ -2,106 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 18,
- "prev_n": 22,
+ "n": 19,
+ "prev_n": 18,
  "error": null,
  "first_run": false,
- "n_changes": 16,
+ "n_changes": 19,
  "changes": [
   {
    "kind": "new",
-   "key": "50822944",
-   "points": 751,
-   "title": "Why are we taking AI executives seriously?"
+   "key": "50837516",
+   "points": 598,
+   "title": "Qwen-SVG"
   },
   {
    "kind": "new",
-   "key": "50828982",
-   "points": 425,
-   "title": "After Oakland installed classroom air purifiers, kids missed less school"
+   "key": "50833479",
+   "points": 420,
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]"
   },
   {
    "kind": "new",
-   "key": "50826435",
-   "points": 351,
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+   "key": "50841026",
+   "points": 350,
+   "title": "Gemini Transcribe 1"
   },
   {
    "kind": "new",
-   "key": "50825328",
-   "points": 213,
-   "title": "Anthropic tries to block Claude from being used to crack security systems"
+   "key": "50842707",
+   "points": 318,
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO"
   },
   {
    "kind": "new",
-   "key": "50828791",
-   "points": 197,
-   "title": "How much water and electricity does AI use?"
+   "key": "50835309",
+   "points": 187,
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
   },
   {
    "kind": "new",
-   "key": "50827147",
-   "points": 166,
-   "title": "GPUI Has Its Own Repository"
+   "key": "50842509",
+   "points": 160,
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans"
   },
   {
    "kind": "new",
-   "key": "50823054",
-   "points": 117,
-   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds"
+   "key": "50840177",
+   "points": 128,
+   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?"
   },
   {
    "kind": "new",
-   "key": "50830140",
-   "points": 74,
-   "title": "Google AI Ultra plan in eligible coding agents"
+   "key": "50841671",
+   "points": 114,
+   "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us"
   },
   {
    "kind": "new",
-   "key": "50829443",
-   "points": 68,
-   "title": "Anthropic announces Explore, a Claude artifacts app store"
+   "key": "50840859",
+   "points": 87,
+   "title": "What 490k people told Anthropic they want from AI"
   },
   {
    "kind": "new",
-   "key": "50824941",
-   "points": 53,
-   "title": "AI's water use is colossal – scientists are now revealing just how big"
+   "key": "50839045",
+   "points": 80,
+   "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement"
   },
   {
    "kind": "new",
-   "key": "50825719",
-   "points": 26,
-   "title": "Airband: Keep AirPods in 48 kHz Stereo HFP while the microphone is active"
+   "key": "50842439",
+   "points": 76,
+   "title": "Claude likes to silently change your contracts"
   },
   {
    "kind": "new",
-   "key": "50829799",
-   "points": 24,
-   "title": "Zerostack Client SDK – the Unix-like library for building agents"
+   "key": "50834275",
+   "points": 72,
+   "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers"
   },
   {
    "kind": "new",
-   "key": "50824844",
-   "points": 20,
-   "title": "Musk's AI data center pollution visible from space: 69 turbines, 19x the limit"
+   "key": "50843159",
+   "points": 47,
+   "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding"
   },
   {
    "kind": "new",
-   "key": "50820622",
-   "points": 20,
-   "title": "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine"
+   "key": "50840628",
+   "points": 43,
+   "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI"
   },
   {
    "kind": "new",
-   "key": "50828418",
-   "points": 17,
-   "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say"
+   "key": "50835699",
+   "points": 37,
+   "title": "Ask HN: Where Is the AI Productivity?"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-10T03:17:27Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48463190966"
+ "secs": 0.5,
+ "at_utc": "2026-12-10T23:02:18Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48668405175"
 }

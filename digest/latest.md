@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-10T08:10:16Z
+# a7-feeds digest 2026-12-10T23:02:19Z
 
 Sources ok: 20/20
 
@@ -10,13 +10,13 @@ Sources ok: 20/20
 | hf_agent_models | daily | ok | 157 | 157 | 35 | 2026-12-10T01:44:10Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 61 | 2026-12-10T01:44:10Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-10T01:44:10Z |
-| hn | 6h | ok | 18 | 22 | 16 | 2026-12-10T03:17:27Z |
+| hn | 6h | ok | 19 | 18 | 19 | 2026-12-10T23:02:18Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-10T08:10:16Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-10T08:10:16Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 34 | 2026-12-10T08:10:16Z |
 | hourly_security_watch | hourly | ok | 3 | 0 | 3 | 2026-12-10T08:10:16Z |
 | lmarena | daily | ok | 420 | 423 | 140 | 2026-12-10T01:43:43Z |
-| lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-10T03:17:27Z |
+| lobsters | 6h | ok | 52 | 51 | 2 | 2026-12-10T23:02:19Z |
 | npm | daily | ok | 14 | 14 | 8 | 2026-12-10T01:44:15Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | ok | 475 | 470 | 39 | 2026-12-10T01:43:42Z |
@@ -51,11 +51,11 @@ Sources ok: 20/20
 - {"kind": "new", "key": "datasets|ACERobotics/Kairos-Data", "pos": 39}
 - {"kind": "new", "key": "datasets|weightspacelabs/theta-embeddings", "pos": 45}
 ### hn
-- {"kind": "new", "key": "50822944", "points": 751, "title": "Why are we taking AI executives seriously?"}
-- {"kind": "new", "key": "50828982", "points": 425, "title": "After Oakland installed classroom air purifiers, kids missed less school"}
-- {"kind": "new", "key": "50826435", "points": 351, "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"}
-- {"kind": "new", "key": "50825328", "points": 213, "title": "Anthropic tries to block Claude from being used to crack security systems"}
-- {"kind": "new", "key": "50828791", "points": 197, "title": "How much water and electricity does AI use?"}
+- {"kind": "new", "key": "50837516", "points": 598, "title": "Qwen-SVG"}
+- {"kind": "new", "key": "50833479", "points": 420, "title": "A bill to provide for federal oversight of frontier AI [pdf]"}
+- {"kind": "new", "key": "50841026", "points": 350, "title": "Gemini Transcribe 1"}
+- {"kind": "new", "key": "50842707", "points": 318, "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO"}
+- {"kind": "new", "key": "50835309", "points": 187, "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.15491v1", "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers"}
 - {"kind": "new", "key": "2612.15488v1", "title": "On the science of autonomous research and discovery I"}
@@ -82,7 +82,8 @@ Sources ok: 20/20
 - {"kind": "moved", "key": "webdev|Gemini 4 Carbon (High)", "from": 6, "to": 7}
 - {"kind": "moved", "key": "webdev|GPT-6.1 Sol (Max)", "from": 10, "to": 9}
 ### lobsters
-- {"kind": "new", "key": "caqnj4", "score": 37}
+- {"kind": "new", "key": "d11dew", "score": 28}
+- {"kind": "new", "key": "qk4vuv", "score": 10}
 ### npm
 - {"kind": "moved", "key": "@openai/codex", "from": "0.174.0", "to": "0.175.0"}
 - {"kind": "moved", "key": "@google/gemini-cli", "from": "0.72.1", "to": "0.73.0"}
