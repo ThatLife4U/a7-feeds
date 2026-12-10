@@ -1,10 +1,59 @@
 {
   "kind": "security-watch",
-  "as_of_utc": "2026-12-09T18:47:24Z",
+  "as_of_utc": "2026-12-10T08:10:15Z",
   "cold_start": false,
   "state_load_error": null,
-  "new_count": 0,
-  "items": [],
+  "new_count": 3,
+  "items": [
+    {
+      "source": "ghsa",
+      "kind": "keyword",
+      "id": "GHSA-m9x7-h9px-p447",
+      "cve": "CVE-2026-95856",
+      "severity": "critical",
+      "keywords": [
+        "mcp"
+      ],
+      "packages": [
+        "@circleci/mcp-server-circleci"
+      ],
+      "summary": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
+      "published_at": "2026-12-09T22:41:41Z",
+      "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447"
+    },
+    {
+      "source": "ghsa",
+      "kind": "keyword",
+      "id": "GHSA-jwj7-74jh-p5c4",
+      "cve": "CVE-2026-95855",
+      "severity": "critical",
+      "keywords": [
+        "mcp"
+      ],
+      "packages": [
+        "@circleci/mcp-server-circleci"
+      ],
+      "summary": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+      "published_at": "2026-12-09T22:41:15Z",
+      "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
+    },
+    {
+      "source": "ghsa",
+      "kind": "keyword",
+      "id": "GHSA-8xjg-jpfh-5257",
+      "cve": "CVE-2026-95854",
+      "severity": "medium",
+      "keywords": [
+        "mcp"
+      ],
+      "packages": [
+        "@circleci/mcp-server-circleci"
+      ],
+      "summary": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
+      "published_at": "2026-12-09T22:25:44Z",
+      "url": "https://github.com/advisories/GHSA-8xjg-jpfh-5257"
+    }
+  ],
   "checks": {
     "ghsa_pip": {
       "status": 200,
@@ -34,8 +83,8 @@
     },
     "kev": {
       "status": 200,
-      "n_total": 1819,
-      "new_since_last_run_all_vendors": 4,
+      "n_total": 1821,
+      "new_since_last_run_all_vendors": 2,
       "error": null
     }
   },

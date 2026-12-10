@@ -2,19 +2,35 @@
  "source": "hourly_security_watch",
  "cadence": "hourly",
  "status": "ok",
- "n": 0,
+ "n": 3,
  "prev_n": 0,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 3,
+ "changes": [
+  {
+   "kind": "advisory",
+   "key": "GHSA-m9x7-h9px-p447",
+   "title": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner"
+  },
+  {
+   "kind": "advisory",
+   "key": "GHSA-jwj7-74jh-p5c4",
+   "title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT"
+  },
+  {
+   "kind": "advisory",
+   "key": "GHSA-8xjg-jpfh-5257",
+   "title": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 3,
+  "n_new": 3,
+  "rolling_72h": 5,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-09T18:47:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48378030658"
+ "at_utc": "2026-12-10T08:10:16Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48502029273"
 }

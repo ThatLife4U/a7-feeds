@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 38,
+ "n_changes": 34,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.12957",
-   "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving"
+   "key": "2612.15467",
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design"
   },
   {
    "kind": "new",
-   "key": "2612.12068",
-   "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens"
+   "key": "2612.07627",
+   "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry"
   },
   {
    "kind": "new",
-   "key": "2612.07966",
-   "title": "A Simple World Action Model"
+   "key": "2612.12549",
+   "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation"
   },
   {
    "kind": "new",
-   "key": "2612.11879",
-   "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation"
+   "key": "2612.08720",
+   "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal"
   },
   {
    "kind": "new",
-   "key": "2612.11416",
-   "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments"
+   "key": "2612.03679",
+   "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training"
   },
   {
    "kind": "new",
-   "key": "2612.13358",
-   "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3"
+   "key": "2612.15485",
+   "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion"
   },
   {
    "kind": "new",
-   "key": "2612.13564",
-   "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation"
+   "key": "2611.41415",
+   "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory"
   },
   {
    "kind": "new",
-   "key": "2612.11873",
-   "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning"
+   "key": "2612.13265",
+   "title": "How Predictable Is Expert Routing in MoE Models?"
   },
   {
    "kind": "new",
-   "key": "2610.37599",
-   "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices"
+   "key": "2612.15486",
+   "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction"
   },
   {
    "kind": "new",
-   "key": "2612.13496",
-   "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions"
+   "key": "2612.15097",
+   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales"
   }
  ],
  "extra": {
-  "n_new": 38,
-  "rolling_72h": 220
+  "n_new": 34,
+  "rolling_72h": 221
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-09T18:47:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48378030658"
+ "at_utc": "2026-12-10T08:10:16Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48502029273"
 }

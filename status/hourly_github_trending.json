@@ -6,30 +6,25 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "mrnote-ai/MRNote",
-   "title": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real "
+   "key": "51bodila/quant-trading-math",
+   "title": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included"
   },
   {
    "kind": "new",
-   "key": "tiann/iDroid",
-   "title": ""
-  },
-  {
-   "kind": "new",
-   "key": "Aditya1404Sal/wasmdroid",
-   "title": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: o"
+   "key": "Misakago/langcore-live2d-studio",
+   "title": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & "
   }
  ],
  "extra": {
-  "n_new": 3,
+  "n_new": 2,
   "rolling_72h": 45
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-09T18:47:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48378030658"
+ "at_utc": "2026-12-10T08:10:16Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48502029273"
 }

@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-10T03:33:45Z
+# a7-feeds digest 2026-12-10T08:10:16Z
 
 Sources ok: 20/20
 
@@ -11,10 +11,10 @@ Sources ok: 20/20
 | hf_daily_papers | daily | ok | 100 | 100 | 61 | 2026-12-10T01:44:10Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-10T01:44:10Z |
 | hn | 6h | ok | 18 | 22 | 16 | 2026-12-10T03:17:27Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 31 | 2026-12-09T18:47:24Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-09T18:47:24Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 38 | 2026-12-09T18:47:24Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-09T18:47:24Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-10T08:10:16Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-10T08:10:16Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 34 | 2026-12-10T08:10:16Z |
+| hourly_security_watch | hourly | ok | 3 | 0 | 3 | 2026-12-10T08:10:16Z |
 | lmarena | daily | ok | 420 | 423 | 140 | 2026-12-10T01:43:43Z |
 | lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-10T03:17:27Z |
 | npm | daily | ok | 14 | 14 | 8 | 2026-12-10T01:44:15Z |
@@ -57,21 +57,24 @@ Sources ok: 20/20
 - {"kind": "new", "key": "50825328", "points": 213, "title": "Anthropic tries to block Claude from being used to crack security systems"}
 - {"kind": "new", "key": "50828791", "points": 197, "title": "How much water and electricity does AI use?"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.13684v1", "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"}
-- {"kind": "new", "key": "2612.13683v1", "title": "Streaming Speech Generation over CXL Shared Memory"}
-- {"kind": "new", "key": "2612.13678v1", "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation"}
-- {"kind": "new", "key": "2612.13675v1", "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents"}
-- {"kind": "new", "key": "2612.13674v1", "title": "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks"}
+- {"kind": "new", "key": "2612.15491v1", "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers"}
+- {"kind": "new", "key": "2612.15488v1", "title": "On the science of autonomous research and discovery I"}
+- {"kind": "new", "key": "2612.15487v1", "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim"}
+- {"kind": "new", "key": "2612.15483v1", "title": "Quasipolynomial-size Private Simultaneous Messages, Improved PIR and LDC"}
+- {"kind": "new", "key": "2612.15475v1", "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies"}
 ### hourly_github_trending
-- {"kind": "new", "key": "mrnote-ai/MRNote", "title": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real "}
-- {"kind": "new", "key": "tiann/iDroid", "title": ""}
-- {"kind": "new", "key": "Aditya1404Sal/wasmdroid", "title": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: o"}
+- {"kind": "new", "key": "51bodila/quant-trading-math", "title": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included"}
+- {"kind": "new", "key": "Misakago/langcore-live2d-studio", "title": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & "}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.12957", "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving"}
-- {"kind": "new", "key": "2612.12068", "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens"}
-- {"kind": "new", "key": "2612.07966", "title": "A Simple World Action Model"}
-- {"kind": "new", "key": "2612.11879", "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation"}
-- {"kind": "new", "key": "2612.11416", "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments"}
+- {"kind": "new", "key": "2612.15467", "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design"}
+- {"kind": "new", "key": "2612.07627", "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry"}
+- {"kind": "new", "key": "2612.12549", "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation"}
+- {"kind": "new", "key": "2612.08720", "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal"}
+- {"kind": "new", "key": "2612.03679", "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training"}
+### hourly_security_watch
+- {"kind": "advisory", "key": "GHSA-m9x7-h9px-p447", "title": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner"}
+- {"kind": "advisory", "key": "GHSA-jwj7-74jh-p5c4", "title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT"}
+- {"kind": "advisory", "key": "GHSA-8xjg-jpfh-5257", "title": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools"}
 ### lmarena
 - {"kind": "moved", "key": "webdev|Claude Fable 5.2 (xHigh)", "from": 2, "to": 1}
 - {"kind": "moved", "key": "webdev|Claude Opus 5.5 (Max)", "from": 1, "to": 2}
