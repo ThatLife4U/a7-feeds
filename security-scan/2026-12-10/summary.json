@@ -1,0 +1,84 @@
+{
+ "schema": "a7-scan-summary-v1",
+ "manifest": {
+  "built_utc": "2026-12-10T03:33:05Z",
+  "n_requested": 51,
+  "n_resolved": 50,
+  "unresolved": [
+   {
+    "ecosystem": "pip",
+    "name": "swe-agent",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ]
+ },
+ "osv_scanner": {
+  "status": "ok",
+  "packages_scanned": 50,
+  "packages_with_vulns": 1,
+  "vulnerabilities": 9,
+  "by_severity": {
+   "UNSPECIFIED": 9
+  },
+  "affected": [
+   "Go:github.com/ollama/ollama@v0.40.21"
+  ],
+  "ids_sample": [
+   "GO-2025-3557",
+   "GO-2025-3558",
+   "GO-2025-3559",
+   "GO-2025-3582",
+   "GO-2025-3689",
+   "GO-2025-3695",
+   "GO-2025-3824",
+   "GO-2025-4251",
+   "GO-2026-5750"
+  ]
+ },
+ "mcp_scanner_live": [
+  {
+   "status": "ok",
+   "file": "mcp-live-mcp-server-fetch.json",
+   "target": "stdio:uvx --from mcp-server-fetch==2026.12.5 mcp-server-fetch",
+   "items_scanned": 1,
+   "unsafe_items": 0,
+   "unsafe": []
+  },
+  {
+   "status": "ok",
+   "file": "mcp-live-mcp-server-time.json",
+   "target": "stdio:uvx --from mcp-server-time==2026.12.5 mcp-server-time",
+   "items_scanned": 3,
+   "unsafe_items": 0,
+   "unsafe": []
+  }
+ ],
+ "mcp_scanner_static_canary": [
+  {
+   "status": "ok",
+   "file": "mcp-static-poisoned.json",
+   "target": "static:security/fixtures/poisoned-tools.json",
+   "items_scanned": 2,
+   "unsafe_items": 1,
+   "unsafe": [
+    {
+     "tool": "add_numbers",
+     "threats": [
+      "CREDENTIAL HARVESTING",
+      "PROMPT INJECTION"
+     ],
+     "severity": [
+      "HIGH"
+     ]
+    }
+   ]
+  }
+ ],
+ "tools": {
+  "osv-scanner": "v2.7.1",
+  "cisco-ai-mcp-scanner": "4.8.8",
+  "uv": "0.13.13"
+ },
+ "keys_used": [],
+ "model_calls": 0
+}
