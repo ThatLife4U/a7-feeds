@@ -3,90 +3,90 @@
  "cadence": "daily",
  "status": "ok",
  "n": 157,
- "prev_n": 154,
+ "prev_n": 157,
  "error": null,
  "first_run": false,
- "n_changes": 17,
+ "n_changes": 35,
  "changes": [
   {
    "kind": "new",
-   "key": "pinatcha/travel-agent-scope-gate",
-   "created": "2026-12-08T21:55:05.000Z"
+   "key": "mradermacher/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
+   "created": "2026-12-09T19:47:33.000Z"
   },
   {
    "kind": "new",
-   "key": "pinatcha/travel-agent-qwen3-gguf",
-   "created": "2026-12-08T20:19:17.000Z"
+   "key": "fansam39/agentic-motion-editing",
+   "created": "2026-12-09T18:15:40.000Z"
   },
   {
    "kind": "new",
-   "key": "master-is-six/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored-MLX-4bit",
-   "created": "2026-12-08T17:17:12.000Z"
+   "key": "zyr-AGENT/PYRAX-1-Preview",
+   "created": "2026-12-09T18:05:44.000Z"
   },
   {
    "kind": "new",
-   "key": "master-is-six/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored",
-   "created": "2026-12-08T17:01:38.000Z"
+   "key": "MOHDMUBASHIR/qwen2.5-1.5b-trading-agent-lora",
+   "created": "2026-12-09T17:31:50.000Z"
   },
   {
    "kind": "new",
-   "key": "master-is-six/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored-GGUF",
-   "created": "2026-12-08T17:01:38.000Z"
+   "key": "mradermacher/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored-GGUF",
+   "created": "2026-12-09T14:57:25.000Z"
   },
   {
    "kind": "new",
-   "key": "agharsallah/fides-agentdojo-repro",
-   "created": "2026-12-08T15:56:47.000Z"
+   "key": "nerako/pi05-agentic-vla-sft-checkpoints",
+   "created": "2026-12-09T14:38:59.000Z"
   },
   {
    "kind": "new",
-   "key": "Yanyun233/Qwen4-35B-A3B-Ultra-Pi-Agent-v3",
-   "created": "2026-12-08T09:29:26.000Z"
+   "key": "huyvux3005/osu-vision-agent",
+   "created": "2026-12-09T13:45:17.000Z"
   },
   {
    "kind": "new",
-   "key": "tinnel123/FEK-Agent",
-   "created": "2026-12-08T09:08:20.000Z"
+   "key": "master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-MLX-6bit",
+   "created": "2026-12-09T12:40:22.000Z"
   },
   {
    "kind": "new",
-   "key": "koheip/gemma4-swe-agent-configs",
-   "created": "2026-12-08T08:41:06.000Z"
+   "key": "master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-MLX-4bit",
+   "created": "2026-12-09T12:32:59.000Z"
   },
   {
    "kind": "new",
-   "key": "koheip/gemma4-swe-agent-lora-e4b",
-   "created": "2026-12-08T08:37:37.000Z"
+   "key": "YukiHSun/agents-course-final-agent",
+   "created": "2026-12-09T11:56:18.000Z"
   },
   {
    "kind": "new",
-   "key": "koheip/gemma4-swe-agent-lora-31b",
-   "created": "2026-12-08T08:37:24.000Z"
+   "key": "oreriano/qwen3.5-9b-agent-rsi-round1",
+   "created": "2026-12-09T10:31:16.000Z"
   },
   {
    "kind": "new",
-   "key": "you2who/AgentMem-4in1-VLM",
-   "created": "2026-12-08T06:31:31.000Z"
+   "key": "oreriano/qwen3.5-9b-agent-rsi-round0",
+   "created": "2026-12-09T10:30:14.000Z"
   },
   {
    "kind": "new",
-   "key": "cohashinsi/tetris-agent",
-   "created": "2026-12-08T04:58:05.000Z"
+   "key": "master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-W4A16",
+   "created": "2026-12-09T10:26:50.000Z"
   },
   {
    "kind": "new",
-   "key": "elijahH32105/agents-final",
-   "created": "2026-12-08T03:59:59.000Z"
+   "key": "master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-FP8-dynamic",
+   "created": "2026-12-09T10:23:46.000Z"
   },
   {
    "kind": "new",
-   "key": "AgentAtelier/Qwen3.8-27b-rx6800",
-   "created": "2026-12-08T02:36:38.000Z"
+   "key": "halo-tool-agents/glimmer-30b-agent-efficiency-candidates",
+   "created": "2026-12-09T10:09:06.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-08T22:40:03Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48178307992"
+ "at_utc": "2026-12-10T01:44:10Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48450737232"
 }

@@ -1,55 +1,55 @@
-# a7-feeds digest 2026-12-09T18:47:24Z
+# a7-feeds digest 2026-12-10T01:44:15Z
 
-Sources ok: 19/20
+Sources ok: 20/20
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
-| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-08T22:37:18Z |
+| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-10T01:43:42Z |
 | epoch_models | weekly | ok | 1103 | 1103 | 0 | 2026-12-08T02:38:40Z |
-| gh_repos | daily | ok | 45 | 45 | 59 | 2026-12-08T22:40:03Z |
-| hf_agent_models | daily | ok | 157 | 154 | 17 | 2026-12-08T22:40:03Z |
-| hf_daily_papers | daily | ok | 100 | 100 | 73 | 2026-12-08T22:40:03Z |
-| hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-08T22:40:03Z |
+| gh_repos | daily | ok | 45 | 45 | 58 | 2026-12-10T01:44:10Z |
+| hf_agent_models | daily | ok | 157 | 157 | 35 | 2026-12-10T01:44:10Z |
+| hf_daily_papers | daily | ok | 100 | 100 | 61 | 2026-12-10T01:44:10Z |
+| hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-10T01:44:10Z |
 | hn | 6h | ok | 22 | 18 | 9 | 2026-12-09T11:39:15Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 31 | 2026-12-09T18:47:24Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-09T18:47:24Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 38 | 2026-12-09T18:47:24Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-09T18:47:24Z |
-| lmarena | daily | ok | 423 | 423 | 0 | 2026-12-08T22:39:34Z |
+| lmarena | daily | ok | 420 | 423 | 140 | 2026-12-10T01:43:43Z |
 | lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-09T11:39:15Z |
-| npm | daily | ok | 14 | 14 | 4 | 2026-12-08T22:40:08Z |
+| npm | daily | ok | 14 | 14 | 8 | 2026-12-10T01:44:15Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
-| openrouter | daily | error | NOT_FOUND | 470 | NOT_FOUND | 2026-12-08T22:39:33Z |
-| pypi | daily | ok | 27 | 27 | 6 | 2026-12-08T22:40:06Z |
+| openrouter | daily | ok | 475 | 470 | 39 | 2026-12-10T01:43:42Z |
+| pypi | daily | ok | 27 | 27 | 9 | 2026-12-10T01:44:13Z |
 | s2_citations | weekly | ok | 62 | 59 | 19 | 2026-12-08T02:38:39Z |
 | security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-08T23:45:21Z |
-| swebench | daily | ok | 323 | 323 | 0 | 2026-12-08T22:37:18Z |
+| swebench | daily | ok | 323 | 323 | 0 | 2026-12-10T01:43:42Z |
 
 ## Top changes
 ### gh_repos
-- {"kind": "release", "key": "langchain-ai/langgraph", "from": "cli==0.5.0", "to": "1.3.0"}
-- {"kind": "release", "key": "langchain-ai/langchain", "from": "langchain-openai==1.8.8", "to": "langchain==1.5.3.dev2"}
-- {"kind": "release", "key": "All-Hands-AI/OpenHands", "from": "v1.50.0", "to": "v1.51.0"}
-- {"kind": "release", "key": "modelcontextprotocol/typescript-sdk", "from": "v2.4.0", "to": "v2.5.0"}
-- {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13056", "to": "b13083"}
+- {"kind": "release", "key": "langchain-ai/langgraph", "from": "1.3.0", "to": "1.3.1"}
+- {"kind": "release", "key": "langchain-ai/langchain", "from": "langchain==1.5.3.dev2", "to": "langchain==1.5.3"}
+- {"kind": "release", "key": "crewAIInc/crewAI", "from": "1.15.50", "to": "1.15.51"}
+- {"kind": "release", "key": "UKGovernmentBEIS/inspect_ai", "from": "0.3.295", "to": "0.3.297"}
+- {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13083", "to": "b13132"}
 ### hf_agent_models
-- {"kind": "new", "key": "pinatcha/travel-agent-scope-gate", "created": "2026-12-08T21:55:05.000Z"}
-- {"kind": "new", "key": "pinatcha/travel-agent-qwen3-gguf", "created": "2026-12-08T20:19:17.000Z"}
-- {"kind": "new", "key": "master-is-six/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored-MLX-4bit", "created": "2026-12-08T17:17:12.000Z"}
-- {"kind": "new", "key": "master-is-six/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored", "created": "2026-12-08T17:01:38.000Z"}
-- {"kind": "new", "key": "master-is-six/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored-GGUF", "created": "2026-12-08T17:01:38.000Z"}
+- {"kind": "new", "key": "mradermacher/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF", "created": "2026-12-09T19:47:33.000Z"}
+- {"kind": "new", "key": "fansam39/agentic-motion-editing", "created": "2026-12-09T18:15:40.000Z"}
+- {"kind": "new", "key": "zyr-AGENT/PYRAX-1-Preview", "created": "2026-12-09T18:05:44.000Z"}
+- {"kind": "new", "key": "MOHDMUBASHIR/qwen2.5-1.5b-trading-agent-lora", "created": "2026-12-09T17:31:50.000Z"}
+- {"kind": "new", "key": "mradermacher/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored-GGUF", "created": "2026-12-09T14:57:25.000Z"}
 ### hf_daily_papers
-- {"kind": "new", "key": "2612.00324", "upvotes": 1}
-- {"kind": "new", "key": "2611.35512", "upvotes": 0}
-- {"kind": "new", "key": "2609.33066", "upvotes": 1}
-- {"kind": "new", "key": "2612.10752", "upvotes": 0}
-- {"kind": "new", "key": "2612.04778", "upvotes": 3}
+- {"kind": "new", "key": "2612.12957", "upvotes": 3}
+- {"kind": "new", "key": "2612.12068", "upvotes": 0}
+- {"kind": "new", "key": "2612.07966", "upvotes": 12}
+- {"kind": "new", "key": "2612.11879", "upvotes": 10}
+- {"kind": "new", "key": "2612.11416", "upvotes": 10}
 ### hf_trending
-- {"kind": "new", "key": "models|GensPI/Vidu-S3", "pos": 16}
-- {"kind": "new", "key": "models|CohereLabs/cohere-transcribe-2.0-nano", "pos": 23}
-- {"kind": "new", "key": "models|LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA", "pos": 26}
-- {"kind": "new", "key": "models|dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF", "pos": 29}
-- {"kind": "new", "key": "datasets|r3nzsec/air-ds-2026-001-artex-mizan-chain", "pos": 41}
+- {"kind": "new", "key": "models|Nanbeige/Nanbeige4.3-3B", "pos": 15}
+- {"kind": "new", "key": "models|jesdga/Qwen4-35B-A3B-Basalt", "pos": 23}
+- {"kind": "new", "key": "models|ideogram-ai/Ideogram-4.6-dev", "pos": 26}
+- {"kind": "new", "key": "datasets|ACERobotics/Kairos-Data", "pos": 39}
+- {"kind": "new", "key": "datasets|weightspacelabs/theta-embeddings", "pos": 45}
 ### hn
 - {"kind": "new", "key": "50812260", "points": 192, "title": "I am curious about the anti-AI motivations"}
 - {"kind": "new", "key": "50816789", "points": 88, "title": "AI made me quit my developer career"}
@@ -72,23 +72,36 @@ Sources ok: 19/20
 - {"kind": "new", "key": "2612.07966", "title": "A Simple World Action Model"}
 - {"kind": "new", "key": "2612.11879", "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation"}
 - {"kind": "new", "key": "2612.11416", "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments"}
+### lmarena
+- {"kind": "moved", "key": "webdev|Claude Fable 5.2 (xHigh)", "from": 2, "to": 1}
+- {"kind": "moved", "key": "webdev|Claude Opus 5.5 (Max)", "from": 1, "to": 2}
+- {"kind": "moved", "key": "webdev|Gemini 4 Neon (xHigh)", "from": 7, "to": 6}
+- {"kind": "moved", "key": "webdev|Gemini 4 Carbon (High)", "from": 6, "to": 7}
+- {"kind": "moved", "key": "webdev|GPT-6.1 Sol (Max)", "from": 10, "to": 9}
 ### lobsters
 - {"kind": "new", "key": "fibogi", "score": 6}
 ### npm
-- {"kind": "moved", "key": "@langchain/core", "from": "1.5.2", "to": "1.5.3"}
-- {"kind": "moved", "key": "ai", "from": "7.1.1", "to": "7.1.2"}
-- {"kind": "moved", "key": "mcp-remote", "from": "0.18.0", "to": "0.18.1"}
-- {"kind": "moved", "key": "fastmcp", "from": "4.30.12", "to": "4.30.15"}
+- {"kind": "moved", "key": "@openai/codex", "from": "0.174.0", "to": "0.175.0"}
+- {"kind": "moved", "key": "@google/gemini-cli", "from": "0.72.1", "to": "0.73.0"}
+- {"kind": "moved", "key": "@mastra/core", "from": "1.87.0", "to": "1.89.0"}
+- {"kind": "moved", "key": "@langchain/core", "from": "1.5.3", "to": "1.5.4"}
+- {"kind": "moved", "key": "@langchain/langgraph", "from": "1.7.7", "to": "1.7.8"}
 ### openreview
 - {"kind": "new", "key": "hbhcjhNBmc", "cdate": 1746057600000}
 - {"kind": "new", "key": "D6PwC6Xogv", "cdate": 1745940234535}
 - {"kind": "new", "key": "CCDBXFONXd", "cdate": 1758806567956}
+### openrouter
+- {"kind": "new", "key": "google/gemini-nano-banana-3", "price": "0.0000015/0.0000075"}
+- {"kind": "new", "key": "meta/muse-ember-1.1:free", "price": "0/0"}
+- {"kind": "price_change", "key": "qwen/qwen4-35b-a3b", "from": "0.00000006/0.00000036", "to": "0.000000024/0.000000144"}
+- {"kind": "new", "key": "amazon/ergo-1.0:tee", "price": "0.000000765/0.000002385"}
+- {"kind": "price_change", "key": "thinkingmachines/inkling-2-mini", "from": "0.00000002475/0.000000099", "to": "0.00000006/0.00000024"}
 ### pypi
-- {"kind": "moved", "key": "langgraph", "from": "1.2.25", "to": "1.3.0"}
-- {"kind": "moved", "key": "agno", "from": "3.3.1", "to": "3.3.2"}
-- {"kind": "moved", "key": "litellm", "from": "1.112.3", "to": "1.113.0"}
-- {"kind": "moved", "key": "vllm", "from": "0.34.0", "to": "0.35.0"}
-- {"kind": "moved", "key": "browser-use", "from": "1.0.9", "to": "1.0.12"}
+- {"kind": "moved", "key": "langgraph", "from": "1.3.0", "to": "1.3.1"}
+- {"kind": "moved", "key": "langchain-core", "from": "1.9.2", "to": "1.9.3"}
+- {"kind": "moved", "key": "crewai", "from": "1.15.50", "to": "1.15.51"}
+- {"kind": "moved", "key": "inspect-ai", "from": "0.3.295", "to": "0.3.297"}
+- {"kind": "moved", "key": "fastmcp", "from": "4.2.7", "to": "4.2.8"}
 ### s2_citations
 - {"kind": "citations", "key": "2210.03629", "delta": 57, "to": 14969}
 - {"kind": "citations", "key": "2303.11366", "delta": 28, "to": 7307}

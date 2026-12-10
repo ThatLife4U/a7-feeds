@@ -6,72 +6,77 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 12,
+ "n_changes": 13,
  "changes": [
   {
    "kind": "new",
-   "key": "models|GensPI/Vidu-S3",
-   "pos": 16
+   "key": "models|Nanbeige/Nanbeige4.3-3B",
+   "pos": 15
   },
   {
    "kind": "new",
-   "key": "models|CohereLabs/cohere-transcribe-2.0-nano",
+   "key": "models|jesdga/Qwen4-35B-A3B-Basalt",
    "pos": 23
   },
   {
    "kind": "new",
-   "key": "models|LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+   "key": "models|ideogram-ai/Ideogram-4.6-dev",
    "pos": 26
   },
   {
    "kind": "new",
-   "key": "models|dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
-   "pos": 29
+   "key": "datasets|ACERobotics/Kairos-Data",
+   "pos": 39
   },
   {
    "kind": "new",
-   "key": "datasets|r3nzsec/air-ds-2026-001-artex-mizan-chain",
-   "pos": 41
+   "key": "datasets|weightspacelabs/theta-embeddings",
+   "pos": 45
   },
   {
    "kind": "new",
-   "key": "datasets|actava/verticalexploit",
-   "pos": 51
+   "key": "datasets|markov-ai/cad-1000-hours",
+   "pos": 47
   },
   {
    "kind": "new",
-   "key": "datasets|ZijunCui/IsaacWave",
+   "key": "datasets|AmphionLive/EmiliaDuplex",
+   "pos": 50
+  },
+  {
+   "kind": "new",
+   "key": "datasets|cfahlgren1/oneshot-3d-bench",
+   "pos": 58
+  },
+  {
+   "kind": "new",
+   "key": "datasets|akhilaaa3/qwen4-35b-looped-vs-stock-eval",
    "pos": 59
   },
   {
    "kind": "new",
-   "key": "spaces|zerogpu-aoti/wan2-2-fp8da-aoti-faster",
-   "pos": 76
+   "key": "spaces|kairos-agi/Kairos3.2",
+   "pos": 73
   },
   {
    "kind": "new",
-   "key": "spaces|HikariDawn/CodecOPSD-H3-Ref2VA",
-   "pos": 77
+   "key": "spaces|observantdistressed/minimax-h3-turbo",
+   "pos": 85
   },
   {
    "kind": "new",
-   "key": "spaces|alesha-pro/moe-blogpost-ru",
-   "pos": 80
+   "key": "spaces|kazufusa/MiniMax-H3-Turbo-Lora-UNCENSORED-Workflow",
+   "pos": 87
   },
   {
    "kind": "new",
-   "key": "spaces|X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras",
-   "pos": 82
-  },
-  {
-   "kind": "new",
-   "key": "spaces|akhaliq/Unlimited-SVG-ZeroGPU",
-   "pos": 86
+   "key": "spaces|amisima/Wan_2.2_I2V_Studio",
+   "pos": 90
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-08T22:40:03Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48178307992"
+ "at_utc": "2026-12-10T01:44:10Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48450737232"
 }

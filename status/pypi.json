@@ -6,50 +6,68 @@
  "prev_n": 27,
  "error": null,
  "first_run": false,
- "n_changes": 6,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "moved",
    "key": "langgraph",
-   "from": "1.2.25",
-   "to": "1.3.0"
+   "from": "1.3.0",
+   "to": "1.3.1"
   },
   {
    "kind": "moved",
-   "key": "agno",
-   "from": "3.3.1",
-   "to": "3.3.2"
+   "key": "langchain-core",
+   "from": "1.9.2",
+   "to": "1.9.3"
+  },
+  {
+   "kind": "moved",
+   "key": "crewai",
+   "from": "1.15.50",
+   "to": "1.15.51"
+  },
+  {
+   "kind": "moved",
+   "key": "inspect-ai",
+   "from": "0.3.295",
+   "to": "0.3.297"
+  },
+  {
+   "kind": "moved",
+   "key": "fastmcp",
+   "from": "4.2.7",
+   "to": "4.2.8"
+  },
+  {
+   "kind": "moved",
+   "key": "openai-agents",
+   "from": "0.26.2",
+   "to": "0.27.0"
+  },
+  {
+   "kind": "moved",
+   "key": "pydantic-ai",
+   "from": "2.79.0",
+   "to": "2.80.0"
   },
   {
    "kind": "moved",
    "key": "litellm",
-   "from": "1.112.3",
-   "to": "1.113.0"
+   "from": "1.113.0",
+   "to": "1.113.1"
   },
   {
    "kind": "moved",
-   "key": "vllm",
-   "from": "0.34.0",
-   "to": "0.35.0"
-  },
-  {
-   "kind": "moved",
-   "key": "browser-use",
-   "from": "1.0.9",
-   "to": "1.0.12"
-  },
-  {
-   "kind": "moved",
-   "key": "semantic-kernel",
-   "from": "1.47.0",
-   "to": "1.48.0"
+   "key": "trl",
+   "from": "1.19.0",
+   "to": "1.20.0"
   }
  ],
  "extra": {
   "watched": 27
  },
  "regressed": false,
- "secs": 2.5,
- "at_utc": "2026-12-08T22:40:06Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48178307992"
+ "secs": 3.3,
+ "at_utc": "2026-12-10T01:44:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48450737232"
 }

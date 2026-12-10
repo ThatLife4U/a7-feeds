@@ -1,16 +1,110 @@
 {
  "source": "openrouter",
  "cadence": "daily",
- "status": "error",
- "n": "NOT_FOUND",
+ "status": "ok",
+ "n": 475,
  "prev_n": 470,
- "error": "RuntimeError: TimeoutError: The read operation timed out",
+ "error": null,
  "first_run": false,
- "n_changes": "NOT_FOUND",
- "changes": [],
- "extra": {},
- "regressed": true,
- "secs": 135.3,
- "at_utc": "2026-12-08T22:39:33Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48178307992"
+ "n_changes": 39,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "google/gemini-nano-banana-3",
+   "price": "0.0000015/0.0000075"
+  },
+  {
+   "kind": "new",
+   "key": "meta/muse-ember-1.1:free",
+   "price": "0/0"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen4-35b-a3b",
+   "from": "0.00000006/0.00000036",
+   "to": "0.000000024/0.000000144"
+  },
+  {
+   "kind": "new",
+   "key": "amazon/ergo-1.0:tee",
+   "price": "0.000000765/0.000002385"
+  },
+  {
+   "kind": "price_change",
+   "key": "thinkingmachines/inkling-2-mini",
+   "from": "0.00000002475/0.000000099",
+   "to": "0.00000006/0.00000024"
+  },
+  {
+   "kind": "price_change",
+   "key": "thinkingmachines/inkling-2-mini:tee",
+   "from": "0.000000025/0.0000001",
+   "to": "0.0000000241/0.0000000965"
+  },
+  {
+   "kind": "price_change",
+   "key": "minimax/minimax-m3.1-flash",
+   "from": "0.000000075/0.0000003",
+   "to": "0.00000015/0.0000006"
+  },
+  {
+   "kind": "price_change",
+   "key": "deepseek/deepseek-v4.1-flash-1017",
+   "from": "0.00000002/0.0000002",
+   "to": "0.000000045/0.00000025"
+  },
+  {
+   "kind": "new",
+   "key": "google/gemini-nano-banana-2.1:batch",
+   "price": "0.00000075/0.00000375"
+  },
+  {
+   "kind": "price_change",
+   "key": "~deepseek/deepseek-pro-latest",
+   "from": "0.0000003/0.0000044",
+   "to": "0.0000001294/0.0000044"
+  },
+  {
+   "kind": "price_change",
+   "key": "deepseek/deepseek-v4.1-flash",
+   "from": "0.0000000503/0.00000048",
+   "to": "0.00000012/0.00000048"
+  },
+  {
+   "kind": "price_change",
+   "key": "~z-ai/glm-flash-latest",
+   "from": "0.0000000399/0.0000000784",
+   "to": "0.0000000356/0.0000000784"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3.8-flash",
+   "from": "0.00000015/0.00000047",
+   "to": "0.000000113/0.000000382"
+  },
+  {
+   "kind": "price_change",
+   "key": "z-ai/glm-5.3-flash",
+   "from": "0.0000000399/0.0000000784",
+   "to": "0.000000105/0.00000034"
+  },
+  {
+   "kind": "new",
+   "key": "qwen/qwen3.8-27b:tee",
+   "price": "0.000000034/0.00000144"
+  }
+ ],
+ "extra": {
+  "newest": [
+   "google/gemini-nano-banana-3",
+   "meta/muse-ember-1.1:free",
+   "qwen/qwen4-35b-a3b",
+   "qwen/qwen4-35b-a3b:tee",
+   "minimax/minimax-m4"
+  ]
+ },
+ "regressed": false,
+ "secs": 0.0,
+ "at_utc": "2026-12-10T01:43:42Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48450737232"
 }
