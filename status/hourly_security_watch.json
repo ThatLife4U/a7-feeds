@@ -2,35 +2,25 @@
  "source": "hourly_security_watch",
  "cadence": "hourly",
  "status": "ok",
- "n": 3,
- "prev_n": 0,
+ "n": 1,
+ "prev_n": 3,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "advisory",
-   "key": "GHSA-m9x7-h9px-p447",
-   "title": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner"
-  },
-  {
-   "kind": "advisory",
-   "key": "GHSA-jwj7-74jh-p5c4",
-   "title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT"
-  },
-  {
-   "kind": "advisory",
-   "key": "GHSA-8xjg-jpfh-5257",
-   "title": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools"
+   "key": "GHSA-xwg7-7579-vg67",
+   "title": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 5,
+  "n_new": 1,
+  "rolling_72h": 6,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-10T08:10:16Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48502029273"
+ "at_utc": "2026-12-11T02:30:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48698607306"
 }

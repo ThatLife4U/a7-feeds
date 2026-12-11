@@ -3,140 +3,143 @@
   "top": {
     "arxiv": [
       {
-        "id": "2612.15425v1",
-        "title": "An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection",
-        "url": "http://arxiv.org/abs/2612.15425v1",
-        "score": 3.667,
-        "terms": [
-          "harness:agent framework",
-          "multi_agent:multi-agent"
-        ],
-        "published": "2026-12-09T18:25:44Z"
-      },
-      {
-        "id": "2612.15352v1",
-        "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
-        "url": "http://arxiv.org/abs/2612.15352v1",
-        "score": 3.0,
-        "terms": [
-          "self_improvement:self-improv"
-        ],
-        "published": "2026-12-09T17:36:59Z"
-      },
-      {
-        "id": "2612.15364v1",
-        "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
-        "url": "http://arxiv.org/abs/2612.15364v1",
-        "score": 3.0,
-        "terms": [
-          "memory:retrieval",
-          "mcp_security:supply chain"
-        ],
-        "published": "2026-12-09T17:44:29Z"
-      },
-      {
-        "id": "2612.15367v1",
-        "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
-        "url": "http://arxiv.org/abs/2612.15367v1",
-        "score": 2.5,
-        "terms": [
-          "time_horizon:long-horizon"
-        ],
-        "published": "2026-12-09T17:45:27Z"
-      },
-      {
-        "id": "2612.15369v1",
-        "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
-        "url": "http://arxiv.org/abs/2612.15369v1",
+        "id": "2612.16054v1",
+        "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing",
+        "url": "http://arxiv.org/abs/2612.16054v1",
         "score": 2.0,
         "terms": [
-          "self_improvement:self-improv|recursive self"
+          "memory:retrieval"
         ],
-        "published": "2026-12-09T17:46:54Z"
+        "published": "2026-12-10T03:47:35Z"
       },
       {
-        "id": "2612.15434v1",
-        "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
-        "url": "http://arxiv.org/abs/2612.15434v1",
-        "score": 1.667,
-        "terms": [
-          "tool_use:tool calling"
-        ],
-        "published": "2026-12-09T18:33:26Z"
-      },
-      {
-        "id": "2612.15424v1",
-        "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-        "url": "http://arxiv.org/abs/2612.15424v1",
-        "score": 1.0,
-        "terms": [
-          "harness:coding agent"
-        ],
-        "published": "2026-12-09T18:24:07Z"
-      },
-      {
-        "id": "2612.15388v1",
-        "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
-        "url": "http://arxiv.org/abs/2612.15388v1",
-        "score": 0.833,
-        "terms": [
-          "time_horizon:multi-step"
-        ],
-        "published": "2026-12-09T17:57:29Z"
-      },
-      {
-        "id": "2612.15355v1",
-        "title": "GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks",
-        "url": "http://arxiv.org/abs/2612.15355v1",
+        "id": "2612.16002v1",
+        "title": "Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals",
+        "url": "http://arxiv.org/abs/2612.16002v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-09T17:39:16Z"
+        "published": "2026-12-10T02:14:31Z"
       },
       {
-        "id": "2612.15360v1",
-        "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
-        "url": "http://arxiv.org/abs/2612.15360v1",
+        "id": "2612.16005v1",
+        "title": "CoMeL: Core Entity-Driven Medical Knowledge Extraction with Large Language Models",
+        "url": "http://arxiv.org/abs/2612.16005v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-09T17:41:55Z"
+        "published": "2026-12-10T02:18:03Z"
+      },
+      {
+        "id": "2612.16006v1",
+        "title": "Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs",
+        "url": "http://arxiv.org/abs/2612.16006v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-10T02:19:10Z"
+      },
+      {
+        "id": "2612.16007v1",
+        "title": "DReS: Balancing Dominant and Residual Spectral Supervision for Time-Series Forecasting",
+        "url": "http://arxiv.org/abs/2612.16007v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-10T02:19:20Z"
+      },
+      {
+        "id": "2612.16010v1",
+        "title": "DR-Detect: Distributionally Robust Optimization for Machine-Generated Text Detection",
+        "url": "http://arxiv.org/abs/2612.16010v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-10T02:23:08Z"
+      },
+      {
+        "id": "2612.16026v1",
+        "title": "Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models",
+        "url": "http://arxiv.org/abs/2612.16026v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-10T03:06:59Z"
+      },
+      {
+        "id": "2612.16027v1",
+        "title": "Predicate-aware coset geometry for restricted lattice search",
+        "url": "http://arxiv.org/abs/2612.16027v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-10T03:08:43Z"
+      },
+      {
+        "id": "2612.16033v1",
+        "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+        "url": "http://arxiv.org/abs/2612.16033v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-10T03:19:31Z"
+      },
+      {
+        "id": "2612.16034v1",
+        "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+        "url": "http://arxiv.org/abs/2612.16034v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-10T03:19:43Z"
       }
     ],
     "hf_papers": [
       {
-        "id": "2612.10395",
-        "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
-        "url": "https://huggingface.co/papers/2612.10395",
-        "score": 6.7,
-        "terms": [
-          "agent_evals:benchmark",
-          "self_improvement:auto-research|autoresearch"
-        ],
-        "upvotes": 14
-      },
-      {
-        "id": "2612.01540",
-        "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
-        "url": "https://huggingface.co/papers/2612.01540",
+        "id": "2612.15352",
+        "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+        "url": "https://huggingface.co/papers/2612.15352",
         "score": 2.8,
         "terms": [
-          "agent_evals:benchmark"
+          "self_improvement:self-improv"
         ],
         "upvotes": 16
       },
       {
-        "id": "2612.15352",
-        "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
-        "url": "https://huggingface.co/papers/2612.15352",
-        "score": 2.6,
+        "id": "2612.13801",
+        "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+        "url": "https://huggingface.co/papers/2612.13801",
+        "score": 2.45,
         "terms": [
-          "self_improvement:self-improv"
+          "harness:harness"
         ],
-        "upvotes": 12
+        "upvotes": 9
       },
       {
-        "id": "2610.37599",
-        "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
-        "url": "https://huggingface.co/papers/2610.37599",
+        "id": "2612.11711",
+        "title": "Action Decision Models for Computer Use",
+        "url": "https://huggingface.co/papers/2612.11711",
+        "score": 2.317,
+        "terms": [
+          "tool_use:computer use"
+        ],
+        "upvotes": 13
+      },
+      {
+        "id": "2612.11940",
+        "title": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+        "url": "https://huggingface.co/papers/2612.11940",
+        "score": 2.15,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "upvotes": 3
+      },
+      {
+        "id": "2611.40627",
+        "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+        "url": "https://huggingface.co/papers/2611.40627",
+        "score": 2.1,
+        "terms": [
+          "self_improvement:self-evolv"
+        ],
+        "upvotes": 2
+      },
+      {
+        "id": "2612.14961",
+        "title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+        "url": "https://huggingface.co/papers/2612.14961",
         "score": 2.05,
         "terms": [
           "agent_evals:benchmark"
@@ -144,98 +147,82 @@
         "upvotes": 1
       },
       {
-        "id": "2612.14085",
-        "title": "ReCAST: Long-Horizon Multi-Turn Image Editing via Sequential Resampling",
-        "url": "https://huggingface.co/papers/2612.14085",
-        "score": 1.717,
-        "terms": [
-          "time_horizon:long-horizon"
-        ],
-        "upvotes": 1
-      },
-      {
         "id": "2612.15482",
         "title": "Learning to Reason over Long-Horizon Personal Visual Data",
         "url": "https://huggingface.co/papers/2612.15482",
-        "score": 1.717,
+        "score": 1.967,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 1
+        "upvotes": 6
       },
       {
-        "id": "2611.40052",
-        "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
-        "url": "https://huggingface.co/papers/2611.40052",
-        "score": 0.0,
-        "terms": [],
+        "id": "2612.10052",
+        "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+        "url": "https://huggingface.co/papers/2612.10052",
+        "score": 1.833,
+        "terms": [
+          "memory:long context"
+        ],
+        "upvotes": 10
+      },
+      {
+        "id": "2612.14093",
+        "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+        "url": "https://huggingface.co/papers/2612.14093",
+        "score": 1.433,
+        "terms": [
+          "memory:agent memory"
+        ],
         "upvotes": 2
       },
       {
-        "id": "2611.41415",
-        "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
-        "url": "https://huggingface.co/papers/2611.41415",
+        "id": "2609.27461",
+        "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+        "url": "https://huggingface.co/papers/2609.27461",
         "score": 0.0,
         "terms": [],
-        "upvotes": 0
-      },
-      {
-        "id": "2612.00978",
-        "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-        "url": "https://huggingface.co/papers/2612.00978",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 71
-      },
-      {
-        "id": "2612.03679",
-        "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
-        "url": "https://huggingface.co/papers/2612.03679",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 1
+        "upvotes": 2
       }
     ],
     "github_trending": [
       {
-        "id": "EL4CTEO/rust-blender-mcp",
-        "title": "Blender MCP, in Rust. 20x faster tool calls.",
-        "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-        "score": 5.921,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 1170
-      },
-      {
         "id": "QwinkleTee/fastsh",
         "title": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
         "url": "https://github.com/QwinkleTee/fastsh",
-        "score": 1.973,
+        "score": 1.983,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1754
+        "stars": 1884
       },
       {
         "id": "liebridunin1973/meshmuse",
         "title": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
         "url": "https://github.com/liebridunin1973/meshmuse",
-        "score": 1.946,
+        "score": 1.947,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1419
+        "stars": 1429
       },
       {
-        "id": "sarvarbekabdupattoyev/dictator-win",
-        "title": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-        "score": 1.874,
+        "id": "NVlabs/nanolize",
+        "title": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+        "url": "https://github.com/NVlabs/nanolize",
+        "score": 1.883,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 821
+        "stars": 880
+      },
+      {
+        "id": "51bodila/all-uncensored-ai",
+        "title": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1479
       },
       {
         "id": "51bodila/quant-trading-math",
@@ -243,7 +230,7 @@
         "url": "https://github.com/51bodila/quant-trading-math",
         "score": 0.0,
         "terms": [],
-        "stars": 1261
+        "stars": 3046
       },
       {
         "id": "Aditya1404Sal/wasmdroid",
@@ -251,7 +238,7 @@
         "url": "https://github.com/Aditya1404Sal/wasmdroid",
         "score": 0.0,
         "terms": [],
-        "stars": 1003
+        "stars": 1175
       },
       {
         "id": "BilibiliSponsorBlock/plugin",
@@ -259,15 +246,15 @@
         "url": "https://github.com/BilibiliSponsorBlock/plugin",
         "score": 0.0,
         "terms": [],
-        "stars": 980
+        "stars": 1151
       },
       {
         "id": "Covex-Code/covex-neuron",
-        "title": "",
+        "title": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
         "url": "https://github.com/Covex-Code/covex-neuron",
         "score": 0.0,
         "terms": [],
-        "stars": 2544
+        "stars": 2924
       },
       {
         "id": "DimitriFourny/vibeOS",
@@ -275,7 +262,7 @@
         "url": "https://github.com/DimitriFourny/vibeOS",
         "score": 0.0,
         "terms": [],
-        "stars": 978
+        "stars": 994
       },
       {
         "id": "HKUDS/Game-Anything",
@@ -283,7 +270,7 @@
         "url": "https://github.com/HKUDS/Game-Anything",
         "score": 0.0,
         "terms": [],
-        "stars": 5309
+        "stars": 5850
       }
     ]
   },
@@ -293,8 +280,8 @@
     "github_trending": 25
   },
   "n_nonzero": {
-    "arxiv": 8,
-    "hf_papers": 6,
-    "github_trending": 4
+    "arxiv": 1,
+    "hf_papers": 9,
+    "github_trending": 3
   }
 }

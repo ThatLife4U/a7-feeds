@@ -1,0 +1,21 @@
+{
+  "as_of_utc": "2026-12-11T02:30:19Z",
+  "items": [
+    {
+      "source": "ghsa",
+      "kind": "keyword",
+      "id": "GHSA-xwg7-7579-vg67",
+      "cve": "CVE-2026-85276",
+      "severity": "high",
+      "keywords": [
+        "litellm"
+      ],
+      "packages": [
+        "braintrust"
+      ],
+      "summary": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "published_at": "2026-12-11T00:36:09Z",
+      "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67"
+    }
+  ]
+}

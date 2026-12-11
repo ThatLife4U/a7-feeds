@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-10T23:02:19Z
+# a7-feeds digest 2026-12-11T02:30:19Z
 
 Sources ok: 20/20
 
@@ -11,10 +11,10 @@ Sources ok: 20/20
 | hf_daily_papers | daily | ok | 100 | 100 | 61 | 2026-12-10T01:44:10Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-10T01:44:10Z |
 | hn | 6h | ok | 19 | 18 | 19 | 2026-12-10T23:02:18Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-10T08:10:16Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-10T08:10:16Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 34 | 2026-12-10T08:10:16Z |
-| hourly_security_watch | hourly | ok | 3 | 0 | 3 | 2026-12-10T08:10:16Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-11T02:30:19Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 6 | 2026-12-11T02:30:19Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 34 | 2026-12-11T02:30:19Z |
+| hourly_security_watch | hourly | ok | 1 | 3 | 1 | 2026-12-11T02:30:19Z |
 | lmarena | daily | ok | 420 | 423 | 140 | 2026-12-10T01:43:43Z |
 | lobsters | 6h | ok | 52 | 51 | 2 | 2026-12-10T23:02:19Z |
 | npm | daily | ok | 14 | 14 | 8 | 2026-12-10T01:44:15Z |
@@ -57,24 +57,25 @@ Sources ok: 20/20
 - {"kind": "new", "key": "50842707", "points": 318, "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO"}
 - {"kind": "new", "key": "50835309", "points": 187, "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.15491v1", "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers"}
-- {"kind": "new", "key": "2612.15488v1", "title": "On the science of autonomous research and discovery I"}
-- {"kind": "new", "key": "2612.15487v1", "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim"}
-- {"kind": "new", "key": "2612.15483v1", "title": "Quasipolynomial-size Private Simultaneous Messages, Improved PIR and LDC"}
-- {"kind": "new", "key": "2612.15475v1", "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies"}
+- {"kind": "new", "key": "2612.16129v1", "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs"}
+- {"kind": "new", "key": "2612.16122v1", "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization"}
+- {"kind": "new", "key": "2612.16121v1", "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective"}
+- {"kind": "new", "key": "2612.16120v1", "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters"}
+- {"kind": "new", "key": "2612.16112v1", "title": "BRAVER: Animating RGB References into Reusable RGBA Videos"}
 ### hourly_github_trending
-- {"kind": "new", "key": "51bodila/quant-trading-math", "title": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included"}
-- {"kind": "new", "key": "Misakago/langcore-live2d-studio", "title": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & "}
+- {"kind": "new", "key": "QwenLM/Qwen-SVG", "title": ""}
+- {"kind": "new", "key": "51bodila/all-uncensored-ai", "title": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Olla"}
+- {"kind": "new", "key": "skuza-oss/vodka", "title": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"}
+- {"kind": "new", "key": "facebookresearch/universal-brain", "title": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"}
+- {"kind": "new", "key": "NVlabs/nanolize", "title": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.15467", "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design"}
-- {"kind": "new", "key": "2612.07627", "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry"}
-- {"kind": "new", "key": "2612.12549", "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation"}
-- {"kind": "new", "key": "2612.08720", "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal"}
-- {"kind": "new", "key": "2612.03679", "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training"}
+- {"kind": "new", "key": "2612.11580", "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching"}
+- {"kind": "new", "key": "2611.36977", "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models"}
+- {"kind": "new", "key": "2612.15016", "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need"}
+- {"kind": "new", "key": "2611.40627", "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents"}
+- {"kind": "new", "key": "2612.04135", "title": "Behavioral Hijacking of World Models"}
 ### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-m9x7-h9px-p447", "title": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner"}
-- {"kind": "advisory", "key": "GHSA-jwj7-74jh-p5c4", "title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT"}
-- {"kind": "advisory", "key": "GHSA-8xjg-jpfh-5257", "title": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools"}
+- {"kind": "advisory", "key": "GHSA-xwg7-7579-vg67", "title": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata"}
 ### lmarena
 - {"kind": "moved", "key": "webdev|Claude Fable 5.2 (xHigh)", "from": 2, "to": 1}
 - {"kind": "moved", "key": "webdev|Claude Opus 5.5 (Max)", "from": 1, "to": 2}

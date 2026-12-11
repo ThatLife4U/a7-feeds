@@ -10,61 +10,61 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.15467",
-   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design"
+   "key": "2612.11580",
+   "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching"
   },
   {
    "kind": "new",
-   "key": "2612.07627",
-   "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry"
+   "key": "2611.36977",
+   "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models"
   },
   {
    "kind": "new",
-   "key": "2612.12549",
-   "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation"
+   "key": "2612.15016",
+   "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need"
   },
   {
    "kind": "new",
-   "key": "2612.08720",
-   "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal"
+   "key": "2611.40627",
+   "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents"
   },
   {
    "kind": "new",
-   "key": "2612.03679",
-   "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training"
+   "key": "2612.04135",
+   "title": "Behavioral Hijacking of World Models"
   },
   {
    "kind": "new",
-   "key": "2612.15485",
-   "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion"
+   "key": "2612.14093",
+   "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontolog"
   },
   {
    "kind": "new",
-   "key": "2611.41415",
-   "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory"
+   "key": "2612.12407",
+   "title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models"
   },
   {
    "kind": "new",
-   "key": "2612.13265",
-   "title": "How Predictable Is Expert Routing in MoE Models?"
+   "key": "2612.08438",
+   "title": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion"
   },
   {
    "kind": "new",
-   "key": "2612.15486",
-   "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction"
+   "key": "2612.14001",
+   "title": "Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations"
   },
   {
    "kind": "new",
-   "key": "2612.15097",
-   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales"
+   "key": "2612.14050",
+   "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion"
   }
  ],
  "extra": {
   "n_new": 34,
-  "rolling_72h": 221
+  "rolling_72h": 230
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-10T08:10:16Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48502029273"
+ "at_utc": "2026-12-11T02:30:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48698607306"
 }
