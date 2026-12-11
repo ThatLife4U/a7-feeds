@@ -3,99 +3,99 @@
  "cadence": "daily",
  "status": "ok",
  "n": 420,
- "prev_n": 423,
+ "prev_n": 420,
  "error": null,
  "first_run": false,
- "n_changes": 140,
+ "n_changes": 145,
  "changes": [
   {
    "kind": "moved",
-   "key": "webdev|Claude Fable 5.2 (xHigh)",
+   "key": "webdev|Claude Opus 5.5 (Max)",
    "from": 2,
    "to": 1
   },
   {
    "kind": "moved",
-   "key": "webdev|Claude Opus 5.5 (Max)",
+   "key": "webdev|Claude Fable 5.2 (xHigh)",
    "from": 1,
    "to": 2
   },
   {
    "kind": "moved",
-   "key": "webdev|Gemini 4 Neon (xHigh)",
-   "from": 7,
-   "to": 6
+   "key": "webdev|GPT-6.2 Astra (Max)",
+   "from": 4,
+   "to": 3
   },
   {
    "kind": "moved",
-   "key": "webdev|Gemini 4 Carbon (High)",
-   "from": 6,
-   "to": 7
+   "key": "webdev|Claude Sonnet 5.5 (xHigh)",
+   "from": 3,
+   "to": 4
   },
   {
    "kind": "moved",
-   "key": "webdev|GPT-6.1 Sol (Max)",
-   "from": 10,
-   "to": 9
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Qwen4-Max (xHigh)",
-   "from": 9,
+   "key": "webdev|Claude Fable 5.1 (Max)",
+   "from": 11,
    "to": 10
   },
   {
    "kind": "moved",
-   "key": "webdev|GPT-6.1 Terra (Max)",
-   "from": 17,
+   "key": "webdev|Qwen4-Max (xHigh)",
+   "from": 10,
+   "to": 11
+  },
+  {
+   "kind": "new",
+   "key": "webdev|MiniMax-M4",
+   "rank": 12
+  },
+  {
+   "kind": "moved",
+   "key": "webdev|Muse Wonder Full (Max)",
+   "from": 12,
+   "to": 13
+  },
+  {
+   "kind": "moved",
+   "key": "webdev|Claude Sonnet 5.5 (High)",
+   "from": 13,
+   "to": 14
+  },
+  {
+   "kind": "moved",
+   "key": "webdev|Gemini 4 Hydrogen (xHigh)",
+   "from": 14,
+   "to": 15
+  },
+  {
+   "kind": "moved",
+   "key": "webdev|Claude Opus 5 (Max)",
+   "from": 15,
    "to": 16
   },
   {
    "kind": "moved",
-   "key": "webdev|GLM-5.4 (Max)",
+   "key": "webdev|GPT-6.1 Terra (Max)",
    "from": 16,
    "to": 17
   },
   {
    "kind": "moved",
-   "key": "webdev|Kimi K3 (Max)",
-   "from": 24,
-   "to": 23
+   "key": "webdev|GLM-5.4 (Max)",
+   "from": 17,
+   "to": 18
   },
   {
    "kind": "moved",
-   "key": "webdev|DeepSeek-V4.1-Flash-20261017 (Max)",
-   "from": 23,
-   "to": 24
+   "key": "webdev|Gemini 4 Argon (High)",
+   "from": 18,
+   "to": 19
   },
   {
    "kind": "moved",
-   "key": "webdev|Claude Opus 5 (High)",
-   "from": 26,
-   "to": 25
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Hy4",
-   "from": 25,
-   "to": 26
-  },
-  {
-   "kind": "new",
-   "key": "webdev|Muse Ember 1.1 (Max)",
-   "rank": 29
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Grok 4.7 (xHigh)",
-   "from": 29,
-   "to": 30
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Inkling 2 Small",
-   "from": 30,
-   "to": 31
+   "key": "webdev|Kimi K3.1 Pro (Max)",
+   "from": 19,
+   "to": 20
   }
  ],
  "extra": {
@@ -106,9 +106,9 @@
     "Gemini 4 Neon (High)"
    ],
    "webdev": [
-    "Claude Fable 5.2 (xHigh)",
     "Claude Opus 5.5 (Max)",
-    "Claude Sonnet 5.5 (xHigh)"
+    "Claude Fable 5.2 (xHigh)",
+    "GPT-6.2 Astra (Max)"
    ],
    "vision": [
     "Claude Fable 5 (High)",
@@ -123,12 +123,12 @@
    "agent": [
     "Claude Fable 5.2 (Max)",
     "Claude Opus 5.5 (Max)",
-    "Gemini 4 Neon (xHigh)"
+    "Gemini 4 Carbon (High)"
    ]
   }
  },
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-10T01:43:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48450737232"
+ "secs": 0.7,
+ "at_utc": "2026-12-11T04:43:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48715311996"
 }

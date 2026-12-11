@@ -6,62 +6,32 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 8,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "moved",
+   "key": "@anthropic-ai/claude-code",
+   "from": "2.1.337",
+   "to": "2.1.341"
+  },
+  {
+   "kind": "moved",
    "key": "@openai/codex",
-   "from": "0.174.0",
-   "to": "0.175.0"
-  },
-  {
-   "kind": "moved",
-   "key": "@google/gemini-cli",
-   "from": "0.72.1",
-   "to": "0.73.0"
-  },
-  {
-   "kind": "moved",
-   "key": "@mastra/core",
-   "from": "1.87.0",
-   "to": "1.89.0"
-  },
-  {
-   "kind": "moved",
-   "key": "@langchain/core",
-   "from": "1.5.3",
-   "to": "1.5.4"
-  },
-  {
-   "kind": "moved",
-   "key": "@langchain/langgraph",
-   "from": "1.7.7",
-   "to": "1.7.8"
-  },
-  {
-   "kind": "moved",
-   "key": "ai",
-   "from": "7.1.2",
-   "to": "7.1.4"
-  },
-  {
-   "kind": "moved",
-   "key": "@openai/agents",
-   "from": "0.23.1",
-   "to": "0.23.2"
+   "from": "0.175.0",
+   "to": "0.177.0"
   },
   {
    "kind": "moved",
    "key": "fastmcp",
-   "from": "4.30.15",
-   "to": "4.30.18"
+   "from": "4.30.18",
+   "to": "4.30.21"
   }
  ],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 1.8,
- "at_utc": "2026-12-10T01:44:15Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48450737232"
+ "secs": 2.2,
+ "at_utc": "2026-12-11T04:43:59Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48715311996"
 }

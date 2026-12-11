@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 157,
+ "n": 154,
  "prev_n": 157,
  "error": null,
  "first_run": false,
- "n_changes": 35,
+ "n_changes": 19,
  "changes": [
   {
    "kind": "new",
-   "key": "mradermacher/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
-   "created": "2026-12-09T19:47:33.000Z"
+   "key": "mradermacher/Nemotron-Labs-Agent-Context-Aware-Rerank-4B-i1-GGUF",
+   "created": "2026-12-11T03:05:06.000Z"
   },
   {
    "kind": "new",
-   "key": "fansam39/agentic-motion-editing",
-   "created": "2026-12-09T18:15:40.000Z"
+   "key": "ITLL/AgentCPM-Explore",
+   "created": "2026-12-11T00:11:07.000Z"
   },
   {
    "kind": "new",
-   "key": "zyr-AGENT/PYRAX-1-Preview",
-   "created": "2026-12-09T18:05:44.000Z"
+   "key": "mradermacher/Nemotron-Labs-Agent-Context-Aware-Rerank-4B-GGUF",
+   "created": "2026-12-10T21:44:17.000Z"
   },
   {
    "kind": "new",
-   "key": "MOHDMUBASHIR/qwen2.5-1.5b-trading-agent-lora",
-   "created": "2026-12-09T17:31:50.000Z"
+   "key": "ptvnck/qwen2.5-3b-agentic-prm-lora",
+   "created": "2026-12-10T20:01:51.000Z"
   },
   {
    "kind": "new",
-   "key": "mradermacher/Jumping-Coder-Agent-Qwen3.5-9B-Uncensored-GGUF",
-   "created": "2026-12-09T14:57:25.000Z"
+   "key": "ptvnck/qwen2.5-3b-agentic-grpo-lora",
+   "created": "2026-12-10T20:01:41.000Z"
   },
   {
    "kind": "new",
-   "key": "nerako/pi05-agentic-vla-sft-checkpoints",
-   "created": "2026-12-09T14:38:59.000Z"
+   "key": "saulrichardson/agentic-browser-qwen4-35b-a3b-gguf",
+   "created": "2026-12-10T17:12:18.000Z"
   },
   {
    "kind": "new",
-   "key": "huyvux3005/osu-vision-agent",
-   "created": "2026-12-09T13:45:17.000Z"
+   "key": "s1nbo/fastcatan-agents",
+   "created": "2026-12-10T17:00:11.000Z"
   },
   {
    "kind": "new",
-   "key": "master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-MLX-6bit",
-   "created": "2026-12-09T12:40:22.000Z"
+   "key": "mradermacher/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-i1-GGUF",
+   "created": "2026-12-10T16:03:15.000Z"
   },
   {
    "kind": "new",
-   "key": "master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-MLX-4bit",
-   "created": "2026-12-09T12:32:59.000Z"
+   "key": "mradermacher/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-GGUF",
+   "created": "2026-12-10T15:03:51.000Z"
   },
   {
    "kind": "new",
-   "key": "YukiHSun/agents-course-final-agent",
-   "created": "2026-12-09T11:56:18.000Z"
+   "key": "ashwinvj1998/gaia-unit4-agent",
+   "created": "2026-12-10T14:54:27.000Z"
   },
   {
    "kind": "new",
-   "key": "oreriano/qwen3.5-9b-agent-rsi-round1",
-   "created": "2026-12-09T10:31:16.000Z"
+   "key": "gregrubino/guess-agent-0.6b",
+   "created": "2026-12-10T12:54:10.000Z"
   },
   {
    "kind": "new",
-   "key": "oreriano/qwen3.5-9b-agent-rsi-round0",
-   "created": "2026-12-09T10:30:14.000Z"
+   "key": "paulohenriquevn/ministral3-8b-webreview-agent",
+   "created": "2026-12-10T12:08:56.000Z"
   },
   {
    "kind": "new",
-   "key": "master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-W4A16",
-   "created": "2026-12-09T10:26:50.000Z"
+   "key": "hhhhhjz3/verl-agent-runs-flame1",
+   "created": "2026-12-10T09:21:18.000Z"
   },
   {
    "kind": "new",
-   "key": "master-is-six/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-FP8-dynamic",
-   "created": "2026-12-09T10:23:46.000Z"
+   "key": "Tyr10n/agentic-robotics-group33-pa2",
+   "created": "2026-12-10T08:09:14.000Z"
   },
   {
    "kind": "new",
-   "key": "halo-tool-agents/glimmer-30b-agent-efficiency-candidates",
-   "created": "2026-12-09T10:09:06.000Z"
+   "key": "Jaeho0810/PlayGround-retrieval-agent",
+   "created": "2026-12-10T04:44:38.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.1,
- "at_utc": "2026-12-10T01:44:10Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48450737232"
+ "secs": 0.3,
+ "at_utc": "2026-12-11T04:43:55Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48715311996"
 }
