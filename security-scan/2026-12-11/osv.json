@@ -1,0 +1,1012 @@
+{
+  "results": [
+    {
+      "source": {
+        "path": "/home/runner/work/a7-feeds/a7-feeds/out/scan/sbom.cdx.json",
+        "type": "sbom"
+      },
+      "packages": [
+        {
+          "package": {
+            "name": "@anthropic-ai/claude-code",
+            "version": "2.1.341",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.341"
+          }
+        },
+        {
+          "package": {
+            "name": "@google/gemini-cli",
+            "version": "0.73.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40google/gemini-cli@0.73.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@langchain/core",
+            "version": "1.5.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40langchain/core@1.5.4"
+          }
+        },
+        {
+          "package": {
+            "name": "@langchain/langgraph",
+            "version": "1.7.8",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40langchain/langgraph@1.7.8"
+          }
+        },
+        {
+          "package": {
+            "name": "@mastra/core",
+            "version": "1.89.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40mastra/core@1.89.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@modelcontextprotocol/inspector",
+            "version": "2.18.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40modelcontextprotocol/inspector@2.18.0"
+          }
+        },
+        {
+          "package": {
+            "name": "@modelcontextprotocol/sdk",
+            "version": "1.32.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40modelcontextprotocol/sdk@1.32.2"
+          }
+        },
+        {
+          "package": {
+            "name": "@modelcontextprotocol/server-filesystem",
+            "version": "2.4.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40modelcontextprotocol/server-filesystem@2.4.2"
+          }
+        },
+        {
+          "package": {
+            "name": "@openai/agents",
+            "version": "0.23.2",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40openai/agents@0.23.2"
+          }
+        },
+        {
+          "package": {
+            "name": "@openai/codex",
+            "version": "0.177.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/%40openai/codex@0.177.1"
+          }
+        },
+        {
+          "package": {
+            "name": "agno",
+            "version": "3.3.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/agno@3.3.2"
+          }
+        },
+        {
+          "package": {
+            "name": "ai",
+            "version": "7.1.4",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/ai@7.1.4"
+          }
+        },
+        {
+          "package": {
+            "name": "autogen-agentchat",
+            "version": "0.7.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/autogen-agentchat@0.7.5"
+          }
+        },
+        {
+          "package": {
+            "name": "browser-use",
+            "version": "1.0.12",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/browser-use@1.0.12"
+          }
+        },
+        {
+          "package": {
+            "name": "cline",
+            "version": "3.0.76",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/cline@3.0.76"
+          }
+        },
+        {
+          "package": {
+            "name": "crewai",
+            "version": "1.15.51",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/crewai@1.15.51"
+          }
+        },
+        {
+          "package": {
+            "name": "dspy",
+            "version": "3.5.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/dspy@3.5.0"
+          }
+        },
+        {
+          "package": {
+            "name": "fastmcp",
+            "version": "4.2.8",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/fastmcp@4.2.8"
+          }
+        },
+        {
+          "package": {
+            "name": "garak",
+            "version": "0.18.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/garak@0.18.0"
+          }
+        },
+        {
+          "package": {
+            "name": "github.com/modelcontextprotocol/go-sdk",
+            "version": "v1.9.1",
+            "ecosystem": "Go",
+            "purl": "pkg:golang/github.com/modelcontextprotocol/go-sdk@v1.9.1"
+          }
+        },
+        {
+          "package": {
+            "name": "github.com/ollama/ollama",
+            "version": "v0.40.22",
+            "ecosystem": "Go",
+            "purl": "pkg:golang/github.com/ollama/ollama@v0.40.22"
+          },
+          "groups": [
+            {
+              "ids": [
+                "GO-2025-3557"
+              ],
+              "aliases": [
+                "CVE-2025-0315",
+                "GHSA-fccc-8m69-8r78",
+                "GO-2025-3557"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "GO-2025-3558"
+              ],
+              "aliases": [
+                "CVE-2024-12055",
+                "GHSA-89qx-m49c-8crf",
+                "GO-2025-3558"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "GO-2025-3559"
+              ],
+              "aliases": [
+                "CVE-2025-0317",
+                "GHSA-9gcr-28rp-cc24",
+                "GO-2025-3559"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "GO-2025-3582"
+              ],
+              "aliases": [
+                "CVE-2025-0312",
+                "GHSA-p2wh-w96x-w232",
+                "GO-2025-3582"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "GO-2025-3689"
+              ],
+              "aliases": [
+                "CVE-2024-8063",
+                "GHSA-2xf2-gjm6-g2c6",
+                "GO-2025-3689"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "GO-2025-3695"
+              ],
+              "aliases": [
+                "CVE-2025-1975",
+                "GHSA-wrh5-cmwx-q2qr",
+                "GO-2025-3695"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "GO-2025-3824"
+              ],
+              "aliases": [
+                "CVE-2025-51471",
+                "GHSA-x9hg-5q6g-q3jr",
+                "GO-2025-3824"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "GO-2025-4251"
+              ],
+              "aliases": [
+                "CVE-2025-63389",
+                "GHSA-f6mr-38g8-39rg",
+                "GO-2025-4251"
+              ],
+              "max_severity": ""
+            },
+            {
+              "ids": [
+                "GO-2026-5750"
+              ],
+              "aliases": [
+                "CVE-2026-7020",
+                "GHSA-x99g-8v8j-25j2",
+                "GO-2026-5750"
+              ],
+              "max_severity": ""
+            }
+          ],
+          "vulnerabilities": [
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://vuln.go.dev/ID/GO-2025-3557.json"
+                  },
+                  "ecosystem_specific": {},
+                  "package": {
+                    "ecosystem": "Go",
+                    "name": "github.com/ollama/ollama",
+                    "purl": "pkg:golang/github.com/ollama/ollama"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        }
+                      ],
+                      "type": "SEMVER"
+                    }
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-0315",
+                "GHSA-fccc-8m69-8r78"
+              ],
+              "database_specific": {
+                "review_status": "REVIEWED",
+                "url": "https://pkg.go.dev/vuln/GO-2025-3557"
+              },
+              "details": "Ollama Allocation of Resources Without Limits or Throttling vulnerability in github.com/ollama/ollama",
+              "id": "GO-2025-3557",
+              "modified": "2026-06-30T19:59:22.975958915Z",
+              "published": "2025-03-31T17:03:53Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-fccc-8m69-8r78"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://huntr.com/bounties/da414d29-b55a-496f-b135-17e0fcec67bc"
+                }
+              ],
+              "related": [
+                "CGA-c2wp-f5w8-p8p5"
+              ],
+              "schema_version": "1.7.3",
+              "summary": "Ollama Allocation of Resources Without Limits or Throttling vulnerability in github.com/ollama/ollama"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://vuln.go.dev/ID/GO-2025-3558.json"
+                  },
+                  "ecosystem_specific": {},
+                  "package": {
+                    "ecosystem": "Go",
+                    "name": "github.com/ollama/ollama",
+                    "purl": "pkg:golang/github.com/ollama/ollama"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        }
+                      ],
+                      "type": "SEMVER"
+                    }
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2024-12055",
+                "GHSA-89qx-m49c-8crf"
+              ],
+              "database_specific": {
+                "review_status": "REVIEWED",
+                "url": "https://pkg.go.dev/vuln/GO-2025-3558"
+              },
+              "details": "Ollama Allows Out-of-Bounds Read in github.com/ollama/ollama",
+              "id": "GO-2025-3558",
+              "modified": "2026-06-26T18:59:15.657739741Z",
+              "published": "2025-03-31T17:03:53Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-89qx-m49c-8crf"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://huntr.com/bounties/7b111d55-8215-4727-8807-c5ed4cf1bfbe"
+                }
+              ],
+              "related": [
+                "CGA-rp78-v53p-m83p"
+              ],
+              "schema_version": "1.7.3",
+              "summary": "Ollama Allows Out-of-Bounds Read in github.com/ollama/ollama"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://vuln.go.dev/ID/GO-2025-3559.json"
+                  },
+                  "ecosystem_specific": {},
+                  "package": {
+                    "ecosystem": "Go",
+                    "name": "github.com/ollama/ollama",
+                    "purl": "pkg:golang/github.com/ollama/ollama"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        }
+                      ],
+                      "type": "SEMVER"
+                    }
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-0317",
+                "GHSA-9gcr-28rp-cc24"
+              ],
+              "database_specific": {
+                "review_status": "REVIEWED",
+                "url": "https://pkg.go.dev/vuln/GO-2025-3559"
+              },
+              "details": "Ollama Divide By Zero vulnerability in github.com/ollama/ollama",
+              "id": "GO-2025-3559",
+              "modified": "2026-06-30T19:59:22.819212704Z",
+              "published": "2025-03-31T17:03:53Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-9gcr-28rp-cc24"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://huntr.com/bounties/a9951bca-9bd8-49b2-b143-4cd4219f9fa0"
+                }
+              ],
+              "related": [
+                "CGA-q2xv-4cj5-h5j2"
+              ],
+              "schema_version": "1.7.3",
+              "summary": "Ollama Divide By Zero vulnerability in github.com/ollama/ollama"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://vuln.go.dev/ID/GO-2025-3582.json"
+                  },
+                  "ecosystem_specific": {},
+                  "package": {
+                    "ecosystem": "Go",
+                    "name": "github.com/ollama/ollama",
+                    "purl": "pkg:golang/github.com/ollama/ollama"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        }
+                      ],
+                      "type": "SEMVER"
+                    }
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-0312",
+                "GHSA-p2wh-w96x-w232"
+              ],
+              "database_specific": {
+                "review_status": "REVIEWED",
+                "url": "https://pkg.go.dev/vuln/GO-2025-3582"
+              },
+              "details": "Ollama Denial of Service (DoS) via Null Pointer Dereference in github.com/ollama/ollama",
+              "id": "GO-2025-3582",
+              "modified": "2026-06-30T19:59:23.274236675Z",
+              "published": "2025-04-01T21:39:54Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-p2wh-w96x-w232"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://huntr.com/bounties/522c87b6-a7ac-41b2-84f3-62fd58921f21"
+                }
+              ],
+              "related": [
+                "CGA-j73v-rw86-3rfp"
+              ],
+              "schema_version": "1.7.3",
+              "summary": "Ollama Denial of Service (DoS) via Null Pointer Dereference in github.com/ollama/ollama"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://vuln.go.dev/ID/GO-2025-3689.json"
+                  },
+                  "ecosystem_specific": {},
+                  "package": {
+                    "ecosystem": "Go",
+                    "name": "github.com/ollama/ollama",
+                    "purl": "pkg:golang/github.com/ollama/ollama"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        }
+                      ],
+                      "type": "SEMVER"
+                    }
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2024-8063",
+                "GHSA-2xf2-gjm6-g2c6"
+              ],
+              "database_specific": {
+                "review_status": "REVIEWED",
+                "url": "https://pkg.go.dev/vuln/GO-2025-3689"
+              },
+              "details": "Ollama Divide by Zero Vulnerability in github.com/ollama/ollama",
+              "id": "GO-2025-3689",
+              "modified": "2026-06-27T18:29:23.488799163Z",
+              "published": "2025-05-15T19:45:07Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-2xf2-gjm6-g2c6"
+                },
+                {
+                  "type": "REPORT",
+                  "url": "https://github.com/ollama/ollama/issues/8020"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://huntr.com/bounties/fd8e1ed6-21d2-4c9e-8395-2098f11b7db9"
+                }
+              ],
+              "related": [
+                "CGA-43f5-wr5m-xcpp"
+              ],
+              "schema_version": "1.7.3",
+              "summary": "Ollama Divide by Zero Vulnerability in github.com/ollama/ollama"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://vuln.go.dev/ID/GO-2025-3695.json"
+                  },
+                  "ecosystem_specific": {},
+                  "package": {
+                    "ecosystem": "Go",
+                    "name": "github.com/ollama/ollama",
+                    "purl": "pkg:golang/github.com/ollama/ollama"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        }
+                      ],
+                      "type": "SEMVER"
+                    }
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-1975",
+                "GHSA-wrh5-cmwx-q2qr"
+              ],
+              "database_specific": {
+                "review_status": "REVIEWED",
+                "url": "https://pkg.go.dev/vuln/GO-2025-3695"
+              },
+              "details": "Ollama Server Vulnerable to Denial of Service (DoS) Attack in github.com/ollama/ollama",
+              "id": "GO-2025-3695",
+              "modified": "2026-06-10T12:11:03.946507195Z",
+              "published": "2025-05-22T16:50:31Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-wrh5-cmwx-q2qr"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://huntr.com/bounties/921ba5d4-f1d0-4c66-9764-4f72dffe7acd"
+                }
+              ],
+              "related": [
+                "CGA-63jp-hpjv-73mh"
+              ],
+              "schema_version": "1.7.3",
+              "summary": "Ollama Server Vulnerable to Denial of Service (DoS) Attack in github.com/ollama/ollama"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://vuln.go.dev/ID/GO-2025-3824.json"
+                  },
+                  "ecosystem_specific": {},
+                  "package": {
+                    "ecosystem": "Go",
+                    "name": "github.com/ollama/ollama",
+                    "purl": "pkg:golang/github.com/ollama/ollama"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        }
+                      ],
+                      "type": "SEMVER"
+                    }
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-51471",
+                "GHSA-x9hg-5q6g-q3jr"
+              ],
+              "database_specific": {
+                "review_status": "REVIEWED",
+                "url": "https://pkg.go.dev/vuln/GO-2025-3824"
+              },
+              "details": "Ollama vulnerable to Cross-Domain Token Exposure in github.com/ollama/ollama",
+              "id": "GO-2025-3824",
+              "modified": "2026-06-10T12:11:14.407643832Z",
+              "published": "2025-07-30T21:37:48Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-x9hg-5q6g-q3jr"
+                },
+                {
+                  "type": "FIX",
+                  "url": "https://github.com/ollama/ollama/pull/10750"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://www.gecko.security/blog/cve-2025-51471"
+                }
+              ],
+              "related": [
+                "CGA-6crq-pcpr-mxc6"
+              ],
+              "schema_version": "1.7.3",
+              "summary": "Ollama vulnerable to Cross-Domain Token Exposure in github.com/ollama/ollama"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://vuln.go.dev/ID/GO-2025-4251.json"
+                  },
+                  "ecosystem_specific": {},
+                  "package": {
+                    "ecosystem": "Go",
+                    "name": "github.com/ollama/ollama",
+                    "purl": "pkg:golang/github.com/ollama/ollama"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        }
+                      ],
+                      "type": "SEMVER"
+                    }
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2025-63389",
+                "GHSA-f6mr-38g8-39rg"
+              ],
+              "database_specific": {
+                "review_status": "REVIEWED",
+                "url": "https://pkg.go.dev/vuln/GO-2025-4251"
+              },
+              "details": "Ollama has missing authentication enabling attackers to perform model management operations in github.com/ollama/ollama",
+              "id": "GO-2025-4251",
+              "modified": "2026-08-07T08:12:00.683324652Z",
+              "published": "2026-01-14T19:15:43Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-f6mr-38g8-39rg"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://gist.github.com/Cristliu/48dae561696374744d9fced07a544ecd"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://github.com/ollama/ollama/issues"
+                }
+              ],
+              "related": [
+                "CGA-4cc2-c878-8jm9"
+              ],
+              "schema_version": "1.7.3",
+              "summary": "Ollama has missing authentication enabling attackers to perform model management operations in github.com/ollama/ollama"
+            },
+            {
+              "affected": [
+                {
+                  "database_specific": {
+                    "source": "https://vuln.go.dev/ID/GO-2026-5750.json"
+                  },
+                  "ecosystem_specific": {
+                    "imports": [
+                      {
+                        "path": "github.com/ollama/ollama/x/imagegen/transfer"
+                      }
+                    ]
+                  },
+                  "package": {
+                    "ecosystem": "Go",
+                    "name": "github.com/ollama/ollama",
+                    "purl": "pkg:golang/github.com/ollama/ollama"
+                  },
+                  "ranges": [
+                    {
+                      "events": [
+                        {
+                          "introduced": "0"
+                        }
+                      ],
+                      "type": "SEMVER"
+                    }
+                  ]
+                }
+              ],
+              "aliases": [
+                "CVE-2026-7020",
+                "GHSA-x99g-8v8j-25j2"
+              ],
+              "database_specific": {
+                "review_status": "REVIEWED",
+                "url": "https://pkg.go.dev/vuln/GO-2026-5750"
+              },
+              "details": "Ollama is Vulnerable to Path Traversal in github.com/ollama/ollama",
+              "id": "GO-2026-5750",
+              "modified": "2026-07-27T17:00:22.566928087Z",
+              "published": "2026-07-27T16:28:49Z",
+              "references": [
+                {
+                  "type": "ADVISORY",
+                  "url": "https://github.com/advisories/GHSA-x99g-8v8j-25j2"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://vuldb.com/submit/797576"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://vuldb.com/vuln/359599"
+                },
+                {
+                  "type": "WEB",
+                  "url": "https://vuldb.com/vuln/359599/cti"
+                }
+              ],
+              "schema_version": "1.7.5",
+              "summary": "Ollama is Vulnerable to Path Traversal in github.com/ollama/ollama"
+            }
+          ]
+        },
+        {
+          "package": {
+            "name": "google-adk",
+            "version": "2.16.1",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/google-adk@2.16.1"
+          }
+        },
+        {
+          "package": {
+            "name": "gradio",
+            "version": "6.33.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/gradio@6.33.0"
+          }
+        },
+        {
+          "package": {
+            "name": "inspect-ai",
+            "version": "0.3.297",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/inspect-ai@0.3.297"
+          }
+        },
+        {
+          "package": {
+            "name": "langchain",
+            "version": "1.6.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langchain@1.6.0"
+          }
+        },
+        {
+          "package": {
+            "name": "langchain",
+            "version": "1.6.11",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/langchain@1.6.11"
+          }
+        },
+        {
+          "package": {
+            "name": "langchain-community",
+            "version": "0.4.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langchain-community@0.4.2"
+          }
+        },
+        {
+          "package": {
+            "name": "langchain-core",
+            "version": "1.9.4",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langchain-core@1.9.4"
+          }
+        },
+        {
+          "package": {
+            "name": "langflow",
+            "version": "1.14.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langflow@1.14.0"
+          }
+        },
+        {
+          "package": {
+            "name": "langgraph",
+            "version": "1.3.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/langgraph@1.3.2"
+          }
+        },
+        {
+          "package": {
+            "name": "letta",
+            "version": "0.34.12",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/letta@0.34.12"
+          }
+        },
+        {
+          "package": {
+            "name": "litellm",
+            "version": "1.113.2",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/litellm@1.113.2"
+          }
+        },
+        {
+          "package": {
+            "name": "llama-index",
+            "version": "0.14.26",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/llama-index@0.14.26"
+          }
+        },
+        {
+          "package": {
+            "name": "mcp",
+            "version": "2.3.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mcp@2.3.0"
+          }
+        },
+        {
+          "package": {
+            "name": "mcp-remote",
+            "version": "0.18.1",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/mcp-remote@0.18.1"
+          }
+        },
+        {
+          "package": {
+            "name": "mcp-server-fetch",
+            "version": "2026.12.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mcp-server-fetch@2026.12.5"
+          }
+        },
+        {
+          "package": {
+            "name": "mcp-server-git",
+            "version": "2026.12.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/mcp-server-git@2026.12.5"
+          }
+        },
+        {
+          "package": {
+            "name": "n8n",
+            "version": "2.50.9",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/n8n@2.50.9"
+          }
+        },
+        {
+          "package": {
+            "name": "ollama",
+            "version": "0.6.5",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/ollama@0.6.5"
+          }
+        },
+        {
+          "package": {
+            "name": "openai-agents",
+            "version": "0.27.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/openai-agents@0.27.0"
+          }
+        },
+        {
+          "package": {
+            "name": "opencode-ai",
+            "version": "1.19.6",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/opencode-ai@1.19.6"
+          }
+        },
+        {
+          "package": {
+            "name": "openhands-ai",
+            "version": "1.11.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/openhands-ai@1.11.0"
+          }
+        },
+        {
+          "package": {
+            "name": "promptfoo",
+            "version": "0.127.0",
+            "ecosystem": "npm",
+            "purl": "pkg:npm/promptfoo@0.127.0"
+          }
+        },
+        {
+          "package": {
+            "name": "pydantic-ai",
+            "version": "2.80.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/pydantic-ai@2.80.0"
+          }
+        },
+        {
+          "package": {
+            "name": "semantic-kernel",
+            "version": "1.48.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/semantic-kernel@1.48.0"
+          }
+        },
+        {
+          "package": {
+            "name": "sglang",
+            "version": "1.0.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/sglang@1.0.0"
+          }
+        },
+        {
+          "package": {
+            "name": "smolagents",
+            "version": "1.26.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/smolagents@1.26.0"
+          }
+        },
+        {
+          "package": {
+            "name": "strands-agents",
+            "version": "1.69.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/strands-agents@1.69.0"
+          }
+        },
+        {
+          "package": {
+            "name": "trl",
+            "version": "1.20.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/trl@1.20.0"
+          }
+        },
+        {
+          "package": {
+            "name": "vllm",
+            "version": "0.35.0",
+            "ecosystem": "PyPI",
+            "purl": "pkg:pypi/vllm@0.35.0"
+          }
+        }
+      ]
+    }
+  ],
+  "experimental_config": {
+    "licenses": {
+      "summary": false,
+      "allowlist": null
+    }
+  }
+}
