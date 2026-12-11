@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-11T06:07:57Z
+# a7-feeds digest 2026-12-11T15:21:20Z
 
 Sources ok: 20/20
 
@@ -10,13 +10,13 @@ Sources ok: 20/20
 | hf_agent_models | daily | ok | 154 | 157 | 19 | 2026-12-11T04:43:55Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 85 | 2026-12-11T04:43:55Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-11T04:43:55Z |
-| hn | 6h | ok | 19 | 18 | 19 | 2026-12-10T23:02:18Z |
+| hn | 6h | ok | 23 | 19 | 13 | 2026-12-11T15:21:20Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-11T02:30:19Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 6 | 2026-12-11T02:30:19Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 34 | 2026-12-11T02:30:19Z |
 | hourly_security_watch | hourly | ok | 1 | 3 | 1 | 2026-12-11T02:30:19Z |
 | lmarena | daily | ok | 420 | 420 | 145 | 2026-12-11T04:43:13Z |
-| lobsters | 6h | ok | 52 | 51 | 2 | 2026-12-10T23:02:19Z |
+| lobsters | 6h | ok | 50 | 52 | 1 | 2026-12-11T15:21:20Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-11T04:43:59Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | ok | 474 | 475 | 19 | 2026-12-11T04:43:12Z |
@@ -51,11 +51,11 @@ Sources ok: 20/20
 - {"kind": "new", "key": "models|Cactus-Compute/mirage", "pos": 30}
 - {"kind": "new", "key": "datasets|harness-hub/UltraCyber", "pos": 48}
 ### hn
-- {"kind": "new", "key": "50837516", "points": 598, "title": "Qwen-SVG"}
-- {"kind": "new", "key": "50833479", "points": 420, "title": "A bill to provide for federal oversight of frontier AI [pdf]"}
-- {"kind": "new", "key": "50841026", "points": 350, "title": "Gemini Transcribe 1"}
-- {"kind": "new", "key": "50842707", "points": 318, "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO"}
-- {"kind": "new", "key": "50835309", "points": 187, "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"}
+- {"kind": "new", "key": "50852005", "points": 1032, "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act"}
+- {"kind": "new", "key": "50847856", "points": 816, "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?"}
+- {"kind": "new", "key": "50848787", "points": 778, "title": "Is your son an open source AI hacker?"}
+- {"kind": "new", "key": "50847550", "points": 376, "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it"}
+- {"kind": "new", "key": "50850418", "points": 224, "title": "OpenFace – a permanent archive for open-source AI models"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.16129v1", "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs"}
 - {"kind": "new", "key": "2612.16122v1", "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization"}
@@ -83,8 +83,7 @@ Sources ok: 20/20
 - {"kind": "moved", "key": "webdev|Claude Sonnet 5.5 (xHigh)", "from": 3, "to": 4}
 - {"kind": "moved", "key": "webdev|Claude Fable 5.1 (Max)", "from": 11, "to": 10}
 ### lobsters
-- {"kind": "new", "key": "d11dew", "score": 28}
-- {"kind": "new", "key": "qk4vuv", "score": 10}
+- {"kind": "new", "key": "u7wdqj", "score": 50}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.337", "to": "2.1.341"}
 - {"kind": "moved", "key": "@openai/codex", "from": "0.175.0", "to": "0.177.0"}
