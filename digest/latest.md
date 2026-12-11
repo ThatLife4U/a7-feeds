@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-11T15:21:20Z
+# a7-feeds digest 2026-12-11T19:17:09Z
 
 Sources ok: 20/20
 
@@ -11,10 +11,10 @@ Sources ok: 20/20
 | hf_daily_papers | daily | ok | 100 | 100 | 85 | 2026-12-11T04:43:55Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-11T04:43:55Z |
 | hn | 6h | ok | 23 | 19 | 13 | 2026-12-11T15:21:20Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-11T02:30:19Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 6 | 2026-12-11T02:30:19Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 34 | 2026-12-11T02:30:19Z |
-| hourly_security_watch | hourly | ok | 1 | 3 | 1 | 2026-12-11T02:30:19Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-11T19:17:09Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-11T19:17:09Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 48 | 2026-12-11T19:17:09Z |
+| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-11T19:17:09Z |
 | lmarena | daily | ok | 420 | 420 | 145 | 2026-12-11T04:43:13Z |
 | lobsters | 6h | ok | 50 | 52 | 1 | 2026-12-11T15:21:20Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-11T04:43:59Z |
@@ -57,25 +57,20 @@ Sources ok: 20/20
 - {"kind": "new", "key": "50847550", "points": 376, "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it"}
 - {"kind": "new", "key": "50850418", "points": 224, "title": "OpenFace – a permanent archive for open-source AI models"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.16129v1", "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs"}
-- {"kind": "new", "key": "2612.16122v1", "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization"}
-- {"kind": "new", "key": "2612.16121v1", "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective"}
-- {"kind": "new", "key": "2612.16120v1", "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters"}
-- {"kind": "new", "key": "2612.16112v1", "title": "BRAVER: Animating RGB References into Reusable RGBA Videos"}
+- {"kind": "new", "key": "2612.17347v1", "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"}
+- {"kind": "new", "key": "2612.17344v1", "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation"}
+- {"kind": "new", "key": "2612.17340v1", "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems"}
+- {"kind": "new", "key": "2612.17336v1", "title": "Agentic Video Motion Editing with Point Tracks"}
+- {"kind": "new", "key": "2612.17333v1", "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?"}
 ### hourly_github_trending
-- {"kind": "new", "key": "QwenLM/Qwen-SVG", "title": ""}
-- {"kind": "new", "key": "51bodila/all-uncensored-ai", "title": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Olla"}
-- {"kind": "new", "key": "skuza-oss/vodka", "title": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"}
-- {"kind": "new", "key": "facebookresearch/universal-brain", "title": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"}
-- {"kind": "new", "key": "NVlabs/nanolize", "title": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT"}
+- {"kind": "new", "key": "anshpay/simbox", "title": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms"}
+- {"kind": "new", "key": "RitOnchain/awesome-free-ai-apis", "title": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.11580", "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching"}
-- {"kind": "new", "key": "2611.36977", "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models"}
-- {"kind": "new", "key": "2612.15016", "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need"}
-- {"kind": "new", "key": "2611.40627", "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents"}
-- {"kind": "new", "key": "2612.04135", "title": "Behavioral Hijacking of World Models"}
-### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-xwg7-7579-vg67", "title": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata"}
+- {"kind": "new", "key": "2612.14114", "title": "Preserving Task Principles in Recursive Self-Play"}
+- {"kind": "new", "key": "2612.17284", "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead"}
+- {"kind": "new", "key": "2611.38678", "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation"}
+- {"kind": "new", "key": "2612.15931", "title": "How to Train a Frontier LLM-based ASR Model"}
+- {"kind": "new", "key": "2612.16508", "title": "Flow Model Post-Training as Representation Distribution Matching"}
 ### lmarena
 - {"kind": "moved", "key": "webdev|Claude Opus 5.5 (Max)", "from": 2, "to": 1}
 - {"kind": "moved", "key": "webdev|Claude Fable 5.2 (xHigh)", "from": 1, "to": 2}

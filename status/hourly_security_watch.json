@@ -2,25 +2,19 @@
  "source": "hourly_security_watch",
  "cadence": "hourly",
  "status": "ok",
- "n": 1,
- "prev_n": 3,
+ "n": 0,
+ "prev_n": 1,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "advisory",
-   "key": "GHSA-xwg7-7579-vg67",
-   "title": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 6,
+  "n_new": 0,
+  "rolling_72h": 5,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-11T02:30:19Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48698607306"
+ "at_utc": "2026-12-11T19:17:09Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48856490398"
 }

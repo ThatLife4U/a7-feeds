@@ -10,53 +10,53 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.16129v1",
-   "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs"
+   "key": "2612.17347v1",
+   "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"
   },
   {
    "kind": "new",
-   "key": "2612.16122v1",
-   "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization"
+   "key": "2612.17344v1",
+   "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation"
   },
   {
    "kind": "new",
-   "key": "2612.16121v1",
-   "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective"
+   "key": "2612.17340v1",
+   "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems"
   },
   {
    "kind": "new",
-   "key": "2612.16120v1",
-   "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters"
+   "key": "2612.17336v1",
+   "title": "Agentic Video Motion Editing with Point Tracks"
   },
   {
    "kind": "new",
-   "key": "2612.16112v1",
-   "title": "BRAVER: Animating RGB References into Reusable RGBA Videos"
+   "key": "2612.17333v1",
+   "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?"
   },
   {
    "kind": "new",
-   "key": "2612.16110v1",
-   "title": "Unknown Sources, Known Ancestors: Benchmarking Hierarchical Open-Set Synthetic Image Source Attribution"
+   "key": "2612.17326v1",
+   "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans"
   },
   {
    "kind": "new",
-   "key": "2612.16109v1",
-   "title": "Affine invariant convergence of Fisher--Rao gradient flows and their discretizations for Gaussian variational inference"
+   "key": "2612.17324v1",
+   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
   },
   {
    "kind": "new",
-   "key": "2612.16107v1",
-   "title": "Language Denoising Objectives Extend the Value of Limited Data"
+   "key": "2612.17322v1",
+   "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse"
   },
   {
    "kind": "new",
-   "key": "2612.16102v1",
-   "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation"
+   "key": "2612.17321v1",
+   "title": "A reliable AI-powered Kaplan-Meier estimator"
   },
   {
    "kind": "new",
-   "key": "2612.16101v1",
-   "title": "ReTRY: Reusable Tree Representations Yielding Explanations across Interaction Orders and Indices"
+   "key": "2612.17319v1",
+   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models"
   }
  ],
  "extra": {
@@ -65,6 +65,6 @@
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-11T02:30:19Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48698607306"
+ "at_utc": "2026-12-11T19:17:09Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48856490398"
 }

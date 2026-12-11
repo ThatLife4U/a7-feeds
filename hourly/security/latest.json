@@ -1,27 +1,10 @@
 {
   "kind": "security-watch",
-  "as_of_utc": "2026-12-11T02:30:19Z",
+  "as_of_utc": "2026-12-11T19:17:09Z",
   "cold_start": false,
   "state_load_error": null,
-  "new_count": 1,
-  "items": [
-    {
-      "source": "ghsa",
-      "kind": "keyword",
-      "id": "GHSA-xwg7-7579-vg67",
-      "cve": "CVE-2026-85276",
-      "severity": "high",
-      "keywords": [
-        "litellm"
-      ],
-      "packages": [
-        "braintrust"
-      ],
-      "summary": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
-      "published_at": "2026-12-11T00:36:09Z",
-      "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67"
-    }
-  ],
+  "new_count": 0,
+  "items": [],
   "checks": {
     "ghsa_pip": {
       "status": 200,
@@ -52,7 +35,7 @@
     "kev": {
       "status": 200,
       "n_total": 1825,
-      "new_since_last_run_all_vendors": 4,
+      "new_since_last_run_all_vendors": 0,
       "error": null
     }
   },

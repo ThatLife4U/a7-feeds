@@ -1,7 +1,7 @@
 {
   "source": "github_trending",
-  "fetched_at_pt": "2026-12-10 18:30:15 PT",
-  "fetched_at_utc": "2026-12-11T02:30:15Z",
+  "fetched_at_pt": "2026-12-11 11:17:04 PT",
+  "fetched_at_utc": "2026-12-11T19:17:04Z",
   "url": "https://api.github.com/search/repositories?q=created%3A%3E%3D2026-12-04+stars%3A%3E10&sort=stars&order=desc&per_page=25",
   "http_status": 200,
   "n_items": 25,
@@ -11,21 +11,36 @@
       "html_url": "https://github.com/larpcity/larp",
       "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
       "language": "HLSL",
-      "stargazers_count": 15645,
-      "forks_count": 2497,
+      "stargazers_count": 16012,
+      "forks_count": 2538,
       "created_at": "2026-12-05T11:09:19Z",
-      "pushed_at": "2026-12-11T02:27:54Z",
+      "pushed_at": "2026-12-11T19:15:52Z",
       "topics": []
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "html_url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "stargazers_count": 7710,
+      "forks_count": 830,
+      "created_at": "2026-12-09T12:52:57Z",
+      "pushed_at": "2026-12-11T14:28:56Z",
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ]
     },
     {
       "full_name": "HKUDS/Game-Anything",
       "html_url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stargazers_count": 5850,
-      "forks_count": 538,
+      "stargazers_count": 6191,
+      "forks_count": 576,
       "created_at": "2026-12-06T05:12:35Z",
-      "pushed_at": "2026-12-10T12:08:04Z",
+      "pushed_at": "2026-12-11T18:09:00Z",
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -40,203 +55,12 @@
       ]
     },
     {
-      "full_name": "tiann/iDroid",
-      "html_url": "https://github.com/tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
-      "language": "C++",
-      "stargazers_count": 5095,
-      "forks_count": 618,
-      "created_at": "2026-12-09T12:52:57Z",
-      "pushed_at": "2026-12-11T02:30:11Z",
-      "topics": [
-        "android",
-        "ios",
-        "virtual-machine"
-      ]
-    },
-    {
-      "full_name": "RitOnchain/awesome-claude-trading",
-      "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "language": "Python",
-      "stargazers_count": 4211,
-      "forks_count": 627,
-      "created_at": "2026-12-08T10:52:45Z",
-      "pushed_at": "2026-12-09T10:21:23Z",
-      "topics": [
-        "algorithmic-trading",
-        "claude"
-      ]
-    },
-    {
-      "full_name": "51bodila/quant-trading-math",
-      "html_url": "https://github.com/51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "language": "Python",
-      "stargazers_count": 3046,
-      "forks_count": 698,
-      "created_at": "2026-12-09T22:03:13Z",
-      "pushed_at": "2026-12-10T17:31:23Z",
-      "topics": [
-        "algorithmic-trading",
-        "black-scholes",
-        "python",
-        "quant",
-        "quant-interview",
-        "quantitative-finance"
-      ]
-    },
-    {
-      "full_name": "Covex-Code/covex-neuron",
-      "html_url": "https://github.com/Covex-Code/covex-neuron",
-      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "language": "Python",
-      "stargazers_count": 2924,
-      "forks_count": 1477,
-      "created_at": "2026-12-05T14:06:06Z",
-      "pushed_at": "2026-12-11T02:28:58Z",
-      "topics": [
-        "aws-trainium",
-        "llm-inference",
-        "mixture-of-experts",
-        "neuron-sdk",
-        "nki",
-        "pytorch",
-        "vllm"
-      ]
-    },
-    {
-      "full_name": "MiniMax-AI/MFlashKV",
-      "html_url": "https://github.com/MiniMax-AI/MFlashKV",
-      "description": "",
-      "language": "C++",
-      "stargazers_count": 2881,
-      "forks_count": 287,
-      "created_at": "2026-12-05T06:13:39Z",
-      "pushed_at": "2026-12-10T13:56:49Z",
-      "topics": []
-    },
-    {
-      "full_name": "xikhar/pixelcore",
-      "html_url": "https://github.com/xikhar/pixelcore",
-      "description": "An Agent Skill for making pixel art games and animations",
-      "language": "JavaScript",
-      "stargazers_count": 2403,
-      "forks_count": 198,
-      "created_at": "2026-12-04T00:52:37Z",
-      "pushed_at": "2026-12-05T21:00:14Z",
-      "topics": []
-    },
-    {
-      "full_name": "sai2fast/zword",
-      "html_url": "https://github.com/sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "language": "Rust",
-      "stargazers_count": 2199,
-      "forks_count": 269,
-      "created_at": "2026-12-07T06:58:03Z",
-      "pushed_at": "2026-12-10T19:39:23Z",
-      "topics": []
-    },
-    {
-      "full_name": "QwinkleTee/fastsh",
-      "html_url": "https://github.com/QwinkleTee/fastsh",
-      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-      "language": "Rust",
-      "stargazers_count": 1884,
-      "forks_count": 114,
-      "created_at": "2026-12-06T10:15:16Z",
-      "pushed_at": "2026-12-10T22:21:22Z",
-      "topics": []
-    },
-    {
-      "full_name": "atomsprout/vphone-windows",
-      "html_url": "https://github.com/atomsprout/vphone-windows",
-      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "language": "Swift",
-      "stargazers_count": 1801,
-      "forks_count": 183,
-      "created_at": "2026-12-06T02:37:02Z",
-      "pushed_at": "2026-12-11T02:28:03Z",
-      "topics": [
-        "arm64",
-        "emulator",
-        "ios",
-        "iphone",
-        "metal",
-        "qemu",
-        "reverse-engineering",
-        "tcg",
-        "virtualization",
-        "vphone",
-        "vulkan",
-        "windows"
-      ]
-    },
-    {
-      "full_name": "Misakago/langcore-live2d-studio",
-      "html_url": "https://github.com/Misakago/langcore-live2d-studio",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "language": "TypeScript",
-      "stargazers_count": 1776,
-      "forks_count": 164,
-      "created_at": "2026-12-09T12:17:22Z",
-      "pushed_at": "2026-12-11T02:15:40Z",
-      "topics": [
-        "2d-animation",
-        "agent-skills",
-        "ai-agent",
-        "anime",
-        "arkit",
-        "avatar",
-        "cloudflare-workers",
-        "face-tracking",
-        "gemini",
-        "live2d",
-        "mediapipe",
-        "nano-banana-3"
-      ]
-    },
-    {
-      "full_name": "QwenLM/Qwen-SVG",
-      "html_url": "https://github.com/QwenLM/Qwen-SVG",
-      "description": "",
-      "language": null,
-      "stargazers_count": 1557,
-      "forks_count": 50,
-      "created_at": "2026-12-08T14:10:15Z",
-      "pushed_at": "2026-12-10T10:01:02Z",
-      "topics": []
-    },
-    {
-      "full_name": "google-deepmind/formal-papers",
-      "html_url": "https://github.com/google-deepmind/formal-papers",
-      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-      "language": "Lean",
-      "stargazers_count": 1517,
-      "forks_count": 178,
-      "created_at": "2026-12-04T17:14:54Z",
-      "pushed_at": "2026-12-10T14:00:27Z",
-      "topics": []
-    },
-    {
-      "full_name": "datawhalechina/how-agentic",
-      "html_url": "https://github.com/datawhalechina/how-agentic",
-      "description": "📚 《从零开始设计智能体》",
-      "language": "Python",
-      "stargazers_count": 1503,
-      "forks_count": 142,
-      "created_at": "2026-12-04T11:00:47Z",
-      "pushed_at": "2026-12-10T12:25:52Z",
-      "topics": []
-    },
-    {
       "full_name": "51bodila/all-uncensored-ai",
       "html_url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stargazers_count": 1479,
-      "forks_count": 135,
+      "stargazers_count": 4613,
+      "forks_count": 453,
       "created_at": "2026-12-10T16:25:28Z",
       "pushed_at": "2026-12-10T23:26:39Z",
       "topics": [
@@ -255,11 +79,242 @@
       ]
     },
     {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "language": "Python",
+      "stargazers_count": 4333,
+      "forks_count": 644,
+      "created_at": "2026-12-08T10:52:45Z",
+      "pushed_at": "2026-12-09T10:21:23Z",
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ]
+    },
+    {
+      "full_name": "51bodila/quant-trading-math",
+      "html_url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "language": "Python",
+      "stargazers_count": 3375,
+      "forks_count": 763,
+      "created_at": "2026-12-09T22:03:13Z",
+      "pushed_at": "2026-12-10T17:31:23Z",
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ]
+    },
+    {
+      "full_name": "Covex-Code/covex-neuron",
+      "html_url": "https://github.com/Covex-Code/covex-neuron",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "language": "Python",
+      "stargazers_count": 3371,
+      "forks_count": 1748,
+      "created_at": "2026-12-05T14:06:06Z",
+      "pushed_at": "2026-12-11T17:18:56Z",
+      "topics": [
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
+        "neuron-sdk",
+        "nki",
+        "pytorch",
+        "vllm"
+      ]
+    },
+    {
+      "full_name": "skuza-oss/vodka",
+      "html_url": "https://github.com/skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "language": "HLSL",
+      "stargazers_count": 3109,
+      "forks_count": 280,
+      "created_at": "2026-12-06T21:12:44Z",
+      "pushed_at": "2026-12-11T05:06:41Z",
+      "topics": []
+    },
+    {
+      "full_name": "MiniMax-AI/MFlashKV",
+      "html_url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": "",
+      "language": "C++",
+      "stargazers_count": 2983,
+      "forks_count": 302,
+      "created_at": "2026-12-05T06:13:39Z",
+      "pushed_at": "2026-12-10T13:56:49Z",
+      "topics": []
+    },
+    {
+      "full_name": "Misakago/langcore-live2d-studio",
+      "html_url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "language": "TypeScript",
+      "stargazers_count": 2571,
+      "forks_count": 273,
+      "created_at": "2026-12-09T12:17:22Z",
+      "pushed_at": "2026-12-11T09:28:44Z",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3"
+      ]
+    },
+    {
+      "full_name": "xikhar/pixelcore",
+      "html_url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stargazers_count": 2558,
+      "forks_count": 205,
+      "created_at": "2026-12-04T00:52:37Z",
+      "pushed_at": "2026-12-05T21:00:14Z",
+      "topics": []
+    },
+    {
+      "full_name": "QwenLM/Qwen-SVG",
+      "html_url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": "",
+      "language": null,
+      "stargazers_count": 2509,
+      "forks_count": 87,
+      "created_at": "2026-12-08T14:10:15Z",
+      "pushed_at": "2026-12-11T06:28:27Z",
+      "topics": []
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "html_url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "stargazers_count": 2483,
+      "forks_count": 296,
+      "created_at": "2026-12-07T06:58:03Z",
+      "pushed_at": "2026-12-10T19:39:23Z",
+      "topics": []
+    },
+    {
+      "full_name": "QwinkleTee/fastsh",
+      "html_url": "https://github.com/QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "language": "Rust",
+      "stargazers_count": 1978,
+      "forks_count": 122,
+      "created_at": "2026-12-06T10:15:16Z",
+      "pushed_at": "2026-12-10T22:21:22Z",
+      "topics": []
+    },
+    {
+      "full_name": "atomsprout/vphone-windows",
+      "html_url": "https://github.com/atomsprout/vphone-windows",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "language": "Swift",
+      "stargazers_count": 1968,
+      "forks_count": 221,
+      "created_at": "2026-12-06T02:37:02Z",
+      "pushed_at": "2026-12-11T19:04:34Z",
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ]
+    },
+    {
+      "full_name": "anshpay/simbox",
+      "html_url": "https://github.com/anshpay/simbox",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "language": "Python",
+      "stargazers_count": 1787,
+      "forks_count": 145,
+      "created_at": "2026-12-08T11:49:20Z",
+      "pushed_at": "2026-12-11T19:13:11Z",
+      "topics": [
+        "apple",
+        "devtools",
+        "ios-simulator",
+        "kvm",
+        "linux",
+        "macos",
+        "qemu",
+        "swift",
+        "swiftui",
+        "vulkan",
+        "x86sim",
+        "xcode"
+      ]
+    },
+    {
+      "full_name": "RitOnchain/awesome-free-ai-apis",
+      "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "language": "Python",
+      "stargazers_count": 1780,
+      "forks_count": 235,
+      "created_at": "2026-12-10T15:21:20Z",
+      "pushed_at": "2026-12-10T21:54:21Z",
+      "topics": [
+        "awesome-list",
+        "free-llm-api"
+      ]
+    },
+    {
+      "full_name": "datawhalechina/how-agentic",
+      "html_url": "https://github.com/datawhalechina/how-agentic",
+      "description": "📚 《从零开始设计智能体》",
+      "language": "Python",
+      "stargazers_count": 1560,
+      "forks_count": 154,
+      "created_at": "2026-12-04T11:00:47Z",
+      "pushed_at": "2026-12-10T12:25:52Z",
+      "topics": []
+    },
+    {
+      "full_name": "google-deepmind/formal-papers",
+      "html_url": "https://github.com/google-deepmind/formal-papers",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "language": "Lean",
+      "stargazers_count": 1548,
+      "forks_count": 179,
+      "created_at": "2026-12-04T17:14:54Z",
+      "pushed_at": "2026-12-11T15:53:33Z",
+      "topics": [
+        "autoformalization",
+        "formal-verification",
+        "lean4",
+        "mathematics",
+        "mathlib"
+      ]
+    },
+    {
       "full_name": "liebridunin1973/meshmuse",
       "html_url": "https://github.com/liebridunin1973/meshmuse",
       "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "language": null,
-      "stargazers_count": 1429,
+      "stargazers_count": 1434,
       "forks_count": 21,
       "created_at": "2026-12-07T01:16:07Z",
       "pushed_at": "2026-12-10T18:32:27Z",
@@ -279,14 +334,14 @@
       ]
     },
     {
-      "full_name": "skuza-oss/vodka",
-      "html_url": "https://github.com/skuza-oss/vodka",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "language": "HLSL",
-      "stargazers_count": 1310,
-      "forks_count": 75,
-      "created_at": "2026-12-06T21:12:44Z",
-      "pushed_at": "2026-12-11T00:54:02Z",
+      "full_name": "anomalyco/tear",
+      "html_url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "language": "TypeScript",
+      "stargazers_count": 1430,
+      "forks_count": 35,
+      "created_at": "2026-12-10T17:27:35Z",
+      "pushed_at": "2026-12-10T23:13:54Z",
       "topics": []
     },
     {
@@ -294,10 +349,21 @@
       "html_url": "https://github.com/shengshu-ai/Vidu-S3",
       "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
       "language": "Python",
-      "stargazers_count": 1259,
-      "forks_count": 171,
+      "stargazers_count": 1405,
+      "forks_count": 187,
       "created_at": "2026-12-07T12:41:56Z",
       "pushed_at": "2026-12-10T06:09:27Z",
+      "topics": []
+    },
+    {
+      "full_name": "facebookresearch/universal-brain",
+      "html_url": "https://github.com/facebookresearch/universal-brain",
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "language": "Jupyter Notebook",
+      "stargazers_count": 1348,
+      "forks_count": 164,
+      "created_at": "2026-12-09T09:17:43Z",
+      "pushed_at": "2026-12-09T14:21:23Z",
       "topics": []
     },
     {
@@ -305,10 +371,10 @@
       "html_url": "https://github.com/Aditya1404Sal/wasmdroid",
       "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
       "language": "JavaScript",
-      "stargazers_count": 1175,
-      "forks_count": 130,
+      "stargazers_count": 1324,
+      "forks_count": 147,
       "created_at": "2026-12-06T06:16:11Z",
-      "pushed_at": "2026-12-10T21:42:44Z",
+      "pushed_at": "2026-12-11T07:42:10Z",
       "topics": [
         "android",
         "android-emulator",
@@ -327,64 +393,12 @@
     {
       "full_name": "BilibiliSponsorBlock/plugin",
       "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
-      "description": "小电视空降助手（Re 复活版？）",
+      "description": "我将如闪电般空降！",
       "language": "TypeScript",
-      "stargazers_count": 1151,
-      "forks_count": 69,
+      "stargazers_count": 1290,
+      "forks_count": 76,
       "created_at": "2026-12-05T08:21:46Z",
-      "pushed_at": "2026-12-09T16:38:39Z",
-      "topics": []
-    },
-    {
-      "full_name": "facebookresearch/universal-brain",
-      "html_url": "https://github.com/facebookresearch/universal-brain",
-      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-      "language": "Jupyter Notebook",
-      "stargazers_count": 1114,
-      "forks_count": 130,
-      "created_at": "2026-12-09T09:17:43Z",
-      "pushed_at": "2026-12-09T14:21:23Z",
-      "topics": []
-    },
-    {
-      "full_name": "DimitriFourny/vibeOS",
-      "html_url": "https://github.com/DimitriFourny/vibeOS",
-      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "language": "Rust",
-      "stargazers_count": 994,
-      "forks_count": 121,
-      "created_at": "2026-12-04T07:40:42Z",
-      "pushed_at": "2026-12-04T07:41:45Z",
-      "topics": []
-    },
-    {
-      "full_name": "NVlabs/nanolize",
-      "html_url": "https://github.com/NVlabs/nanolize",
-      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "language": "Python",
-      "stargazers_count": 880,
-      "forks_count": 50,
-      "created_at": "2026-12-04T16:03:58Z",
-      "pushed_at": "2026-12-10T08:54:28Z",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "llm",
-        "mcp",
-        "token-efficiency"
-      ]
-    },
-    {
-      "full_name": "anomalyco/tear",
-      "html_url": "https://github.com/anomalyco/tear",
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "language": "TypeScript",
-      "stargazers_count": 825,
-      "forks_count": 21,
-      "created_at": "2026-12-10T17:27:35Z",
-      "pushed_at": "2026-12-10T23:13:54Z",
+      "pushed_at": "2026-12-11T08:05:44Z",
       "topics": []
     }
   ],
