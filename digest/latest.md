@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-12T06:07:28Z
+# a7-feeds digest 2026-12-12T09:44:52Z
 
 Sources ok: 20/20
 
@@ -10,13 +10,13 @@ Sources ok: 20/20
 | hf_agent_models | daily | ok | 158 | 154 | 20 | 2026-12-12T04:29:56Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 33 | 2026-12-12T04:29:57Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-12T04:29:56Z |
-| hn | 6h | ok | 23 | 19 | 13 | 2026-12-11T15:21:20Z |
+| hn | 6h | ok | 16 | 23 | 15 | 2026-12-12T09:44:51Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-11T19:17:09Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-11T19:17:09Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 48 | 2026-12-11T19:17:09Z |
 | hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-11T19:17:09Z |
 | lmarena | daily | ok | 420 | 420 | 0 | 2026-12-12T04:29:22Z |
-| lobsters | 6h | ok | 50 | 52 | 1 | 2026-12-11T15:21:20Z |
+| lobsters | 6h | ok | 50 | 50 | 3 | 2026-12-12T09:44:52Z |
 | npm | daily | ok | 14 | 14 | 7 | 2026-12-12T04:30:01Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | ok | 466 | 474 | 27 | 2026-12-12T04:29:14Z |
@@ -51,11 +51,11 @@ Sources ok: 20/20
 - {"kind": "new", "key": "datasets|RSI-Exam/RSI-Exam-1.0", "pos": 55}
 - {"kind": "new", "key": "datasets|WhitzardAgent/CyberSecurity-1M", "pos": 57}
 ### hn
-- {"kind": "new", "key": "50852005", "points": 1032, "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act"}
-- {"kind": "new", "key": "50847856", "points": 816, "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?"}
-- {"kind": "new", "key": "50848787", "points": 778, "title": "Is your son an open source AI hacker?"}
-- {"kind": "new", "key": "50847550", "points": 376, "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it"}
-- {"kind": "new", "key": "50850418", "points": 224, "title": "OpenFace – a permanent archive for open-source AI models"}
+- {"kind": "new", "key": "50855390", "points": 450, "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"}
+- {"kind": "new", "key": "50859326", "points": 410, "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"}
+- {"kind": "new", "key": "50854831", "points": 219, "title": "Ask HN: Technical books for learning AI?"}
+- {"kind": "new", "key": "50855968", "points": 206, "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"}
+- {"kind": "new", "key": "50863065", "points": 79, "title": "Search smuggling: AI rigs its research to prove its point"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.17347v1", "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"}
 - {"kind": "new", "key": "2612.17344v1", "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation"}
@@ -72,7 +72,9 @@ Sources ok: 20/20
 - {"kind": "new", "key": "2612.15931", "title": "How to Train a Frontier LLM-based ASR Model"}
 - {"kind": "new", "key": "2612.16508", "title": "Flow Model Post-Training as Representation Distribution Matching"}
 ### lobsters
-- {"kind": "new", "key": "u7wdqj", "score": 50}
+- {"kind": "new", "key": "fvxrwl", "score": 1}
+- {"kind": "new", "key": "apni1v", "score": 3}
+- {"kind": "new", "key": "qtl2h5", "score": 28}
 ### npm
 - {"kind": "moved", "key": "@modelcontextprotocol/inspector", "from": "2.18.0", "to": "2.19.0"}
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.341", "to": "2.1.346"}

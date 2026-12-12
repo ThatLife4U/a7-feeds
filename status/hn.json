@@ -2,94 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 23,
- "prev_n": 19,
+ "n": 16,
+ "prev_n": 23,
  "error": null,
  "first_run": false,
- "n_changes": 13,
+ "n_changes": 15,
  "changes": [
   {
    "kind": "new",
-   "key": "50852005",
-   "points": 1032,
-   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act"
+   "key": "50855390",
+   "points": 450,
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"
   },
   {
    "kind": "new",
-   "key": "50847856",
-   "points": 816,
-   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?"
+   "key": "50859326",
+   "points": 410,
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
   },
   {
    "kind": "new",
-   "key": "50848787",
-   "points": 778,
-   "title": "Is your son an open source AI hacker?"
+   "key": "50854831",
+   "points": 219,
+   "title": "Ask HN: Technical books for learning AI?"
   },
   {
    "kind": "new",
-   "key": "50847550",
-   "points": 376,
-   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it"
+   "key": "50855968",
+   "points": 206,
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
   },
   {
    "kind": "new",
-   "key": "50850418",
-   "points": 224,
-   "title": "OpenFace – a permanent archive for open-source AI models"
+   "key": "50863065",
+   "points": 79,
+   "title": "Search smuggling: AI rigs its research to prove its point"
   },
   {
    "kind": "new",
-   "key": "50849320",
-   "points": 221,
-   "title": "How to Make Real Pixel Art Games with AI"
+   "key": "50861666",
+   "points": 62,
+   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
   },
   {
    "kind": "new",
-   "key": "50847451",
-   "points": 218,
-   "title": "Pretraining data can play a large role in misalignment"
+   "key": "50860283",
+   "points": 60,
+   "title": "AI is about to bestow income inequality we've never seen before"
   },
   {
    "kind": "new",
-   "key": "50846892",
-   "points": 181,
-   "title": "Artex: AI autonomous penetration testing system"
+   "key": "50855832",
+   "points": 60,
+   "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes"
   },
   {
    "kind": "new",
-   "key": "50850547",
-   "points": 104,
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+   "key": "50858149",
+   "points": 38,
+   "title": "Google raises Gemini 4 prices by 25%"
   },
   {
    "kind": "new",
-   "key": "50848000",
-   "points": 45,
-   "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules"
+   "key": "50860563",
+   "points": 36,
+   "title": "'This is torture': MS residents describe toll of living near xAI data center"
   },
   {
    "kind": "new",
-   "key": "50849793",
-   "points": 21,
-   "title": "Character.ai to sell 21M chat histories in bankruptcy"
+   "key": "50855516",
+   "points": 24,
+   "title": "Nvidia to stop selling GPUs to some \"regional cloud providers\""
   },
   {
    "kind": "new",
-   "key": "50842713",
-   "points": 20,
-   "title": "Behind the Curtain: Unsafe AI Houses"
+   "key": "50859956",
+   "points": 23,
+   "title": "Ask HN: Why doesn't Anthropic ship a software factory?"
   },
   {
    "kind": "new",
-   "key": "50846449",
+   "key": "50851811",
+   "points": 19,
+   "title": "AI is about to bestow income inequality we've never seen before"
+  },
+  {
+   "kind": "new",
+   "key": "50855668",
+   "points": 18,
+   "title": "The Warning Signs Flashing Red About America's Unprecedented Bet on AI"
+  },
+  {
+   "kind": "new",
+   "key": "50863489",
    "points": 17,
-   "title": "Recursive self-improvement and the pace of AI progress"
+   "title": "Is AI killing Advent of Code? It's half the size it used to be"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 1.0,
- "at_utc": "2026-12-11T15:21:20Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48812540178"
+ "secs": 0.3,
+ "at_utc": "2026-12-12T09:44:51Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48959345661"
 }
