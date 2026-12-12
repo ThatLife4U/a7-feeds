@@ -6,32 +6,56 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "moved",
+   "key": "@modelcontextprotocol/inspector",
+   "from": "2.18.0",
+   "to": "2.19.0"
+  },
+  {
+   "kind": "moved",
    "key": "@anthropic-ai/claude-code",
-   "from": "2.1.337",
-   "to": "2.1.341"
+   "from": "2.1.341",
+   "to": "2.1.346"
   },
   {
    "kind": "moved",
    "key": "@openai/codex",
-   "from": "0.175.0",
-   "to": "0.177.0"
+   "from": "0.177.0",
+   "to": "0.177.3"
+  },
+  {
+   "kind": "moved",
+   "key": "@langchain/langgraph",
+   "from": "1.7.8",
+   "to": "1.8.0"
+  },
+  {
+   "kind": "moved",
+   "key": "ai",
+   "from": "7.1.4",
+   "to": "7.1.5"
+  },
+  {
+   "kind": "moved",
+   "key": "mcp-remote",
+   "from": "0.18.1",
+   "to": "0.18.3"
   },
   {
    "kind": "moved",
    "key": "fastmcp",
-   "from": "4.30.18",
-   "to": "4.30.21"
+   "from": "4.30.21",
+   "to": "4.30.23"
   }
  ],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 2.2,
- "at_utc": "2026-12-11T04:43:59Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48715311996"
+ "secs": 1.6,
+ "at_utc": "2026-12-12T04:30:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48930963396"
 }

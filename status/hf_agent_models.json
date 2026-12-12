@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 154,
- "prev_n": 157,
+ "n": 158,
+ "prev_n": 154,
  "error": null,
  "first_run": false,
- "n_changes": 19,
+ "n_changes": 20,
  "changes": [
   {
    "kind": "new",
-   "key": "mradermacher/Nemotron-Labs-Agent-Context-Aware-Rerank-4B-i1-GGUF",
-   "created": "2026-12-11T03:05:06.000Z"
+   "key": "haowjy/qwen4-35b-a3b-halo-medical-agent-lora",
+   "created": "2026-12-12T02:58:41.000Z"
   },
   {
    "kind": "new",
-   "key": "ITLL/AgentCPM-Explore",
-   "created": "2026-12-11T00:11:07.000Z"
+   "key": "esilva/KapiCoder-Mongo-Agent-B-ONNX",
+   "created": "2026-12-12T02:24:20.000Z"
   },
   {
    "kind": "new",
-   "key": "mradermacher/Nemotron-Labs-Agent-Context-Aware-Rerank-4B-GGUF",
-   "created": "2026-12-10T21:44:17.000Z"
+   "key": "quant-mind/Qwen4-35B-A3B-Dflash2-Uncensored-Agent",
+   "created": "2026-12-12T00:19:11.000Z"
   },
   {
    "kind": "new",
-   "key": "ptvnck/qwen2.5-3b-agentic-prm-lora",
-   "created": "2026-12-10T20:01:51.000Z"
+   "key": "MubitLabs/Mubit-Basil-1B-CodaGuard-SRE-Agent",
+   "created": "2026-12-12T00:03:27.000Z"
   },
   {
    "kind": "new",
-   "key": "ptvnck/qwen2.5-3b-agentic-grpo-lora",
-   "created": "2026-12-10T20:01:41.000Z"
+   "key": "rewardhackers/inkling2-small-sql-agent-task",
+   "created": "2026-12-11T20:53:18.000Z"
   },
   {
    "kind": "new",
-   "key": "saulrichardson/agentic-browser-qwen4-35b-a3b-gguf",
-   "created": "2026-12-10T17:12:18.000Z"
+   "key": "rewardhackers/inkling2-small-sql-agent-whitecircle",
+   "created": "2026-12-11T20:53:14.000Z"
   },
   {
    "kind": "new",
-   "key": "s1nbo/fastcatan-agents",
-   "created": "2026-12-10T17:00:11.000Z"
+   "key": "Ianwes92/sandbox-agent",
+   "created": "2026-12-11T20:40:33.000Z"
   },
   {
    "kind": "new",
-   "key": "mradermacher/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-i1-GGUF",
-   "created": "2026-12-10T16:03:15.000Z"
+   "key": "technozonemasry/ai-agents-community",
+   "created": "2026-12-11T18:34:07.000Z"
   },
   {
    "kind": "new",
-   "key": "mradermacher/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-GGUF",
-   "created": "2026-12-10T15:03:51.000Z"
+   "key": "esilva/KapiCoder-Mongo-Agent-ONNX",
+   "created": "2026-12-11T16:12:29.000Z"
   },
   {
    "kind": "new",
-   "key": "ashwinvj1998/gaia-unit4-agent",
-   "created": "2026-12-10T14:54:27.000Z"
+   "key": "austindixson/lfm3-1.7b-agent-joint-abc-cartridge",
+   "created": "2026-12-11T13:47:02.000Z"
   },
   {
    "kind": "new",
-   "key": "gregrubino/guess-agent-0.6b",
-   "created": "2026-12-10T12:54:10.000Z"
+   "key": "austindixson/lfm3-1.7b-agent-union-abc-cartridge",
+   "created": "2026-12-11T13:46:58.000Z"
   },
   {
    "kind": "new",
-   "key": "paulohenriquevn/ministral3-8b-webreview-agent",
-   "created": "2026-12-10T12:08:56.000Z"
+   "key": "LakshaySindhu/gaia-agent",
+   "created": "2026-12-11T12:48:30.000Z"
   },
   {
    "kind": "new",
-   "key": "hhhhhjz3/verl-agent-runs-flame1",
-   "created": "2026-12-10T09:21:18.000Z"
+   "key": "jain98aayush/AgenticSearch-Looped-Control-Qwen3-4B",
+   "created": "2026-12-11T12:30:47.000Z"
   },
   {
    "kind": "new",
-   "key": "Tyr10n/agentic-robotics-group33-pa2",
-   "created": "2026-12-10T08:09:14.000Z"
+   "key": "jain98aayush/AgenticSearch-Looped-Qwen3-4B",
+   "created": "2026-12-11T12:30:16.000Z"
   },
   {
    "kind": "new",
-   "key": "Jaeho0810/PlayGround-retrieval-agent",
-   "created": "2026-12-10T04:44:38.000Z"
+   "key": "harness-hub/Qwen4-35B-A3B-fast-agent-ptc-adapted",
+   "created": "2026-12-11T11:16:41.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.3,
- "at_utc": "2026-12-11T04:43:55Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48715311996"
+ "at_utc": "2026-12-12T04:29:56Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48930963396"
 }

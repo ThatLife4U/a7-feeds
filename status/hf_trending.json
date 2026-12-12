@@ -6,67 +6,77 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 11,
+ "n_changes": 13,
  "changes": [
   {
    "kind": "new",
-   "key": "models|ideogram-ai/Ideogram-4.6-dev-Comfy",
-   "pos": 20
+   "key": "models|ACE-Music/ACE-Music-V1-Flash",
+   "pos": 27
   },
   {
    "kind": "new",
-   "key": "models|sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-   "pos": 28
-  },
-  {
-   "kind": "new",
-   "key": "models|google/magenta-realtime-3",
+   "key": "models|facebook/universal-brain-base",
    "pos": 29
   },
   {
    "kind": "new",
-   "key": "models|Cactus-Compute/mirage",
-   "pos": 30
+   "key": "datasets|wikimedia/wikipedia",
+   "pos": 51
   },
   {
    "kind": "new",
-   "key": "datasets|harness-hub/UltraCyber",
-   "pos": 48
-  },
-  {
-   "kind": "new",
-   "key": "datasets|AxiomicLabs/DCLM-X",
+   "key": "datasets|RSI-Exam/RSI-Exam-1.0",
    "pos": 55
   },
   {
    "kind": "new",
-   "key": "datasets|ccore/CCORE-Web-Designs",
+   "key": "datasets|WhitzardAgent/CyberSecurity-1M",
+   "pos": 57
+  },
+  {
+   "kind": "new",
+   "key": "datasets|facedev0/cs2-chat-toxicity-5m",
    "pos": 59
   },
   {
    "kind": "new",
-   "key": "spaces|ideogram-ai/ideogram-4.6",
-   "pos": 80
+   "key": "spaces|ukisai/swift-qwen4-35b-countdown",
+   "pos": 70
   },
   {
    "kind": "new",
-   "key": "spaces|prashant-AI-ML/Wan-2.2-pro-Superb",
+   "key": "spaces|rjwittams/earshot",
+   "pos": 83
+  },
+  {
+   "kind": "new",
+   "key": "spaces|adventists-ai/Sophon-Realtime-v2",
+   "pos": 86
+  },
+  {
+   "kind": "new",
+   "key": "spaces|DontPlanToEnd/UGI-Leaderboard",
+   "pos": 87
+  },
+  {
+   "kind": "new",
+   "key": "spaces|webml-community/bonsai-image-webgpu",
    "pos": 88
   },
   {
    "kind": "new",
-   "key": "spaces|hf-audio/open_asr_leaderboard",
+   "key": "spaces|AST-1320/Qwen-2511-Plus-Flux.2-klein",
    "pos": 89
   },
   {
    "kind": "new",
-   "key": "spaces|nvidia/simready-central",
+   "key": "spaces|Fappity/Krea-2-Turbo_v2",
    "pos": 90
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-11T04:43:55Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48715311996"
+ "secs": 0.3,
+ "at_utc": "2026-12-12T04:29:56Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48930963396"
 }

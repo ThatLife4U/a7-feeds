@@ -6,98 +6,8 @@
  "prev_n": 420,
  "error": null,
  "first_run": false,
- "n_changes": 145,
- "changes": [
-  {
-   "kind": "moved",
-   "key": "webdev|Claude Opus 5.5 (Max)",
-   "from": 2,
-   "to": 1
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Claude Fable 5.2 (xHigh)",
-   "from": 1,
-   "to": 2
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|GPT-6.2 Astra (Max)",
-   "from": 4,
-   "to": 3
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Claude Sonnet 5.5 (xHigh)",
-   "from": 3,
-   "to": 4
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Claude Fable 5.1 (Max)",
-   "from": 11,
-   "to": 10
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Qwen4-Max (xHigh)",
-   "from": 10,
-   "to": 11
-  },
-  {
-   "kind": "new",
-   "key": "webdev|MiniMax-M4",
-   "rank": 12
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Muse Wonder Full (Max)",
-   "from": 12,
-   "to": 13
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Claude Sonnet 5.5 (High)",
-   "from": 13,
-   "to": 14
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Gemini 4 Hydrogen (xHigh)",
-   "from": 14,
-   "to": 15
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Claude Opus 5 (Max)",
-   "from": 15,
-   "to": 16
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|GPT-6.1 Terra (Max)",
-   "from": 16,
-   "to": 17
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|GLM-5.4 (Max)",
-   "from": 17,
-   "to": 18
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Gemini 4 Argon (High)",
-   "from": 18,
-   "to": 19
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Kimi K3.1 Pro (Max)",
-   "from": 19,
-   "to": 20
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "top3": {
    "text": [
@@ -128,7 +38,7 @@
   }
  },
  "regressed": false,
- "secs": 0.7,
- "at_utc": "2026-12-11T04:43:13Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48715311996"
+ "secs": 7.7,
+ "at_utc": "2026-12-12T04:29:22Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48930963396"
 }
