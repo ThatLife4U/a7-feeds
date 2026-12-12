@@ -1,6 +1,6 @@
-# a7-feeds digest 2026-12-12T23:33:33Z
+# a7-feeds digest 2026-12-12T23:33:37Z
 
-Sources ok: 23/23
+Sources ok: 24/24
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
@@ -12,14 +12,15 @@ Sources ok: 23/23
 | hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-12T23:33:25Z |
 | hf_lab_models | daily | ok | 122 | NOT_FOUND | 122 | 2026-12-12T23:33:31Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-12T23:33:25Z |
-| hn | 6h | ok | 16 | 23 | 15 | 2026-12-12T09:44:51Z |
+| hn | 6h | ok | 13 | 16 | 10 | 2026-12-12T23:32:45Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-12T10:29:30Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-12T10:29:30Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 2 | 2026-12-12T10:29:30Z |
 | hourly_security_watch | hourly | ok | 2 | 0 | 2 | 2026-12-12T10:29:30Z |
+| lab_blogs | 6h | ok | 75 | NOT_FOUND | 75 | 2026-12-12T23:32:46Z |
 | lmarena | daily | ok | 420 | 420 | 0 | 2026-12-12T23:32:50Z |
 | lmarena_extra | daily | ok | 579 | NOT_FOUND | 579 | 2026-12-12T23:33:32Z |
-| lobsters | 6h | ok | 50 | 50 | 3 | 2026-12-12T09:44:52Z |
+| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-12T23:32:46Z |
 | npm | daily | ok | 14 | 14 | 2 | 2026-12-12T23:33:30Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | ok | 466 | 466 | 8 | 2026-12-12T23:32:49Z |
