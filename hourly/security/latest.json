@@ -1,10 +1,43 @@
 {
   "kind": "security-watch",
-  "as_of_utc": "2026-12-11T19:17:09Z",
+  "as_of_utc": "2026-12-12T10:29:30Z",
   "cold_start": false,
   "state_load_error": null,
-  "new_count": 0,
-  "items": [],
+  "new_count": 2,
+  "items": [
+    {
+      "source": "ghsa",
+      "kind": "keyword",
+      "id": "GHSA-xv5j-cwgj-22r4",
+      "cve": "CVE-2026-95858",
+      "severity": "critical",
+      "keywords": [
+        "mcp"
+      ],
+      "packages": [
+        "@circleci/mcp-server-circleci"
+      ],
+      "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+      "published_at": "2026-12-11T22:26:20Z",
+      "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
+    },
+    {
+      "source": "ghsa",
+      "kind": "keyword",
+      "id": "GHSA-4pxc-9x5p-39fc",
+      "cve": "CVE-2026-95857",
+      "severity": "high",
+      "keywords": [
+        "mcp"
+      ],
+      "packages": [
+        "@circleci/mcp-server-circleci"
+      ],
+      "summary": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
+      "published_at": "2026-12-11T22:23:03Z",
+      "url": "https://github.com/advisories/GHSA-4pxc-9x5p-39fc"
+    }
+  ],
   "checks": {
     "ghsa_pip": {
       "status": 200,
@@ -34,8 +67,8 @@
     },
     "kev": {
       "status": 200,
-      "n_total": 1825,
-      "new_since_last_run_all_vendors": 0,
+      "n_total": 1826,
+      "new_since_last_run_all_vendors": 1,
       "error": null
     }
   },

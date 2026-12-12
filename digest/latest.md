@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-12T09:44:52Z
+# a7-feeds digest 2026-12-12T10:29:30Z
 
 Sources ok: 20/20
 
@@ -11,10 +11,10 @@ Sources ok: 20/20
 | hf_daily_papers | daily | ok | 100 | 100 | 33 | 2026-12-12T04:29:57Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-12T04:29:56Z |
 | hn | 6h | ok | 16 | 23 | 15 | 2026-12-12T09:44:51Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-11T19:17:09Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-11T19:17:09Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 48 | 2026-12-11T19:17:09Z |
-| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-11T19:17:09Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-12T10:29:30Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-12T10:29:30Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 2 | 2026-12-12T10:29:30Z |
+| hourly_security_watch | hourly | ok | 2 | 0 | 2 | 2026-12-12T10:29:30Z |
 | lmarena | daily | ok | 420 | 420 | 0 | 2026-12-12T04:29:22Z |
 | lobsters | 6h | ok | 50 | 50 | 3 | 2026-12-12T09:44:52Z |
 | npm | daily | ok | 14 | 14 | 7 | 2026-12-12T04:30:01Z |
@@ -56,21 +56,16 @@ Sources ok: 20/20
 - {"kind": "new", "key": "50854831", "points": 219, "title": "Ask HN: Technical books for learning AI?"}
 - {"kind": "new", "key": "50855968", "points": 206, "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"}
 - {"kind": "new", "key": "50863065", "points": 79, "title": "Search smuggling: AI rigs its research to prove its point"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.17347v1", "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"}
-- {"kind": "new", "key": "2612.17344v1", "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation"}
-- {"kind": "new", "key": "2612.17340v1", "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems"}
-- {"kind": "new", "key": "2612.17336v1", "title": "Agentic Video Motion Editing with Point Tracks"}
-- {"kind": "new", "key": "2612.17333v1", "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?"}
 ### hourly_github_trending
-- {"kind": "new", "key": "anshpay/simbox", "title": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms"}
-- {"kind": "new", "key": "RitOnchain/awesome-free-ai-apis", "title": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."}
+- {"kind": "new", "key": "MeshInfiltratorGuide/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithm
+- {"kind": "new", "key": "erkamyaman/sleepytoken", "title": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."}
+- {"kind": "new", "key": "maobao-ai/banana3-25d-parallax", "title": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occl"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.14114", "title": "Preserving Task Principles in Recursive Self-Play"}
-- {"kind": "new", "key": "2612.17284", "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead"}
-- {"kind": "new", "key": "2611.38678", "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation"}
-- {"kind": "new", "key": "2612.15931", "title": "How to Train a Frontier LLM-based ASR Model"}
-- {"kind": "new", "key": "2612.16508", "title": "Flow Model Post-Training as Representation Distribution Matching"}
+- {"kind": "new", "key": "2612.09231", "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling"}
+- {"kind": "new", "key": "2612.08451", "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization"}
+### hourly_security_watch
+- {"kind": "advisory", "key": "GHSA-xv5j-cwgj-22r4", "title": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)"}
+- {"kind": "advisory", "key": "GHSA-4pxc-9x5p-39fc", "title": "CircleCI MCP Server: Path Traversal / Arbitrary File Write"}
 ### lobsters
 - {"kind": "new", "key": "fvxrwl", "score": 1}
 - {"kind": "new", "key": "apni1v", "score": 3}

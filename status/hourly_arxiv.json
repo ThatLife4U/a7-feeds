@@ -6,65 +6,14 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.17347v1",
-   "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"
-  },
-  {
-   "kind": "new",
-   "key": "2612.17344v1",
-   "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.17340v1",
-   "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems"
-  },
-  {
-   "kind": "new",
-   "key": "2612.17336v1",
-   "title": "Agentic Video Motion Editing with Point Tracks"
-  },
-  {
-   "kind": "new",
-   "key": "2612.17333v1",
-   "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?"
-  },
-  {
-   "kind": "new",
-   "key": "2612.17326v1",
-   "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans"
-  },
-  {
-   "kind": "new",
-   "key": "2612.17324v1",
-   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
-  },
-  {
-   "kind": "new",
-   "key": "2612.17322v1",
-   "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse"
-  },
-  {
-   "kind": "new",
-   "key": "2612.17321v1",
-   "title": "A reliable AI-powered Kaplan-Meier estimator"
-  },
-  {
-   "kind": "new",
-   "key": "2612.17319v1",
-   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
-  "rolling_72h": 231
+  "n_new": 0,
+  "rolling_72h": 160
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-11T19:17:09Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48856490398"
+ "at_utc": "2026-12-12T10:29:30Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48963382868"
 }

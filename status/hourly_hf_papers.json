@@ -6,65 +6,25 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 48,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.14114",
-   "title": "Preserving Task Principles in Recursive Self-Play"
+   "key": "2612.09231",
+   "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling"
   },
   {
    "kind": "new",
-   "key": "2612.17284",
-   "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead"
-  },
-  {
-   "kind": "new",
-   "key": "2611.38678",
-   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.15931",
-   "title": "How to Train a Frontier LLM-based ASR Model"
-  },
-  {
-   "kind": "new",
-   "key": "2612.16508",
-   "title": "Flow Model Post-Training as Representation Distribution Matching"
-  },
-  {
-   "kind": "new",
-   "key": "2612.13194",
-   "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.16694",
-   "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing"
-  },
-  {
-   "kind": "new",
-   "key": "2612.16400",
-   "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07307",
-   "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews"
-  },
-  {
-   "kind": "new",
-   "key": "2609.38492",
-   "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Parti"
+   "key": "2612.08451",
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization"
   }
  ],
  "extra": {
-  "n_new": 48,
-  "rolling_72h": 233
+  "n_new": 2,
+  "rolling_72h": 168
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-11T19:17:09Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48856490398"
+ "at_utc": "2026-12-12T10:29:30Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48963382868"
 }

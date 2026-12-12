@@ -99,7 +99,7 @@
           "harness:harness",
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 31
+        "upvotes": 33
       },
       {
         "id": "2612.14114",
@@ -115,21 +115,21 @@
         "id": "2612.17335",
         "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
         "url": "https://huggingface.co/papers/2612.17335",
-        "score": 3.967,
+        "score": 4.017,
         "terms": [
           "memory:memory retrieval|retrieval"
         ],
-        "upvotes": 26
+        "upvotes": 27
       },
       {
         "id": "2612.14377",
         "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
         "url": "https://huggingface.co/papers/2612.14377",
-        "score": 3.45,
+        "score": 3.5,
         "terms": [
           "harness:agent framework"
         ],
-        "upvotes": 29
+        "upvotes": 30
       },
       {
         "id": "2612.05288",
@@ -145,21 +145,31 @@
         "id": "2612.09618",
         "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
         "url": "https://huggingface.co/papers/2612.09618",
-        "score": 2.317,
+        "score": 2.367,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "upvotes": 13
+        "upvotes": 14
       },
       {
         "id": "2611.40844",
         "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
         "url": "https://huggingface.co/papers/2611.40844",
-        "score": 1.867,
+        "score": 1.917,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 4
+        "upvotes": 5
+      },
+      {
+        "id": "2612.08451",
+        "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+        "url": "https://huggingface.co/papers/2612.08451",
+        "score": 1.433,
+        "terms": [
+          "memory:agent memory"
+        ],
+        "upvotes": 2
       },
       {
         "id": "2609.38492",
@@ -170,20 +180,12 @@
         "upvotes": 2
       },
       {
-        "id": "2611.36977",
-        "title": "Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models",
-        "url": "https://huggingface.co/papers/2611.36977",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 2
-      },
-      {
         "id": "2611.38678",
         "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
         "url": "https://huggingface.co/papers/2611.38678",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
+        "upvotes": 20
       }
     ],
     "github_trending": [
@@ -191,11 +193,11 @@
         "id": "QwinkleTee/fastsh",
         "title": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
         "url": "https://github.com/QwinkleTee/fastsh",
-        "score": 1.989,
+        "score": 1.991,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1978
+        "stars": 2015
       },
       {
         "id": "liebridunin1973/meshmuse",
@@ -205,7 +207,7 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1434
+        "stars": 1435
       },
       {
         "id": "51bodila/all-uncensored-ai",
@@ -213,7 +215,7 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "score": 0.0,
         "terms": [],
-        "stars": 4613
+        "stars": 5399
       },
       {
         "id": "51bodila/quant-trading-math",
@@ -221,7 +223,7 @@
         "url": "https://github.com/51bodila/quant-trading-math",
         "score": 0.0,
         "terms": [],
-        "stars": 3375
+        "stars": 3569
       },
       {
         "id": "Aditya1404Sal/wasmdroid",
@@ -229,7 +231,7 @@
         "url": "https://github.com/Aditya1404Sal/wasmdroid",
         "score": 0.0,
         "terms": [],
-        "stars": 1324
+        "stars": 1399
       },
       {
         "id": "BilibiliSponsorBlock/plugin",
@@ -237,7 +239,7 @@
         "url": "https://github.com/BilibiliSponsorBlock/plugin",
         "score": 0.0,
         "terms": [],
-        "stars": 1290
+        "stars": 1377
       },
       {
         "id": "Covex-Code/covex-neuron",
@@ -245,7 +247,7 @@
         "url": "https://github.com/Covex-Code/covex-neuron",
         "score": 0.0,
         "terms": [],
-        "stars": 3371
+        "stars": 3474
       },
       {
         "id": "HKUDS/Game-Anything",
@@ -253,7 +255,15 @@
         "url": "https://github.com/HKUDS/Game-Anything",
         "score": 0.0,
         "terms": [],
-        "stars": 6191
+        "stars": 6337
+      },
+      {
+        "id": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+        "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1361
       },
       {
         "id": "MiniMax-AI/MFlashKV",
@@ -261,15 +271,7 @@
         "url": "https://github.com/MiniMax-AI/MFlashKV",
         "score": 0.0,
         "terms": [],
-        "stars": 2983
-      },
-      {
-        "id": "Misakago/langcore-live2d-studio",
-        "title": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-        "url": "https://github.com/Misakago/langcore-live2d-studio",
-        "score": 0.0,
-        "terms": [],
-        "stars": 2571
+        "stars": 3034
       }
     ]
   },
@@ -280,7 +282,7 @@
   },
   "n_nonzero": {
     "arxiv": 3,
-    "hf_papers": 7,
+    "hf_papers": 8,
     "github_trending": 2
   }
 }

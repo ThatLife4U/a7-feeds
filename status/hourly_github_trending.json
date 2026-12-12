@@ -6,25 +6,30 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "anshpay/simbox",
-   "title": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms"
+   "key": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+   "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
   },
   {
    "kind": "new",
-   "key": "RitOnchain/awesome-free-ai-apis",
-   "title": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+   "key": "erkamyaman/sleepytoken",
+   "title": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+  },
+  {
+   "kind": "new",
+   "key": "maobao-ai/banana3-25d-parallax",
+   "title": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occl"
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 41
+  "n_new": 3,
+  "rolling_72h": 40
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-11T19:17:09Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48856490398"
+ "at_utc": "2026-12-12T10:29:30Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48963382868"
 }
