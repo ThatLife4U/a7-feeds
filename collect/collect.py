@@ -350,6 +350,9 @@ SOURCES = {
               "hf_daily_papers": c_hf_daily_papers, "pypi": c_pypi, "npm": c_npm},
     "weekly": {"s2_citations": c_s2, "epoch_models": c_epoch, "openreview": c_openreview},
 }
+import extra  # AGE-12 build 3: frontier release tracker, more arenas, CISA KEV detail (collect/extra.py)
+SOURCES["6h"]["lab_blogs"] = extra.c_lab_blogs
+SOURCES["daily"].update({"hf_lab_models": extra.c_hf_lab_models, "lmarena_extra": extra.c_lmarena_extra, "cisa_kev": extra.c_cisa_kev})
 SKIPPED = {"hf_open_llm_leaderboard": "Open LLM Leaderboard is archived (static since 2025); 4,576 frozen rows, no new data",
            "bfcl": "gorilla.cs.berkeley.edu/data/live.csv 404; no stable public JSON found",
            "metr_time_horizon_raw": "METR eval-analysis-public raw all_runs.jsonl path 404; repo watched via gh_repos instead"}
