@@ -1,0 +1,48 @@
+{
+ "source": "cisa_kev",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 66,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 1826,
+ "changes": [],
+ "extra": {
+  "catalog_total": 1826,
+  "catalog_version": "2026.12.11",
+  "date_released": "2026-12-11T20:18:40.5654Z",
+  "window_days": 45,
+  "latest": [
+   [
+    "CVE-2026-140097",
+    "Vite",
+    "2026-12-11"
+   ],
+   [
+    "CVE-2026-136858",
+    "JetBrains",
+    "2026-12-10"
+   ],
+   [
+    "CVE-2026-147577",
+    "Fortinet",
+    "2026-12-10"
+   ],
+   [
+    "CVE-2026-0342",
+    "Palo Alto Networks",
+    "2026-12-10"
+   ],
+   [
+    "CVE-2026-105519",
+    "Microsoft",
+    "2026-12-10"
+   ]
+  ]
+ },
+ "regressed": false,
+ "secs": 0.4,
+ "at_utc": "2026-12-12T23:33:33Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
+}

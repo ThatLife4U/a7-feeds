@@ -1,0 +1,44 @@
+{
+ "source": "hf_lab_models",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 122,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 122,
+ "changes": [],
+ "extra": {
+  "latest": [
+   [
+    "nvidia/EgoHand-v2-EA",
+    "2026-12-11T20:41:39.000Z"
+   ],
+   [
+    "nvidia/NV-KERMT-70M-v2-1",
+    "2026-12-11T19:13:44.000Z"
+   ],
+   [
+    "microsoft/moge-2-vitb-normal",
+    "2026-12-11T03:57:35.000Z"
+   ],
+   [
+    "microsoft/moge-2-vits-normal",
+    "2026-12-11T03:55:30.000Z"
+   ],
+   [
+    "microsoft/moge-2-vitl-normal",
+    "2026-12-11T03:53:27.000Z"
+   ],
+   [
+    "microsoft/moge-2-vitl",
+    "2026-12-11T03:50:48.000Z"
+   ]
+  ],
+  "errors": []
+ },
+ "regressed": false,
+ "secs": 1.2,
+ "at_utc": "2026-12-12T23:33:31Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
+}

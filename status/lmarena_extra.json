@@ -1,0 +1,60 @@
+{
+ "source": "lmarena_extra",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 579,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 579,
+ "changes": [],
+ "extra": {
+  "top3": {
+   "agent_capability": [
+    "Claude Fable 5.2 (Max)",
+    "Claude Opus 5.5 (Max)",
+    "Gemini 4 Carbon (High)"
+   ],
+   "agent_tool_efficiency": [
+    "Claude Sonnet 5 (High)",
+    "Claude Opus 5.5 (Max)",
+    "GPT-6.1 Terra (Max)"
+   ],
+   "agent_task_outcome": [
+    "Claude Fable 5.2 (Max)",
+    "Claude Opus 5.5 (Max)",
+    "Gemini 4 Neon (xHigh)"
+   ],
+   "document": [
+    "Claude Fable 5.1 (Max)",
+    "Claude Opus 5 (High)",
+    "Claude Opus 4.6 (High)"
+   ],
+   "text_factuality": [
+    "Gemini 4 Carbon (High)",
+    "Gemini 4 Neon (High)",
+    "Claude Opus 5.5 (High)"
+   ],
+   "text_to_image": [
+    "GPT-Image-2.5 Sunburst",
+    "GPT-Image-2.6 Sunburst (Medium)",
+    "GPT-Image-2.5 Flare"
+   ],
+   "image_edit": [
+    "GPT-Image-2.5 Sunburst",
+    "GPT-Image-2.5 Flare",
+    "GPT-Image-2.6 Sunburst (Medium)"
+   ],
+   "text_to_video": [
+    "Gemini Omni 1.2 Flash",
+    "Gemini Omni 1.1 Flash",
+    "gemini-omni-flash"
+   ]
+  },
+  "errors": []
+ },
+ "regressed": false,
+ "secs": 1.3,
+ "at_utc": "2026-12-12T23:33:32Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
+}

@@ -1,56 +1,52 @@
-# a7-feeds digest 2026-12-12T23:32:46Z
+# a7-feeds digest 2026-12-12T23:33:33Z
 
-Sources ok: 21/21
+Sources ok: 23/23
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
-| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-12T04:29:14Z |
+| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-12T23:32:49Z |
+| cisa_kev | daily | ok | 66 | NOT_FOUND | 1826 | 2026-12-12T23:33:33Z |
 | epoch_models | weekly | ok | 1103 | 1103 | 0 | 2026-12-08T02:38:40Z |
-| gh_repos | daily | ok | 45 | 45 | 55 | 2026-12-12T04:29:56Z |
-| hf_agent_models | daily | ok | 158 | 154 | 20 | 2026-12-12T04:29:56Z |
-| hf_daily_papers | daily | ok | 100 | 100 | 33 | 2026-12-12T04:29:57Z |
-| hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-12T04:29:56Z |
-| hn | 6h | ok | 13 | 16 | 10 | 2026-12-12T23:32:45Z |
+| gh_repos | daily | ok | 45 | 45 | 47 | 2026-12-12T23:33:25Z |
+| hf_agent_models | daily | ok | 157 | 158 | 19 | 2026-12-12T23:33:25Z |
+| hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-12T23:33:25Z |
+| hf_lab_models | daily | ok | 122 | NOT_FOUND | 122 | 2026-12-12T23:33:31Z |
+| hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-12T23:33:25Z |
+| hn | 6h | ok | 16 | 23 | 15 | 2026-12-12T09:44:51Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-12T10:29:30Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-12T10:29:30Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 2 | 2026-12-12T10:29:30Z |
 | hourly_security_watch | hourly | ok | 2 | 0 | 2 | 2026-12-12T10:29:30Z |
-| lab_blogs | 6h | ok | 75 | NOT_FOUND | 75 | 2026-12-12T23:32:46Z |
-| lmarena | daily | ok | 420 | 420 | 0 | 2026-12-12T04:29:22Z |
-| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-12T23:32:46Z |
-| npm | daily | ok | 14 | 14 | 7 | 2026-12-12T04:30:01Z |
+| lmarena | daily | ok | 420 | 420 | 0 | 2026-12-12T23:32:50Z |
+| lmarena_extra | daily | ok | 579 | NOT_FOUND | 579 | 2026-12-12T23:33:32Z |
+| lobsters | 6h | ok | 50 | 50 | 3 | 2026-12-12T09:44:52Z |
+| npm | daily | ok | 14 | 14 | 2 | 2026-12-12T23:33:30Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
-| openrouter | daily | ok | 466 | 474 | 27 | 2026-12-12T04:29:14Z |
-| pypi | daily | ok | 27 | 27 | 5 | 2026-12-12T04:29:59Z |
+| openrouter | daily | ok | 466 | 466 | 8 | 2026-12-12T23:32:49Z |
+| pypi | daily | ok | 27 | 27 | 1 | 2026-12-12T23:33:28Z |
 | s2_citations | weekly | ok | 62 | 59 | 19 | 2026-12-08T02:38:39Z |
 | security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-12T06:07:28Z |
-| swebench | daily | ok | 323 | 323 | 0 | 2026-12-12T04:29:14Z |
+| swebench | daily | ok | 323 | 323 | 0 | 2026-12-12T23:32:48Z |
 
 ## Top changes
 ### gh_repos
-- {"kind": "release", "key": "langchain-ai/langgraph", "from": "cli==0.5.1", "to": "1.3.3"}
-- {"kind": "release", "key": "langchain-ai/langchain", "from": "langchain==1.6.0", "to": "langchain-openai==1.8.9"}
-- {"kind": "release", "key": "crewAIInc/crewAI", "from": "1.15.51", "to": "1.15.52"}
-- {"kind": "release", "key": "modelcontextprotocol/servers", "from": "v2.7.0", "to": "v2.8.0"}
-- {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13146", "to": "b13171"}
+- {"kind": "release", "key": "All-Hands-AI/OpenHands", "from": "v1.53.0", "to": "v1.54.0"}
+- {"kind": "release", "key": "openai/codex", "from": "rust-v0.177.3", "to": "rust-v0.177.4"}
+- {"kind": "release", "key": "BerriAI/litellm", "from": "v1.112.5", "to": "v1.113.3"}
+- {"kind": "stars", "key": "ggml-org/llama.cpp", "delta": 126, "stars": 138986}
+- {"kind": "stars", "key": "sst/opencode", "delta": 120, "stars": 232662}
 ### hf_agent_models
-- {"kind": "new", "key": "haowjy/qwen4-35b-a3b-halo-medical-agent-lora", "created": "2026-12-12T02:58:41.000Z"}
-- {"kind": "new", "key": "esilva/KapiCoder-Mongo-Agent-B-ONNX", "created": "2026-12-12T02:24:20.000Z"}
-- {"kind": "new", "key": "quant-mind/Qwen4-35B-A3B-Dflash2-Uncensored-Agent", "created": "2026-12-12T00:19:11.000Z"}
-- {"kind": "new", "key": "MubitLabs/Mubit-Basil-1B-CodaGuard-SRE-Agent", "created": "2026-12-12T00:03:27.000Z"}
-- {"kind": "new", "key": "rewardhackers/inkling2-small-sql-agent-task", "created": "2026-12-11T20:53:18.000Z"}
-### hf_daily_papers
-- {"kind": "new", "key": "2612.09231", "upvotes": 0}
-- {"kind": "new", "key": "2612.08451", "upvotes": 2}
-- {"kind": "new", "key": "2612.14114", "upvotes": 1}
-- {"kind": "new", "key": "2612.17284", "upvotes": 4}
-- {"kind": "new", "key": "2611.38678", "upvotes": 2}
+- {"kind": "new", "key": "tekneenes/Agent-Bilge-9B-v1-GGUF", "created": "2026-12-12T21:39:46.000Z"}
+- {"kind": "new", "key": "tekneenes/Agent-Bilge-9B-v1", "created": "2026-12-12T21:06:06.000Z"}
+- {"kind": "new", "key": "tekneenes/Agent-Bilge-9B-v1-LoRA", "created": "2026-12-12T21:06:06.000Z"}
+- {"kind": "new", "key": "AgentShern/NesikAI-Qwen-3-4B-Q4_K_M", "created": "2026-12-12T19:44:18.000Z"}
+- {"kind": "new", "key": "agentionai/Qwen4-35B-A3B-DFlash2-GGUF", "created": "2026-12-12T18:40:38.000Z"}
 ### hf_trending
-- {"kind": "new", "key": "models|ACE-Music/ACE-Music-V1-Flash", "pos": 27}
-- {"kind": "new", "key": "models|facebook/universal-brain-base", "pos": 29}
-- {"kind": "new", "key": "datasets|wikimedia/wikipedia", "pos": 51}
-- {"kind": "new", "key": "datasets|RSI-Exam/RSI-Exam-1.0", "pos": 55}
-- {"kind": "new", "key": "datasets|WhitzardAgent/CyberSecurity-1M", "pos": 57}
+- {"kind": "new", "key": "models|ukisai/Swift-Qwen4-35B-A3B", "pos": 15}
+- {"kind": "new", "key": "models|thinkingmachines/Inkling-2-Mini-Base", "pos": 24}
+- {"kind": "new", "key": "models|weightspacelabs/theta-3B", "pos": 28}
+- {"kind": "new", "key": "models|facebook/grog3d", "pos": 29}
+- {"kind": "new", "key": "models|SteelmanLabs/Dexter-1-0.8B", "pos": 30}
 ### hn
 - {"kind": "new", "key": "50869920", "points": 99, "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]"}
 - {"kind": "new", "key": "50868206", "points": 60, "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds"}
@@ -70,27 +66,20 @@ Sources ok: 21/21
 ### lobsters
 - {"kind": "new", "key": "wzz4u3", "score": 6}
 ### npm
-- {"kind": "moved", "key": "@modelcontextprotocol/inspector", "from": "2.18.0", "to": "2.19.0"}
-- {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.341", "to": "2.1.346"}
-- {"kind": "moved", "key": "@openai/codex", "from": "0.177.0", "to": "0.177.3"}
-- {"kind": "moved", "key": "@langchain/langgraph", "from": "1.7.8", "to": "1.8.0"}
-- {"kind": "moved", "key": "ai", "from": "7.1.4", "to": "7.1.5"}
+- {"kind": "moved", "key": "@openai/codex", "from": "0.177.3", "to": "0.177.4"}
+- {"kind": "moved", "key": "fastmcp", "from": "4.30.23", "to": "4.30.24"}
 ### openreview
 - {"kind": "new", "key": "hbhcjhNBmc", "cdate": 1746057600000}
 - {"kind": "new", "key": "D6PwC6Xogv", "cdate": 1745940234535}
 - {"kind": "new", "key": "CCDBXFONXd", "cdate": 1758806567956}
 ### openrouter
-- {"kind": "new", "key": "openai/gpt-6.3-astra", "price": "0.000008/0.00004"}
-- {"kind": "new", "key": "openai/gpt-6.3-astra:batch", "price": "0.000004/0.00002"}
-- {"kind": "price_change", "key": "~moonshotai/kimi-pro-latest", "from": "0.000000253/0.0000081", "to": "0.0000002403/0.0000081523"}
-- {"kind": "price_change", "key": "thinkingmachines/inkling-2-small", "from": "0.00000015/0.0000005", "to": "0.0000003/0.000001"}
-- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1017", "from": "0.000000045/0.00000025", "to": "0.00000015/0.0000006"}
+- {"kind": "price_change", "key": "qwen/qwen4-35b-a3b:tee", "from": "0.000000039/0.00000029", "to": "0.000000029/0.000000175"}
+- {"kind": "price_change", "key": "amazon/ergo-1.0:tee", "from": "0.000000765/0.000002385", "to": "0.0000006375/0.0000019875"}
+- {"kind": "price_change", "key": "minimax/minimax-m3.1-flash", "from": "0.00000015/0.0000006", "to": "0.000000075/0.0000003"}
+- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash", "from": "0.00000005/0.00000048", "to": "0.00000015/0.0000002"}
+- {"kind": "price_change", "key": "qwen/qwen3.8-27b", "from": "0.00000004/0.00000135", "to": "0.00000006/0.00000196"}
 ### pypi
-- {"kind": "moved", "key": "langgraph", "from": "1.3.2", "to": "1.3.3"}
-- {"kind": "moved", "key": "crewai", "from": "1.15.51", "to": "1.15.52"}
-- {"kind": "moved", "key": "fastmcp", "from": "4.2.8", "to": "4.2.9"}
-- {"kind": "moved", "key": "pydantic-ai", "from": "2.80.0", "to": "2.81.0"}
-- {"kind": "moved", "key": "agno", "from": "3.3.2", "to": "3.3.3"}
+- {"kind": "moved", "key": "litellm", "from": "1.113.2", "to": "1.113.3"}
 ### s2_citations
 - {"kind": "citations", "key": "2210.03629", "delta": 57, "to": 14969}
 - {"kind": "citations", "key": "2303.11366", "delta": 28, "to": 7307}

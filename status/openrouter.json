@@ -3,98 +3,58 @@
  "cadence": "daily",
  "status": "ok",
  "n": 466,
- "prev_n": 474,
+ "prev_n": 466,
  "error": null,
  "first_run": false,
- "n_changes": 27,
+ "n_changes": 8,
  "changes": [
   {
-   "kind": "new",
-   "key": "openai/gpt-6.3-astra",
-   "price": "0.000008/0.00004"
-  },
-  {
-   "kind": "new",
-   "key": "openai/gpt-6.3-astra:batch",
-   "price": "0.000004/0.00002"
+   "kind": "price_change",
+   "key": "qwen/qwen4-35b-a3b:tee",
+   "from": "0.000000039/0.00000029",
+   "to": "0.000000029/0.000000175"
   },
   {
    "kind": "price_change",
-   "key": "~moonshotai/kimi-pro-latest",
-   "from": "0.000000253/0.0000081",
-   "to": "0.0000002403/0.0000081523"
+   "key": "amazon/ergo-1.0:tee",
+   "from": "0.000000765/0.000002385",
+   "to": "0.0000006375/0.0000019875"
   },
   {
    "kind": "price_change",
-   "key": "thinkingmachines/inkling-2-small",
-   "from": "0.00000015/0.0000005",
-   "to": "0.0000003/0.000001"
-  },
-  {
-   "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash-1017",
-   "from": "0.000000045/0.00000025",
-   "to": "0.00000015/0.0000006"
-  },
-  {
-   "kind": "price_change",
-   "key": "~deepseek/deepseek-pro-latest",
-   "from": "0.0000001386/0.0000004158",
-   "to": "0.00000054912/0.00000164736"
+   "key": "minimax/minimax-m3.1-flash",
+   "from": "0.00000015/0.0000006",
+   "to": "0.000000075/0.0000003"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash",
-   "from": "0.0000000498/0.0000001992",
-   "to": "0.00000005/0.00000048"
-  },
-  {
-   "kind": "price_change",
-   "key": "qwen/qwen3.8-flash",
-   "from": "0.000000113/0.000000382",
-   "to": "0.00000015/0.00000047"
-  },
-  {
-   "kind": "price_change",
-   "key": "z-ai/glm-5.3-flash",
-   "from": "0.000000105/0.00000034",
-   "to": "0.000000074/0.00000024"
+   "from": "0.00000005/0.00000048",
+   "to": "0.00000015/0.0000002"
   },
   {
    "kind": "price_change",
    "key": "qwen/qwen3.8-27b",
-   "from": "0.00000006/0.00000196",
-   "to": "0.00000004/0.00000135"
+   "from": "0.00000004/0.00000135",
+   "to": "0.00000006/0.00000196"
   },
   {
    "kind": "price_change",
-   "key": "qwen/qwen3.8-27b:tee",
-   "from": "0.000000034/0.00000125",
-   "to": "0.00000006/0.00000125"
-  },
-  {
-   "kind": "price_change",
-   "key": "thinkingmachines/inkling",
-   "from": "0.00000125/0.0000050625",
-   "to": "0.0000012/0.000005"
+   "key": "moonshotai/kimi-k3",
+   "from": "0.000000192/0.0000159",
+   "to": "0.0000015/0.0000075"
   },
   {
    "kind": "price_change",
    "key": "qwen/qwen3.6-35b-a3b",
-   "from": "0.00000012/0.0000009",
-   "to": "0.00000011/0.000000824"
+   "from": "0.00000011/0.000000824",
+   "to": "0.00000012/0.0000009"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4-pro",
-   "from": "0.00000044123/0.0000015227",
-   "to": "0.00000031955/0.0000015368"
-  },
-  {
-   "kind": "price_change",
-   "key": "moonshotai/kimi-k2.6",
-   "from": "0.00000095/0.000004",
-   "to": "0.00000065/0.00000341"
+   "from": "0.00000031955/0.0000015368",
+   "to": "0.00000089/0.0000015069"
   }
  ],
  "extra": {
@@ -108,6 +68,6 @@
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-12T04:29:14Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48930963396"
+ "at_utc": "2026-12-12T23:32:49Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
 }

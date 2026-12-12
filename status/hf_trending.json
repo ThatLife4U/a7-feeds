@@ -10,73 +10,73 @@
  "changes": [
   {
    "kind": "new",
-   "key": "models|ACE-Music/ACE-Music-V1-Flash",
-   "pos": 27
+   "key": "models|ukisai/Swift-Qwen4-35B-A3B",
+   "pos": 15
   },
   {
    "kind": "new",
-   "key": "models|facebook/universal-brain-base",
+   "key": "models|thinkingmachines/Inkling-2-Mini-Base",
+   "pos": 24
+  },
+  {
+   "kind": "new",
+   "key": "models|weightspacelabs/theta-3B",
+   "pos": 28
+  },
+  {
+   "kind": "new",
+   "key": "models|facebook/grog3d",
    "pos": 29
   },
   {
    "kind": "new",
-   "key": "datasets|wikimedia/wikipedia",
-   "pos": 51
+   "key": "models|SteelmanLabs/Dexter-1-0.8B",
+   "pos": 30
   },
   {
    "kind": "new",
-   "key": "datasets|RSI-Exam/RSI-Exam-1.0",
-   "pos": 55
+   "key": "datasets|nex-agi/Nex-N3-266B-Base-PretrainData",
+   "pos": 52
   },
   {
    "kind": "new",
-   "key": "datasets|WhitzardAgent/CyberSecurity-1M",
-   "pos": 57
+   "key": "datasets|microsoft/Dayhoff",
+   "pos": 54
   },
   {
    "kind": "new",
-   "key": "datasets|facedev0/cs2-chat-toxicity-5m",
+   "key": "datasets|biglam/europeana-newspaper-photographs",
+   "pos": 58
+  },
+  {
+   "kind": "new",
+   "key": "datasets|bones-studio/seed",
    "pos": 59
   },
   {
    "kind": "new",
-   "key": "spaces|ukisai/swift-qwen4-35b-countdown",
-   "pos": 70
+   "key": "spaces|ACE-Music/ACE-Music-V1-Flash",
+   "pos": 82
   },
   {
    "kind": "new",
-   "key": "spaces|rjwittams/earshot",
+   "key": "spaces|AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
    "pos": 83
   },
   {
    "kind": "new",
-   "key": "spaces|adventists-ai/Sophon-Realtime-v2",
-   "pos": 86
+   "key": "spaces|Daankular/qwen-image-2.1-uncensored-aio-loras",
+   "pos": 85
   },
   {
    "kind": "new",
-   "key": "spaces|DontPlanToEnd/UGI-Leaderboard",
-   "pos": 87
-  },
-  {
-   "kind": "new",
-   "key": "spaces|webml-community/bonsai-image-webgpu",
+   "key": "spaces|devSuman/sumanonline-qwen-image-2.1-uncensored",
    "pos": 88
-  },
-  {
-   "kind": "new",
-   "key": "spaces|AST-1320/Qwen-2511-Plus-Flux.2-klein",
-   "pos": 89
-  },
-  {
-   "kind": "new",
-   "key": "spaces|Fappity/Krea-2-Turbo_v2",
-   "pos": 90
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-12T04:29:56Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48930963396"
+ "secs": 0.2,
+ "at_utc": "2026-12-12T23:33:25Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
 }
