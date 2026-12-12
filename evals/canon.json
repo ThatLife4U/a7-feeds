@@ -1,0 +1,90 @@
+[
+ {
+  "id": "2310.08560",
+  "title": "MemGPT: Towards LLMs as Operating Systems"
+ },
+ {
+  "id": "2405.15793",
+  "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering"
+ },
+ {
+  "id": "2303.17760",
+  "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society"
+ },
+ {
+  "id": "2210.03629",
+  "title": "ReAct: Synergizing Reasoning and Acting in Language Models"
+ },
+ {
+  "id": "2305.16291",
+  "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models"
+ },
+ {
+  "id": "2310.06770",
+  "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?"
+ },
+ {
+  "id": "2308.03688",
+  "title": "AgentBench: Evaluating LLMs as Agents"
+ },
+ {
+  "id": "2302.04761",
+  "title": "Toolformer: Language Models Can Teach Themselves to Use Tools"
+ },
+ {
+  "id": "2305.10601",
+  "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models"
+ },
+ {
+  "id": "2401.13649",
+  "title": "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks"
+ },
+ {
+  "id": "2402.01030",
+  "title": "Executable Code Actions Elicit Better LLM Agents"
+ },
+ {
+  "id": "2308.00352",
+  "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework"
+ },
+ {
+  "id": "2307.13854",
+  "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents"
+ },
+ {
+  "id": "2402.12370",
+  "title": "AnaloBench: Benchmarking the Identification of Abstract and Long-context Analogies"
+ },
+ {
+  "id": "2404.07972",
+  "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments"
+ },
+ {
+  "id": "2309.17421",
+  "title": "The Dawn of LMMs: Preliminary Explorations with GPT-4V(ision)"
+ },
+ {
+  "id": "2303.11366",
+  "title": "Reflexion: Language Agents with Verbal Reinforcement Learning"
+ },
+ {
+  "id": "2407.16741",
+  "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents"
+ },
+ {
+  "id": "2406.12045",
+  "title": "$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains"
+ },
+ {
+  "id": "2308.08155",
+  "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation"
+ },
+ {
+  "id": "2503.14499",
+  "title": "Measuring AI Ability to Complete Long Software Tasks"
+ },
+ {
+  "id": "2311.12983",
+  "title": "GAIA: a benchmark for General AI Assistants"
+ }
+]

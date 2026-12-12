@@ -1,0 +1,39 @@
+name: relevance-harvest (deterministic labels for the evo held-out set)
+
+# AGE-16. No model calls. Public arXiv API + arXiv HTML only (1 request / 3 s). Output: data branch evals/relevance-v2-additions.jsonl (+ .stats.json).
+on:
+  workflow_dispatch:
+    inputs:
+      max_fetch:
+        description: "Max arXiv HTML fetches"
+        default: "600"
+      deadline_s:
+        description: "Wall-clock deadline for the harvest loop (seconds)"
+        default: "2400"
+
+permissions:
+  contents: write
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checkout data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash collect/data_branch.sh checkout
+      - name: Harvest
+        run: |
+          mkdir -p data/evals
+          python evals/harvest_relevance.py data/evals/relevance-v2-additions.jsonl "${{ inputs.max_fetch }}" "${{ inputs.deadline_s }}"
+      - name: Push data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash collect/data_branch.sh push "relevance-harvest ${{ github.run_id }}"
