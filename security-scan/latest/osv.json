@@ -9,9 +9,9 @@
         {
           "package": {
             "name": "@anthropic-ai/claude-code",
-            "version": "2.1.341",
+            "version": "2.1.346",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.341"
+            "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.346"
           }
         },
         {
@@ -33,9 +33,9 @@
         {
           "package": {
             "name": "@langchain/langgraph",
-            "version": "1.7.8",
+            "version": "1.8.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40langchain/langgraph@1.7.8"
+            "purl": "pkg:npm/%40langchain/langgraph@1.8.0"
           }
         },
         {
@@ -49,9 +49,9 @@
         {
           "package": {
             "name": "@modelcontextprotocol/inspector",
-            "version": "2.18.0",
+            "version": "2.19.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40modelcontextprotocol/inspector@2.18.0"
+            "purl": "pkg:npm/%40modelcontextprotocol/inspector@2.19.0"
           }
         },
         {
@@ -65,9 +65,9 @@
         {
           "package": {
             "name": "@modelcontextprotocol/server-filesystem",
-            "version": "2.4.2",
+            "version": "2.4.3",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40modelcontextprotocol/server-filesystem@2.4.2"
+            "purl": "pkg:npm/%40modelcontextprotocol/server-filesystem@2.4.3"
           }
         },
         {
@@ -81,25 +81,25 @@
         {
           "package": {
             "name": "@openai/codex",
-            "version": "0.177.1",
+            "version": "0.177.3",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40openai/codex@0.177.1"
+            "purl": "pkg:npm/%40openai/codex@0.177.3"
           }
         },
         {
           "package": {
             "name": "agno",
-            "version": "3.3.2",
+            "version": "3.3.3",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/agno@3.3.2"
+            "purl": "pkg:pypi/agno@3.3.3"
           }
         },
         {
           "package": {
             "name": "ai",
-            "version": "7.1.4",
+            "version": "7.1.5",
             "ecosystem": "npm",
-            "purl": "pkg:npm/ai@7.1.4"
+            "purl": "pkg:npm/ai@7.1.5"
           }
         },
         {
@@ -129,9 +129,9 @@
         {
           "package": {
             "name": "crewai",
-            "version": "1.15.51",
+            "version": "1.15.52",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/crewai@1.15.51"
+            "purl": "pkg:pypi/crewai@1.15.52"
           }
         },
         {
@@ -145,9 +145,9 @@
         {
           "package": {
             "name": "fastmcp",
-            "version": "4.2.8",
+            "version": "4.2.9",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/fastmcp@4.2.8"
+            "purl": "pkg:pypi/fastmcp@4.2.9"
           }
         },
         {
@@ -835,9 +835,9 @@
         {
           "package": {
             "name": "langgraph",
-            "version": "1.3.2",
+            "version": "1.3.3",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/langgraph@1.3.2"
+            "purl": "pkg:pypi/langgraph@1.3.3"
           }
         },
         {
@@ -851,9 +851,9 @@
         {
           "package": {
             "name": "litellm",
-            "version": "1.113.2",
+            "version": "1.113.3",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/litellm@1.113.2"
+            "purl": "pkg:pypi/litellm@1.113.3"
           }
         },
         {
@@ -875,25 +875,25 @@
         {
           "package": {
             "name": "mcp-remote",
-            "version": "0.18.1",
+            "version": "0.18.3",
             "ecosystem": "npm",
-            "purl": "pkg:npm/mcp-remote@0.18.1"
+            "purl": "pkg:npm/mcp-remote@0.18.3"
           }
         },
         {
           "package": {
             "name": "mcp-server-fetch",
-            "version": "2026.12.5",
+            "version": "2026.12.11",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/mcp-server-fetch@2026.12.5"
+            "purl": "pkg:pypi/mcp-server-fetch@2026.12.11"
           }
         },
         {
           "package": {
             "name": "mcp-server-git",
-            "version": "2026.12.5",
+            "version": "2026.12.11",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/mcp-server-git@2026.12.5"
+            "purl": "pkg:pypi/mcp-server-git@2026.12.11"
           }
         },
         {
@@ -947,9 +947,9 @@
         {
           "package": {
             "name": "pydantic-ai",
-            "version": "2.80.0",
+            "version": "2.81.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/pydantic-ai@2.80.0"
+            "purl": "pkg:pypi/pydantic-ai@2.81.0"
           }
         },
         {
