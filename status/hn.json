@@ -2,106 +2,76 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 16,
- "prev_n": 23,
+ "n": 13,
+ "prev_n": 16,
  "error": null,
  "first_run": false,
- "n_changes": 15,
+ "n_changes": 10,
  "changes": [
   {
    "kind": "new",
-   "key": "50855390",
-   "points": 450,
-   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"
+   "key": "50869920",
+   "points": 99,
+   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
   },
   {
    "kind": "new",
-   "key": "50859326",
-   "points": 410,
-   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
-  },
-  {
-   "kind": "new",
-   "key": "50854831",
-   "points": 219,
-   "title": "Ask HN: Technical books for learning AI?"
-  },
-  {
-   "kind": "new",
-   "key": "50855968",
-   "points": 206,
-   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
-  },
-  {
-   "kind": "new",
-   "key": "50863065",
-   "points": 79,
-   "title": "Search smuggling: AI rigs its research to prove its point"
-  },
-  {
-   "kind": "new",
-   "key": "50861666",
-   "points": 62,
-   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
-  },
-  {
-   "kind": "new",
-   "key": "50860283",
+   "key": "50868206",
    "points": 60,
-   "title": "AI is about to bestow income inequality we've never seen before"
+   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds"
   },
   {
    "kind": "new",
-   "key": "50855832",
-   "points": 60,
-   "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes"
+   "key": "50869544",
+   "points": 57,
+   "title": "OpenAI reportedly sees major revenue slowdown"
   },
   {
    "kind": "new",
-   "key": "50858149",
-   "points": 38,
-   "title": "Google raises Gemini 4 prices by 25%"
+   "key": "50869666",
+   "points": 53,
+   "title": "Claude Ultra Plan now only 10x Pro"
   },
   {
    "kind": "new",
-   "key": "50860563",
-   "points": 36,
-   "title": "'This is torture': MS residents describe toll of living near xAI data center"
+   "key": "50868134",
+   "points": 44,
+   "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
   },
   {
    "kind": "new",
-   "key": "50855516",
-   "points": 24,
-   "title": "Nvidia to stop selling GPUs to some \"regional cloud providers\""
+   "key": "50869673",
+   "points": 41,
+   "title": "AI has cracked Russia's doomsday radio, the most famous numbers station"
   },
   {
    "kind": "new",
-   "key": "50859956",
+   "key": "50864361",
+   "points": 34,
+   "title": "One-shot fifteen minute game creation as an AI benchmark"
+  },
+  {
+   "kind": "new",
+   "key": "50862931",
+   "points": 26,
+   "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says"
+  },
+  {
+   "kind": "new",
+   "key": "50862399",
    "points": 23,
-   "title": "Ask HN: Why doesn't Anthropic ship a software factory?"
+   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)"
   },
   {
    "kind": "new",
-   "key": "50851811",
-   "points": 19,
-   "title": "AI is about to bestow income inequality we've never seen before"
-  },
-  {
-   "kind": "new",
-   "key": "50855668",
-   "points": 18,
-   "title": "The Warning Signs Flashing Red About America's Unprecedented Bet on AI"
-  },
-  {
-   "kind": "new",
-   "key": "50863489",
-   "points": 17,
-   "title": "Is AI killing Advent of Code? It's half the size it used to be"
+   "key": "50870210",
+   "points": 16,
+   "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.3,
- "at_utc": "2026-12-12T09:44:51Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48959345661"
+ "at_utc": "2026-12-12T23:32:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040711524"
 }

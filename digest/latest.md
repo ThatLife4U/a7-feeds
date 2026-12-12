@@ -1,6 +1,6 @@
-# a7-feeds digest 2026-12-12T10:29:30Z
+# a7-feeds digest 2026-12-12T23:32:46Z
 
-Sources ok: 20/20
+Sources ok: 21/21
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
@@ -10,13 +10,14 @@ Sources ok: 20/20
 | hf_agent_models | daily | ok | 158 | 154 | 20 | 2026-12-12T04:29:56Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 33 | 2026-12-12T04:29:57Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-12T04:29:56Z |
-| hn | 6h | ok | 16 | 23 | 15 | 2026-12-12T09:44:51Z |
+| hn | 6h | ok | 13 | 16 | 10 | 2026-12-12T23:32:45Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-12T10:29:30Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-12T10:29:30Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 2 | 2026-12-12T10:29:30Z |
 | hourly_security_watch | hourly | ok | 2 | 0 | 2 | 2026-12-12T10:29:30Z |
+| lab_blogs | 6h | ok | 75 | NOT_FOUND | 75 | 2026-12-12T23:32:46Z |
 | lmarena | daily | ok | 420 | 420 | 0 | 2026-12-12T04:29:22Z |
-| lobsters | 6h | ok | 50 | 50 | 3 | 2026-12-12T09:44:52Z |
+| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-12T23:32:46Z |
 | npm | daily | ok | 14 | 14 | 7 | 2026-12-12T04:30:01Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | ok | 466 | 474 | 27 | 2026-12-12T04:29:14Z |
@@ -51,11 +52,11 @@ Sources ok: 20/20
 - {"kind": "new", "key": "datasets|RSI-Exam/RSI-Exam-1.0", "pos": 55}
 - {"kind": "new", "key": "datasets|WhitzardAgent/CyberSecurity-1M", "pos": 57}
 ### hn
-- {"kind": "new", "key": "50855390", "points": 450, "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"}
-- {"kind": "new", "key": "50859326", "points": 410, "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"}
-- {"kind": "new", "key": "50854831", "points": 219, "title": "Ask HN: Technical books for learning AI?"}
-- {"kind": "new", "key": "50855968", "points": 206, "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"}
-- {"kind": "new", "key": "50863065", "points": 79, "title": "Search smuggling: AI rigs its research to prove its point"}
+- {"kind": "new", "key": "50869920", "points": 99, "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]"}
+- {"kind": "new", "key": "50868206", "points": 60, "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds"}
+- {"kind": "new", "key": "50869544", "points": 57, "title": "OpenAI reportedly sees major revenue slowdown"}
+- {"kind": "new", "key": "50869666", "points": 53, "title": "Claude Ultra Plan now only 10x Pro"}
+- {"kind": "new", "key": "50868134", "points": 44, "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"}
 ### hourly_github_trending
 - {"kind": "new", "key": "MeshInfiltratorGuide/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithm
 - {"kind": "new", "key": "erkamyaman/sleepytoken", "title": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."}
@@ -67,9 +68,7 @@ Sources ok: 20/20
 - {"kind": "advisory", "key": "GHSA-xv5j-cwgj-22r4", "title": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)"}
 - {"kind": "advisory", "key": "GHSA-4pxc-9x5p-39fc", "title": "CircleCI MCP Server: Path Traversal / Arbitrary File Write"}
 ### lobsters
-- {"kind": "new", "key": "fvxrwl", "score": 1}
-- {"kind": "new", "key": "apni1v", "score": 3}
-- {"kind": "new", "key": "qtl2h5", "score": 28}
+- {"kind": "new", "key": "wzz4u3", "score": 6}
 ### npm
 - {"kind": "moved", "key": "@modelcontextprotocol/inspector", "from": "2.18.0", "to": "2.19.0"}
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.341", "to": "2.1.346"}

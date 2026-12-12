@@ -1,0 +1,50 @@
+{
+ "source": "lab_blogs",
+ "cadence": "6h",
+ "status": "ok",
+ "n": 75,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 75,
+ "changes": [],
+ "extra": {
+  "latest": [
+   [
+    "openai",
+    "Introducing GPT‑6.3 Astra",
+    "2026-12-11T19:00:00Z"
+   ],
+   [
+    "deepmind",
+    "Easing power grid congestion",
+    "2026-12-11T14:59:34Z"
+   ],
+   [
+    "openai",
+    "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "2026-12-11T00:00:00Z"
+   ],
+   [
+    "huggingface",
+    "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "2026-12-11T00:00:00Z"
+   ],
+   [
+    "huggingface",
+    "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "2026-12-11T00:00:00Z"
+   ],
+   [
+    "huggingface",
+    "The Open Data Behind Nemotron Models",
+    "2026-12-10T19:15:09Z"
+   ]
+  ],
+  "errors": []
+ },
+ "regressed": false,
+ "secs": 0.6,
+ "at_utc": "2026-12-12T23:32:46Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040711524"
+}
