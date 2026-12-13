@@ -2,28 +2,46 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 13,
+ "n": 6,
  "prev_n": 13,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "new",
-   "key": "50870672",
-   "points": 246,
-   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
+   "key": "50879862",
+   "points": 223,
+   "title": "AI is writing the equivalent of the public internet every 15 days"
   },
   {
    "kind": "new",
-   "key": "50868301",
-   "points": 22,
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
+   "key": "50879674",
+   "points": 81,
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
+  },
+  {
+   "kind": "new",
+   "key": "50876719",
+   "points": 38,
+   "title": "Ask HN: Has anyone written a complex software system with Claude?"
+  },
+  {
+   "kind": "new",
+   "key": "50873924",
+   "points": 25,
+   "title": "What AI has taken from my students"
+  },
+  {
+   "kind": "new",
+   "key": "50879332",
+   "points": 20,
+   "title": "Ask HN: AI Engineers, how do you deal with overwhelm?"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-13T04:38:47Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49067626381"
+ "secs": 0.3,
+ "at_utc": "2026-12-13T21:53:52Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49168909665"
 }

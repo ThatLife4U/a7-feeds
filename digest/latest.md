@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-13T17:20:50Z
+# a7-feeds digest 2026-12-13T21:53:54Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-13T03:16:29Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-13T03:16:34Z |
 | hf_trending | daily | ok | 90 | 90 | 3 | 2026-12-13T03:16:28Z |
-| hn | 6h | ok | 13 | 13 | 2 | 2026-12-13T04:38:47Z |
+| hn | 6h | ok | 6 | 13 | 5 | 2026-12-13T21:53:52Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-13T17:20:50Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-13T17:20:50Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-13T17:20:50Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-13T17:20:50Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-13T04:38:48Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-13T21:53:54Z |
 | lmarena | daily | ok | 420 | 420 | 0 | 2026-12-13T03:15:54Z |
 | lmarena_extra | daily | ok | 579 | 579 | 0 | 2026-12-13T03:16:35Z |
-| lobsters | 6h | ok | 50 | 50 | 0 | 2026-12-13T04:38:47Z |
+| lobsters | 6h | ok | 50 | 50 | 0 | 2026-12-13T21:53:53Z |
 | npm | daily | ok | 14 | 14 | 0 | 2026-12-13T03:16:33Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | ok | 466 | 466 | 2 | 2026-12-13T03:15:53Z |
@@ -46,8 +46,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|fpvlabs/ego-atlas", "pos": 60}
 - {"kind": "new", "key": "spaces|amisima/Wan_2.2_I2V_Studio", "pos": 90}
 ### hn
-- {"kind": "new", "key": "50870672", "points": 246, "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"}
-- {"kind": "new", "key": "50868301", "points": 22, "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"}
+- {"kind": "new", "key": "50879862", "points": 223, "title": "AI is writing the equivalent of the public internet every 15 days"}
+- {"kind": "new", "key": "50879674", "points": 81, "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"}
+- {"kind": "new", "key": "50876719", "points": 38, "title": "Ask HN: Has anyone written a complex software system with Claude?"}
+- {"kind": "new", "key": "50873924", "points": 25, "title": "What AI has taken from my students"}
+- {"kind": "new", "key": "50879332", "points": 20, "title": "Ask HN: AI Engineers, how do you deal with overwhelm?"}
 ### hourly_github_trending
 - {"kind": "new", "key": "petergpt/cpp-3d-styles", "title": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."}
 ### openreview
