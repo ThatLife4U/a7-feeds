@@ -2,30 +2,19 @@
  "source": "hourly_security_watch",
  "cadence": "hourly",
  "status": "ok",
- "n": 2,
- "prev_n": 0,
+ "n": 0,
+ "prev_n": 2,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "advisory",
-   "key": "GHSA-xv5j-cwgj-22r4",
-   "title": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)"
-  },
-  {
-   "kind": "advisory",
-   "key": "GHSA-4pxc-9x5p-39fc",
-   "title": "CircleCI MCP Server: Path Traversal / Arbitrary File Write"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 2,
+  "n_new": 0,
   "rolling_72h": 6,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-12T10:29:30Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48963382868"
+ "at_utc": "2026-12-13T02:41:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49057618247"
 }

@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-13T00:24:45Z
+# a7-feeds digest 2026-12-13T02:41:19Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-13T00:16:49Z |
 | hf_trending | daily | ok | 90 | 90 | 0 | 2026-12-13T00:16:44Z |
 | hn | 6h | ok | 13 | 16 | 10 | 2026-12-12T23:32:45Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-12T10:29:30Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-12T10:29:30Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 2 | 2026-12-12T10:29:30Z |
-| hourly_security_watch | hourly | ok | 2 | 0 | 2 | 2026-12-12T10:29:30Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-13T02:41:19Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-13T02:41:19Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-13T02:41:19Z |
+| hourly_security_watch | hourly | ok | 0 | 2 | 0 | 2026-12-13T02:41:19Z |
 | lab_blogs | 6h | ok | 75 | NOT_FOUND | 75 | 2026-12-12T23:32:46Z |
 | lmarena | daily | ok | 420 | 420 | 0 | 2026-12-13T00:16:02Z |
 | lmarena_extra | daily | ok | 579 | 579 | 0 | 2026-12-13T00:16:51Z |
@@ -46,15 +46,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50869666", "points": 53, "title": "Claude Ultra Plan now only 10x Pro"}
 - {"kind": "new", "key": "50868134", "points": 44, "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"}
 ### hourly_github_trending
-- {"kind": "new", "key": "MeshInfiltratorGuide/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithm
-- {"kind": "new", "key": "erkamyaman/sleepytoken", "title": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."}
-- {"kind": "new", "key": "maobao-ai/banana3-25d-parallax", "title": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occl"}
-### hourly_hf_papers
-- {"kind": "new", "key": "2612.09231", "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling"}
-- {"kind": "new", "key": "2612.08451", "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization"}
-### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-xv5j-cwgj-22r4", "title": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)"}
-- {"kind": "advisory", "key": "GHSA-4pxc-9x5p-39fc", "title": "CircleCI MCP Server: Path Traversal / Arbitrary File Write"}
+- {"kind": "new", "key": "MeshInfiltratorGuide/Lossless-Scaling-2026", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
+- {"kind": "new", "key": "ACE-Music/ACE-Music-V1-Flash", "title": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio"}
+- {"kind": "new", "key": "anomalyco/blood", "title": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."}
+- {"kind": "new", "key": "warpdotdev/open-factory-spec", "title": "Open Factory Spec is an open, declarative specification for building software factories."}
+- {"kind": "new", "key": "51bodila/awesome-chatgpt-trading", "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age"}
 ### lobsters
 - {"kind": "new", "key": "wzz4u3", "score": 6}
 ### openreview

@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-12 02:29:25 PT",
-  "fetched_at_utc": "2026-12-12T10:29:25Z",
+  "fetched_at_pt": "2026-12-12 18:41:14 PT",
+  "fetched_at_utc": "2026-12-13T02:41:14Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -132,11 +132,11 @@
         "id": "2612.14114",
         "title": "Preserving Task Principles in Recursive Self-Play",
         "url": "https://huggingface.co/papers/2612.14114",
-        "score": 4.05,
+        "score": 4.1,
         "terms": [
           "self_improvement:recursive self|self-play"
         ],
-        "upvotes": 1
+        "upvotes": 2
       },
       {
         "id": "2612.17335",
@@ -156,17 +156,17 @@
         "terms": [
           "harness:agent framework"
         ],
-        "upvotes": 30
+        "upvotes": 31
       },
       {
         "id": "2612.05288",
         "title": "Perdura: The Model Decides, the Runtime Keeps State",
         "url": "https://huggingface.co/papers/2612.05288",
-        "score": 2.4,
+        "score": 2.45,
         "terms": [
           "harness:runtime"
         ],
-        "upvotes": 8
+        "upvotes": 9
       },
       {
         "id": "2612.09618",
@@ -182,11 +182,11 @@
         "id": "2611.40844",
         "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
         "url": "https://huggingface.co/papers/2611.40844",
-        "score": 1.917,
+        "score": 1.967,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 5
+        "upvotes": 6
       },
       {
         "id": "2612.08451",
@@ -212,7 +212,7 @@
         "url": "https://huggingface.co/papers/2611.38678",
         "score": 0.0,
         "terms": [],
-        "upvotes": 20
+        "upvotes": 27
       }
     ],
     "github_trending": [
@@ -220,11 +220,11 @@
         "id": "QwinkleTee/fastsh",
         "title": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
         "url": "https://github.com/QwinkleTee/fastsh",
-        "score": 1.991,
+        "score": 1.994,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2015
+        "stars": 2059
       },
       {
         "id": "liebridunin1973/meshmuse",
@@ -234,7 +234,17 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1435
+        "stars": 1438
+      },
+      {
+        "id": "51bodila/awesome-chatgpt-trading",
+        "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading",
+        "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+        "score": 1.717,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "stars": 879
       },
       {
         "id": "51bodila/all-uncensored-ai",
@@ -242,7 +252,7 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "score": 0.0,
         "terms": [],
-        "stars": 5399
+        "stars": 5825
       },
       {
         "id": "51bodila/quant-trading-math",
@@ -250,7 +260,15 @@
         "url": "https://github.com/51bodila/quant-trading-math",
         "score": 0.0,
         "terms": [],
-        "stars": 3569
+        "stars": 3669
+      },
+      {
+        "id": "ACE-Music/ACE-Music-V1-Flash",
+        "title": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1320
       },
       {
         "id": "Aditya1404Sal/wasmdroid",
@@ -258,23 +276,7 @@
         "url": "https://github.com/Aditya1404Sal/wasmdroid",
         "score": 0.0,
         "terms": [],
-        "stars": 1399
-      },
-      {
-        "id": "BilibiliSponsorBlock/plugin",
-        "title": "\u6211\u5c06\u5982\u95ea\u7535\u822c\u7a7a\u964d\uff01",
-        "url": "https://github.com/BilibiliSponsorBlock/plugin",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1377
-      },
-      {
-        "id": "Covex-Code/covex-neuron",
-        "title": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-        "url": "https://github.com/Covex-Code/covex-neuron",
-        "score": 0.0,
-        "terms": [],
-        "stars": 3474
+        "stars": 1470
       },
       {
         "id": "HKUDS/Game-Anything",
@@ -282,62 +284,29 @@
         "url": "https://github.com/HKUDS/Game-Anything",
         "score": 0.0,
         "terms": [],
-        "stars": 6337
+        "stars": 6549
       },
       {
-        "id": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+        "id": "MeshInfiltratorGuide/Lossless-Scaling-2026",
         "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-        "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+        "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
         "score": 0.0,
         "terms": [],
-        "stars": 1361
+        "stars": 1355
       },
       {
-        "id": "MiniMax-AI/MFlashKV",
-        "title": "",
-        "url": "https://github.com/MiniMax-AI/MFlashKV",
+        "id": "Misakago/langcore-live2d-studio",
+        "title": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
         "score": 0.0,
         "terms": [],
-        "stars": 3034
+        "stars": 2915
       }
     ]
   },
   "security": {
-    "new_count": 2,
-    "items": [
-      {
-        "source": "ghsa",
-        "kind": "keyword",
-        "id": "GHSA-xv5j-cwgj-22r4",
-        "cve": "CVE-2026-95858",
-        "severity": "critical",
-        "keywords": [
-          "mcp"
-        ],
-        "packages": [
-          "@circleci/mcp-server-circleci"
-        ],
-        "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
-        "published_at": "2026-12-11T22:26:20Z",
-        "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
-      },
-      {
-        "source": "ghsa",
-        "kind": "keyword",
-        "id": "GHSA-4pxc-9x5p-39fc",
-        "cve": "CVE-2026-95857",
-        "severity": "high",
-        "keywords": [
-          "mcp"
-        ],
-        "packages": [
-          "@circleci/mcp-server-circleci"
-        ],
-        "summary": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
-        "published_at": "2026-12-11T22:23:03Z",
-        "url": "https://github.com/advisories/GHSA-4pxc-9x5p-39fc"
-      }
-    ],
+    "new_count": 0,
+    "items": [],
     "cold_start": false,
     "all_checks_ok": true,
     "checks": {

@@ -6,30 +6,40 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "new",
-   "key": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+   "key": "MeshInfiltratorGuide/Lossless-Scaling-2026",
    "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
   },
   {
    "kind": "new",
-   "key": "erkamyaman/sleepytoken",
-   "title": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+   "key": "ACE-Music/ACE-Music-V1-Flash",
+   "title": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio"
   },
   {
    "kind": "new",
-   "key": "maobao-ai/banana3-25d-parallax",
-   "title": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occl"
+   "key": "anomalyco/blood",
+   "title": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
+  },
+  {
+   "kind": "new",
+   "key": "warpdotdev/open-factory-spec",
+   "title": "Open Factory Spec is an open, declarative specification for building software factories."
+  },
+  {
+   "kind": "new",
+   "key": "51bodila/awesome-chatgpt-trading",
+   "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 40
+  "n_new": 5,
+  "rolling_72h": 41
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-12T10:29:30Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/48963382868"
+ "at_utc": "2026-12-13T02:41:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49057618247"
 }
