@@ -353,6 +353,8 @@ SOURCES = {
 import extra  # AGE-12 build 3: frontier release tracker, more arenas, CISA KEV detail (collect/extra.py)
 SOURCES["6h"]["lab_blogs"] = extra.c_lab_blogs
 SOURCES["daily"].update({"hf_lab_models": extra.c_hf_lab_models, "lmarena_extra": extra.c_lmarena_extra, "cisa_kev": extra.c_cisa_kev})
+import rsi  # RSI-coding leg: arXiv terms, curated repos, benchmark leaderboards (collect/rsi.py)
+SOURCES["daily"].update({"rsi_arxiv": rsi.c_rsi_arxiv, "rsi_repos": rsi.c_rsi_repos, "rsi_benchmarks": rsi.c_rsi_benchmarks})
 SKIPPED = {"hf_open_llm_leaderboard": "Open LLM Leaderboard is archived (static since 2025); 4,576 frozen rows, no new data",
            "bfcl": "gorilla.cs.berkeley.edu/data/live.csv 404; no stable public JSON found",
            "metr_time_horizon_raw": "METR eval-analysis-public raw all_runs.jsonl path 404; repo watched via gh_repos instead"}
