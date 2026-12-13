@@ -6,104 +6,104 @@
  "prev_n": 45,
  "error": null,
  "first_run": false,
- "n_changes": 22,
+ "n_changes": 35,
  "changes": [
   {
    "kind": "release",
+   "key": "google-gemini/gemini-cli",
+   "from": "v0.75.0-nightly.20261212.g2ecf9dce4",
+   "to": "v0.75.0-nightly.20261213.g2ecf9dce4"
+  },
+  {
+   "kind": "release",
    "key": "BerriAI/litellm",
-   "from": "v1.113.3",
-   "to": "v1.115.0-dev.2"
-  },
-  {
-   "kind": "stars",
-   "key": "sgl-project/sglang",
-   "delta": 11,
-   "stars": 39765
-  },
-  {
-   "kind": "stars",
-   "key": "anthropics/claude-code",
-   "delta": 5,
-   "stars": 159091
-  },
-  {
-   "kind": "stars",
-   "key": "openai/codex",
-   "delta": 4,
-   "stars": 138097
+   "from": "v1.115.0-dev.2",
+   "to": "v1.108.31"
   },
   {
    "kind": "stars",
    "key": "ggml-org/llama.cpp",
-   "delta": 3,
-   "stars": 138989
+   "delta": 18,
+   "stars": 139007
   },
   {
    "kind": "stars",
-   "key": "ollama/ollama",
-   "delta": 3,
-   "stars": 189995
+   "key": "openai/codex",
+   "delta": 14,
+   "stars": 138111
+  },
+  {
+   "kind": "stars",
+   "key": "anthropics/claude-code",
+   "delta": 13,
+   "stars": 159104
   },
   {
    "kind": "stars",
    "key": "sst/opencode",
-   "delta": 3,
-   "stars": 232665
+   "delta": 11,
+   "stars": 232676
   },
   {
    "kind": "stars",
-   "key": "langchain-ai/langchain",
-   "delta": 2,
-   "stars": 150716
+   "key": "ollama/ollama",
+   "delta": 10,
+   "stars": 190005
+  },
+  {
+   "kind": "stars",
+   "key": "browser-use/browser-use",
+   "delta": 8,
+   "stars": 123331
   },
   {
    "kind": "stars",
    "key": "vllm-project/vllm",
-   "delta": 2,
-   "stars": 98741
+   "delta": 7,
+   "stars": 98748
   },
   {
    "kind": "stars",
-   "key": "openai/openai-agents-python",
-   "delta": 2,
-   "stars": 31173
-  },
-  {
-   "kind": "stars",
-   "key": "google-gemini/gemini-cli",
-   "delta": 2,
-   "stars": 109927
-  },
-  {
-   "kind": "stars",
-   "key": "promptfoo/promptfoo",
-   "delta": 2,
-   "stars": 28300
+   "key": "sgl-project/sglang",
+   "delta": 7,
+   "stars": 39772
   },
   {
    "kind": "stars",
    "key": "langchain-ai/langgraph",
-   "delta": 1,
-   "stars": 46237
+   "delta": 6,
+   "stars": 46243
   },
   {
    "kind": "stars",
    "key": "crewAIInc/crewAI",
-   "delta": 1,
-   "stars": 61792
+   "delta": 6,
+   "stars": 61798
   },
   {
    "kind": "stars",
-   "key": "SWE-agent/SWE-agent",
-   "delta": 1,
-   "stars": 20972
+   "key": "openai/openai-agents-python",
+   "delta": 6,
+   "stars": 31179
+  },
+  {
+   "kind": "stars",
+   "key": "google/adk-python",
+   "delta": 6,
+   "stars": 22636
+  },
+  {
+   "kind": "stars",
+   "key": "BerriAI/litellm",
+   "delta": 6,
+   "stars": 65012
   }
  ],
  "extra": {
   "errors": []
  },
  "regressed": false,
- "secs": 42.2,
- "at_utc": "2026-12-13T00:16:44Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49044666551"
+ "secs": 33.6,
+ "at_utc": "2026-12-13T03:16:28Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49060605561"
 }

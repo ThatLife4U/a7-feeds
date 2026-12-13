@@ -3,10 +3,10 @@
  "cadence": "daily",
  "status": "ok",
  "n": 65,
- "prev_n": "NOT_FOUND",
+ "prev_n": 65,
  "error": null,
- "first_run": true,
- "n_changes": 65,
+ "first_run": false,
+ "n_changes": 0,
  "changes": [],
  "extra": {
   "top": {
@@ -45,7 +45,7 @@
   "note": "scores are as published by each leaderboard; LiveCodeBench mean is computed here from the public per-question file, not an official score"
  },
  "regressed": false,
- "secs": 1.0,
- "at_utc": "2026-12-13T00:17:52Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49044666551"
+ "secs": 0.9,
+ "at_utc": "2026-12-13T03:17:51Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49060605561"
 }
