@@ -81,9 +81,9 @@
         {
           "package": {
             "name": "@openai/codex",
-            "version": "0.177.3",
+            "version": "0.177.4",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40openai/codex@0.177.3"
+            "purl": "pkg:npm/%40openai/codex@0.177.4"
           }
         },
         {
@@ -851,9 +851,9 @@
         {
           "package": {
             "name": "litellm",
-            "version": "1.113.3",
+            "version": "1.113.4",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/litellm@1.113.3"
+            "purl": "pkg:pypi/litellm@1.113.4"
           }
         },
         {

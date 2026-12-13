@@ -104,9 +104,9 @@
   {
    "type": "library",
    "name": "litellm",
-   "version": "1.113.3",
-   "purl": "pkg:pypi/litellm@1.113.3",
-   "bom-ref": "pkg:pypi/litellm@1.113.3"
+   "version": "1.113.4",
+   "purl": "pkg:pypi/litellm@1.113.4",
+   "bom-ref": "pkg:pypi/litellm@1.113.4"
   },
   {
    "type": "library",
@@ -251,9 +251,9 @@
   {
    "type": "library",
    "name": "@openai/codex",
-   "version": "0.177.3",
-   "purl": "pkg:npm/%40openai/codex@0.177.3",
-   "bom-ref": "pkg:npm/%40openai/codex@0.177.3"
+   "version": "0.177.4",
+   "purl": "pkg:npm/%40openai/codex@0.177.4",
+   "bom-ref": "pkg:npm/%40openai/codex@0.177.4"
   },
   {
    "type": "library",
