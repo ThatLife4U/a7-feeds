@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-12 18:41:14 PT",
-  "fetched_at_utc": "2026-12-13T02:41:14Z",
+  "fetched_at_pt": "2026-12-13 09:20:45 PT",
+  "fetched_at_utc": "2026-12-13T17:20:45Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -126,7 +126,7 @@
           "harness:harness",
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 33
+        "upvotes": 36
       },
       {
         "id": "2612.14114",
@@ -142,11 +142,11 @@
         "id": "2612.17335",
         "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
         "url": "https://huggingface.co/papers/2612.17335",
-        "score": 4.017,
+        "score": 4.067,
         "terms": [
           "memory:memory retrieval|retrieval"
         ],
-        "upvotes": 27
+        "upvotes": 28
       },
       {
         "id": "2612.14377",
@@ -156,7 +156,7 @@
         "terms": [
           "harness:agent framework"
         ],
-        "upvotes": 31
+        "upvotes": 33
       },
       {
         "id": "2612.05288",
@@ -182,11 +182,11 @@
         "id": "2611.40844",
         "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
         "url": "https://huggingface.co/papers/2611.40844",
-        "score": 1.967,
+        "score": 2.017,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 6
+        "upvotes": 7
       },
       {
         "id": "2612.08451",
@@ -212,7 +212,7 @@
         "url": "https://huggingface.co/papers/2611.38678",
         "score": 0.0,
         "terms": [],
-        "upvotes": 27
+        "upvotes": 30
       }
     ],
     "github_trending": [
@@ -220,31 +220,31 @@
         "id": "QwinkleTee/fastsh",
         "title": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
         "url": "https://github.com/QwinkleTee/fastsh",
-        "score": 1.994,
+        "score": 1.998,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2059
+        "stars": 2114
       },
       {
         "id": "liebridunin1973/meshmuse",
         "title": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
         "url": "https://github.com/liebridunin1973/meshmuse",
-        "score": 1.947,
+        "score": 1.948,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1438
+        "stars": 1440
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
         "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading",
         "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-        "score": 1.717,
+        "score": 1.729,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 879
+        "stars": 968
       },
       {
         "id": "51bodila/all-uncensored-ai",
@@ -252,7 +252,7 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "score": 0.0,
         "terms": [],
-        "stars": 5825
+        "stars": 6127
       },
       {
         "id": "51bodila/quant-trading-math",
@@ -260,7 +260,7 @@
         "url": "https://github.com/51bodila/quant-trading-math",
         "score": 0.0,
         "terms": [],
-        "stars": 3669
+        "stars": 3749
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -268,15 +268,15 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 1320
+        "stars": 1841
       },
       {
         "id": "Aditya1404Sal/wasmdroid",
-        "title": "\ud83d\udcf1 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+        "title": "\ud83d\udcf1 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
         "url": "https://github.com/Aditya1404Sal/wasmdroid",
         "score": 0.0,
         "terms": [],
-        "stars": 1470
+        "stars": 1524
       },
       {
         "id": "HKUDS/Game-Anything",
@@ -284,15 +284,7 @@
         "url": "https://github.com/HKUDS/Game-Anything",
         "score": 0.0,
         "terms": [],
-        "stars": 6549
-      },
-      {
-        "id": "MeshInfiltratorGuide/Lossless-Scaling-2026",
-        "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-        "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1355
+        "stars": 6942
       },
       {
         "id": "Misakago/langcore-live2d-studio",
@@ -300,7 +292,15 @@
         "url": "https://github.com/Misakago/langcore-live2d-studio",
         "score": 0.0,
         "terms": [],
-        "stars": 2915
+        "stars": 3056
+      },
+      {
+        "id": "QwenLM/Qwen-SVG",
+        "title": "",
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "score": 0.0,
+        "terms": [],
+        "stars": 3068
       }
     ]
   },

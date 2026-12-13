@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-12 18:41:13 PT",
-  "fetched_at_utc": "2026-12-13T02:41:13Z",
+  "fetched_at_pt": "2026-12-13 09:20:45 PT",
+  "fetched_at_utc": "2026-12-13T17:20:45Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -42,7 +42,7 @@
       "id": "2611.38678",
       "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
       "published_at": "2026-11-27T19:00:00.000Z",
-      "upvotes": 27,
+      "upvotes": 30,
       "submitted_by": "JingyangOu",
       "url": "https://huggingface.co/papers/2611.38678"
     },
@@ -90,7 +90,7 @@
       "id": "2612.07307",
       "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
       "published_at": "2026-12-07T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "PeiyangLiu",
       "url": "https://huggingface.co/papers/2612.07307"
     },
@@ -106,7 +106,7 @@
       "id": "2612.17132",
       "title": "Real-Time VLAs with World Model Foresight",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 20,
+      "upvotes": 22,
       "submitted_by": "Kerwin0001",
       "url": "https://huggingface.co/papers/2612.17132"
     },
@@ -122,7 +122,7 @@
       "id": "2612.15277",
       "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
       "published_at": "2026-12-08T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "Hanyangyu",
       "url": "https://huggingface.co/papers/2612.15277"
     },
@@ -130,7 +130,7 @@
       "id": "2611.40844",
       "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
       "published_at": "2026-11-29T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 7,
       "submitted_by": "WZDavid",
       "url": "https://huggingface.co/papers/2611.40844"
     },
@@ -146,7 +146,7 @@
       "id": "2612.17336",
       "title": "Agentic Video Motion Editing with Point Tracks",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 24,
+      "upvotes": 25,
       "submitted_by": "fansam39",
       "url": "https://huggingface.co/papers/2612.17336"
     },
@@ -154,7 +154,7 @@
       "id": "2612.13730",
       "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
       "published_at": "2026-08-10T20:00:00.000Z",
-      "upvotes": 16,
+      "upvotes": 18,
       "submitted_by": "JimmyPeilin",
       "url": "https://huggingface.co/papers/2612.13730"
     },
@@ -162,7 +162,7 @@
       "id": "2612.15230",
       "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
       "published_at": "2026-12-08T19:00:00.000Z",
-      "upvotes": 33,
+      "upvotes": 36,
       "submitted_by": "Kling-Keye-Official",
       "url": "https://huggingface.co/papers/2612.15230"
     },
@@ -170,7 +170,7 @@
       "id": "2612.17246",
       "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 87,
+      "upvotes": 89,
       "submitted_by": "feishen29",
       "url": "https://huggingface.co/papers/2612.17246"
     },
@@ -186,7 +186,7 @@
       "id": "2612.16918",
       "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 36,
+      "upvotes": 37,
       "submitted_by": "SizheZhao",
       "url": "https://huggingface.co/papers/2612.16918"
     },
@@ -194,7 +194,7 @@
       "id": "2612.17181",
       "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 129,
+      "upvotes": 134,
       "submitted_by": "jwhe",
       "url": "https://huggingface.co/papers/2612.17181"
     },
@@ -210,7 +210,7 @@
       "id": "2612.17232",
       "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "ahmedheakl",
       "url": "https://huggingface.co/papers/2612.17232"
     },
@@ -218,7 +218,7 @@
       "id": "2612.17335",
       "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 27,
+      "upvotes": 28,
       "submitted_by": "honggyuAn",
       "url": "https://huggingface.co/papers/2612.17335"
     },
@@ -250,7 +250,7 @@
       "id": "2612.15910",
       "title": "StruC: Structured SVG Generation via Contour Latent Flow",
       "published_at": "2026-12-08T19:00:00.000Z",
-      "upvotes": 40,
+      "upvotes": 42,
       "submitted_by": "zmrr",
       "url": "https://huggingface.co/papers/2612.15910"
     },
@@ -258,7 +258,7 @@
       "id": "2612.16424",
       "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 20,
+      "upvotes": 22,
       "submitted_by": "MLShih",
       "url": "https://huggingface.co/papers/2612.16424"
     },
@@ -274,7 +274,7 @@
       "id": "2612.16984",
       "title": "Can Coding Agents Build Search Engines?",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 31,
+      "upvotes": 32,
       "submitted_by": "hanhainebula",
       "url": "https://huggingface.co/papers/2612.16984"
     },
@@ -298,7 +298,7 @@
       "id": "2612.17346",
       "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 36,
+      "upvotes": 38,
       "submitted_by": "Hongyang-Du",
       "url": "https://huggingface.co/papers/2612.17346"
     },
@@ -314,7 +314,7 @@
       "id": "2612.17172",
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 52,
+      "upvotes": 95,
       "submitted_by": "RuiyangSi",
       "url": "https://huggingface.co/papers/2612.17172"
     },
@@ -330,7 +330,7 @@
       "id": "2612.15631",
       "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "published_at": "2026-12-08T19:00:00.000Z",
-      "upvotes": 57,
+      "upvotes": 68,
       "submitted_by": "Yanran21",
       "url": "https://huggingface.co/papers/2612.15631"
     },
@@ -346,7 +346,7 @@
       "id": "2612.13611",
       "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
       "published_at": "2026-12-07T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "zj-hu",
       "url": "https://huggingface.co/papers/2612.13611"
     },
@@ -354,7 +354,7 @@
       "id": "2612.14777",
       "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
       "published_at": "2026-12-08T19:00:00.000Z",
-      "upvotes": 93,
+      "upvotes": 94,
       "submitted_by": "Malacca",
       "url": "https://huggingface.co/papers/2612.14777"
     },
@@ -370,7 +370,7 @@
       "id": "2612.14377",
       "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
       "published_at": "2026-12-08T19:00:00.000Z",
-      "upvotes": 31,
+      "upvotes": 33,
       "submitted_by": "pkuvcl",
       "url": "https://huggingface.co/papers/2612.14377"
     },
@@ -378,7 +378,7 @@
       "id": "2612.15464",
       "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
       "published_at": "2026-12-08T19:00:00.000Z",
-      "upvotes": 42,
+      "upvotes": 44,
       "submitted_by": "luchaoqi",
       "url": "https://huggingface.co/papers/2612.15464"
     },
@@ -402,7 +402,7 @@
       "id": "2612.15683",
       "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
       "published_at": "2026-12-08T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "wenbowen",
       "url": "https://huggingface.co/papers/2612.15683"
     }

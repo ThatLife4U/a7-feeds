@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-13T04:52:08Z
+# a7-feeds digest 2026-12-13T17:20:50Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-13T03:16:34Z |
 | hf_trending | daily | ok | 90 | 90 | 3 | 2026-12-13T03:16:28Z |
 | hn | 6h | ok | 13 | 13 | 2 | 2026-12-13T04:38:47Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-13T02:41:19Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-13T02:41:19Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-13T02:41:19Z |
-| hourly_security_watch | hourly | ok | 0 | 2 | 0 | 2026-12-13T02:41:19Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-13T17:20:50Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-13T17:20:50Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-13T17:20:50Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-13T17:20:50Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-13T04:38:48Z |
 | lmarena | daily | ok | 420 | 420 | 0 | 2026-12-13T03:15:54Z |
 | lmarena_extra | daily | ok | 579 | 579 | 0 | 2026-12-13T03:16:35Z |
@@ -49,11 +49,7 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50870672", "points": 246, "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"}
 - {"kind": "new", "key": "50868301", "points": 22, "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"}
 ### hourly_github_trending
-- {"kind": "new", "key": "MeshInfiltratorGuide/Lossless-Scaling-2026", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
-- {"kind": "new", "key": "ACE-Music/ACE-Music-V1-Flash", "title": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio"}
-- {"kind": "new", "key": "anomalyco/blood", "title": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."}
-- {"kind": "new", "key": "warpdotdev/open-factory-spec", "title": "Open Factory Spec is an open, declarative specification for building software factories."}
-- {"kind": "new", "key": "51bodila/awesome-chatgpt-trading", "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age"}
+- {"kind": "new", "key": "petergpt/cpp-3d-styles", "title": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."}
 ### openreview
 - {"kind": "new", "key": "hbhcjhNBmc", "cdate": 1746057600000}
 - {"kind": "new", "key": "D6PwC6Xogv", "cdate": 1745940234535}
