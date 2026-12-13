@@ -3,75 +3,27 @@
  "cadence": "6h",
  "status": "ok",
  "n": 13,
- "prev_n": 16,
+ "prev_n": 13,
  "error": null,
  "first_run": false,
- "n_changes": 10,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "50869920",
-   "points": 99,
-   "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
+   "key": "50870672",
+   "points": 246,
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
   },
   {
    "kind": "new",
-   "key": "50868206",
-   "points": 60,
-   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds"
-  },
-  {
-   "kind": "new",
-   "key": "50869544",
-   "points": 57,
-   "title": "OpenAI reportedly sees major revenue slowdown"
-  },
-  {
-   "kind": "new",
-   "key": "50869666",
-   "points": 53,
-   "title": "Claude Ultra Plan now only 10x Pro"
-  },
-  {
-   "kind": "new",
-   "key": "50868134",
-   "points": 44,
-   "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
-  },
-  {
-   "kind": "new",
-   "key": "50869673",
-   "points": 41,
-   "title": "AI has cracked Russia's doomsday radio, the most famous numbers station"
-  },
-  {
-   "kind": "new",
-   "key": "50864361",
-   "points": 34,
-   "title": "One-shot fifteen minute game creation as an AI benchmark"
-  },
-  {
-   "kind": "new",
-   "key": "50862931",
-   "points": 26,
-   "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says"
-  },
-  {
-   "kind": "new",
-   "key": "50862399",
-   "points": 23,
-   "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)"
-  },
-  {
-   "kind": "new",
-   "key": "50870210",
-   "points": 16,
-   "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima"
+   "key": "50868301",
+   "points": 22,
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-12T23:32:45Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040711524"
+ "secs": 0.5,
+ "at_utc": "2026-12-13T04:38:47Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49067626381"
 }
