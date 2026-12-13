@@ -6,77 +6,11 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 13,
- "changes": [
-  {
-   "kind": "new",
-   "key": "models|ukisai/Swift-Qwen4-35B-A3B",
-   "pos": 15
-  },
-  {
-   "kind": "new",
-   "key": "models|thinkingmachines/Inkling-2-Mini-Base",
-   "pos": 24
-  },
-  {
-   "kind": "new",
-   "key": "models|weightspacelabs/theta-3B",
-   "pos": 28
-  },
-  {
-   "kind": "new",
-   "key": "models|facebook/grog3d",
-   "pos": 29
-  },
-  {
-   "kind": "new",
-   "key": "models|SteelmanLabs/Dexter-1-0.8B",
-   "pos": 30
-  },
-  {
-   "kind": "new",
-   "key": "datasets|nex-agi/Nex-N3-266B-Base-PretrainData",
-   "pos": 52
-  },
-  {
-   "kind": "new",
-   "key": "datasets|microsoft/Dayhoff",
-   "pos": 54
-  },
-  {
-   "kind": "new",
-   "key": "datasets|biglam/europeana-newspaper-photographs",
-   "pos": 58
-  },
-  {
-   "kind": "new",
-   "key": "datasets|bones-studio/seed",
-   "pos": 59
-  },
-  {
-   "kind": "new",
-   "key": "spaces|ACE-Music/ACE-Music-V1-Flash",
-   "pos": 82
-  },
-  {
-   "kind": "new",
-   "key": "spaces|AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
-   "pos": 83
-  },
-  {
-   "kind": "new",
-   "key": "spaces|Daankular/qwen-image-2.1-uncensored-aio-loras",
-   "pos": 85
-  },
-  {
-   "kind": "new",
-   "key": "spaces|devSuman/sumanonline-qwen-image-2.1-uncensored",
-   "pos": 88
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {},
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-12T23:33:25Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
+ "secs": 0.3,
+ "at_utc": "2026-12-13T00:16:44Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49044666551"
 }

@@ -1,53 +1,44 @@
-# a7-feeds digest 2026-12-12T23:33:37Z
+# a7-feeds digest 2026-12-13T00:17:52Z
 
-Sources ok: 24/24
+Sources ok: 27/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
-| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-12T23:32:49Z |
-| cisa_kev | daily | ok | 66 | NOT_FOUND | 1826 | 2026-12-12T23:33:33Z |
+| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-13T00:16:01Z |
+| cisa_kev | daily | ok | 64 | 66 | 0 | 2026-12-13T00:16:51Z |
 | epoch_models | weekly | ok | 1103 | 1103 | 0 | 2026-12-08T02:38:40Z |
-| gh_repos | daily | ok | 45 | 45 | 47 | 2026-12-12T23:33:25Z |
-| hf_agent_models | daily | ok | 157 | 158 | 19 | 2026-12-12T23:33:25Z |
-| hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-12T23:33:25Z |
-| hf_lab_models | daily | ok | 122 | NOT_FOUND | 122 | 2026-12-12T23:33:31Z |
-| hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-12T23:33:25Z |
+| gh_repos | daily | ok | 45 | 45 | 22 | 2026-12-13T00:16:44Z |
+| hf_agent_models | daily | ok | 157 | 157 | 0 | 2026-12-13T00:16:44Z |
+| hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-13T00:16:45Z |
+| hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-13T00:16:49Z |
+| hf_trending | daily | ok | 90 | 90 | 0 | 2026-12-13T00:16:44Z |
 | hn | 6h | ok | 13 | 16 | 10 | 2026-12-12T23:32:45Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-12T10:29:30Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-12T10:29:30Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 2 | 2026-12-12T10:29:30Z |
 | hourly_security_watch | hourly | ok | 2 | 0 | 2 | 2026-12-12T10:29:30Z |
 | lab_blogs | 6h | ok | 75 | NOT_FOUND | 75 | 2026-12-12T23:32:46Z |
-| lmarena | daily | ok | 420 | 420 | 0 | 2026-12-12T23:32:50Z |
-| lmarena_extra | daily | ok | 579 | NOT_FOUND | 579 | 2026-12-12T23:33:32Z |
+| lmarena | daily | ok | 420 | 420 | 0 | 2026-12-13T00:16:02Z |
+| lmarena_extra | daily | ok | 579 | 579 | 0 | 2026-12-13T00:16:51Z |
 | lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-12T23:32:46Z |
-| npm | daily | ok | 14 | 14 | 2 | 2026-12-12T23:33:30Z |
+| npm | daily | ok | 14 | 14 | 0 | 2026-12-13T00:16:48Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
-| openrouter | daily | ok | 466 | 466 | 8 | 2026-12-12T23:32:49Z |
-| pypi | daily | ok | 27 | 27 | 1 | 2026-12-12T23:33:28Z |
+| openrouter | daily | ok | 466 | 466 | 5 | 2026-12-13T00:16:01Z |
+| pypi | daily | ok | 27 | 27 | 0 | 2026-12-13T00:16:47Z |
+| rsi_arxiv | daily | ok | 171 | NOT_FOUND | 171 | 2026-12-13T00:17:37Z |
+| rsi_benchmarks | daily | ok | 65 | NOT_FOUND | 65 | 2026-12-13T00:17:52Z |
+| rsi_repos | daily | ok | 15 | NOT_FOUND | 0 | 2026-12-13T00:17:51Z |
 | s2_citations | weekly | ok | 62 | 59 | 19 | 2026-12-08T02:38:39Z |
 | security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-12T06:07:28Z |
-| swebench | daily | ok | 323 | 323 | 0 | 2026-12-12T23:32:48Z |
+| swebench | daily | ok | 323 | 323 | 0 | 2026-12-13T00:16:00Z |
 
 ## Top changes
 ### gh_repos
-- {"kind": "release", "key": "All-Hands-AI/OpenHands", "from": "v1.53.0", "to": "v1.54.0"}
-- {"kind": "release", "key": "openai/codex", "from": "rust-v0.177.3", "to": "rust-v0.177.4"}
-- {"kind": "release", "key": "BerriAI/litellm", "from": "v1.112.5", "to": "v1.113.3"}
-- {"kind": "stars", "key": "ggml-org/llama.cpp", "delta": 126, "stars": 138986}
-- {"kind": "stars", "key": "sst/opencode", "delta": 120, "stars": 232662}
-### hf_agent_models
-- {"kind": "new", "key": "tekneenes/Agent-Bilge-9B-v1-GGUF", "created": "2026-12-12T21:39:46.000Z"}
-- {"kind": "new", "key": "tekneenes/Agent-Bilge-9B-v1", "created": "2026-12-12T21:06:06.000Z"}
-- {"kind": "new", "key": "tekneenes/Agent-Bilge-9B-v1-LoRA", "created": "2026-12-12T21:06:06.000Z"}
-- {"kind": "new", "key": "AgentShern/NesikAI-Qwen-3-4B-Q4_K_M", "created": "2026-12-12T19:44:18.000Z"}
-- {"kind": "new", "key": "agentionai/Qwen4-35B-A3B-DFlash2-GGUF", "created": "2026-12-12T18:40:38.000Z"}
-### hf_trending
-- {"kind": "new", "key": "models|ukisai/Swift-Qwen4-35B-A3B", "pos": 15}
-- {"kind": "new", "key": "models|thinkingmachines/Inkling-2-Mini-Base", "pos": 24}
-- {"kind": "new", "key": "models|weightspacelabs/theta-3B", "pos": 28}
-- {"kind": "new", "key": "models|facebook/grog3d", "pos": 29}
-- {"kind": "new", "key": "models|SteelmanLabs/Dexter-1-0.8B", "pos": 30}
+- {"kind": "release", "key": "BerriAI/litellm", "from": "v1.113.3", "to": "v1.115.0-dev.2"}
+- {"kind": "stars", "key": "sgl-project/sglang", "delta": 11, "stars": 39765}
+- {"kind": "stars", "key": "anthropics/claude-code", "delta": 5, "stars": 159091}
+- {"kind": "stars", "key": "openai/codex", "delta": 4, "stars": 138097}
+- {"kind": "stars", "key": "ggml-org/llama.cpp", "delta": 3, "stars": 138989}
 ### hn
 - {"kind": "new", "key": "50869920", "points": 99, "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]"}
 - {"kind": "new", "key": "50868206", "points": 60, "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds"}
@@ -66,21 +57,16 @@ Sources ok: 24/24
 - {"kind": "advisory", "key": "GHSA-4pxc-9x5p-39fc", "title": "CircleCI MCP Server: Path Traversal / Arbitrary File Write"}
 ### lobsters
 - {"kind": "new", "key": "wzz4u3", "score": 6}
-### npm
-- {"kind": "moved", "key": "@openai/codex", "from": "0.177.3", "to": "0.177.4"}
-- {"kind": "moved", "key": "fastmcp", "from": "4.30.23", "to": "4.30.24"}
 ### openreview
 - {"kind": "new", "key": "hbhcjhNBmc", "cdate": 1746057600000}
 - {"kind": "new", "key": "D6PwC6Xogv", "cdate": 1745940234535}
 - {"kind": "new", "key": "CCDBXFONXd", "cdate": 1758806567956}
 ### openrouter
-- {"kind": "price_change", "key": "qwen/qwen4-35b-a3b:tee", "from": "0.000000039/0.00000029", "to": "0.000000029/0.000000175"}
-- {"kind": "price_change", "key": "amazon/ergo-1.0:tee", "from": "0.000000765/0.000002385", "to": "0.0000006375/0.0000019875"}
-- {"kind": "price_change", "key": "minimax/minimax-m3.1-flash", "from": "0.00000015/0.0000006", "to": "0.000000075/0.0000003"}
-- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash", "from": "0.00000005/0.00000048", "to": "0.00000015/0.0000002"}
-- {"kind": "price_change", "key": "qwen/qwen3.8-27b", "from": "0.00000004/0.00000135", "to": "0.00000006/0.00000196"}
-### pypi
-- {"kind": "moved", "key": "litellm", "from": "1.113.2", "to": "1.113.3"}
+- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash", "from": "0.00000015/0.0000002", "to": "0.00000005/0.00000048"}
+- {"kind": "price_change", "key": "z-ai/glm-5.2", "from": "0.000000007/0.0000058", "to": "0.00000062/0.00000242"}
+- {"kind": "price_change", "key": "qwen/qwen3.6-35b-a3b", "from": "0.00000012/0.0000009", "to": "0.000000117/0.000000878"}
+- {"kind": "price_change", "key": "z-ai/glm-4.7", "from": "0.0000004/0.00000175", "to": "0.0000006/0.0000022"}
+- {"kind": "price_change", "key": "qwen/qwen3-vl-235b-a22b-instruct", "from": "0.00000021/0.0000019", "to": "0.0000002/0.00000088"}
 ### s2_citations
 - {"kind": "citations", "key": "2210.03629", "delta": 57, "to": 14969}
 - {"kind": "citations", "key": "2303.11366", "delta": 28, "to": 7307}

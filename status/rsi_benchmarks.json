@@ -1,0 +1,51 @@
+{
+ "source": "rsi_benchmarks",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 65,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 65,
+ "changes": [],
+ "extra": {
+  "top": {
+   "SWE-bench Multilingual": [
+    "Gemini 3 Flash",
+    72.7,
+    "2026-02-13"
+   ],
+   "SWE-bench Test": [
+    "Sonar Foundation Agent + Claude 4.5 Opus",
+    52.62,
+    "2025-12-19"
+   ],
+   "SWE-bench Verified": [
+    "Sonar Foundation Agent + Claude 4.5 Opus",
+    79.2,
+    "2025-12-05"
+   ],
+   "SWE-bench Lite": [
+    "ExpeRepair-v1.0 + Claude 4 Sonnet",
+    60.33,
+    "2025-06-25"
+   ],
+   "SWE-bench Multimodal": [
+    "GUIRepair + o3 (2025-04-16)",
+    35.98,
+    "2025-07-01"
+   ],
+   "LiveCodeBench": [
+    "O4-Mini (High)",
+    80.12,
+    "n=332, questions 2024-10-09..2025-04-07"
+   ]
+  },
+  "errors": [],
+  "note": "scores are as published by each leaderboard; LiveCodeBench mean is computed here from the public per-question file, not an official score"
+ },
+ "regressed": false,
+ "secs": 1.0,
+ "at_utc": "2026-12-13T00:17:52Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49044666551"
+}

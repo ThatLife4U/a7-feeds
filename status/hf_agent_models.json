@@ -3,90 +3,14 @@
  "cadence": "daily",
  "status": "ok",
  "n": 157,
- "prev_n": 158,
+ "prev_n": 157,
  "error": null,
  "first_run": false,
- "n_changes": 19,
- "changes": [
-  {
-   "kind": "new",
-   "key": "tekneenes/Agent-Bilge-9B-v1-GGUF",
-   "created": "2026-12-12T21:39:46.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "tekneenes/Agent-Bilge-9B-v1",
-   "created": "2026-12-12T21:06:06.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "tekneenes/Agent-Bilge-9B-v1-LoRA",
-   "created": "2026-12-12T21:06:06.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "AgentShern/NesikAI-Qwen-3-4B-Q4_K_M",
-   "created": "2026-12-12T19:44:18.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "agentionai/Qwen4-35B-A3B-DFlash2-GGUF",
-   "created": "2026-12-12T18:40:38.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "AndrPixel/agentica-org_DeepCoder-1.5B-Preview-GGUF-mirror",
-   "created": "2026-12-12T18:04:24.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "AndrPixel/agentica-org_DeepScaleR-1.5B-Preview-GGUF-mirror",
-   "created": "2026-12-12T18:03:06.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "ranadebsaha/career-agent-gemma4-stage1-6",
-   "created": "2026-12-12T16:04:39.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "AndrPixel/agentica-org_DeepCoder-14B-Preview-GGUF-mirror",
-   "created": "2026-12-12T15:57:22.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "ekfevkvk/agentshield-guard",
-   "created": "2026-12-12T15:49:21.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "ranadebsaha/career-agent-gemma4-stage1-5",
-   "created": "2026-12-12T15:22:02.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "cczhaocc/voice-security-agent-minilm-midterm",
-   "created": "2026-12-12T14:19:05.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "dacntt-kltn/stylespace-agent-chexpert-ap",
-   "created": "2026-12-12T12:20:15.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "andrbi102/php84-persian-agent",
-   "created": "2026-12-12T11:39:41.000Z"
-  },
-  {
-   "kind": "new",
-   "key": "Birdlex/Qwen4-35B-A3B-CyberSec-Agent-v1-GGUF",
-   "created": "2026-12-12T09:50:39.000Z"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-12T23:33:25Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
+ "secs": 0.4,
+ "at_utc": "2026-12-13T00:16:44Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49044666551"
 }

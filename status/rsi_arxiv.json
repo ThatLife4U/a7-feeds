@@ -1,0 +1,51 @@
+{
+ "source": "rsi_arxiv",
+ "cadence": "daily",
+ "status": "ok",
+ "n": 171,
+ "prev_n": "NOT_FOUND",
+ "error": null,
+ "first_run": true,
+ "n_changes": 171,
+ "changes": [],
+ "extra": {
+  "latest": [
+   [
+    "2612.15249",
+    "2026-12-09",
+    "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of"
+   ],
+   [
+    "2612.14864",
+    "2026-12-09",
+    "Recursive Self-Improvement of Large Language Models: A Meta-Analysis"
+   ],
+   [
+    "2612.15352",
+    "2026-12-09",
+    "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work"
+   ],
+   [
+    "2612.15338",
+    "2026-12-09",
+    "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curricul"
+   ],
+   [
+    "2612.12448",
+    "2026-12-08",
+    "Kinex: One Self-Improving Agent for Every Robot"
+   ],
+   [
+    "2612.13251",
+    "2026-12-08",
+    "When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Struct"
+   ]
+  ],
+  "n_queries": 14,
+  "errors": []
+ },
+ "regressed": false,
+ "secs": 46.4,
+ "at_utc": "2026-12-13T00:17:37Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49044666551"
+}

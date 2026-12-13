@@ -6,55 +6,37 @@
  "prev_n": 466,
  "error": null,
  "first_run": false,
- "n_changes": 8,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "price_change",
-   "key": "qwen/qwen4-35b-a3b:tee",
-   "from": "0.000000039/0.00000029",
-   "to": "0.000000029/0.000000175"
-  },
-  {
-   "kind": "price_change",
-   "key": "amazon/ergo-1.0:tee",
-   "from": "0.000000765/0.000002385",
-   "to": "0.0000006375/0.0000019875"
-  },
-  {
-   "kind": "price_change",
-   "key": "minimax/minimax-m3.1-flash",
-   "from": "0.00000015/0.0000006",
-   "to": "0.000000075/0.0000003"
-  },
-  {
-   "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash",
-   "from": "0.00000005/0.00000048",
-   "to": "0.00000015/0.0000002"
+   "from": "0.00000015/0.0000002",
+   "to": "0.00000005/0.00000048"
   },
   {
    "kind": "price_change",
-   "key": "qwen/qwen3.8-27b",
-   "from": "0.00000004/0.00000135",
-   "to": "0.00000006/0.00000196"
-  },
-  {
-   "kind": "price_change",
-   "key": "moonshotai/kimi-k3",
-   "from": "0.000000192/0.0000159",
-   "to": "0.0000015/0.0000075"
+   "key": "z-ai/glm-5.2",
+   "from": "0.000000007/0.0000058",
+   "to": "0.00000062/0.00000242"
   },
   {
    "kind": "price_change",
    "key": "qwen/qwen3.6-35b-a3b",
-   "from": "0.00000011/0.000000824",
-   "to": "0.00000012/0.0000009"
+   "from": "0.00000012/0.0000009",
+   "to": "0.000000117/0.000000878"
   },
   {
    "kind": "price_change",
-   "key": "deepseek/deepseek-v4-pro",
-   "from": "0.00000031955/0.0000015368",
-   "to": "0.00000089/0.0000015069"
+   "key": "z-ai/glm-4.7",
+   "from": "0.0000004/0.00000175",
+   "to": "0.0000006/0.0000022"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3-vl-235b-a22b-instruct",
+   "from": "0.00000021/0.0000019",
+   "to": "0.0000002/0.00000088"
   }
  ],
  "extra": {
@@ -67,7 +49,7 @@
   ]
  },
  "regressed": false,
- "secs": 0.1,
- "at_utc": "2026-12-12T23:32:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
+ "secs": 0.2,
+ "at_utc": "2026-12-13T00:16:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49044666551"
 }

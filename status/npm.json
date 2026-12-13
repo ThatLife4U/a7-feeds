@@ -6,26 +6,13 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "moved",
-   "key": "@openai/codex",
-   "from": "0.177.3",
-   "to": "0.177.4"
-  },
-  {
-   "kind": "moved",
-   "key": "fastmcp",
-   "from": "4.30.23",
-   "to": "4.30.24"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 1.7,
- "at_utc": "2026-12-12T23:33:30Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
+ "secs": 1.4,
+ "at_utc": "2026-12-13T00:16:48Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49044666551"
 }

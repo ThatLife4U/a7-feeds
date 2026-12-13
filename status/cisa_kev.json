@@ -2,11 +2,11 @@
  "source": "cisa_kev",
  "cadence": "daily",
  "status": "ok",
- "n": 66,
- "prev_n": "NOT_FOUND",
+ "n": 64,
+ "prev_n": 66,
  "error": null,
- "first_run": true,
- "n_changes": 1826,
+ "first_run": false,
+ "n_changes": 0,
  "changes": [],
  "extra": {
   "catalog_total": 1826,
@@ -42,7 +42,7 @@
   ]
  },
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-12T23:33:33Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49040715314"
+ "secs": 0.2,
+ "at_utc": "2026-12-13T00:16:51Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49044666551"
 }
