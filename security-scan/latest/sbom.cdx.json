@@ -272,9 +272,9 @@
   {
    "type": "library",
    "name": "promptfoo",
-   "version": "0.127.0",
-   "purl": "pkg:npm/promptfoo@0.127.0",
-   "bom-ref": "pkg:npm/promptfoo@0.127.0"
+   "version": "0.128.0",
+   "purl": "pkg:npm/promptfoo@0.128.0",
+   "bom-ref": "pkg:npm/promptfoo@0.128.0"
   },
   {
    "type": "library",

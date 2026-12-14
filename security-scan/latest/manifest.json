@@ -1,6 +1,6 @@
 {
  "schema": "a7-scan-manifest-v1",
- "built_utc": "2026-12-13T04:51:23Z",
+ "built_utc": "2026-12-14T03:57:59Z",
  "source": "security/watch.json (package names) + latest registry versions at run time",
  "n_requested": 51,
  "n_resolved": 50,
@@ -50,7 +50,7 @@
   "npm:@openai/codex": "0.177.4",
   "npm:@google/gemini-cli": "0.73.0",
   "npm:@mastra/core": "1.89.0",
-  "npm:promptfoo": "0.127.0",
+  "npm:promptfoo": "0.128.0",
   "npm:cline": "3.0.76",
   "npm:opencode-ai": "1.19.6",
   "npm:langchain": "1.6.11",

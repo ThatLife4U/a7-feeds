@@ -939,9 +939,9 @@
         {
           "package": {
             "name": "promptfoo",
-            "version": "0.127.0",
+            "version": "0.128.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/promptfoo@0.127.0"
+            "purl": "pkg:npm/promptfoo@0.128.0"
           }
         },
         {
