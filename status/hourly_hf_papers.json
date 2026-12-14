@@ -6,14 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 24,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.17741",
+   "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"
+  },
+  {
+   "kind": "new",
+   "key": "2612.16318",
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence"
+  },
+  {
+   "kind": "new",
+   "key": "2612.18226",
+   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information"
+  },
+  {
+   "kind": "new",
+   "key": "2612.16368",
+   "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.14829",
+   "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.09384",
+   "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow"
+  },
+  {
+   "kind": "new",
+   "key": "2612.13193",
+   "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.17179",
+   "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking"
+  },
+  {
+   "kind": "new",
+   "key": "2612.16349",
+   "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion"
+  },
+  {
+   "kind": "new",
+   "key": "2612.18943",
+   "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 100
+  "n_new": 24,
+  "rolling_72h": 76
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-13T17:20:50Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49139806781"
+ "at_utc": "2026-12-14T07:39:08Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49236985185"
 }

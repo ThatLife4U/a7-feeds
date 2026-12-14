@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-14T03:59:09Z
+# a7-feeds digest 2026-12-14T07:39:08Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-14T02:39:10Z |
 | hf_trending | daily | ok | 90 | 90 | 7 | 2026-12-14T02:39:03Z |
 | hn | 6h | ok | 6 | 13 | 5 | 2026-12-13T21:53:52Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-13T17:20:50Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-13T17:20:50Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-13T17:20:50Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-13T17:20:50Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-14T07:39:08Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-14T07:39:08Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 24 | 2026-12-14T07:39:08Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-14T07:39:08Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-13T21:53:54Z |
 | lmarena | daily | ok | 421 | 420 | 59 | 2026-12-14T02:38:28Z |
 | lmarena_extra | daily | ok | 582 | 579 | 173 | 2026-12-14T02:39:11Z |
@@ -59,8 +59,24 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50876719", "points": 38, "title": "Ask HN: Has anyone written a complex software system with Claude?"}
 - {"kind": "new", "key": "50873924", "points": 25, "title": "What AI has taken from my students"}
 - {"kind": "new", "key": "50879332", "points": 20, "title": "Ask HN: AI Engineers, how do you deal with overwhelm?"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.19037v1", "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images"}
+- {"kind": "new", "key": "2612.19034v1", "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"}
+- {"kind": "new", "key": "2612.19031v1", "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems"}
+- {"kind": "new", "key": "2612.19030v1", "title": "EigenMark : Robust and Undetectable Image Watermarking"}
+- {"kind": "new", "key": "2612.19029v1", "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs"}
 ### hourly_github_trending
-- {"kind": "new", "key": "petergpt/cpp-3d-styles", "title": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."}
+- {"kind": "new", "key": "mikutyan4/P-Accept", "title": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture v"}
+- {"kind": "new", "key": "Rover1218/PixelPerch", "title": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, wri"}
+- {"kind": "new", "key": "ShintoKosei/Opusetta", "title": "LSPosed (API 102) Device Region & Environment Guard Module for Android"}
+- {"kind": "new", "key": "erick-hj010/vpngate-auto-sub", "title": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班"}
+- {"kind": "new", "key": "bunnymarcus/nano-banana-3-api", "title": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers,"}
+### hourly_hf_papers
+- {"kind": "new", "key": "2612.17741", "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"}
+- {"kind": "new", "key": "2612.16318", "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence"}
+- {"kind": "new", "key": "2612.18226", "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information"}
+- {"kind": "new", "key": "2612.16368", "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation"}
+- {"kind": "new", "key": "2612.14829", "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents"}
 ### lmarena
 - {"kind": "new", "key": "agent|GPT-6.3 Astra (Max)", "rank": 2}
 - {"kind": "moved", "key": "agent|Claude Opus 5.5 (Max)", "from": 2, "to": 3}

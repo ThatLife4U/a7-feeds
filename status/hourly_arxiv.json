@@ -6,14 +6,65 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 40,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.19037v1",
+   "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19034v1",
+   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19031v1",
+   "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19030v1",
+   "title": "EigenMark : Robust and Undetectable Image Watermarking"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19029v1",
+   "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19027v1",
+   "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19026v1",
+   "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19022v1",
+   "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19021v1",
+   "title": "Individualized predictive uncertainty via distributional random forests"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19018v1",
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
+  }
+ ],
  "extra": {
-  "n_new": 0,
+  "n_new": 40,
   "rolling_72h": 80
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-13T17:20:50Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49139806781"
+ "at_utc": "2026-12-14T07:39:08Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49236985185"
 }
