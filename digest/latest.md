@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-14T07:39:08Z
+# a7-feeds digest 2026-12-14T14:26:58Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 1 | 2026-12-14T02:39:04Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-14T02:39:10Z |
 | hf_trending | daily | ok | 90 | 90 | 7 | 2026-12-14T02:39:03Z |
-| hn | 6h | ok | 6 | 13 | 5 | 2026-12-13T21:53:52Z |
+| hn | 6h | ok | 12 | 6 | 9 | 2026-12-14T14:26:56Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-14T07:39:08Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-14T07:39:08Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 24 | 2026-12-14T07:39:08Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-14T07:39:08Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-13T21:53:54Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-14T14:26:58Z |
 | lmarena | daily | ok | 421 | 420 | 59 | 2026-12-14T02:38:28Z |
 | lmarena_extra | daily | ok | 582 | 579 | 173 | 2026-12-14T02:39:11Z |
-| lobsters | 6h | ok | 50 | 50 | 0 | 2026-12-13T21:53:53Z |
+| lobsters | 6h | ok | 50 | 50 | 2 | 2026-12-14T14:26:57Z |
 | npm | daily | ok | 14 | 14 | 2 | 2026-12-14T02:39:08Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
 | openrouter | daily | ok | 466 | 466 | 12 | 2026-12-14T02:38:27Z |
@@ -54,11 +54,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "spaces|cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA", "pos": 86}
 - {"kind": "new", "key": "spaces|hugging-apps/minimax-h3-turbo-fusion", "pos": 87}
 ### hn
-- {"kind": "new", "key": "50879862", "points": 223, "title": "AI is writing the equivalent of the public internet every 15 days"}
-- {"kind": "new", "key": "50879674", "points": 81, "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"}
-- {"kind": "new", "key": "50876719", "points": 38, "title": "Ask HN: Has anyone written a complex software system with Claude?"}
-- {"kind": "new", "key": "50873924", "points": 25, "title": "What AI has taken from my students"}
-- {"kind": "new", "key": "50879332", "points": 20, "title": "Ask HN: AI Engineers, how do you deal with overwhelm?"}
+- {"kind": "new", "key": "50883914", "points": 536, "title": "Young viewers are losing interest in AI-made content"}
+- {"kind": "new", "key": "50889013", "points": 429, "title": "DeepSeek-v4.1-Flash-1214"}
+- {"kind": "new", "key": "50888693", "points": 54, "title": "DeepSeek-v4.1-Flash-1214 weights are out"}
+- {"kind": "new", "key": "50882583", "points": 49, "title": "Kaiser nurses set to strike over AI"}
+- {"kind": "new", "key": "50888819", "points": 24, "title": "AI Is Not Intelligent"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.19037v1", "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images"}
 - {"kind": "new", "key": "2612.19034v1", "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"}
@@ -89,6 +89,9 @@ Sources ok: 27/27
 - {"kind": "moved", "key": "agent_capability|Claude Sonnet 5.5 (Max)", "from": 5, "to": 8}
 - {"kind": "moved", "key": "agent_task_outcome|Claude Sonnet 5.5 (Max)", "from": 6, "to": 10}
 - {"kind": "moved", "key": "agent_task_outcome|MiniMax-M4", "from": 12, "to": 17}
+### lobsters
+- {"kind": "new", "key": "bbxemn", "score": 7}
+- {"kind": "new", "key": "byrvks", "score": 36}
 ### npm
 - {"kind": "moved", "key": "promptfoo", "from": "0.127.0", "to": "0.128.0"}
 - {"kind": "moved", "key": "fastmcp", "from": "4.30.24", "to": "4.30.26"}
