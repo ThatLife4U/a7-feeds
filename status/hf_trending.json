@@ -6,27 +6,47 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "new",
-   "key": "models|BILGEM-AI/Bilge-9B-base",
-   "pos": 30
+   "key": "models|Cloudflare/clef-2",
+   "pos": 27
   },
   {
    "kind": "new",
-   "key": "datasets|fpvlabs/ego-atlas",
-   "pos": 60
+   "key": "models|facebook/grog3d",
+   "pos": 28
   },
   {
    "kind": "new",
-   "key": "spaces|amisima/Wan_2.2_I2V_Studio",
-   "pos": 90
+   "key": "datasets|ibrahimhamamci/CT-RATE",
+   "pos": 59
+  },
+  {
+   "kind": "new",
+   "key": "spaces|cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA",
+   "pos": 86
+  },
+  {
+   "kind": "new",
+   "key": "spaces|hugging-apps/minimax-h3-turbo-fusion",
+   "pos": 87
+  },
+  {
+   "kind": "new",
+   "key": "spaces|pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle",
+   "pos": 88
+  },
+  {
+   "kind": "new",
+   "key": "spaces|AST-1320/Qwen-2511-Plus-Flux.2-klein",
+   "pos": 89
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-13T03:16:28Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49060605561"
+ "secs": 0.4,
+ "at_utc": "2026-12-14T02:39:03Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
 }

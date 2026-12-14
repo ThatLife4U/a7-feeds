@@ -6,20 +6,36 @@
  "prev_n": 15,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 3,
+ "changes": [
+  {
+   "kind": "pushed",
+   "key": "codelion/openevolve",
+   "at": "2026-12-13T14:39:00Z"
+  },
+  {
+   "kind": "pushed",
+   "key": "SakanaAI/ShinkaEvolve",
+   "at": "2026-12-13T13:14:18Z"
+  },
+  {
+   "kind": "pushed",
+   "key": "All-Hands-AI/OpenHands",
+   "at": "2026-12-14T02:27:00Z"
+  }
+ ],
  "extra": {
   "most_recent_push": [
    [
-    "2026-12-13T00:05:06Z",
+    "2026-12-14T02:27:00Z",
     "OpenHands/OpenHands"
    ],
    [
-    "2026-12-11T18:07:20Z",
+    "2026-12-13T14:39:00Z",
     "algorithmicsuperintelligence/openevolve"
    ],
    [
-    "2026-12-11T14:02:36Z",
+    "2026-12-13T13:14:18Z",
     "SakanaAI/ShinkaEvolve"
    ],
    [
@@ -34,7 +50,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 11.0,
- "at_utc": "2026-12-13T03:17:50Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49060605561"
+ "secs": 11.3,
+ "at_utc": "2026-12-14T02:47:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
 }

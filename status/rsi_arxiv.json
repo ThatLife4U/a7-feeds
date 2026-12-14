@@ -2,7 +2,7 @@
  "source": "rsi_arxiv",
  "cadence": "daily",
  "status": "ok",
- "n": 171,
+ "n": 146,
  "prev_n": 171,
  "error": null,
  "first_run": false,
@@ -26,11 +26,6 @@
     "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work"
    ],
    [
-    "2612.15338",
-    "2026-12-09",
-    "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curricul"
-   ],
-   [
     "2612.12448",
     "2026-12-08",
     "Kinex: One Self-Improving Agent for Every Robot"
@@ -39,13 +34,21 @@
     "2612.13251",
     "2026-12-08",
     "When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Struct"
+   ],
+   [
+    "2612.12330",
+    "2026-12-08",
+    "A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Ar"
    ]
   ],
   "n_queries": 14,
-  "errors": []
+  "errors": [
+   "self-evolving: HTTP 429 https://export.arxiv.org/api/query?search_query=abs%3A%22self-evolving%",
+   "self-modifying: HTTP 429 https://export.arxiv.org/api/query?search_query=abs%3A%22self-modifying"
+  ]
  },
  "regressed": false,
- "secs": 63.5,
- "at_utc": "2026-12-13T03:17:39Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49060605561"
+ "secs": 476.4,
+ "at_utc": "2026-12-14T02:47:08Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
 }

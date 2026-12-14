@@ -6,19 +6,79 @@
  "prev_n": 466,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 12,
  "changes": [
   {
    "kind": "price_change",
-   "key": "minimax/minimax-m3.1-flash",
-   "from": "0.000000075/0.0000003",
-   "to": "0.00000015/0.0000006"
+   "key": "~moonshotai/kimi-pro-latest",
+   "from": "0.0000002403/0.0000081523",
+   "to": "0.00000023/0.0000081"
   },
   {
    "kind": "price_change",
-   "key": "qwen/qwen3.6-35b-a3b",
-   "from": "0.000000117/0.000000878",
-   "to": "0.00000012/0.0000009"
+   "key": "thinkingmachines/inkling-2-mini",
+   "from": "0.00000006/0.00000024",
+   "to": "0.000000075/0.0000003"
+  },
+  {
+   "kind": "price_change",
+   "key": "moonshotai/kimi-k3.1-pro",
+   "from": "0.000000253/0.0000081",
+   "to": "0.00000023/0.0000081"
+  },
+  {
+   "kind": "price_change",
+   "key": "deepseek/deepseek-v4.1-flash-1017",
+   "from": "0.00000015/0.0000006",
+   "to": "0.0000003/0.0000012"
+  },
+  {
+   "kind": "price_change",
+   "key": "reflection/beam-1.0-501b-a23b",
+   "from": "0.0000003/0.000001",
+   "to": "0.00000025/0.000001"
+  },
+  {
+   "kind": "price_change",
+   "key": "deepseek/deepseek-v4.1-flash",
+   "from": "0.00000005/0.00000048",
+   "to": "0.0000000498/0.0000001992"
+  },
+  {
+   "kind": "price_change",
+   "key": "~z-ai/glm-flash-latest",
+   "from": "0.0000000356/0.0000000784",
+   "to": "0.0000000356/0.0000000815"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3.8-27b",
+   "from": "0.00000006/0.00000196",
+   "to": "0.00000045/0.000003"
+  },
+  {
+   "kind": "price_change",
+   "key": "nvidia/nemotron-3.5-lightning",
+   "from": "0.00000005/0.00000016",
+   "to": "0.00000002/0.00000009"
+  },
+  {
+   "kind": "price_change",
+   "key": "meta/muse-glimmer-30b",
+   "from": "0.0000003/0.0000012",
+   "to": "0.00000013/0.0000009"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3.6-27b",
+   "from": "0.000000249/0.00000243",
+   "to": "0.00000032/0.0000032"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3.5-397b-a17b",
+   "from": "0.00000045/0.000003",
+   "to": "0.0000006/0.0000036"
   }
  ],
  "extra": {
@@ -32,6 +92,6 @@
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-13T03:15:53Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49060605561"
+ "at_utc": "2026-12-14T02:38:27Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
 }

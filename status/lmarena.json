@@ -2,12 +2,102 @@
  "source": "lmarena",
  "cadence": "daily",
  "status": "ok",
- "n": 420,
+ "n": 421,
  "prev_n": 420,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 59,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "agent|GPT-6.3 Astra (Max)",
+   "rank": 2
+  },
+  {
+   "kind": "moved",
+   "key": "agent|Claude Opus 5.5 (Max)",
+   "from": 2,
+   "to": 3
+  },
+  {
+   "kind": "moved",
+   "key": "agent|Gemini 4 Carbon (High)",
+   "from": 3,
+   "to": 5
+  },
+  {
+   "kind": "moved",
+   "key": "agent|Claude Sonnet 5.5 (Max)",
+   "from": 5,
+   "to": 8
+  },
+  {
+   "kind": "moved",
+   "key": "agent|GPT-6 Astra (Max)",
+   "from": 8,
+   "to": 10
+  },
+  {
+   "kind": "moved",
+   "key": "agent|GPT-6.1 Sol (Max)",
+   "from": 10,
+   "to": 12
+  },
+  {
+   "kind": "moved",
+   "key": "agent|GPT-6.2 Astra (Max)",
+   "from": 12,
+   "to": 13
+  },
+  {
+   "kind": "moved",
+   "key": "agent|Gemini 4 Argon (High)",
+   "from": 13,
+   "to": 14
+  },
+  {
+   "kind": "moved",
+   "key": "agent|Claude Opus 5 (Max)",
+   "from": 18,
+   "to": 17
+  },
+  {
+   "kind": "moved",
+   "key": "agent|GPT-6.1 Sol (Medium)",
+   "from": 17,
+   "to": 18
+  },
+  {
+   "kind": "moved",
+   "key": "agent|MiniMax-M4",
+   "from": 14,
+   "to": 19
+  },
+  {
+   "kind": "moved",
+   "key": "agent|GPT-6 Sol (Max)",
+   "from": 19,
+   "to": 20
+  },
+  {
+   "kind": "moved",
+   "key": "agent|Claude Fable 5 (High)",
+   "from": 20,
+   "to": 21
+  },
+  {
+   "kind": "moved",
+   "key": "agent|GPT-6.2 Sol (Max)",
+   "from": 21,
+   "to": 22
+  },
+  {
+   "kind": "moved",
+   "key": "agent|GPT-6.1 Terra (Medium)",
+   "from": 24,
+   "to": 23
+  }
+ ],
  "extra": {
   "top3": {
    "text": [
@@ -32,13 +122,13 @@
    ],
    "agent": [
     "Claude Fable 5.2 (Max)",
-    "Claude Opus 5.5 (Max)",
-    "Gemini 4 Carbon (High)"
+    "GPT-6.3 Astra (Max)",
+    "Claude Opus 5.5 (Max)"
    ]
   }
  },
  "regressed": false,
- "secs": 0.9,
- "at_utc": "2026-12-13T03:15:54Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49060605561"
+ "secs": 1.0,
+ "at_utc": "2026-12-14T02:38:28Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
 }
