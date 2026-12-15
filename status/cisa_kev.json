@@ -2,8 +2,8 @@
  "source": "cisa_kev",
  "cadence": "daily",
  "status": "ok",
- "n": 62,
- "prev_n": 64,
+ "n": 60,
+ "prev_n": 62,
  "error": null,
  "first_run": false,
  "n_changes": 0,
@@ -42,7 +42,7 @@
   ]
  },
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-14T02:39:11Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
+ "secs": 0.3,
+ "at_utc": "2026-12-15T08:56:07Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
 }

@@ -6,51 +6,61 @@
  "prev_n": 15,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "pushed",
    "key": "codelion/openevolve",
-   "at": "2026-12-13T14:39:00Z"
+   "at": "2026-12-14T15:59:35Z"
   },
   {
    "kind": "pushed",
    "key": "SakanaAI/ShinkaEvolve",
-   "at": "2026-12-13T13:14:18Z"
+   "at": "2026-12-14T17:52:51Z"
   },
   {
    "kind": "pushed",
    "key": "All-Hands-AI/OpenHands",
-   "at": "2026-12-14T02:27:00Z"
+   "at": "2026-12-15T08:37:23Z"
+  },
+  {
+   "kind": "pushed",
+   "key": "SWE-agent/SWE-agent",
+   "at": "2026-12-14T22:56:36Z"
+  },
+  {
+   "kind": "pushed",
+   "key": "SWE-agent/mini-swe-agent",
+   "at": "2026-12-14T22:56:49Z"
   }
  ],
  "extra": {
   "most_recent_push": [
    [
-    "2026-12-14T02:27:00Z",
+    "2026-12-15T08:37:23Z",
     "OpenHands/OpenHands"
    ],
    [
-    "2026-12-13T14:39:00Z",
-    "algorithmicsuperintelligence/openevolve"
+    "2026-12-14T22:56:49Z",
+    "SWE-agent/mini-swe-agent"
    ],
    [
-    "2026-12-13T13:14:18Z",
+    "2026-12-14T22:56:36Z",
+    "SWE-agent/SWE-agent"
+   ],
+   [
+    "2026-12-14T17:52:51Z",
     "SakanaAI/ShinkaEvolve"
    ],
    [
-    "2026-12-09T09:56:11Z",
-    "SakanaAI/AI-Scientist-v2"
-   ],
-   [
-    "2026-12-09T09:56:06Z",
-    "SakanaAI/AI-Scientist"
+    "2026-12-14T15:59:35Z",
+    "algorithmicsuperintelligence/openevolve"
    ]
   ],
   "errors": []
  },
  "regressed": false,
- "secs": 11.3,
- "at_utc": "2026-12-14T02:47:19Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
+ "secs": 11.8,
+ "at_utc": "2026-12-15T08:57:06Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
 }

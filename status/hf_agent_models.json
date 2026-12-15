@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 157,
+ "n": 160,
  "prev_n": 157,
  "error": null,
  "first_run": false,
- "n_changes": 30,
+ "n_changes": 42,
  "changes": [
   {
    "kind": "new",
-   "key": "hyungjoochae/trojenv-inkling-2-mini-agentic-attacker-lora",
-   "created": "2026-12-14T02:22:33.000Z"
+   "key": "Gajju1/my-pc-agent-brain-v2",
+   "created": "2026-12-15T08:55:21.000Z"
   },
   {
    "kind": "new",
-   "key": "hyungjoochae/trojenv-muse-glimmer-30b-agentic-attacker-lora",
-   "created": "2026-12-14T02:22:25.000Z"
+   "key": "heartandkarma/voice-agent-auditor-1.5b-GGUF",
+   "created": "2026-12-15T08:54:17.000Z"
   },
   {
    "kind": "new",
-   "key": "hyungjoochae/trojenv-nemotron-3-nano-4b-agentic-attacker",
-   "created": "2026-12-14T02:12:06.000Z"
+   "key": "Asteromorph/rngd-kernel-agent-qwen3.8-27b-FP8",
+   "created": "2026-12-15T07:51:30.000Z"
   },
   {
    "kind": "new",
-   "key": "hyungjoochae/trojenv-gemma-3-4b-agentic-attacker",
-   "created": "2026-12-14T02:11:55.000Z"
+   "key": "Gajju1/my-pc-agent-brain",
+   "created": "2026-12-15T07:48:45.000Z"
   },
   {
    "kind": "new",
-   "key": "hyungjoochae/trojenv-ministral-3-3b-agentic-attacker",
-   "created": "2026-12-14T02:11:54.000Z"
+   "key": "oreriano/qwen3.5-9b-agent-rsi-round3",
+   "created": "2026-12-15T07:27:26.000Z"
   },
   {
    "kind": "new",
-   "key": "hyungjoochae/trojenv-qwen3.5-4b-agentic-attacker",
-   "created": "2026-12-14T02:11:53.000Z"
+   "key": "jstarks/Nanbeige4.3-3B-Agentic-Cache-Weight-Space-Programming",
+   "created": "2026-12-15T05:04:37.000Z"
   },
   {
    "kind": "new",
-   "key": "vosldtgbj/Qwen4-35B-A3B-Orenda-SWE-Gen-AgentRL-016-V1-BF16",
-   "created": "2026-12-14T01:49:51.000Z"
+   "key": "NN3321/MMCLIP4D_for_Agent",
+   "created": "2026-12-15T04:48:12.000Z"
   },
   {
    "kind": "new",
-   "key": "esilva/KapiCoder-Mongo-Agent-Lite-ONNX",
-   "created": "2026-12-14T01:28:05.000Z"
+   "key": "loom-draft/cyjin-yl-Qwen3.8-27B-Uncensored-Cyber-agentic-imatrix-loom",
+   "created": "2026-12-15T04:36:01.000Z"
   },
   {
    "kind": "new",
-   "key": "esilva/KapiCoder-Mongo-Agent-Nano-ONNX",
-   "created": "2026-12-14T01:27:15.000Z"
+   "key": "loom-draft/agentionai-Qwen3.8-27B-AP-loom",
+   "created": "2026-12-15T04:25:11.000Z"
   },
   {
    "kind": "new",
-   "key": "Mithilesh99/tiger-voice-agent",
-   "created": "2026-12-14T01:25:43.000Z"
+   "key": "gong0907/Qwen4-35B-A3B-AgentMix-LoRA",
+   "created": "2026-12-15T02:08:41.000Z"
   },
   {
    "kind": "new",
-   "key": "NasserAbdullh/NLP-Python-Coding-Agent",
-   "created": "2026-12-14T01:08:20.000Z"
+   "key": "wyylinn/agentic-robotics-group14-pa2",
+   "created": "2026-12-14T19:16:15.000Z"
   },
   {
    "kind": "new",
-   "key": "bkey-inc/bmoni-agent-lfm3",
-   "created": "2026-12-14T01:05:34.000Z"
+   "key": "TrojEnv/trojenv-muse-glimmer-30b-agentic-attacker-grpo-r1-lora",
+   "created": "2026-12-14T19:01:15.000Z"
   },
   {
    "kind": "new",
-   "key": "agentlans/15-commandments-of-slm-development",
-   "created": "2026-12-13T21:03:21.000Z"
+   "key": "vivi-yu/alignbench-agent-ccevolve-opus55-qwen3-1.7b-2h-r9-websearch-s92201",
+   "created": "2026-12-14T17:54:28.000Z"
   },
   {
    "kind": "new",
-   "key": "Nikhilsurya69/stock-trading-rl-agent",
-   "created": "2026-12-13T19:38:53.000Z"
+   "key": "vivi-yu/alignbench-agent-ccevolve-opus55-qwen3-1.7b-2h-r9-websearch-s38992",
+   "created": "2026-12-14T17:53:33.000Z"
   },
   {
    "kind": "new",
-   "key": "kamikaze-san/gemma4-26b-a4b-halo-screen-agent-lora",
-   "created": "2026-12-13T18:57:52.000Z"
+   "key": "vivi-yu/alignbench-agent-ccevolve-opus55-qwen3-1.7b-2h-r9-websearch-s13818",
+   "created": "2026-12-14T17:52:38.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.3,
- "at_utc": "2026-12-14T02:39:04Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
+ "at_utc": "2026-12-15T08:56:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
 }

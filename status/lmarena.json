@@ -3,99 +3,98 @@
  "cadence": "daily",
  "status": "ok",
  "n": 421,
- "prev_n": 420,
+ "prev_n": 421,
  "error": null,
  "first_run": false,
- "n_changes": 59,
+ "n_changes": 100,
  "changes": [
   {
    "kind": "new",
-   "key": "agent|GPT-6.3 Astra (Max)",
-   "rank": 2
+   "key": "webdev|GPT-6.3 Astra (Max)",
+   "rank": 1
   },
   {
    "kind": "moved",
-   "key": "agent|Claude Opus 5.5 (Max)",
+   "key": "webdev|Claude Opus 5.5 (Max)",
+   "from": 1,
+   "to": 2
+  },
+  {
+   "kind": "moved",
+   "key": "webdev|Claude Fable 5.2 (xHigh)",
    "from": 2,
    "to": 3
   },
   {
    "kind": "moved",
-   "key": "agent|Gemini 4 Carbon (High)",
+   "key": "webdev|GPT-6.2 Astra (Max)",
    "from": 3,
+   "to": 4
+  },
+  {
+   "kind": "moved",
+   "key": "webdev|Claude Sonnet 5.5 (xHigh)",
+   "from": 4,
    "to": 5
   },
   {
    "kind": "moved",
-   "key": "agent|Claude Sonnet 5.5 (Max)",
+   "key": "webdev|GPT-6 Astra (Max)",
    "from": 5,
+   "to": 6
+  },
+  {
+   "kind": "moved",
+   "key": "webdev|Gemini 4 Neon (xHigh)",
+   "from": 6,
    "to": 8
   },
   {
    "kind": "moved",
-   "key": "agent|GPT-6 Astra (Max)",
+   "key": "webdev|GPT-6.2 Sol (Max)",
    "from": 8,
+   "to": 9
+  },
+  {
+   "kind": "moved",
+   "key": "webdev|GPT-6.1 Sol (Max)",
+   "from": 9,
    "to": 10
   },
   {
    "kind": "moved",
-   "key": "agent|GPT-6.1 Sol (Max)",
+   "key": "webdev|Claude Fable 5.1 (Max)",
    "from": 10,
+   "to": 11
+  },
+  {
+   "kind": "moved",
+   "key": "webdev|Qwen4-Max (xHigh)",
+   "from": 11,
    "to": 12
   },
   {
    "kind": "moved",
-   "key": "agent|GPT-6.2 Astra (Max)",
+   "key": "webdev|MiniMax-M4",
    "from": 12,
    "to": 13
   },
   {
+   "kind": "new",
+   "key": "webdev|MAI-Code-2.1",
+   "rank": 14
+  },
+  {
    "kind": "moved",
-   "key": "agent|Gemini 4 Argon (High)",
+   "key": "webdev|Muse Wonder Full (Max)",
    "from": 13,
-   "to": 14
+   "to": 15
   },
   {
    "kind": "moved",
-   "key": "agent|Claude Opus 5 (Max)",
-   "from": 18,
-   "to": 17
-  },
-  {
-   "kind": "moved",
-   "key": "agent|GPT-6.1 Sol (Medium)",
-   "from": 17,
-   "to": 18
-  },
-  {
-   "kind": "moved",
-   "key": "agent|MiniMax-M4",
+   "key": "webdev|Claude Sonnet 5.5 (High)",
    "from": 14,
-   "to": 19
-  },
-  {
-   "kind": "moved",
-   "key": "agent|GPT-6 Sol (Max)",
-   "from": 19,
-   "to": 20
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Claude Fable 5 (High)",
-   "from": 20,
-   "to": 21
-  },
-  {
-   "kind": "moved",
-   "key": "agent|GPT-6.2 Sol (Max)",
-   "from": 21,
-   "to": 22
-  },
-  {
-   "kind": "moved",
-   "key": "agent|GPT-6.1 Terra (Medium)",
-   "from": 24,
-   "to": 23
+   "to": 16
   }
  ],
  "extra": {
@@ -106,9 +105,9 @@
     "Gemini 4 Neon (High)"
    ],
    "webdev": [
+    "GPT-6.3 Astra (Max)",
     "Claude Opus 5.5 (Max)",
-    "Claude Fable 5.2 (xHigh)",
-    "GPT-6.2 Astra (Max)"
+    "Claude Fable 5.2 (xHigh)"
    ],
    "vision": [
     "Claude Fable 5 (High)",
@@ -128,7 +127,7 @@
   }
  },
  "regressed": false,
- "secs": 1.0,
- "at_utc": "2026-12-14T02:38:28Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
+ "secs": 0.8,
+ "at_utc": "2026-12-15T08:55:22Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
 }

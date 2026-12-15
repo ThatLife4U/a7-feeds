@@ -6,20 +6,32 @@
  "prev_n": 27,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "moved",
+   "key": "langchain-core",
+   "from": "1.9.4",
+   "to": "1.9.5"
+  },
+  {
+   "kind": "moved",
+   "key": "agno",
+   "from": "3.3.3",
+   "to": "3.3.4"
+  },
+  {
+   "kind": "moved",
    "key": "litellm",
-   "from": "1.113.3",
-   "to": "1.113.4"
+   "from": "1.113.4",
+   "to": "1.113.5"
   }
  ],
  "extra": {
   "watched": 27
  },
  "regressed": false,
- "secs": 2.7,
- "at_utc": "2026-12-14T02:39:07Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
+ "secs": 2.2,
+ "at_utc": "2026-12-15T08:56:02Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
 }

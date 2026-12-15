@@ -2,96 +2,110 @@
  "source": "openrouter",
  "cadence": "daily",
  "status": "ok",
- "n": 466,
+ "n": 470,
  "prev_n": 466,
  "error": null,
  "first_run": false,
- "n_changes": 12,
+ "n_changes": 24,
  "changes": [
   {
-   "kind": "price_change",
-   "key": "~moonshotai/kimi-pro-latest",
-   "from": "0.0000002403/0.0000081523",
-   "to": "0.00000023/0.0000081"
+   "kind": "new",
+   "key": "deepseek/deepseek-v4.1-flash-1214",
+   "price": "0.000000018/0.0000002"
+  },
+  {
+   "kind": "new",
+   "key": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "price": "0.00000005/0.0000002"
   },
   {
    "kind": "price_change",
-   "key": "thinkingmachines/inkling-2-mini",
-   "from": "0.00000006/0.00000024",
-   "to": "0.000000075/0.0000003"
+   "key": "~moonshotai/kimi-pro-latest",
+   "from": "0.00000023/0.0000081",
+   "to": "0.00000021/0.0000081"
   },
   {
    "kind": "price_change",
    "key": "moonshotai/kimi-k3.1-pro",
-   "from": "0.000000253/0.0000081",
-   "to": "0.00000023/0.0000081"
+   "from": "0.00000023/0.0000081",
+   "to": "0.00000021/0.0000081"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1017",
-   "from": "0.00000015/0.0000006",
-   "to": "0.0000003/0.0000012"
+   "from": "0.0000003/0.0000012",
+   "to": "0.000000036/0.0000005"
   },
   {
    "kind": "price_change",
    "key": "reflection/beam-1.0-501b-a23b",
-   "from": "0.0000003/0.000001",
-   "to": "0.00000025/0.000001"
+   "from": "0.00000025/0.000001",
+   "to": "0.0000003/0.000001"
+  },
+  {
+   "kind": "price_change",
+   "key": "inclusionai/ling-3.1-flash",
+   "from": "0.0000003/0.0000009",
+   "to": "0.000000075/0.000000225"
+  },
+  {
+   "kind": "price_change",
+   "key": "~deepseek/deepseek-pro-latest",
+   "from": "0.00000054912/0.00000164736",
+   "to": "0.00000055/0.000002"
+  },
+  {
+   "kind": "price_change",
+   "key": "~deepseek/deepseek-flash-latest",
+   "from": "0.000000026/0.00000026",
+   "to": "0.000000018/0.0000002"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash",
-   "from": "0.00000005/0.00000048",
-   "to": "0.0000000498/0.0000001992"
+   "from": "0.0000000498/0.0000001992",
+   "to": "0.00000005/0.00000048"
   },
   {
    "kind": "price_change",
    "key": "~z-ai/glm-flash-latest",
-   "from": "0.0000000356/0.0000000784",
-   "to": "0.0000000356/0.0000000815"
+   "from": "0.0000000356/0.0000000815",
+   "to": "0.000000042/0.000000184"
   },
   {
    "kind": "price_change",
-   "key": "qwen/qwen3.8-27b",
-   "from": "0.00000006/0.00000196",
-   "to": "0.00000045/0.000003"
+   "key": "z-ai/glm-5.3-flash",
+   "from": "0.000000074/0.00000024",
+   "to": "0.000000042/0.000000184"
   },
   {
    "kind": "price_change",
-   "key": "nvidia/nemotron-3.5-lightning",
-   "from": "0.00000005/0.00000016",
-   "to": "0.00000002/0.00000009"
+   "key": "~z-ai/glm-latest",
+   "from": "0.0000012/0.000004",
+   "to": "0.0000014/0.0000044"
   },
   {
-   "kind": "price_change",
-   "key": "meta/muse-glimmer-30b",
-   "from": "0.0000003/0.0000012",
-   "to": "0.00000013/0.0000009"
+   "kind": "new",
+   "key": "~z-ai/glm-latest:free",
+   "price": "0/0"
   },
   {
-   "kind": "price_change",
-   "key": "qwen/qwen3.6-27b",
-   "from": "0.000000249/0.00000243",
-   "to": "0.00000032/0.0000032"
-  },
-  {
-   "kind": "price_change",
-   "key": "qwen/qwen3.5-397b-a17b",
-   "from": "0.00000045/0.000003",
-   "to": "0.0000006/0.0000036"
+   "kind": "new",
+   "key": "z-ai/glm-5.3:free",
+   "price": "0/0"
   }
  ],
  "extra": {
   "newest": [
+   "deepseek/deepseek-v4.1-flash-1214",
+   "deepseek/deepseek-v4.1-flash-1214:batch",
    "openai/gpt-6.3-astra",
    "openai/gpt-6.3-astra:batch",
-   "google/gemini-nano-banana-3",
-   "meta/muse-ember-1.1:free",
-   "qwen/qwen4-35b-a3b"
+   "google/gemini-nano-banana-3"
   ]
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-14T02:38:27Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
+ "at_utc": "2026-12-15T08:55:21Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
 }

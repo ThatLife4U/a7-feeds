@@ -6,26 +6,38 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "moved",
-   "key": "promptfoo",
-   "from": "0.127.0",
-   "to": "0.128.0"
+   "key": "@anthropic-ai/claude-code",
+   "from": "2.1.346",
+   "to": "2.1.347"
+  },
+  {
+   "kind": "moved",
+   "key": "@langchain/core",
+   "from": "1.5.4",
+   "to": "1.5.5"
+  },
+  {
+   "kind": "moved",
+   "key": "@langchain/langgraph",
+   "from": "1.8.0",
+   "to": "1.8.1"
   },
   {
    "kind": "moved",
    "key": "fastmcp",
-   "from": "4.30.24",
-   "to": "4.30.26"
+   "from": "4.30.26",
+   "to": "4.30.35"
   }
  ],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 1.7,
- "at_utc": "2026-12-14T02:39:08Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
+ "secs": 1.6,
+ "at_utc": "2026-12-15T08:56:04Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
 }

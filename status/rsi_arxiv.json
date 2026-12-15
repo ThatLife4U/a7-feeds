@@ -2,53 +2,198 @@
  "source": "rsi_arxiv",
  "cadence": "daily",
  "status": "ok",
- "n": 146,
- "prev_n": 171,
+ "n": 175,
+ "prev_n": 146,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 37,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.21771",
+   "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+   "published": "2026-12-14",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement",
+    "self-improving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.22670",
+   "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+   "published": "2026-12-14",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.21970",
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+   "published": "2026-12-14",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.21445",
+   "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+   "published": "2026-12-14",
+   "terms": [
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.21080",
+   "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+   "published": "2026-12-13",
+   "terms": [
+    "self-improving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.20339",
+   "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+   "published": "2026-12-13",
+   "terms": [
+    "self-evolving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.20049",
+   "title": "Marlin: Adaptive Sampling for Systems Optimization",
+   "published": "2026-12-12",
+   "terms": [
+    "code evolution",
+    "evolutionary search"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.18769",
+   "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-",
+   "published": "2026-12-11",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement",
+    "self-improving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.18215",
+   "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and",
+   "published": "2026-12-11",
+   "terms": [
+    "recursive self-improvement",
+    "self-evolving",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.18163",
+   "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serv",
+   "published": "2026-12-11",
+   "terms": [
+    "recursive self-improvement",
+    "self-evolving",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.19209",
+   "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verific",
+   "published": "2026-12-11",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.18192",
+   "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+   "published": "2026-12-11",
+   "terms": [
+    "self-evolving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.15338",
+   "title": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
+   "published": "2026-12-09",
+   "terms": [
+    "self-evolving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.12902",
+   "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
+   "published": "2026-12-08",
+   "terms": [
+    "self-evolving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.12383",
+   "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+   "published": "2026-12-08",
+   "terms": [
+    "self-evolving"
+   ]
+  }
+ ],
  "extra": {
   "latest": [
    [
-    "2612.15249",
-    "2026-12-09",
-    "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of"
+    "2612.21771",
+    "2026-12-14",
+    "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction Wh"
    ],
    [
-    "2612.14864",
-    "2026-12-09",
-    "Recursive Self-Improvement of Large Language Models: A Meta-Analysis"
+    "2612.22670",
+    "2026-12-14",
+    "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive S"
    ],
    [
-    "2612.15352",
-    "2026-12-09",
-    "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work"
+    "2612.21970",
+    "2026-12-14",
+    "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
    ],
    [
-    "2612.12448",
-    "2026-12-08",
-    "Kinex: One Self-Improving Agent for Every Robot"
+    "2612.21445",
+    "2026-12-14",
+    "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp"
    ],
    [
-    "2612.13251",
-    "2026-12-08",
-    "When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Struct"
+    "2612.21080",
+    "2026-12-13",
+    "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Veri"
    ],
    [
-    "2612.12330",
-    "2026-12-08",
-    "A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Ar"
+    "2612.20339",
+    "2026-12-13",
+    "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarante"
    ]
   ],
   "n_queries": 14,
-  "errors": [
-   "self-evolving: HTTP 429 https://export.arxiv.org/api/query?search_query=abs%3A%22self-evolving%",
-   "self-modifying: HTTP 429 https://export.arxiv.org/api/query?search_query=abs%3A%22self-modifying"
-  ]
+  "errors": []
  },
  "regressed": false,
- "secs": 476.4,
- "at_utc": "2026-12-14T02:47:08Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49199782011"
+ "secs": 47.2,
+ "at_utc": "2026-12-15T08:56:54Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
 }
