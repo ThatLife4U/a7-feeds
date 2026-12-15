@@ -2,108 +2,108 @@
  "source": "s2_citations",
  "cadence": "weekly",
  "status": "ok",
- "n": 62,
- "prev_n": 59,
+ "n": 54,
+ "prev_n": 62,
  "error": null,
  "first_run": false,
  "n_changes": 19,
  "changes": [
   {
    "kind": "citations",
-   "key": "2210.03629",
-   "delta": 57,
-   "to": 14969
-  },
-  {
-   "kind": "citations",
    "key": "2303.11366",
-   "delta": 28,
-   "to": 7307
-  },
-  {
-   "kind": "citations",
-   "key": "2302.04761",
-   "delta": 24,
-   "to": 7124
-  },
-  {
-   "kind": "citations",
-   "key": "2405.15793",
-   "delta": 17,
-   "to": 2819
-  },
-  {
-   "kind": "citations",
-   "key": "2305.16291",
-   "delta": 17,
-   "to": 3121
+   "delta": 141,
+   "to": 7448
   },
   {
    "kind": "citations",
    "key": "2310.06770",
-   "delta": 16,
-   "to": 5369
+   "delta": 127,
+   "to": 5496
   },
   {
    "kind": "citations",
-   "key": "2310.08560",
-   "delta": 15,
-   "to": 2061
+   "key": "2405.15793",
+   "delta": 109,
+   "to": 2928
+  },
+  {
+   "kind": "citations",
+   "key": "2302.04761",
+   "delta": 101,
+   "to": 7225
+  },
+  {
+   "kind": "citations",
+   "key": "2305.16291",
+   "delta": 78,
+   "to": 3199
   },
   {
    "kind": "citations",
    "key": "2406.12045",
-   "delta": 13,
-   "to": 1986
-  },
-  {
-   "kind": "citations",
-   "key": "2305.10601",
-   "delta": 11,
-   "to": 5560
+   "delta": 73,
+   "to": 2059
   },
   {
    "kind": "citations",
    "key": "2308.08155",
-   "delta": 10,
-   "to": 3497
+   "delta": 71,
+   "to": 3568
+  },
+  {
+   "kind": "citations",
+   "key": "2310.08560",
+   "delta": 70,
+   "to": 2131
   },
   {
    "kind": "citations",
    "key": "2307.13854",
-   "delta": 8,
-   "to": 2696
+   "delta": 59,
+   "to": 2755
   },
   {
    "kind": "citations",
-   "key": "2407.16741",
-   "delta": 6,
-   "to": 1493
-  },
-  {
-   "kind": "citations",
-   "key": "2308.03688",
-   "delta": 4,
-   "to": 1789
-  },
-  {
-   "kind": "citations",
-   "key": "2303.17760",
-   "delta": 3,
-   "to": 2301
+   "key": "2305.10601",
+   "delta": 54,
+   "to": 5614
   },
   {
    "kind": "citations",
    "key": "2404.07972",
-   "delta": 3,
-   "to": 1663
+   "delta": 49,
+   "to": 1712
+  },
+  {
+   "kind": "citations",
+   "key": "2407.16741",
+   "delta": 35,
+   "to": 1528
+  },
+  {
+   "kind": "citations",
+   "key": "2308.03688",
+   "delta": 29,
+   "to": 1818
+  },
+  {
+   "kind": "citations",
+   "key": "2303.17760",
+   "delta": 29,
+   "to": 2330
+  },
+  {
+   "kind": "citations",
+   "key": "2402.01030",
+   "delta": 25,
+   "to": 876
   }
  ],
  "extra": {
   "queried": 62
  },
  "regressed": false,
- "secs": 50.6,
- "at_utc": "2026-12-08T02:38:39Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/47972362059"
+ "secs": 50.4,
+ "at_utc": "2026-12-15T10:21:51Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49517490896"
 }

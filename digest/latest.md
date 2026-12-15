@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-15T10:17:59Z
+# a7-feeds digest 2026-12-15T10:21:52Z
 
 Sources ok: 27/27
 
@@ -6,7 +6,7 @@ Sources ok: 27/27
 |---|---|---|---|---|---|---|
 | aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-15T08:55:21Z |
 | cisa_kev | daily | ok | 60 | 62 | 0 | 2026-12-15T08:56:07Z |
-| epoch_models | weekly | ok | 1103 | 1103 | 0 | 2026-12-08T02:38:40Z |
+| epoch_models | weekly | ok | 1104 | 1103 | 1 | 2026-12-15T10:21:51Z |
 | gh_repos | daily | ok | 45 | 45 | 53 | 2026-12-15T08:55:59Z |
 | hf_agent_models | daily | ok | 160 | 157 | 42 | 2026-12-15T08:56:00Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 76 | 2026-12-15T08:56:00Z |
@@ -22,17 +22,19 @@ Sources ok: 27/27
 | lmarena_extra | daily | ok | 582 | 582 | 0 | 2026-12-15T08:56:06Z |
 | lobsters | 6h | ok | 50 | 50 | 2 | 2026-12-14T14:26:57Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-15T08:56:04Z |
-| openreview | weekly | ok | 300 | 300 | 3 | 2026-12-08T02:38:41Z |
+| openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 470 | 466 | 24 | 2026-12-15T08:55:21Z |
 | pypi | daily | ok | 27 | 27 | 3 | 2026-12-15T08:56:02Z |
 | rsi_arxiv | daily | ok | 175 | 146 | 37 | 2026-12-15T08:56:54Z |
 | rsi_benchmarks | daily | ok | 65 | 65 | 0 | 2026-12-15T08:57:06Z |
 | rsi_repos | daily | ok | 15 | 15 | 5 | 2026-12-15T08:57:06Z |
-| s2_citations | weekly | ok | 62 | 59 | 19 | 2026-12-08T02:38:39Z |
+| s2_citations | weekly | ok | 54 | 62 | 19 | 2026-12-15T10:21:51Z |
 | security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-15T10:17:59Z |
 | swebench | daily | ok | 323 | 323 | 0 | 2026-12-15T08:55:21Z |
 
 ## Top changes
+### epoch_models
+- {"kind": "new", "key": "Beam 1.0|Reflection", "train_flop": "3.2844e+24"}
 ### gh_repos
 - {"kind": "release", "key": "langchain-ai/langgraph", "from": "1.3.3", "to": "checkpointconformance==0.0.3"}
 - {"kind": "release", "key": "langchain-ai/langchain", "from": "langchain-openai==1.8.9", "to": "langchain==1.7.0"}
@@ -98,10 +100,6 @@ Sources ok: 27/27
 - {"kind": "moved", "key": "@langchain/core", "from": "1.5.4", "to": "1.5.5"}
 - {"kind": "moved", "key": "@langchain/langgraph", "from": "1.8.0", "to": "1.8.1"}
 - {"kind": "moved", "key": "fastmcp", "from": "4.30.26", "to": "4.30.35"}
-### openreview
-- {"kind": "new", "key": "hbhcjhNBmc", "cdate": 1746057600000}
-- {"kind": "new", "key": "D6PwC6Xogv", "cdate": 1745940234535}
-- {"kind": "new", "key": "CCDBXFONXd", "cdate": 1758806567956}
 ### openrouter
 - {"kind": "new", "key": "deepseek/deepseek-v4.1-flash-1214", "price": "0.000000018/0.0000002"}
 - {"kind": "new", "key": "deepseek/deepseek-v4.1-flash-1214:batch", "price": "0.00000005/0.0000002"}
@@ -125,11 +123,11 @@ Sources ok: 27/27
 - {"kind": "pushed", "key": "SWE-agent/SWE-agent", "at": "2026-12-14T22:56:36Z"}
 - {"kind": "pushed", "key": "SWE-agent/mini-swe-agent", "at": "2026-12-14T22:56:49Z"}
 ### s2_citations
-- {"kind": "citations", "key": "2210.03629", "delta": 57, "to": 14969}
-- {"kind": "citations", "key": "2303.11366", "delta": 28, "to": 7307}
-- {"kind": "citations", "key": "2302.04761", "delta": 24, "to": 7124}
-- {"kind": "citations", "key": "2405.15793", "delta": 17, "to": 2819}
-- {"kind": "citations", "key": "2305.16291", "delta": 17, "to": 3121}
+- {"kind": "citations", "key": "2303.11366", "delta": 141, "to": 7448}
+- {"kind": "citations", "key": "2310.06770", "delta": 127, "to": 5496}
+- {"kind": "citations", "key": "2405.15793", "delta": 109, "to": 2928}
+- {"kind": "citations", "key": "2302.04761", "delta": 101, "to": 7225}
+- {"kind": "citations", "key": "2305.16291", "delta": 78, "to": 3199}
 
 ## Skipped
 - hf_open_llm_leaderboard: Open LLM Leaderboard is archived (static since 2025); 4,576 frozen rows, no new data
