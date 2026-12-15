@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-13 23:39:03 PT",
-  "fetched_at_utc": "2026-12-14T07:39:03Z",
+  "fetched_at_pt": "2026-12-14 20:52:39 PT",
+  "fetched_at_utc": "2026-12-15T04:52:39Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -30,228 +30,198 @@
   "ranking": {
     "arxiv": [
       {
-        "id": "2612.19026v1",
-        "title": "A$\u03c4$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-        "url": "http://arxiv.org/abs/2612.19026v1",
-        "score": 4.5,
-        "terms": [
-          "agent_evals:benchmark",
-          "multi_agent:multi-agent",
-          "time_horizon:long-horizon"
-        ],
-        "published": "2026-12-11T18:58:44Z"
-      },
-      {
-        "id": "2612.19031v1",
-        "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-        "url": "http://arxiv.org/abs/2612.19031v1",
+        "id": "2612.20811v1",
+        "title": "Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding",
+        "url": "http://arxiv.org/abs/2612.20811v1",
         "score": 2.5,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "published": "2026-12-11T18:59:07Z"
+        "published": "2026-12-13T14:29:13Z"
       },
       {
-        "id": "2612.19034v1",
-        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-        "url": "http://arxiv.org/abs/2612.19034v1",
+        "id": "2612.20816v1",
+        "title": "Budgeted Guidance Refresh Control: A Paired Throughput--Call Study in Lifelong Multi-Agent Path Finding",
+        "url": "http://arxiv.org/abs/2612.20816v1",
         "score": 2.5,
         "terms": [
-          "time_horizon:long-horizon"
+          "multi_agent:multi-agent"
         ],
-        "published": "2026-12-11T18:59:41Z"
+        "published": "2026-12-13T14:35:45Z"
       },
       {
-        "id": "2612.18928v1",
-        "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
-        "url": "http://arxiv.org/abs/2612.18928v1",
+        "id": "2612.20864v1",
+        "title": "EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video",
+        "url": "http://arxiv.org/abs/2612.20864v1",
         "score": 2.0,
-        "terms": [
-          "harness:orchestration"
-        ],
-        "published": "2026-12-11T18:01:24Z"
-      },
-      {
-        "id": "2612.19018v1",
-        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-        "url": "http://arxiv.org/abs/2612.19018v1",
-        "score": 2.0,
-        "terms": [
-          "harness:context engineering"
-        ],
-        "published": "2026-12-11T18:56:09Z"
-      },
-      {
-        "id": "2612.19022v1",
-        "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
-        "url": "http://arxiv.org/abs/2612.19022v1",
-        "score": 2.0,
-        "terms": [
-          "harness:harness"
-        ],
-        "published": "2026-12-11T18:57:36Z"
-      },
-      {
-        "id": "2612.18946v1",
-        "title": "Text Preprocessing for Red Teaming of Large Language Models",
-        "url": "http://arxiv.org/abs/2612.18946v1",
-        "score": 1.0,
-        "terms": [
-          "mcp_security:jailbreak"
-        ],
-        "published": "2026-12-11T18:14:38Z"
-      },
-      {
-        "id": "2612.18954v1",
-        "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
-        "url": "http://arxiv.org/abs/2612.18954v1",
-        "score": 1.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-11T18:20:30Z"
+        "published": "2026-12-13T15:19:52Z"
       },
       {
-        "id": "2612.19037v1",
-        "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-        "url": "http://arxiv.org/abs/2612.19037v1",
-        "score": 1.0,
+        "id": "2612.20965v1",
+        "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions",
+        "url": "http://arxiv.org/abs/2612.20965v1",
+        "score": 2.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-11T18:59:57Z"
+        "published": "2026-12-13T16:56:24Z"
       },
       {
-        "id": "2612.18879v1",
-        "title": "Control Flow Trace Recording for Debugging, Testing, and Partial Verification (extended version)",
-        "url": "http://arxiv.org/abs/2612.18879v1",
+        "id": "2612.20809v1",
+        "title": "Replication-Free Risk-Averse Bayesian Optimization via Disentangled Uncertainty Learning",
+        "url": "http://arxiv.org/abs/2612.20809v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-11T17:27:38Z"
+        "published": "2026-12-13T14:27:45Z"
+      },
+      {
+        "id": "2612.20814v1",
+        "title": "Improving Autoencoder Performance on Sparse Binary Data through Sparsity-Aware Loss Functions",
+        "url": "http://arxiv.org/abs/2612.20814v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-13T14:32:11Z"
+      },
+      {
+        "id": "2612.20815v1",
+        "title": "PATRONUS: Decoupling RISC-V Confidential VMs from the Hypervisor via Secure Domain Resource Management",
+        "url": "http://arxiv.org/abs/2612.20815v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-13T14:33:58Z"
+      },
+      {
+        "id": "2612.20818v1",
+        "title": "Evaluation Framework of Mathematical Reasoning in Vision and Language Models",
+        "url": "http://arxiv.org/abs/2612.20818v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-13T14:37:53Z"
+      },
+      {
+        "id": "2612.20819v1",
+        "title": "Convolution-Based Aggregation of Heat Predictions for Speedway Match Forecasting",
+        "url": "http://arxiv.org/abs/2612.20819v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-13T14:38:32Z"
+      },
+      {
+        "id": "2612.20823v1",
+        "title": "SPL: Secure Passive Localization from Timed Ranging Exchanges",
+        "url": "http://arxiv.org/abs/2612.20823v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-13T14:41:05Z"
       }
     ],
     "hf_papers": [
       {
-        "id": "2612.15230",
-        "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-        "url": "https://huggingface.co/papers/2612.15230",
-        "score": 7.5,
-        "terms": [
-          "harness:harness",
-          "self_improvement:self-improv|recursive self"
-        ],
-        "upvotes": 37
-      },
-      {
         "id": "2612.13193",
         "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
         "url": "https://huggingface.co/papers/2612.13193",
-        "score": 4.5,
+        "score": 4.85,
         "terms": [
           "harness:harness",
           "self_improvement:rsi"
         ],
-        "upvotes": 10
+        "upvotes": 17
       },
       {
-        "id": "2612.14114",
-        "title": "Preserving Task Principles in Recursive Self-Play",
-        "url": "https://huggingface.co/papers/2612.14114",
-        "score": 4.2,
+        "id": "2612.18769",
+        "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+        "url": "https://huggingface.co/papers/2612.18769",
+        "score": 4.85,
         "terms": [
-          "self_improvement:recursive self|self-play"
+          "self_improvement:self-improv|recursive self|rsi"
+        ],
+        "upvotes": 17
+      },
+      {
+        "id": "2612.18192",
+        "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+        "url": "https://huggingface.co/papers/2612.18192",
+        "score": 3.867,
+        "terms": [
+          "self_improvement:co-evolution",
+          "time_horizon:long-horizon"
         ],
         "upvotes": 4
       },
       {
-        "id": "2612.18043",
-        "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
-        "url": "https://huggingface.co/papers/2612.18043",
-        "score": 4.1,
+        "id": "2612.16826",
+        "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+        "url": "https://huggingface.co/papers/2612.16826",
+        "score": 2.15,
         "terms": [
-          "self_improvement:self-improv|recursive self"
+          "agent_evals:benchmark"
         ],
-        "upvotes": 2
+        "upvotes": 3
       },
       {
-        "id": "2612.18167",
-        "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
-        "url": "https://huggingface.co/papers/2612.18167",
-        "score": 2.1,
+        "id": "2612.03355",
+        "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+        "url": "https://huggingface.co/papers/2612.03355",
+        "score": 2.117,
         "terms": [
-          "self_improvement:self-evolv"
+          "multi_agent:multi-agent"
         ],
-        "upvotes": 2
+        "upvotes": 9
       },
       {
-        "id": "2611.40844",
-        "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
-        "url": "https://huggingface.co/papers/2611.40844",
-        "score": 2.067,
-        "terms": [
-          "time_horizon:long-horizon"
-        ],
-        "upvotes": 8
-      },
-      {
-        "id": "2612.12533",
-        "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
-        "url": "https://huggingface.co/papers/2612.12533",
-        "score": 1.867,
-        "terms": [
-          "tool_use:tool use"
-        ],
-        "upvotes": 4
-      },
-      {
-        "id": "2612.14598",
-        "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
-        "url": "https://huggingface.co/papers/2612.14598",
-        "score": 1.717,
-        "terms": [
-          "time_horizon:long-horizon"
-        ],
+        "id": "2612.02471",
+        "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+        "url": "https://huggingface.co/papers/2612.02471",
+        "score": 0.0,
+        "terms": [],
         "upvotes": 1
       },
       {
-        "id": "2612.08451",
-        "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-        "url": "https://huggingface.co/papers/2612.08451",
-        "score": 1.533,
-        "terms": [
-          "memory:agent memory"
-        ],
-        "upvotes": 4
-      },
-      {
-        "id": "2609.38492",
-        "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
-        "url": "https://huggingface.co/papers/2609.38492",
+        "id": "2612.03212",
+        "title": "Not Where You Think: Which Steps Matter to Robot Policies",
+        "url": "https://huggingface.co/papers/2612.03212",
         "score": 0.0,
         "terms": [],
-        "upvotes": 3
+        "upvotes": 1
+      },
+      {
+        "id": "2612.09104",
+        "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+        "url": "https://huggingface.co/papers/2612.09104",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
+      },
+      {
+        "id": "2612.09384",
+        "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+        "url": "https://huggingface.co/papers/2612.09384",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 15
+      },
+      {
+        "id": "2612.10413",
+        "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+        "url": "https://huggingface.co/papers/2612.10413",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 28
       }
     ],
     "github_trending": [
       {
-        "id": "liebridunin1973/meshmuse",
-        "title": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-        "url": "https://github.com/liebridunin1973/meshmuse",
-        "score": 1.949,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 1450
-      },
-      {
         "id": "51bodila/awesome-chatgpt-trading",
         "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading",
         "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-        "score": 1.734,
+        "score": 1.743,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1007
+        "stars": 1077
       },
       {
         "id": "51bodila/all-uncensored-ai",
@@ -259,7 +229,7 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "score": 0.0,
         "terms": [],
-        "stars": 6386
+        "stars": 6709
       },
       {
         "id": "51bodila/quant-trading-math",
@@ -267,7 +237,7 @@
         "url": "https://github.com/51bodila/quant-trading-math",
         "score": 0.0,
         "terms": [],
-        "stars": 3831
+        "stars": 3902
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -275,15 +245,23 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 2144
+        "stars": 2474
+      },
+      {
+        "id": "Jaksenc/icon-design",
+        "title": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+        "url": "https://github.com/Jaksenc/icon-design",
+        "score": 0.0,
+        "terms": [],
+        "stars": 832
       },
       {
         "id": "Misakago/langcore-live2d-studio",
-        "title": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "title": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
         "url": "https://github.com/Misakago/langcore-live2d-studio",
         "score": 0.0,
         "terms": [],
-        "stars": 3159
+        "stars": 3335
       },
       {
         "id": "QwenLM/Qwen-SVG",
@@ -291,7 +269,7 @@
         "url": "https://github.com/QwenLM/Qwen-SVG",
         "score": 0.0,
         "terms": [],
-        "stars": 3153
+        "stars": 3277
       },
       {
         "id": "RitOnchain/awesome-claude-trading",
@@ -299,7 +277,7 @@
         "url": "https://github.com/RitOnchain/awesome-claude-trading",
         "score": 0.0,
         "terms": [],
-        "stars": 4537
+        "stars": 4594
       },
       {
         "id": "RitOnchain/awesome-free-ai-apis",
@@ -307,15 +285,15 @@
         "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
         "score": 0.0,
         "terms": [],
-        "stars": 2775
+        "stars": 2874
       },
       {
-        "id": "Rover1218/PixelPerch",
-        "title": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-        "url": "https://github.com/Rover1218/PixelPerch",
+        "id": "ShintoKosei/Opusetta",
+        "title": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+        "url": "https://github.com/ShintoKosei/Opusetta",
         "score": 0.0,
         "terms": [],
-        "stars": 872
+        "stars": 924
       }
     ]
   },

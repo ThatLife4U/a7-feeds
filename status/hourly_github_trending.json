@@ -6,40 +6,35 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 5,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "mikutyan4/P-Accept",
-   "title": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture v"
+   "key": "philschmidd/veyra-wallet",
+   "title": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architectur"
   },
   {
    "kind": "new",
-   "key": "Rover1218/PixelPerch",
-   "title": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, wri"
+   "key": "huami1314/Facet",
+   "title": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"
   },
   {
    "kind": "new",
-   "key": "ShintoKosei/Opusetta",
-   "title": "LSPosed (API 102) Device Region & Environment Guard Module for Android"
+   "key": "Jaksenc/icon-design",
+   "title": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
   },
   {
    "kind": "new",
-   "key": "erick-hj010/vpngate-auto-sub",
-   "title": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班"
-  },
-  {
-   "kind": "new",
-   "key": "bunnymarcus/nano-banana-3-api",
-   "title": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers,"
+   "key": "zhenbai123/GPT-code-video-skills",
+   "title": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   }
  ],
  "extra": {
-  "n_new": 5,
-  "rolling_72h": 39
+  "n_new": 4,
+  "rolling_72h": 40
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-14T07:39:08Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49236985185"
+ "at_utc": "2026-12-15T04:52:43Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49466469744"
 }

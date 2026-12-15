@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-14T14:26:58Z
+# a7-feeds digest 2026-12-15T04:52:44Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-14T02:39:10Z |
 | hf_trending | daily | ok | 90 | 90 | 7 | 2026-12-14T02:39:03Z |
 | hn | 6h | ok | 12 | 6 | 9 | 2026-12-14T14:26:56Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-14T07:39:08Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-14T07:39:08Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 24 | 2026-12-14T07:39:08Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-14T07:39:08Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-15T04:52:43Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2026-12-15T04:52:43Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 35 | 2026-12-15T04:52:43Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-15T04:52:43Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-14T14:26:58Z |
 | lmarena | daily | ok | 421 | 420 | 59 | 2026-12-14T02:38:28Z |
 | lmarena_extra | daily | ok | 582 | 579 | 173 | 2026-12-14T02:39:11Z |
@@ -60,23 +60,22 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50882583", "points": 49, "title": "Kaiser nurses set to strike over AI"}
 - {"kind": "new", "key": "50888819", "points": 24, "title": "AI Is Not Intelligent"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.19037v1", "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images"}
-- {"kind": "new", "key": "2612.19034v1", "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"}
-- {"kind": "new", "key": "2612.19031v1", "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems"}
-- {"kind": "new", "key": "2612.19030v1", "title": "EigenMark : Robust and Undetectable Image Watermarking"}
-- {"kind": "new", "key": "2612.19029v1", "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs"}
+- {"kind": "new", "key": "2612.20965v1", "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perception"}
+- {"kind": "new", "key": "2612.20963v1", "title": "Dust: Small Open Models That Write 3D Assets as Code"}
+- {"kind": "new", "key": "2612.20962v1", "title": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model"}
+- {"kind": "new", "key": "2612.20960v1", "title": "Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection"}
+- {"kind": "new", "key": "2612.20952v1", "title": "GlassVM: Negotiated and Bounded Experimental Evidence for Heterogeneous Virtual Machines"}
 ### hourly_github_trending
-- {"kind": "new", "key": "mikutyan4/P-Accept", "title": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture v"}
-- {"kind": "new", "key": "Rover1218/PixelPerch", "title": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, wri"}
-- {"kind": "new", "key": "ShintoKosei/Opusetta", "title": "LSPosed (API 102) Device Region & Environment Guard Module for Android"}
-- {"kind": "new", "key": "erick-hj010/vpngate-auto-sub", "title": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班"}
-- {"kind": "new", "key": "bunnymarcus/nano-banana-3-api", "title": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers,"}
+- {"kind": "new", "key": "philschmidd/veyra-wallet", "title": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architectur"}
+- {"kind": "new", "key": "huami1314/Facet", "title": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"}
+- {"kind": "new", "key": "Jaksenc/icon-design", "title": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."}
+- {"kind": "new", "key": "zhenbai123/GPT-code-video-skills", "title": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.17741", "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"}
-- {"kind": "new", "key": "2612.16318", "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence"}
-- {"kind": "new", "key": "2612.18226", "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information"}
-- {"kind": "new", "key": "2612.16368", "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation"}
-- {"kind": "new", "key": "2612.14829", "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents"}
+- {"kind": "new", "key": "2612.18192", "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks"}
+- {"kind": "new", "key": "2612.20369", "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models"}
+- {"kind": "new", "key": "2612.20272", "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models"}
+- {"kind": "new", "key": "2612.20174", "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing"}
+- {"kind": "new", "key": "2612.20156", "title": "Irodori-TTS v5 Technical Report"}
 ### lmarena
 - {"kind": "new", "key": "agent|GPT-6.3 Astra (Max)", "rank": 2}
 - {"kind": "moved", "key": "agent|Claude Opus 5.5 (Max)", "from": 2, "to": 3}

@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 24,
+ "n_changes": 35,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.17741",
-   "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions"
+   "key": "2612.18192",
+   "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks"
   },
   {
    "kind": "new",
-   "key": "2612.16318",
-   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence"
+   "key": "2612.20369",
+   "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models"
   },
   {
    "kind": "new",
-   "key": "2612.18226",
-   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information"
+   "key": "2612.20272",
+   "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models"
   },
   {
    "kind": "new",
-   "key": "2612.16368",
-   "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation"
+   "key": "2612.20174",
+   "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing"
   },
   {
    "kind": "new",
-   "key": "2612.14829",
-   "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents"
+   "key": "2612.20156",
+   "title": "Irodori-TTS v5 Technical Report"
   },
   {
    "kind": "new",
-   "key": "2612.09384",
-   "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow"
+   "key": "2612.16507",
+   "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models"
   },
   {
    "kind": "new",
-   "key": "2612.13193",
-   "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents"
+   "key": "2612.20313",
+   "title": "NexTron: Next-Generation Training Engine for Frontier Models"
   },
   {
    "kind": "new",
-   "key": "2612.17179",
-   "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking"
+   "key": "2612.19433",
+   "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems"
   },
   {
    "kind": "new",
-   "key": "2612.16349",
-   "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion"
+   "key": "2612.19038",
+   "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild"
   },
   {
    "kind": "new",
-   "key": "2612.18943",
-   "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model"
+   "key": "2612.17324",
+   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
   }
  ],
  "extra": {
-  "n_new": 24,
-  "rolling_72h": 76
+  "n_new": 35,
+  "rolling_72h": 109
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-14T07:39:08Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49236985185"
+ "at_utc": "2026-12-15T04:52:43Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49466469744"
 }

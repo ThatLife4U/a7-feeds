@@ -10,61 +10,61 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.19037v1",
-   "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images"
+   "key": "2612.20965v1",
+   "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perception"
   },
   {
    "kind": "new",
-   "key": "2612.19034v1",
-   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
+   "key": "2612.20963v1",
+   "title": "Dust: Small Open Models That Write 3D Assets as Code"
   },
   {
    "kind": "new",
-   "key": "2612.19031v1",
-   "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems"
+   "key": "2612.20962v1",
+   "title": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model"
   },
   {
    "kind": "new",
-   "key": "2612.19030v1",
-   "title": "EigenMark : Robust and Undetectable Image Watermarking"
+   "key": "2612.20960v1",
+   "title": "Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection"
   },
   {
    "kind": "new",
-   "key": "2612.19029v1",
-   "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs"
+   "key": "2612.20952v1",
+   "title": "GlassVM: Negotiated and Bounded Experimental Evidence for Heterogeneous Virtual Machines"
   },
   {
    "kind": "new",
-   "key": "2612.19027v1",
-   "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models"
+   "key": "2612.20951v1",
+   "title": "AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control"
   },
   {
    "kind": "new",
-   "key": "2612.19026v1",
-   "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies"
+   "key": "2612.20946v1",
+   "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation"
   },
   {
    "kind": "new",
-   "key": "2612.19022v1",
-   "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics"
+   "key": "2612.20941v1",
+   "title": "TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation"
   },
   {
    "kind": "new",
-   "key": "2612.19021v1",
-   "title": "Individualized predictive uncertainty via distributional random forests"
+   "key": "2612.20932v1",
+   "title": "Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap"
   },
   {
    "kind": "new",
-   "key": "2612.19018v1",
-   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
+   "key": "2612.20929v1",
+   "title": "SenZea: Decoding wearable physiological signatures of health deterioration in the elderly"
   }
  ],
  "extra": {
   "n_new": 40,
-  "rolling_72h": 80
+  "rolling_72h": 120
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-14T07:39:08Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49236985185"
+ "at_utc": "2026-12-15T04:52:43Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49466469744"
 }
