@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-15T10:21:52Z
+# a7-feeds digest 2026-12-15T14:07:08Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 76 | 2026-12-15T08:56:00Z |
 | hf_lab_models | daily | ok | 122 | 122 | 3 | 2026-12-15T08:56:05Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-15T08:56:00Z |
-| hn | 6h | ok | 12 | 6 | 9 | 2026-12-14T14:26:56Z |
+| hn | 6h | ok | 16 | 12 | 16 | 2026-12-15T14:07:06Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-15T04:52:43Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2026-12-15T04:52:43Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 35 | 2026-12-15T04:52:43Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-15T04:52:43Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-14T14:26:58Z |
+| lab_blogs | 6h | ok | 75 | 75 | 9 | 2026-12-15T14:07:08Z |
 | lmarena | daily | ok | 421 | 421 | 100 | 2026-12-15T08:55:22Z |
 | lmarena_extra | daily | ok | 582 | 582 | 0 | 2026-12-15T08:56:06Z |
-| lobsters | 6h | ok | 50 | 50 | 2 | 2026-12-14T14:26:57Z |
+| lobsters | 6h | ok | 52 | 50 | 3 | 2026-12-15T14:07:06Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-15T08:56:04Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 470 | 466 | 24 | 2026-12-15T08:55:21Z |
@@ -64,11 +64,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|SALT-NLP/SWE-chat", "pos": 56}
 - {"kind": "new", "key": "spaces|facebook/grog3d", "pos": 79}
 ### hn
-- {"kind": "new", "key": "50883914", "points": 536, "title": "Young viewers are losing interest in AI-made content"}
-- {"kind": "new", "key": "50889013", "points": 429, "title": "DeepSeek-v4.1-Flash-1214"}
-- {"kind": "new", "key": "50888693", "points": 54, "title": "DeepSeek-v4.1-Flash-1214 weights are out"}
-- {"kind": "new", "key": "50882583", "points": 49, "title": "Kaiser nurses set to strike over AI"}
-- {"kind": "new", "key": "50888819", "points": 24, "title": "AI Is Not Intelligent"}
+- {"kind": "new", "key": "50890747", "points": 643, "title": "Ask HN: How do you deal with AI anxiety?"}
+- {"kind": "new", "key": "50893169", "points": 580, "title": "Gemini Agent"}
+- {"kind": "new", "key": "50894420", "points": 243, "title": "Wait till AI turns its attention to papers in the humanities and social sciences"}
+- {"kind": "new", "key": "50891904", "points": 134, "title": "LLM Memory Calculator"}
+- {"kind": "new", "key": "50899093", "points": 125, "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.20965v1", "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perception"}
 - {"kind": "new", "key": "2612.20963v1", "title": "Dust: Small Open Models That Write 3D Assets as Code"}
@@ -86,6 +86,12 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.20272", "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models"}
 - {"kind": "new", "key": "2612.20174", "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing"}
 - {"kind": "new", "key": "2612.20156", "title": "Irodori-TTS v5 Technical Report"}
+### lab_blogs
+- {"kind": "new", "key": "https://huggingface.co/blog/ibm-research/programmatic-inference", "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs", "lab": "huggingface"}
+- {"kind": "new", "key": "https://openai.com/index/norad-tracks-santa-2026", "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/index/meet-skydive", "title": "Meet Skydive", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/index/is-insurance-the-answer", "title": "Is insurance the answer?", "lab": "openai"}
+- {"kind": "new", "key": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/", "title": "What Should Companies Invest in When AI Models Keep Getting Better?", "lab": "nvidia"}
 ### lmarena
 - {"kind": "new", "key": "webdev|GPT-6.3 Astra (Max)", "rank": 1}
 - {"kind": "moved", "key": "webdev|Claude Opus 5.5 (Max)", "from": 1, "to": 2}
@@ -93,8 +99,9 @@ Sources ok: 27/27
 - {"kind": "moved", "key": "webdev|GPT-6.2 Astra (Max)", "from": 3, "to": 4}
 - {"kind": "moved", "key": "webdev|Claude Sonnet 5.5 (xHigh)", "from": 4, "to": 5}
 ### lobsters
-- {"kind": "new", "key": "bbxemn", "score": 7}
-- {"kind": "new", "key": "byrvks", "score": 36}
+- {"kind": "new", "key": "jtfdpl", "score": 3}
+- {"kind": "new", "key": "3dxee8", "score": 65}
+- {"kind": "new", "key": "o0mw1w", "score": 13}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.346", "to": "2.1.347"}
 - {"kind": "moved", "key": "@langchain/core", "from": "1.5.4", "to": "1.5.5"}

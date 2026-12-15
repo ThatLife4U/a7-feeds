@@ -2,70 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 12,
- "prev_n": 6,
+ "n": 16,
+ "prev_n": 12,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 16,
  "changes": [
   {
    "kind": "new",
-   "key": "50883914",
-   "points": 536,
-   "title": "Young viewers are losing interest in AI-made content"
+   "key": "50890747",
+   "points": 643,
+   "title": "Ask HN: How do you deal with AI anxiety?"
   },
   {
    "kind": "new",
-   "key": "50889013",
-   "points": 429,
-   "title": "DeepSeek-v4.1-Flash-1214"
+   "key": "50893169",
+   "points": 580,
+   "title": "Gemini Agent"
   },
   {
    "kind": "new",
-   "key": "50888693",
-   "points": 54,
-   "title": "DeepSeek-v4.1-Flash-1214 weights are out"
+   "key": "50894420",
+   "points": 243,
+   "title": "Wait till AI turns its attention to papers in the humanities and social sciences"
   },
   {
    "kind": "new",
-   "key": "50882583",
-   "points": 49,
-   "title": "Kaiser nurses set to strike over AI"
+   "key": "50891904",
+   "points": 134,
+   "title": "LLM Memory Calculator"
   },
   {
    "kind": "new",
-   "key": "50888819",
-   "points": 24,
-   "title": "AI Is Not Intelligent"
+   "key": "50899093",
+   "points": 125,
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs"
   },
   {
    "kind": "new",
-   "key": "50883720",
-   "points": 20,
-   "title": "AI boom drives record rise in computer prices"
+   "key": "50892628",
+   "points": 120,
+   "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets"
   },
   {
    "kind": "new",
-   "key": "50888828",
+   "key": "50899739",
+   "points": 102,
+   "title": "Brazil's Nubank will provide an MCP server for AI agents"
+  },
+  {
+   "kind": "new",
+   "key": "50891739",
+   "points": 72,
+   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
+  },
+  {
+   "kind": "new",
+   "key": "50897003",
+   "points": 35,
+   "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements"
+  },
+  {
+   "kind": "new",
+   "key": "50891403",
+   "points": 32,
+   "title": "Anthropic boss says 'we don't know how' AI models work"
+  },
+  {
+   "kind": "new",
+   "key": "50897446",
+   "points": 30,
+   "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company"
+  },
+  {
+   "kind": "new",
+   "key": "50897796",
+   "points": 29,
+   "title": "Google suspends work with AI data labeling startup Mercor"
+  },
+  {
+   "kind": "new",
+   "key": "50901955",
+   "points": 25,
+   "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\""
+  },
+  {
+   "kind": "new",
+   "key": "50900415",
+   "points": 21,
+   "title": "Make your own phone widgets with Claude"
+  },
+  {
+   "kind": "new",
+   "key": "50893868",
    "points": 19,
-   "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio"
-  },
-  {
-   "kind": "new",
-   "key": "50884074",
-   "points": 19,
-   "title": "Companies got workers to use AI. Now they're wondering where the return is"
-  },
-  {
-   "kind": "new",
-   "key": "50888823",
-   "points": 16,
-   "title": "Opus 5.5 tops ReverseBench. Citing memorized answers to benchmarks"
+   "title": "EFF Launches Tool to Help People Take Control of AI"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.4,
- "at_utc": "2026-12-14T14:26:56Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49308905238"
+ "at_utc": "2026-12-15T14:07:06Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49558795462"
 }
