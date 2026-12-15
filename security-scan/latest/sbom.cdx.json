@@ -6,16 +6,16 @@
   {
    "type": "library",
    "name": "langchain",
-   "version": "1.6.0",
-   "purl": "pkg:pypi/langchain@1.6.0",
-   "bom-ref": "pkg:pypi/langchain@1.6.0"
+   "version": "1.7.0",
+   "purl": "pkg:pypi/langchain@1.7.0",
+   "bom-ref": "pkg:pypi/langchain@1.7.0"
   },
   {
    "type": "library",
    "name": "langchain-core",
-   "version": "1.9.4",
-   "purl": "pkg:pypi/langchain-core@1.9.4",
-   "bom-ref": "pkg:pypi/langchain-core@1.9.4"
+   "version": "1.9.5",
+   "purl": "pkg:pypi/langchain-core@1.9.5",
+   "bom-ref": "pkg:pypi/langchain-core@1.9.5"
   },
   {
    "type": "library",
@@ -90,9 +90,9 @@
   {
    "type": "library",
    "name": "agno",
-   "version": "3.3.3",
-   "purl": "pkg:pypi/agno@3.3.3",
-   "bom-ref": "pkg:pypi/agno@3.3.3"
+   "version": "3.3.4",
+   "purl": "pkg:pypi/agno@3.3.4",
+   "bom-ref": "pkg:pypi/agno@3.3.4"
   },
   {
    "type": "library",
@@ -104,9 +104,9 @@
   {
    "type": "library",
    "name": "litellm",
-   "version": "1.113.4",
-   "purl": "pkg:pypi/litellm@1.113.4",
-   "bom-ref": "pkg:pypi/litellm@1.113.4"
+   "version": "1.113.5",
+   "purl": "pkg:pypi/litellm@1.113.5",
+   "bom-ref": "pkg:pypi/litellm@1.113.5"
   },
   {
    "type": "library",
@@ -244,9 +244,9 @@
   {
    "type": "library",
    "name": "@anthropic-ai/claude-code",
-   "version": "2.1.346",
-   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.346",
-   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.346"
+   "version": "2.1.347",
+   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.347",
+   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.347"
   },
   {
    "type": "library",
@@ -293,30 +293,30 @@
   {
    "type": "library",
    "name": "langchain",
-   "version": "1.6.11",
-   "purl": "pkg:npm/langchain@1.6.11",
-   "bom-ref": "pkg:npm/langchain@1.6.11"
+   "version": "1.6.12",
+   "purl": "pkg:npm/langchain@1.6.12",
+   "bom-ref": "pkg:npm/langchain@1.6.12"
   },
   {
    "type": "library",
    "name": "@langchain/core",
-   "version": "1.5.4",
-   "purl": "pkg:npm/%40langchain/core@1.5.4",
-   "bom-ref": "pkg:npm/%40langchain/core@1.5.4"
+   "version": "1.5.5",
+   "purl": "pkg:npm/%40langchain/core@1.5.5",
+   "bom-ref": "pkg:npm/%40langchain/core@1.5.5"
   },
   {
    "type": "library",
    "name": "@langchain/langgraph",
-   "version": "1.8.0",
-   "purl": "pkg:npm/%40langchain/langgraph@1.8.0",
-   "bom-ref": "pkg:npm/%40langchain/langgraph@1.8.0"
+   "version": "1.8.1",
+   "purl": "pkg:npm/%40langchain/langgraph@1.8.1",
+   "bom-ref": "pkg:npm/%40langchain/langgraph@1.8.1"
   },
   {
    "type": "library",
    "name": "n8n",
-   "version": "2.50.9",
-   "purl": "pkg:npm/n8n@2.50.9",
-   "bom-ref": "pkg:npm/n8n@2.50.9"
+   "version": "2.50.12",
+   "purl": "pkg:npm/n8n@2.50.12",
+   "bom-ref": "pkg:npm/n8n@2.50.12"
   },
   {
    "type": "library",
