@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-16T21:22:09Z
+# a7-feeds digest 2026-12-16T21:37:34Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-16T20:25:59Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-16T20:25:53Z |
 | hn | 6h | ok | 25 | 21 | 18 | 2026-12-16T21:12:26Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-16T12:13:01Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-16T12:13:01Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 29 | 2026-12-16T12:13:01Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-16T12:13:01Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-16T21:37:34Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-16T21:37:34Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 6 | 2026-12-16T21:37:34Z |
+| hourly_security_watch | hourly | ok | 2 | 0 | 2 | 2026-12-16T21:37:34Z |
 | lab_blogs | 6h | ok | 75 | 60 | 19 | 2026-12-16T21:12:28Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-16T20:25:08Z |
 | lmarena_extra | daily | ok | 585 | 585 | 0 | 2026-12-16T20:26:02Z |
@@ -76,18 +76,17 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50921426", "points": 465, "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"}
 - {"kind": "new", "key": "50921788", "points": 327, "title": "Allstate has been attacked almost continuously by AI tools"}
 - {"kind": "new", "key": "50920909", "points": 325, "title": "Opensky – Open-source alternative to OpenAI Skydive"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.25148v1", "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation"}
-- {"kind": "new", "key": "2612.25144v1", "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"}
-- {"kind": "new", "key": "2612.25141v1", "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards"}
-- {"kind": "new", "key": "2612.25139v1", "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"}
-- {"kind": "new", "key": "2612.25135v1", "title": "The Case for Machine Cognition"}
+### hourly_github_trending
+- {"kind": "new", "key": "lymvista/DeskDive", "title": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model "}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.21921", "title": "Fish Audio Automatic Turn Detection Technical Report"}
-- {"kind": "new", "key": "2612.20089", "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap"}
-- {"kind": "new", "key": "2612.18018", "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference"}
-- {"kind": "new", "key": "2612.20218", "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models"}
-- {"kind": "new", "key": "2612.24482", "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models"}
+- {"kind": "new", "key": "2612.25016", "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing"}
+- {"kind": "new", "key": "2612.22969", "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces"}
+- {"kind": "new", "key": "2612.25075", "title": "Theta: A Foundation Model of Neural Networks"}
+- {"kind": "new", "key": "2612.12715", "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning"}
+- {"kind": "new", "key": "2612.25078", "title": "Estimating LLM Serving Latency Near and Beyond the Training Data"}
+### hourly_security_watch
+- {"kind": "advisory", "key": "GHSA-v267-gpq6-pvhv", "title": "vllm: Oversized images can exhaust server memory and disrupt service"}
+- {"kind": "advisory", "key": "GHSA-984c-w4rc-mv87", "title": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
 - {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}

@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-16 04:12:56 PT",
-  "fetched_at_utc": "2026-12-16T12:12:56Z",
+  "fetched_at_pt": "2026-12-16 13:37:29 PT",
+  "fetched_at_utc": "2026-12-16T21:37:29Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -137,41 +137,41 @@
         "id": "2612.24800",
         "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
         "url": "https://huggingface.co/papers/2612.24800",
-        "score": 3.4,
+        "score": 3.5,
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 28
+        "upvotes": 33
       },
       {
         "id": "2612.24280",
         "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
         "url": "https://huggingface.co/papers/2612.24280",
-        "score": 1.817,
+        "score": 2.017,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "upvotes": 3
+        "upvotes": 7
       },
       {
         "id": "2612.24625",
         "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
         "url": "https://huggingface.co/papers/2612.24625",
-        "score": 1.533,
+        "score": 1.683,
         "terms": [
           "memory:long-term memory"
         ],
-        "upvotes": 4
+        "upvotes": 7
       },
       {
         "id": "2612.04978",
         "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
         "url": "https://huggingface.co/papers/2612.04978",
-        "score": 1.383,
+        "score": 1.433,
         "terms": [
           "memory:agent memory"
         ],
-        "upvotes": 1
+        "upvotes": 2
       },
       {
         "id": "2607.27955",
@@ -195,7 +195,7 @@
         "url": "https://huggingface.co/papers/2612.06975",
         "score": 0.0,
         "terms": [],
-        "upvotes": 3
+        "upvotes": 5
       },
       {
         "id": "2612.07945",
@@ -203,7 +203,7 @@
         "url": "https://huggingface.co/papers/2612.07945",
         "score": 0.0,
         "terms": [],
-        "upvotes": 1
+        "upvotes": 2
       },
       {
         "id": "2612.10446",
@@ -219,51 +219,51 @@
         "url": "https://huggingface.co/papers/2612.11004",
         "score": 0.0,
         "terms": [],
-        "upvotes": 35
+        "upvotes": 39
       }
     ],
     "github_trending": [
       {
-        "id": "hejingzhouai/geminidock",
-        "title": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-        "url": "https://github.com/hejingzhouai/geminidock",
-        "score": 3.875,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 824
-      },
-      {
         "id": "future-agi/omega",
         "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
         "url": "https://github.com/future-agi/omega",
-        "score": 3.744,
+        "score": 3.781,
         "terms": [
           "self_improvement:self-improv",
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 1082
+        "stars": 1443
+      },
+      {
+        "id": "lymvista/DeskDive",
+        "title": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "url": "https://github.com/lymvista/DeskDive",
+        "score": 2.901,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 1007
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.237,
+        "score": 2.274,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 13267
+        "stars": 17689
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
         "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading",
         "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-        "score": 1.751,
+        "score": 1.752,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1141
+        "stars": 1149
       },
       {
         "id": "51bodila/all-uncensored-ai",
@@ -271,7 +271,7 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "score": 0.0,
         "terms": [],
-        "stars": 7076
+        "stars": 7151
       },
       {
         "id": "51bodila/quant-trading-math",
@@ -279,7 +279,7 @@
         "url": "https://github.com/51bodila/quant-trading-math",
         "score": 0.0,
         "terms": [],
-        "stars": 4024
+        "stars": 4044
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -287,7 +287,7 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 2835
+        "stars": 2914
       },
       {
         "id": "Jaksenc/icon-design",
@@ -295,7 +295,7 @@
         "url": "https://github.com/Jaksenc/icon-design",
         "score": 0.0,
         "terms": [],
-        "stars": 891
+        "stars": 896
       },
       {
         "id": "Misakago/langcore-live2d-studio",
@@ -303,7 +303,7 @@
         "url": "https://github.com/Misakago/langcore-live2d-studio",
         "score": 0.0,
         "terms": [],
-        "stars": 3500
+        "stars": 3533
       },
       {
         "id": "RitOnchain/awesome-free-ai-apis",
@@ -311,13 +311,40 @@
         "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
         "score": 0.0,
         "terms": [],
-        "stars": 3020
+        "stars": 3040
       }
     ]
   },
   "security": {
-    "new_count": 0,
-    "items": [],
+    "new_count": 2,
+    "items": [
+      {
+        "source": "ghsa",
+        "kind": "watch",
+        "id": "GHSA-v267-gpq6-pvhv",
+        "cve": "CVE-2026-59719",
+        "severity": "high",
+        "packages": [
+          "vllm"
+        ],
+        "summary": "vllm: Oversized images can exhaust server memory and disrupt service",
+        "published_at": "2026-12-16T18:30:48Z",
+        "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv"
+      },
+      {
+        "source": "ghsa",
+        "kind": "watch",
+        "id": "GHSA-984c-w4rc-mv87",
+        "cve": "CVE-2026-59718",
+        "severity": "medium",
+        "packages": [
+          "vllm"
+        ],
+        "summary": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+        "published_at": "2026-12-16T18:29:17Z",
+        "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87"
+      }
+    ],
     "cold_start": false,
     "all_checks_ok": true,
     "checks": {

@@ -6,65 +6,14 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.25148v1",
-   "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25144v1",
-   "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25141v1",
-   "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25139v1",
-   "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25135v1",
-   "title": "The Case for Machine Cognition"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25133v1",
-   "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25128v1",
-   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25122v1",
-   "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25112v1",
-   "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25108v1",
-   "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
-  "rolling_72h": 200
+  "n_new": 0,
+  "rolling_72h": 160
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-16T12:13:01Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49793771277"
+ "at_utc": "2026-12-16T21:37:34Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49911050753"
 }

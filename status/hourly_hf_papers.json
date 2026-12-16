@@ -6,65 +6,45 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 29,
+ "n_changes": 6,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.21921",
-   "title": "Fish Audio Automatic Turn Detection Technical Report"
+   "key": "2612.25016",
+   "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing"
   },
   {
    "kind": "new",
-   "key": "2612.20089",
-   "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap"
+   "key": "2612.22969",
+   "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces"
   },
   {
    "kind": "new",
-   "key": "2612.18018",
-   "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference"
+   "key": "2612.25075",
+   "title": "Theta: A Foundation Model of Neural Networks"
   },
   {
    "kind": "new",
-   "key": "2612.20218",
-   "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models"
+   "key": "2612.12715",
+   "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning"
   },
   {
    "kind": "new",
-   "key": "2612.24482",
-   "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models"
+   "key": "2612.25078",
+   "title": "Estimating LLM Serving Latency Near and Beyond the Training Data"
   },
   {
    "kind": "new",
-   "key": "2612.15111",
-   "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots"
-  },
-  {
-   "kind": "new",
-   "key": "2612.24280",
-   "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows"
-  },
-  {
-   "kind": "new",
-   "key": "2612.24625",
-   "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers"
-  },
-  {
-   "kind": "new",
-   "key": "2612.24502",
-   "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding"
-  },
-  {
-   "kind": "new",
-   "key": "2612.24271",
-   "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models"
+   "key": "2612.12963",
+   "title": "WildTrack3D: Metric 3D Tracking in the Wild"
   }
  ],
  "extra": {
-  "n_new": 29,
-  "rolling_72h": 175
+  "n_new": 6,
+  "rolling_72h": 157
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-16T12:13:01Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49793771277"
+ "at_utc": "2026-12-16T21:37:34Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49911050753"
 }
