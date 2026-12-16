@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 37,
+ "n_changes": 29,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.04978",
-   "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation"
+   "key": "2612.21921",
+   "title": "Fish Audio Automatic Turn Detection Technical Report"
   },
   {
    "kind": "new",
-   "key": "2612.10446",
-   "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation"
+   "key": "2612.20089",
+   "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap"
   },
   {
    "kind": "new",
-   "key": "2612.17933",
-   "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation"
+   "key": "2612.18018",
+   "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference"
   },
   {
    "kind": "new",
-   "key": "2612.22806",
-   "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers"
+   "key": "2612.20218",
+   "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models"
   },
   {
    "kind": "new",
-   "key": "2612.18291",
-   "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL"
+   "key": "2612.24482",
+   "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models"
   },
   {
    "kind": "new",
-   "key": "2612.06975",
-   "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation"
+   "key": "2612.15111",
+   "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots"
   },
   {
    "kind": "new",
-   "key": "2612.04027",
-   "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions"
+   "key": "2612.24280",
+   "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows"
   },
   {
    "kind": "new",
-   "key": "2612.22396",
-   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds"
+   "key": "2612.24625",
+   "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers"
   },
   {
    "kind": "new",
-   "key": "2612.16641",
-   "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport"
+   "key": "2612.24502",
+   "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding"
   },
   {
    "kind": "new",
-   "key": "2612.20086",
-   "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?"
+   "key": "2612.24271",
+   "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models"
   }
  ],
  "extra": {
-  "n_new": 37,
-  "rolling_72h": 146
+  "n_new": 29,
+  "rolling_72h": 175
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-16T00:59:41Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49688567702"
+ "at_utc": "2026-12-16T12:13:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49793771277"
 }

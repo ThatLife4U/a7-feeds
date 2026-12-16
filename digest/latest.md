@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-16T08:40:54Z
+# a7-feeds digest 2026-12-16T12:13:01Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-16T05:13:01Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-16T05:12:57Z |
 | hn | 6h | ok | 21 | 16 | 21 | 2026-12-16T08:40:52Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-16T00:59:41Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 7 | 2026-12-16T00:59:41Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 37 | 2026-12-16T00:59:41Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-16T00:59:41Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-16T12:13:01Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-16T12:13:01Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 29 | 2026-12-16T12:13:01Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-16T12:13:01Z |
 | lab_blogs | 6h | ok | 60 | 75 | 9 | 2026-12-16T08:40:54Z |
 | lmarena | daily | ok | 422 | 421 | 229 | 2026-12-16T05:12:29Z |
 | lmarena_extra | daily | ok | 585 | 582 | 231 | 2026-12-16T05:13:02Z |
@@ -72,23 +72,17 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50911359", "points": 216, "title": "AI was cheap until we couldn't work without it"}
 - {"kind": "new", "key": "50906767", "points": 210, "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.22962v1", "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning"}
-- {"kind": "new", "key": "2612.22960v1", "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hys"}
-- {"kind": "new", "key": "2612.22959v1", "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"}
-- {"kind": "new", "key": "2612.22953v1", "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?"}
-- {"kind": "new", "key": "2612.22952v1", "title": "Silent Completion: What Language Models Do with Unstated Physical Premises"}
-### hourly_github_trending
-- {"kind": "new", "key": "walidboulanouar/freefall", "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."}
-- {"kind": "new", "key": "lostfnm/hotd0g", "title": ""}
-- {"kind": "new", "key": "future-agi/omega", "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"}
-- {"kind": "new", "key": "saadkamal/opensky", "title": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemin"}
-- {"kind": "new", "key": "cayden970207/nb3-pixel-character-craft", "title": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometri"}
+- {"kind": "new", "key": "2612.25148v1", "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation"}
+- {"kind": "new", "key": "2612.25144v1", "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"}
+- {"kind": "new", "key": "2612.25141v1", "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards"}
+- {"kind": "new", "key": "2612.25139v1", "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"}
+- {"kind": "new", "key": "2612.25135v1", "title": "The Case for Machine Cognition"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.04978", "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation"}
-- {"kind": "new", "key": "2612.10446", "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation"}
-- {"kind": "new", "key": "2612.17933", "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation"}
-- {"kind": "new", "key": "2612.22806", "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers"}
-- {"kind": "new", "key": "2612.18291", "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL"}
+- {"kind": "new", "key": "2612.21921", "title": "Fish Audio Automatic Turn Detection Technical Report"}
+- {"kind": "new", "key": "2612.20089", "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap"}
+- {"kind": "new", "key": "2612.18018", "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference"}
+- {"kind": "new", "key": "2612.20218", "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models"}
+- {"kind": "new", "key": "2612.24482", "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models"}
 ### lab_blogs
 - {"kind": "new", "key": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model", "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs", "l
 - {"kind": "new", "key": "https://openai.com/index/the-judgement-bubble", "title": "The judgement bubble", "lab": "openai"}

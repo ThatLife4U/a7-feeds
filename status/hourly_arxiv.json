@@ -10,61 +10,61 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.22962v1",
-   "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning"
+   "key": "2612.25148v1",
+   "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation"
   },
   {
    "kind": "new",
-   "key": "2612.22960v1",
-   "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hys"
+   "key": "2612.25144v1",
+   "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"
   },
   {
    "kind": "new",
-   "key": "2612.22959v1",
-   "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
+   "key": "2612.25141v1",
+   "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards"
   },
   {
    "kind": "new",
-   "key": "2612.22953v1",
-   "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?"
+   "key": "2612.25139v1",
+   "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"
   },
   {
    "kind": "new",
-   "key": "2612.22952v1",
-   "title": "Silent Completion: What Language Models Do with Unstated Physical Premises"
+   "key": "2612.25135v1",
+   "title": "The Case for Machine Cognition"
   },
   {
    "kind": "new",
-   "key": "2612.22951v1",
-   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
+   "key": "2612.25133v1",
+   "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions"
   },
   {
    "kind": "new",
-   "key": "2612.22939v1",
-   "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs"
+   "key": "2612.25128v1",
+   "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry"
   },
   {
    "kind": "new",
-   "key": "2612.22935v1",
-   "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching"
+   "key": "2612.25122v1",
+   "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
   },
   {
    "kind": "new",
-   "key": "2612.22933v1",
-   "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo"
+   "key": "2612.25112v1",
+   "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks"
   },
   {
    "kind": "new",
-   "key": "2612.22929v1",
-   "title": "The minimax regret of convex bandits on an interval"
+   "key": "2612.25108v1",
+   "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking"
   }
  ],
  "extra": {
   "n_new": 40,
-  "rolling_72h": 160
+  "rolling_72h": 200
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-16T00:59:41Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49688567702"
+ "at_utc": "2026-12-16T12:13:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49793771277"
 }

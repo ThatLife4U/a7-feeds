@@ -6,50 +6,14 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 7,
- "changes": [
-  {
-   "kind": "new",
-   "key": "walidboulanouar/freefall",
-   "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
-  },
-  {
-   "kind": "new",
-   "key": "lostfnm/hotd0g",
-   "title": ""
-  },
-  {
-   "kind": "new",
-   "key": "future-agi/omega",
-   "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
-  },
-  {
-   "kind": "new",
-   "key": "saadkamal/opensky",
-   "title": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemin"
-  },
-  {
-   "kind": "new",
-   "key": "cayden970207/nb3-pixel-character-craft",
-   "title": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometri"
-  },
-  {
-   "kind": "new",
-   "key": "seek0999v2/Polaris",
-   "title": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from"
-  },
-  {
-   "kind": "new",
-   "key": "hejingzhouai/geminidock",
-   "title": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 7,
-  "rolling_72h": 42
+  "n_new": 0,
+  "rolling_72h": 41
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-16T00:59:41Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49688567702"
+ "at_utc": "2026-12-16T12:13:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49793771277"
 }

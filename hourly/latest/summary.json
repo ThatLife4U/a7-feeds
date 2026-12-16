@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-15 16:59:35 PT",
-  "fetched_at_utc": "2026-12-16T00:59:35Z",
+  "fetched_at_pt": "2026-12-16 04:12:56 PT",
+  "fetched_at_utc": "2026-12-16T12:12:56Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -30,119 +30,113 @@
   "ranking": {
     "arxiv": [
       {
-        "id": "2612.22933v1",
-        "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
-        "url": "http://arxiv.org/abs/2612.22933v1",
-        "score": 3.833,
+        "id": "2612.25122v1",
+        "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+        "url": "http://arxiv.org/abs/2612.25122v1",
+        "score": 7.0,
         "terms": [
-          "self_improvement:self-improv",
-          "multi_agent:multi-agent"
+          "self_improvement:self-improv|recursive self|rsi"
         ],
-        "published": "2026-12-14T18:57:06Z"
+        "published": "2026-12-15T18:54:04Z"
       },
       {
-        "id": "2612.22802v1",
-        "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
-        "url": "http://arxiv.org/abs/2612.22802v1",
-        "score": 2.5,
+        "id": "2612.24958v1",
+        "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+        "url": "http://arxiv.org/abs/2612.24958v1",
+        "score": 5.0,
         "terms": [
-          "time_horizon:long-horizon"
+          "self_improvement:self-improv|recursive self"
         ],
-        "published": "2026-12-14T17:55:25Z"
+        "published": "2026-12-15T17:38:39Z"
       },
       {
-        "id": "2612.22815v1",
-        "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
-        "url": "http://arxiv.org/abs/2612.22815v1",
-        "score": 2.0,
+        "id": "2612.25039v1",
+        "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+        "url": "http://arxiv.org/abs/2612.25039v1",
+        "score": 4.333,
+        "terms": [
+          "agent_evals:benchmark",
+          "harness:harness",
+          "memory:agent memory"
+        ],
+        "published": "2026-12-15T18:20:59Z"
+      },
+      {
+        "id": "2612.24974v1",
+        "title": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",
+        "url": "http://arxiv.org/abs/2612.24974v1",
+        "score": 4.167,
+        "terms": [
+          "multi_agent:multi-agent|debate"
+        ],
+        "published": "2026-12-15T17:47:07Z"
+      },
+      {
+        "id": "2612.24993v1",
+        "title": "Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links",
+        "url": "http://arxiv.org/abs/2612.24993v1",
+        "score": 3.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-14T18:01:33Z"
+        "published": "2026-12-15T17:57:23Z"
       },
       {
-        "id": "2612.22822v1",
-        "title": "Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks",
-        "url": "http://arxiv.org/abs/2612.22822v1",
-        "score": 2.0,
+        "id": "2612.25069v1",
+        "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+        "url": "http://arxiv.org/abs/2612.25069v1",
+        "score": 3.0,
         "terms": [
           "harness:runtime"
         ],
-        "published": "2026-12-14T18:06:01Z"
+        "published": "2026-12-15T18:36:47Z"
       },
       {
-        "id": "2612.22775v1",
-        "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
-        "url": "http://arxiv.org/abs/2612.22775v1",
-        "score": 1.0,
-        "terms": [
-          "harness:scaffold"
-        ],
-        "published": "2026-12-14T17:44:21Z"
-      },
-      {
-        "id": "2612.22800v1",
-        "title": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
-        "url": "http://arxiv.org/abs/2612.22800v1",
-        "score": 1.0,
-        "terms": [
-          "agent_evals:pass@k"
-        ],
-        "published": "2026-12-14T17:52:54Z"
-      },
-      {
-        "id": "2612.22831v1",
-        "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
-        "url": "http://arxiv.org/abs/2612.22831v1",
-        "score": 1.0,
+        "id": "2612.25133v1",
+        "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+        "url": "http://arxiv.org/abs/2612.25133v1",
+        "score": 2.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-14T18:10:32Z"
+        "published": "2026-12-15T18:56:58Z"
       },
       {
-        "id": "2612.22897v1",
-        "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
-        "url": "http://arxiv.org/abs/2612.22897v1",
+        "id": "2612.25038v1",
+        "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+        "url": "http://arxiv.org/abs/2612.25038v1",
+        "score": 1.667,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "published": "2026-12-15T18:20:46Z"
+      },
+      {
+        "id": "2612.25084v1",
+        "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+        "url": "http://arxiv.org/abs/2612.25084v1",
+        "score": 1.333,
+        "terms": [
+          "memory:retrieval"
+        ],
+        "published": "2026-12-15T18:42:20Z"
+      },
+      {
+        "id": "2612.25035v1",
+        "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
+        "url": "http://arxiv.org/abs/2612.25035v1",
         "score": 1.0,
         "terms": [
-          "agent_evals:benchmark"
+          "mcp_security:jailbreak"
         ],
-        "published": "2026-12-14T18:46:28Z"
-      },
-      {
-        "id": "2612.22787v1",
-        "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
-        "url": "http://arxiv.org/abs/2612.22787v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-14T17:50:21Z"
-      },
-      {
-        "id": "2612.22788v1",
-        "title": "Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya",
-        "url": "http://arxiv.org/abs/2612.22788v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-14T17:50:27Z"
+        "published": "2026-12-15T18:18:34Z"
       }
     ],
     "hf_papers": [
       {
-        "id": "2612.18192",
-        "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
-        "url": "https://huggingface.co/papers/2612.18192",
-        "score": 4.967,
-        "terms": [
-          "self_improvement:co-evolution",
-          "time_horizon:long-horizon"
-        ],
-        "upvotes": 26
-      },
-      {
-        "id": "2612.20551",
-        "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-        "url": "https://huggingface.co/papers/2612.20551",
+        "id": "2612.24800",
+        "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+        "url": "https://huggingface.co/papers/2612.24800",
         "score": 3.4,
         "terms": [
           "self_improvement:self-evolv"
@@ -150,14 +144,34 @@
         "upvotes": 28
       },
       {
+        "id": "2612.24280",
+        "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+        "url": "https://huggingface.co/papers/2612.24280",
+        "score": 1.817,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "upvotes": 3
+      },
+      {
+        "id": "2612.24625",
+        "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+        "url": "https://huggingface.co/papers/2612.24625",
+        "score": 1.533,
+        "terms": [
+          "memory:long-term memory"
+        ],
+        "upvotes": 4
+      },
+      {
         "id": "2612.04978",
         "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
         "url": "https://huggingface.co/papers/2612.04978",
-        "score": 1.333,
+        "score": 1.383,
         "terms": [
           "memory:agent memory"
         ],
-        "upvotes": 0
+        "upvotes": 1
       },
       {
         "id": "2607.27955",
@@ -176,25 +190,17 @@
         "upvotes": 3
       },
       {
-        "id": "2612.06439",
-        "title": "Flux Learns to Write",
-        "url": "https://huggingface.co/papers/2612.06439",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 10
-      },
-      {
         "id": "2612.06975",
         "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation",
         "url": "https://huggingface.co/papers/2612.06975",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
+        "upvotes": 3
       },
       {
-        "id": "2612.09104",
-        "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
-        "url": "https://huggingface.co/papers/2612.09104",
+        "id": "2612.07945",
+        "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+        "url": "https://huggingface.co/papers/2612.07945",
         "score": 0.0,
         "terms": [],
         "upvotes": 1
@@ -205,15 +211,15 @@
         "url": "https://huggingface.co/papers/2612.10446",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
+        "upvotes": 3
       },
       {
-        "id": "2612.15898",
-        "title": "Agentic Skill Attribution via Causal Graph Discovery",
-        "url": "https://huggingface.co/papers/2612.15898",
+        "id": "2612.11004",
+        "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+        "url": "https://huggingface.co/papers/2612.11004",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
+        "upvotes": 35
       }
     ],
     "github_trending": [
@@ -221,43 +227,43 @@
         "id": "hejingzhouai/geminidock",
         "title": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
         "url": "https://github.com/hejingzhouai/geminidock",
-        "score": 3.872,
+        "score": 3.875,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 803
+        "stars": 824
       },
       {
         "id": "future-agi/omega",
         "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
         "url": "https://github.com/future-agi/omega",
-        "score": 3.718,
+        "score": 3.744,
         "terms": [
           "self_improvement:self-improv",
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 885
+        "stars": 1082
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.15,
+        "score": 2.237,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 6803
+        "stars": 13267
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
         "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading",
         "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-        "score": 1.748,
+        "score": 1.751,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1120
+        "stars": 1141
       },
       {
         "id": "51bodila/all-uncensored-ai",
@@ -265,7 +271,7 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "score": 0.0,
         "terms": [],
-        "stars": 7008
+        "stars": 7076
       },
       {
         "id": "51bodila/quant-trading-math",
@@ -273,7 +279,7 @@
         "url": "https://github.com/51bodila/quant-trading-math",
         "score": 0.0,
         "terms": [],
-        "stars": 3988
+        "stars": 4024
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -281,7 +287,7 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 2712
+        "stars": 2835
       },
       {
         "id": "Jaksenc/icon-design",
@@ -289,7 +295,7 @@
         "url": "https://github.com/Jaksenc/icon-design",
         "score": 0.0,
         "terms": [],
-        "stars": 875
+        "stars": 891
       },
       {
         "id": "Misakago/langcore-live2d-studio",
@@ -297,7 +303,7 @@
         "url": "https://github.com/Misakago/langcore-live2d-studio",
         "score": 0.0,
         "terms": [],
-        "stars": 3443
+        "stars": 3500
       },
       {
         "id": "RitOnchain/awesome-free-ai-apis",
@@ -305,7 +311,7 @@
         "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
         "score": 0.0,
         "terms": [],
-        "stars": 2968
+        "stars": 3020
       }
     ]
   },
