@@ -2,7 +2,7 @@
  "source": "lab_blogs",
  "cadence": "6h",
  "status": "ok",
- "n": 75,
+ "n": 60,
  "prev_n": 75,
  "error": null,
  "first_run": false,
@@ -10,96 +10,98 @@
  "changes": [
   {
    "kind": "new",
-   "key": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "key": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
    "lab": "huggingface"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/index/norad-tracks-santa-2026",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "key": "https://openai.com/index/the-judgement-bubble",
+   "title": "The judgement bubble",
    "lab": "openai"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/index/meet-skydive",
-   "title": "Meet Skydive",
+   "key": "https://openai.com/index/dynamic-weird-machine-programming",
+   "title": "Dynamic Weird Machine Programming",
    "lab": "openai"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/index/is-insurance-the-answer",
-   "title": "Is insurance the answer?",
+   "key": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "lab": "huggingface"
+  },
+  {
+   "kind": "new",
+   "key": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "lab": "huggingface"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "title": "How Meesho lets AI clear low-risk pull requests",
    "lab": "openai"
   },
   {
    "kind": "new",
-   "key": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-   "lab": "nvidia"
-  },
-  {
-   "kind": "new",
-   "key": "https://openai.com/index/preserving-human-understanding",
-   "title": "Preserving human understanding in the age of superintelligence",
+   "key": "https://openai.com/index/enterprise-ai-in-2027",
+   "title": "AI use is accelerating. So is the gap between companies.",
    "lab": "openai"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/business/customer-stories/mixi-codex",
-   "title": "How teams across MIXI build software with Codex",
-   "lab": "openai"
+   "key": "https://huggingface.co/blog/diffusersjs",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "lab": "huggingface"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "lab": "openai"
-  },
-  {
-   "kind": "new",
-   "key": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "lab": "openai"
+   "key": "https://huggingface.co/blog/phonon-small",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "lab": "huggingface"
   }
  ],
  "extra": {
   "latest": [
    [
     "huggingface",
-    "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-    "2026-12-14T21:49:44Z"
+    "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to L",
+    "2026-12-15T18:00:53Z"
    ],
    [
     "openai",
-    "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "2026-12-14T20:00:00Z"
+    "The judgement bubble",
+    "2026-12-15T18:00:00Z"
    ],
    [
     "openai",
-    "Meet Skydive",
-    "2026-12-14T18:00:00Z"
+    "Dynamic Weird Machine Programming",
+    "2026-12-15T18:00:00Z"
+   ],
+   [
+    "huggingface",
+    "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "2026-12-15T15:47:52Z"
+   ],
+   [
+    "huggingface",
+    "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "2026-12-15T15:13:08Z"
    ],
    [
     "openai",
-    "Is insurance the answer?",
-    "2026-12-14T18:00:00Z"
-   ],
-   [
-    "nvidia",
-    "What Should Companies Invest in When AI Models Keep Getting Better?",
-    "2026-12-14T17:00:57Z"
-   ],
-   [
-    "openai",
-    "Preserving human understanding in the age of superintelligence",
-    "2026-12-14T12:00:00Z"
+    "How Meesho lets AI clear low-risk pull requests",
+    "2026-12-15T08:00:00Z"
    ]
   ],
-  "errors": []
+  "errors": [
+   "deepmind: not well-formed (invalid token): line 1, column 0"
+  ]
  },
  "regressed": false,
- "secs": 1.7,
- "at_utc": "2026-12-15T14:07:08Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49558795462"
+ "secs": 1.0,
+ "at_utc": "2026-12-16T08:40:54Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49755690314"
 }

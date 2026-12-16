@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-16T06:06:23Z
+# a7-feeds digest 2026-12-16T08:40:54Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 29 | 2026-12-16T05:12:57Z |
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-16T05:13:01Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-16T05:12:57Z |
-| hn | 6h | ok | 16 | 12 | 16 | 2026-12-15T14:07:06Z |
+| hn | 6h | ok | 21 | 16 | 21 | 2026-12-16T08:40:52Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-16T00:59:41Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 7 | 2026-12-16T00:59:41Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 37 | 2026-12-16T00:59:41Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-16T00:59:41Z |
-| lab_blogs | 6h | ok | 75 | 75 | 9 | 2026-12-15T14:07:08Z |
+| lab_blogs | 6h | ok | 60 | 75 | 9 | 2026-12-16T08:40:54Z |
 | lmarena | daily | ok | 422 | 421 | 229 | 2026-12-16T05:12:29Z |
 | lmarena_extra | daily | ok | 585 | 582 | 231 | 2026-12-16T05:13:02Z |
-| lobsters | 6h | ok | 52 | 50 | 3 | 2026-12-15T14:07:06Z |
+| lobsters | 6h | ok | 53 | 52 | 1 | 2026-12-16T08:40:53Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-16T05:13:00Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 473 | 470 | 22 | 2026-12-16T05:12:29Z |
@@ -66,11 +66,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|nvidia/PhysicalAI-Autonomous-Vehicles", "pos": 56}
 - {"kind": "new", "key": "datasets|Spawning/PD12M", "pos": 59}
 ### hn
-- {"kind": "new", "key": "50890747", "points": 643, "title": "Ask HN: How do you deal with AI anxiety?"}
-- {"kind": "new", "key": "50893169", "points": 580, "title": "Gemini Agent"}
-- {"kind": "new", "key": "50894420", "points": 243, "title": "Wait till AI turns its attention to papers in the humanities and social sciences"}
-- {"kind": "new", "key": "50891904", "points": 134, "title": "LLM Memory Calculator"}
-- {"kind": "new", "key": "50899093", "points": 125, "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs"}
+- {"kind": "new", "key": "50913048", "points": 743, "title": "We call upon Congress to protect open source and open-weight A.I."}
+- {"kind": "new", "key": "50905666", "points": 418, "title": "Go Contributions in the LLM Era"}
+- {"kind": "new", "key": "50911482", "points": 390, "title": "Gemini Decision 2"}
+- {"kind": "new", "key": "50911359", "points": 216, "title": "AI was cheap until we couldn't work without it"}
+- {"kind": "new", "key": "50906767", "points": 210, "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.22962v1", "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning"}
 - {"kind": "new", "key": "2612.22960v1", "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hys"}
@@ -90,11 +90,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.22806", "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers"}
 - {"kind": "new", "key": "2612.18291", "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL"}
 ### lab_blogs
-- {"kind": "new", "key": "https://huggingface.co/blog/ibm-research/programmatic-inference", "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs", "lab": "huggingface"}
-- {"kind": "new", "key": "https://openai.com/index/norad-tracks-santa-2026", "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”", "lab": "openai"}
-- {"kind": "new", "key": "https://openai.com/index/meet-skydive", "title": "Meet Skydive", "lab": "openai"}
-- {"kind": "new", "key": "https://openai.com/index/is-insurance-the-answer", "title": "Is insurance the answer?", "lab": "openai"}
-- {"kind": "new", "key": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/", "title": "What Should Companies Invest in When AI Models Keep Getting Better?", "lab": "nvidia"}
+- {"kind": "new", "key": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model", "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs", "l
+- {"kind": "new", "key": "https://openai.com/index/the-judgement-bubble", "title": "The judgement bubble", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/index/dynamic-weird-machine-programming", "title": "Dynamic Weird Machine Programming", "lab": "openai"}
+- {"kind": "new", "key": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm", "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation", "lab": "huggingface"}
+- {"kind": "new", "key": "https://huggingface.co/blog/ibm-research/rad-tfm", "title": "Building Robust and Domain-Adapted Tabular Foundation Models", "lab": "huggingface"}
 ### lmarena
 - {"kind": "new", "key": "text|GPT-6.3 Astra (Max)", "rank": 1.0}
 - {"kind": "moved", "key": "text|Gemini 4 Carbon (High)", "from": 1.0, "to": 2.0}
@@ -108,9 +108,7 @@ Sources ok: 27/27
 - {"kind": "moved", "key": "agent_task_outcome|Claude Fable 5.1 (Max)", "from": 7, "to": 10}
 - {"kind": "moved", "key": "text_factuality|Muse Spark 1.3 (Max)", "from": 18, "to": 22}
 ### lobsters
-- {"kind": "new", "key": "jtfdpl", "score": 3}
-- {"kind": "new", "key": "3dxee8", "score": 65}
-- {"kind": "new", "key": "o0mw1w", "score": 13}
+- {"kind": "new", "key": "wpcr2x", "score": 6}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.347", "to": "2.1.348"}
 - {"kind": "moved", "key": "@openai/codex", "from": "0.177.4", "to": "0.178.0"}

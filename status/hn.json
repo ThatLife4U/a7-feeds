@@ -2,106 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 16,
- "prev_n": 12,
+ "n": 21,
+ "prev_n": 16,
  "error": null,
  "first_run": false,
- "n_changes": 16,
+ "n_changes": 21,
  "changes": [
   {
    "kind": "new",
-   "key": "50890747",
-   "points": 643,
-   "title": "Ask HN: How do you deal with AI anxiety?"
+   "key": "50913048",
+   "points": 743,
+   "title": "We call upon Congress to protect open source and open-weight A.I."
   },
   {
    "kind": "new",
-   "key": "50893169",
-   "points": 580,
-   "title": "Gemini Agent"
+   "key": "50905666",
+   "points": 418,
+   "title": "Go Contributions in the LLM Era"
   },
   {
    "kind": "new",
-   "key": "50894420",
-   "points": 243,
-   "title": "Wait till AI turns its attention to papers in the humanities and social sciences"
+   "key": "50911482",
+   "points": 390,
+   "title": "Gemini Decision 2"
   },
   {
    "kind": "new",
-   "key": "50891904",
-   "points": 134,
-   "title": "LLM Memory Calculator"
+   "key": "50911359",
+   "points": 216,
+   "title": "AI was cheap until we couldn't work without it"
   },
   {
    "kind": "new",
-   "key": "50899093",
-   "points": 125,
-   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs"
+   "key": "50906767",
+   "points": 210,
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
   },
   {
    "kind": "new",
-   "key": "50892628",
-   "points": 120,
-   "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets"
+   "key": "50914441",
+   "points": 183,
+   "title": "AI attack tools are making margin calls on tech debt"
   },
   {
    "kind": "new",
-   "key": "50899739",
-   "points": 102,
-   "title": "Brazil's Nubank will provide an MCP server for AI agents"
+   "key": "50906026",
+   "points": 166,
+   "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)"
   },
   {
    "kind": "new",
-   "key": "50891739",
-   "points": 72,
-   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
+   "key": "50906936",
+   "points": 150,
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits"
   },
   {
    "kind": "new",
-   "key": "50897003",
-   "points": 35,
-   "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements"
+   "key": "50913660",
+   "points": 126,
+   "title": "Way faster lossless compression with LLMs"
   },
   {
    "kind": "new",
-   "key": "50891403",
-   "points": 32,
-   "title": "Anthropic boss says 'we don't know how' AI models work"
+   "key": "50905945",
+   "points": 91,
+   "title": "Beal's Conjecture has been solved by OpenAI [pdf]"
   },
   {
    "kind": "new",
-   "key": "50897446",
-   "points": 30,
-   "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company"
+   "key": "50905922",
+   "points": 91,
+   "title": "Browser in the Agent API"
   },
   {
    "kind": "new",
-   "key": "50897796",
-   "points": 29,
-   "title": "Google suspends work with AI data labeling startup Mercor"
+   "key": "50913292",
+   "points": 60,
+   "title": "Can AI models think creatively? Scientists fed them fake universes to find out"
   },
   {
    "kind": "new",
-   "key": "50901955",
-   "points": 25,
-   "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\""
+   "key": "50906326",
+   "points": 54,
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
   },
   {
    "kind": "new",
-   "key": "50900415",
-   "points": 21,
-   "title": "Make your own phone widgets with Claude"
+   "key": "50907830",
+   "points": 44,
+   "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war"
   },
   {
    "kind": "new",
-   "key": "50893868",
-   "points": 19,
-   "title": "EFF Launches Tool to Help People Take Control of AI"
+   "key": "50903238",
+   "points": 42,
+   "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.4,
- "at_utc": "2026-12-15T14:07:06Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49558795462"
+ "at_utc": "2026-12-16T08:40:52Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49755690314"
 }
