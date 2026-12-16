@@ -6,57 +6,72 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 12,
  "changes": [
   {
    "kind": "new",
-   "key": "models|unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-   "pos": 23
+   "key": "models|AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+   "pos": 24
   },
   {
    "kind": "new",
-   "key": "models|OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-   "pos": 26
+   "key": "models|fishaudio/realtime1-mini-thinker",
+   "pos": 25
   },
   {
    "kind": "new",
-   "key": "models|huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+   "key": "models|LoyalAI/loyal-6gb",
    "pos": 30
   },
   {
    "kind": "new",
-   "key": "datasets|nvidia/PhysicalAI-Autonomous-Vehicles",
-   "pos": 56
+   "key": "datasets|biglam/historical-newspaper-photographs",
+   "pos": 41
   },
   {
    "kind": "new",
-   "key": "datasets|Spawning/PD12M",
-   "pos": 59
+   "key": "datasets|ernie-research/Unlimited-SVG-Bench",
+   "pos": 44
   },
   {
    "kind": "new",
-   "key": "spaces|Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+   "key": "datasets|baselabs/nibbling-environments",
+   "pos": 46
+  },
+  {
+   "kind": "new",
+   "key": "datasets|wikimedia/wikipedia",
+   "pos": 57
+  },
+  {
+   "kind": "new",
+   "key": "datasets|gaia-benchmark/GAIA",
+   "pos": 58
+  },
+  {
+   "kind": "new",
+   "key": "spaces|cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA",
+   "pos": 77
+  },
+  {
+   "kind": "new",
+   "key": "spaces|CodeGiant01/Krea2T-Revamped",
    "pos": 84
   },
   {
    "kind": "new",
-   "key": "spaces|JEYASEKHAR/QWEN_EDIT_IMAGE",
-   "pos": 87
+   "key": "spaces|HuggingFaceTB/smol-training-playbook",
+   "pos": 85
   },
   {
    "kind": "new",
-   "key": "spaces|KSYJA/Minimax-H3-4STEP-DMAD",
+   "key": "spaces|tencent/Hunyuan3D-2.1",
    "pos": 88
-  },
-  {
-   "kind": "new",
-   "key": "spaces|Yarl23/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-   "pos": 89
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.1,
- "at_utc": "2026-12-16T05:12:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
+ "secs": 0.3,
+ "at_utc": "2026-12-16T20:25:53Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
 }

@@ -3,72 +3,11 @@
  "cadence": "daily",
  "status": "ok",
  "n": 177,
- "prev_n": 175,
+ "prev_n": 177,
  "error": null,
  "first_run": false,
- "n_changes": 6,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.25122",
-   "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-   "published": "2026-12-15",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.24958",
-   "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
-   "published": "2026-12-15",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.23954",
-   "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
-   "published": "2026-12-15",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.23921",
-   "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
-   "published": "2026-12-15",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.23623",
-   "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
-   "published": "2026-12-15",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.23467",
-   "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
-   "published": "2026-12-14",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "latest": [
    [
@@ -106,7 +45,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 46.7,
- "at_utc": "2026-12-16T05:13:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
+ "secs": 47.0,
+ "at_utc": "2026-12-16T20:26:50Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
 }

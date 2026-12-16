@@ -6,38 +6,26 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "moved",
    "key": "@anthropic-ai/claude-code",
-   "from": "2.1.347",
-   "to": "2.1.348"
-  },
-  {
-   "kind": "moved",
-   "key": "@openai/codex",
-   "from": "0.177.4",
-   "to": "0.178.0"
-  },
-  {
-   "kind": "moved",
-   "key": "@google/gemini-cli",
-   "from": "0.73.0",
-   "to": "0.74.0"
+   "from": "2.1.348",
+   "to": "2.1.350"
   },
   {
    "kind": "moved",
    "key": "ai",
-   "from": "7.1.5",
-   "to": "7.1.7"
+   "from": "7.1.7",
+   "to": "7.1.9"
   }
  ],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 1.8,
- "at_utc": "2026-12-16T05:13:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
+ "secs": 1.6,
+ "at_utc": "2026-12-16T20:25:58Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
 }

@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 157,
- "prev_n": 160,
+ "n": 154,
+ "prev_n": 157,
  "error": null,
  "first_run": false,
  "n_changes": 17,
  "changes": [
   {
    "kind": "new",
-   "key": "SHIRMTRY/datamate-agent-zalo2026",
-   "created": "2026-12-16T04:26:44.000Z"
+   "key": "KZs21/LunarLander-v3-agents",
+   "created": "2026-12-16T19:49:46.000Z"
   },
   {
    "kind": "new",
-   "key": "Piotrekdg88/ML-Agents-SnowballTarget",
-   "created": "2026-12-16T02:53:47.000Z"
+   "key": "cirrus-agents/Cirrus-Search-35B",
+   "created": "2026-12-16T18:57:58.000Z"
   },
   {
    "kind": "new",
-   "key": "Archmage64/AgentAgro",
-   "created": "2026-12-16T01:35:51.000Z"
+   "key": "AR-Ex2/agentic-robotics-group06-Ex2",
+   "created": "2026-12-16T18:53:57.000Z"
   },
   {
    "kind": "new",
-   "key": "Piotrekdg88/ML-Agents-SoccerTwos",
-   "created": "2026-12-15T23:51:19.000Z"
+   "key": "Agent-K4/Qwen4-35B-A3B-Q8_0-RuFix-Strata",
+   "created": "2026-12-16T18:09:38.000Z"
   },
   {
    "kind": "new",
-   "key": "Piotrekdg88/ML-Agents-Pyramids",
-   "created": "2026-12-15T23:51:17.000Z"
+   "key": "Yogabalaji/adaption_analytics_agent_reliability",
+   "created": "2026-12-16T18:04:44.000Z"
   },
   {
    "kind": "new",
-   "key": "rafy2342/agent-trace-eval",
-   "created": "2026-12-15T23:12:23.000Z"
+   "key": "yinchengli111/agentic-robotics-pa2-group19",
+   "created": "2026-12-16T17:16:38.000Z"
   },
   {
    "kind": "new",
-   "key": "smehtagarv/agenttune-functiongemma-270m-v2",
-   "created": "2026-12-15T22:49:44.000Z"
+   "key": "anatolicvs/qwen2.5-0.5b-grid-agent-rl",
+   "created": "2026-12-16T16:52:40.000Z"
   },
   {
    "kind": "new",
-   "key": "moltherm5/zen-agent-4b",
-   "created": "2026-12-15T22:06:47.000Z"
+   "key": "Agentic-Robotics-Group-28/ACT-T3",
+   "created": "2026-12-16T16:14:05.000Z"
   },
   {
    "kind": "new",
-   "key": "joliang17/agent-line-artifacts",
-   "created": "2026-12-15T20:03:42.000Z"
+   "key": "Agentic-Robotics-Group-28/smolVLA-T4",
+   "created": "2026-12-16T15:07:41.000Z"
   },
   {
    "kind": "new",
-   "key": "ortexvortex/LFM3-1.7B-Agentic-Coding",
-   "created": "2026-12-15T18:23:33.000Z"
+   "key": "res00M/agentic-robotics-group32-ex2",
+   "created": "2026-12-16T14:54:10.000Z"
   },
   {
    "kind": "new",
-   "key": "xheng1934/Agentic-Robotics-Group18-Assignment2",
-   "created": "2026-12-15T17:07:35.000Z"
+   "key": "moonSea/qwen3-4b-rar-agentic-contrast5-science",
+   "created": "2026-12-16T11:36:01.000Z"
   },
   {
    "kind": "new",
-   "key": "davidstroka/agentic-robotics-group27-pa2",
-   "created": "2026-12-15T15:25:22.000Z"
+   "key": "ThakurLabsAI/RCA-Verifiable-Continual-Agent-Architecture",
+   "created": "2026-12-16T10:59:01.000Z"
   },
   {
    "kind": "new",
-   "key": "kondurivarun/qwen2.5-1.5b-react-agent-grpo",
-   "created": "2026-12-15T10:22:33.000Z"
+   "key": "salgr/AgentSalgrAI_v1_Tiny",
+   "created": "2026-12-16T07:45:30.000Z"
   },
   {
    "kind": "new",
-   "key": "Gajju1/my-pc-agent-brain-v4-gguf",
-   "created": "2026-12-15T10:12:29.000Z"
+   "key": "moltherm2/zen-eco-4b-agent-mlx",
+   "created": "2026-12-16T06:03:12.000Z"
   },
   {
    "kind": "new",
-   "key": "zyr-AGENT/PYRAX-2.1-Preview",
-   "created": "2026-12-15T09:44:55.000Z"
+   "key": "moltherm2/zen-eco-4b-agent-gguf",
+   "created": "2026-12-16T06:03:11.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.1,
- "at_utc": "2026-12-16T05:12:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
+ "secs": 0.4,
+ "at_utc": "2026-12-16T20:25:53Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
 }

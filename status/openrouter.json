@@ -3,96 +3,79 @@
  "cadence": "daily",
  "status": "ok",
  "n": 473,
- "prev_n": 470,
+ "prev_n": 473,
  "error": null,
  "first_run": false,
- "n_changes": 22,
+ "n_changes": 12,
  "changes": [
   {
-   "kind": "new",
-   "key": "google/lyria-4",
-   "price": "0/0"
-  },
-  {
-   "kind": "new",
+   "kind": "price_change",
    "key": "juice/juice-1",
-   "price": "0.000004/0.000022"
-  },
-  {
-   "kind": "new",
-   "key": "qwen/qwen3.8-flash-next",
-   "price": "0.00000015/0.0000005"
-  },
-  {
-   "kind": "new",
-   "key": "scaledown/toolcall-fast:free",
-   "price": "0/0"
+   "from": "0.000004/0.000022",
+   "to": "0.0000032/0.0000176"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1214",
-   "from": "0.000000018/0.0000002",
-   "to": "0.00000015/0.0000006"
+   "from": "0.00000015/0.0000006",
+   "to": "0.000000035/0.00000022"
   },
   {
    "kind": "price_change",
-   "key": "upstage/solar-mini-4-5",
-   "from": "0.00000001/0.00000004",
-   "to": "0.00000003/0.00000012"
+   "key": "deepseek/deepseek-v4.1-flash-1214:batch",
+   "from": "0.00000005/0.0000002",
+   "to": "0.00000005/0.00000015"
+  },
+  {
+   "kind": "new",
+   "key": "meta/muse-ember-1.1",
+   "price": "0.00000007/0.00000035"
   },
   {
    "kind": "price_change",
-   "key": "thinkingmachines/inkling-2-small",
-   "from": "0.0000003/0.000001",
-   "to": "0.00000015/0.0000005"
-  },
-  {
-   "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash-1017",
-   "from": "0.000000036/0.0000005",
-   "to": "0.000000045/0.00000025"
-  },
-  {
-   "kind": "price_change",
-   "key": "~deepseek/deepseek-pro-latest",
-   "from": "0.00000055/0.000002",
-   "to": "0.00000066/0.00000198"
+   "key": "minimax/minimax-m3.1-flash",
+   "from": "0.00000015/0.0000006",
+   "to": "0.000000075/0.0000003"
   },
   {
    "kind": "price_change",
    "key": "~deepseek/deepseek-flash-latest",
-   "from": "0.000000018/0.0000002",
-   "to": "0.00000015/0.0000006"
-  },
-  {
-   "kind": "price_change",
-   "key": "~z-ai/glm-flash-latest",
-   "from": "0.000000042/0.000000184",
-   "to": "0.000000074/0.00000024"
-  },
-  {
-   "kind": "price_change",
-   "key": "z-ai/glm-5.3-flash",
-   "from": "0.000000042/0.000000184",
-   "to": "0.000000074/0.00000024"
-  },
-  {
-   "kind": "price_change",
-   "key": "deepseek/deepseek-v4-pro-0813",
-   "from": "0.00000055/0.000002",
-   "to": "0.00000066/0.00000198"
-  },
-  {
-   "kind": "price_change",
-   "key": "nvidia/nemotron-3-ultra-550b-a55b",
-   "from": "0.0000003/0.0000012",
-   "to": "0.0000005/0.0000022"
+   "from": "0.00000015/0.0000006",
+   "to": "0.000000035/0.00000022"
   },
   {
    "kind": "price_change",
    "key": "qwen/qwen3.6-35b-a3b",
-   "from": "0.00000012/0.0000009",
-   "to": "0.000000117/0.000000878"
+   "from": "0.000000117/0.000000878",
+   "to": "0.00000012/0.0000009"
+  },
+  {
+   "kind": "price_change",
+   "key": "deepseek/deepseek-v4-pro",
+   "from": "0.00000050038/0.0000015027",
+   "to": "0.000000733502/0.0000015087"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3.5-35b-a3b",
+   "from": "0.00000015/0.000001",
+   "to": "0.000000065/0.00000075"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3-vl-235b-a22b-instruct",
+   "from": "0.0000002/0.00000088",
+   "to": "0.00000021/0.0000019"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3-next-80b-a3b-instruct",
+   "from": "0.00000009/0.0000011",
+   "to": "0.0000001/0.0000011"
+  },
+  {
+   "kind": "dropped",
+   "key": "meta/muse-ember-1.1:free"
   }
  ],
  "extra": {
@@ -106,6 +89,6 @@
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-16T05:12:29Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
+ "at_utc": "2026-12-16T20:25:06Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
 }
