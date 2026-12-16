@@ -10,61 +10,61 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.20965v1",
-   "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perception"
+   "key": "2612.22962v1",
+   "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning"
   },
   {
    "kind": "new",
-   "key": "2612.20963v1",
-   "title": "Dust: Small Open Models That Write 3D Assets as Code"
+   "key": "2612.22960v1",
+   "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hys"
   },
   {
    "kind": "new",
-   "key": "2612.20962v1",
-   "title": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model"
+   "key": "2612.22959v1",
+   "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
   },
   {
    "kind": "new",
-   "key": "2612.20960v1",
-   "title": "Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection"
+   "key": "2612.22953v1",
+   "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?"
   },
   {
    "kind": "new",
-   "key": "2612.20952v1",
-   "title": "GlassVM: Negotiated and Bounded Experimental Evidence for Heterogeneous Virtual Machines"
+   "key": "2612.22952v1",
+   "title": "Silent Completion: What Language Models Do with Unstated Physical Premises"
   },
   {
    "kind": "new",
-   "key": "2612.20951v1",
-   "title": "AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control"
+   "key": "2612.22951v1",
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
   },
   {
    "kind": "new",
-   "key": "2612.20946v1",
-   "title": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation"
+   "key": "2612.22939v1",
+   "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs"
   },
   {
    "kind": "new",
-   "key": "2612.20941v1",
-   "title": "TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation"
+   "key": "2612.22935v1",
+   "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching"
   },
   {
    "kind": "new",
-   "key": "2612.20932v1",
-   "title": "Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap"
+   "key": "2612.22933v1",
+   "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo"
   },
   {
    "kind": "new",
-   "key": "2612.20929v1",
-   "title": "SenZea: Decoding wearable physiological signatures of health deterioration in the elderly"
+   "key": "2612.22929v1",
+   "title": "The minimax regret of convex bandits on an interval"
   }
  ],
  "extra": {
   "n_new": 40,
-  "rolling_72h": 120
+  "rolling_72h": 160
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-15T04:52:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49466469744"
+ "at_utc": "2026-12-16T00:59:41Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49688567702"
 }

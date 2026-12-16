@@ -6,35 +6,50 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "new",
-   "key": "philschmidd/veyra-wallet",
-   "title": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architectur"
+   "key": "walidboulanouar/freefall",
+   "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
   },
   {
    "kind": "new",
-   "key": "huami1314/Facet",
-   "title": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"
+   "key": "lostfnm/hotd0g",
+   "title": ""
   },
   {
    "kind": "new",
-   "key": "Jaksenc/icon-design",
-   "title": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
+   "key": "future-agi/omega",
+   "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
   },
   {
    "kind": "new",
-   "key": "zhenbai123/GPT-code-video-skills",
-   "title": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
+   "key": "saadkamal/opensky",
+   "title": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemin"
+  },
+  {
+   "kind": "new",
+   "key": "cayden970207/nb3-pixel-character-craft",
+   "title": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometri"
+  },
+  {
+   "kind": "new",
+   "key": "seek0999v2/Polaris",
+   "title": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from"
+  },
+  {
+   "kind": "new",
+   "key": "hejingzhouai/geminidock",
+   "title": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int"
   }
  ],
  "extra": {
-  "n_new": 4,
-  "rolling_72h": 40
+  "n_new": 7,
+  "rolling_72h": 42
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-15T04:52:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49466469744"
+ "at_utc": "2026-12-16T00:59:41Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49688567702"
 }

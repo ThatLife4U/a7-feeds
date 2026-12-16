@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 35,
+ "n_changes": 37,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.18192",
-   "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks"
+   "key": "2612.04978",
+   "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation"
   },
   {
    "kind": "new",
-   "key": "2612.20369",
-   "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models"
+   "key": "2612.10446",
+   "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation"
   },
   {
    "kind": "new",
-   "key": "2612.20272",
-   "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models"
+   "key": "2612.17933",
+   "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation"
   },
   {
    "kind": "new",
-   "key": "2612.20174",
-   "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing"
+   "key": "2612.22806",
+   "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers"
   },
   {
    "kind": "new",
-   "key": "2612.20156",
-   "title": "Irodori-TTS v5 Technical Report"
+   "key": "2612.18291",
+   "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL"
   },
   {
    "kind": "new",
-   "key": "2612.16507",
-   "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models"
+   "key": "2612.06975",
+   "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation"
   },
   {
    "kind": "new",
-   "key": "2612.20313",
-   "title": "NexTron: Next-Generation Training Engine for Frontier Models"
+   "key": "2612.04027",
+   "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions"
   },
   {
    "kind": "new",
-   "key": "2612.19433",
-   "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems"
+   "key": "2612.22396",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds"
   },
   {
    "kind": "new",
-   "key": "2612.19038",
-   "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild"
+   "key": "2612.16641",
+   "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport"
   },
   {
    "kind": "new",
-   "key": "2612.17324",
-   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
+   "key": "2612.20086",
+   "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?"
   }
  ],
  "extra": {
-  "n_new": 35,
-  "rolling_72h": 109
+  "n_new": 37,
+  "rolling_72h": 146
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-15T04:52:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49466469744"
+ "at_utc": "2026-12-16T00:59:41Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49688567702"
 }

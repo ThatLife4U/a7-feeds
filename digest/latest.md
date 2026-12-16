@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-15T14:07:08Z
+# a7-feeds digest 2026-12-16T00:59:41Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 3 | 2026-12-15T08:56:05Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-15T08:56:00Z |
 | hn | 6h | ok | 16 | 12 | 16 | 2026-12-15T14:07:06Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-15T04:52:43Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2026-12-15T04:52:43Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 35 | 2026-12-15T04:52:43Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-15T04:52:43Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-16T00:59:41Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 7 | 2026-12-16T00:59:41Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 37 | 2026-12-16T00:59:41Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-16T00:59:41Z |
 | lab_blogs | 6h | ok | 75 | 75 | 9 | 2026-12-15T14:07:08Z |
 | lmarena | daily | ok | 421 | 421 | 100 | 2026-12-15T08:55:22Z |
 | lmarena_extra | daily | ok | 582 | 582 | 0 | 2026-12-15T08:56:06Z |
@@ -70,22 +70,23 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50891904", "points": 134, "title": "LLM Memory Calculator"}
 - {"kind": "new", "key": "50899093", "points": 125, "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.20965v1", "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perception"}
-- {"kind": "new", "key": "2612.20963v1", "title": "Dust: Small Open Models That Write 3D Assets as Code"}
-- {"kind": "new", "key": "2612.20962v1", "title": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model"}
-- {"kind": "new", "key": "2612.20960v1", "title": "Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection"}
-- {"kind": "new", "key": "2612.20952v1", "title": "GlassVM: Negotiated and Bounded Experimental Evidence for Heterogeneous Virtual Machines"}
+- {"kind": "new", "key": "2612.22962v1", "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning"}
+- {"kind": "new", "key": "2612.22960v1", "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hys"}
+- {"kind": "new", "key": "2612.22959v1", "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"}
+- {"kind": "new", "key": "2612.22953v1", "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?"}
+- {"kind": "new", "key": "2612.22952v1", "title": "Silent Completion: What Language Models Do with Unstated Physical Premises"}
 ### hourly_github_trending
-- {"kind": "new", "key": "philschmidd/veyra-wallet", "title": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architectur"}
-- {"kind": "new", "key": "huami1314/Facet", "title": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"}
-- {"kind": "new", "key": "Jaksenc/icon-design", "title": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."}
-- {"kind": "new", "key": "zhenbai123/GPT-code-video-skills", "title": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"}
+- {"kind": "new", "key": "walidboulanouar/freefall", "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."}
+- {"kind": "new", "key": "lostfnm/hotd0g", "title": ""}
+- {"kind": "new", "key": "future-agi/omega", "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"}
+- {"kind": "new", "key": "saadkamal/opensky", "title": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemin"}
+- {"kind": "new", "key": "cayden970207/nb3-pixel-character-craft", "title": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometri"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.18192", "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks"}
-- {"kind": "new", "key": "2612.20369", "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models"}
-- {"kind": "new", "key": "2612.20272", "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models"}
-- {"kind": "new", "key": "2612.20174", "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing"}
-- {"kind": "new", "key": "2612.20156", "title": "Irodori-TTS v5 Technical Report"}
+- {"kind": "new", "key": "2612.04978", "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation"}
+- {"kind": "new", "key": "2612.10446", "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation"}
+- {"kind": "new", "key": "2612.17933", "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation"}
+- {"kind": "new", "key": "2612.22806", "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers"}
+- {"kind": "new", "key": "2612.18291", "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL"}
 ### lab_blogs
 - {"kind": "new", "key": "https://huggingface.co/blog/ibm-research/programmatic-inference", "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs", "lab": "huggingface"}
 - {"kind": "new", "key": "https://openai.com/index/norad-tracks-santa-2026", "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”", "lab": "openai"}
