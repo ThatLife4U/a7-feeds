@@ -62,9 +62,9 @@
   {
    "type": "library",
    "name": "fastmcp",
-   "version": "4.2.9",
-   "purl": "pkg:pypi/fastmcp@4.2.9",
-   "bom-ref": "pkg:pypi/fastmcp@4.2.9"
+   "version": "4.2.10",
+   "purl": "pkg:pypi/fastmcp@4.2.10",
+   "bom-ref": "pkg:pypi/fastmcp@4.2.10"
   },
   {
    "type": "library",
@@ -160,9 +160,9 @@
   {
    "type": "library",
    "name": "langflow",
-   "version": "1.14.0",
-   "purl": "pkg:pypi/langflow@1.14.0",
-   "bom-ref": "pkg:pypi/langflow@1.14.0"
+   "version": "1.14.1",
+   "purl": "pkg:pypi/langflow@1.14.1",
+   "bom-ref": "pkg:pypi/langflow@1.14.1"
   },
   {
    "type": "library",
@@ -181,9 +181,9 @@
   {
    "type": "library",
    "name": "gradio",
-   "version": "6.33.0",
-   "purl": "pkg:pypi/gradio@6.33.0",
-   "bom-ref": "pkg:pypi/gradio@6.33.0"
+   "version": "6.33.1",
+   "purl": "pkg:pypi/gradio@6.33.1",
+   "bom-ref": "pkg:pypi/gradio@6.33.1"
   },
   {
    "type": "library",
@@ -216,9 +216,9 @@
   {
    "type": "library",
    "name": "strands-agents",
-   "version": "1.69.0",
-   "purl": "pkg:pypi/strands-agents@1.69.0",
-   "bom-ref": "pkg:pypi/strands-agents@1.69.0"
+   "version": "1.70.0",
+   "purl": "pkg:pypi/strands-agents@1.70.0",
+   "bom-ref": "pkg:pypi/strands-agents@1.70.0"
   },
   {
    "type": "library",
@@ -244,23 +244,23 @@
   {
    "type": "library",
    "name": "@anthropic-ai/claude-code",
-   "version": "2.1.347",
-   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.347",
-   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.347"
+   "version": "2.1.348",
+   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.348",
+   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.348"
   },
   {
    "type": "library",
    "name": "@openai/codex",
-   "version": "0.177.4",
-   "purl": "pkg:npm/%40openai/codex@0.177.4",
-   "bom-ref": "pkg:npm/%40openai/codex@0.177.4"
+   "version": "0.178.0",
+   "purl": "pkg:npm/%40openai/codex@0.178.0",
+   "bom-ref": "pkg:npm/%40openai/codex@0.178.0"
   },
   {
    "type": "library",
    "name": "@google/gemini-cli",
-   "version": "0.73.0",
-   "purl": "pkg:npm/%40google/gemini-cli@0.73.0",
-   "bom-ref": "pkg:npm/%40google/gemini-cli@0.73.0"
+   "version": "0.74.0",
+   "purl": "pkg:npm/%40google/gemini-cli@0.74.0",
+   "bom-ref": "pkg:npm/%40google/gemini-cli@0.74.0"
   },
   {
    "type": "library",
@@ -321,9 +321,9 @@
   {
    "type": "library",
    "name": "ai",
-   "version": "7.1.5",
-   "purl": "pkg:npm/ai@7.1.5",
-   "bom-ref": "pkg:npm/ai@7.1.5"
+   "version": "7.1.7",
+   "purl": "pkg:npm/ai@7.1.7",
+   "bom-ref": "pkg:npm/ai@7.1.7"
   },
   {
    "type": "library",

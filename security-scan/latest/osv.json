@@ -9,17 +9,17 @@
         {
           "package": {
             "name": "@anthropic-ai/claude-code",
-            "version": "2.1.347",
+            "version": "2.1.348",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.347"
+            "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.348"
           }
         },
         {
           "package": {
             "name": "@google/gemini-cli",
-            "version": "0.73.0",
+            "version": "0.74.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40google/gemini-cli@0.73.0"
+            "purl": "pkg:npm/%40google/gemini-cli@0.74.0"
           }
         },
         {
@@ -81,9 +81,9 @@
         {
           "package": {
             "name": "@openai/codex",
-            "version": "0.177.4",
+            "version": "0.178.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40openai/codex@0.177.4"
+            "purl": "pkg:npm/%40openai/codex@0.178.0"
           }
         },
         {
@@ -97,9 +97,9 @@
         {
           "package": {
             "name": "ai",
-            "version": "7.1.5",
+            "version": "7.1.7",
             "ecosystem": "npm",
-            "purl": "pkg:npm/ai@7.1.5"
+            "purl": "pkg:npm/ai@7.1.7"
           }
         },
         {
@@ -145,9 +145,9 @@
         {
           "package": {
             "name": "fastmcp",
-            "version": "4.2.9",
+            "version": "4.2.10",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/fastmcp@4.2.9"
+            "purl": "pkg:pypi/fastmcp@4.2.10"
           }
         },
         {
@@ -779,9 +779,9 @@
         {
           "package": {
             "name": "gradio",
-            "version": "6.33.0",
+            "version": "6.33.1",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/gradio@6.33.0"
+            "purl": "pkg:pypi/gradio@6.33.1"
           }
         },
         {
@@ -827,9 +827,9 @@
         {
           "package": {
             "name": "langflow",
-            "version": "1.14.0",
+            "version": "1.14.1",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/langflow@1.14.0"
+            "purl": "pkg:pypi/langflow@1.14.1"
           }
         },
         {
@@ -979,9 +979,9 @@
         {
           "package": {
             "name": "strands-agents",
-            "version": "1.69.0",
+            "version": "1.70.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/strands-agents@1.69.0"
+            "purl": "pkg:pypi/strands-agents@1.70.0"
           }
         },
         {
