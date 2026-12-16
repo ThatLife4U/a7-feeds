@@ -2,198 +2,111 @@
  "source": "rsi_arxiv",
  "cadence": "daily",
  "status": "ok",
- "n": 175,
- "prev_n": 146,
+ "n": 177,
+ "prev_n": 175,
  "error": null,
  "first_run": false,
- "n_changes": 37,
+ "n_changes": 6,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.21771",
-   "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+   "key": "2612.25122",
+   "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+   "published": "2026-12-15",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.24958",
+   "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+   "published": "2026-12-15",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.23954",
+   "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
+   "published": "2026-12-15",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.23921",
+   "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
+   "published": "2026-12-15",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.23623",
+   "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+   "published": "2026-12-15",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.23467",
+   "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
    "published": "2026-12-14",
    "terms": [
     "recursive self-improvement",
-    "self-improvement",
-    "self-improving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.22670",
-   "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
-   "published": "2026-12-14",
-   "terms": [
-    "recursive self-improvement",
     "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.21970",
-   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-   "published": "2026-12-14",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.21445",
-   "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
-   "published": "2026-12-14",
-   "terms": [
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.21080",
-   "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
-   "published": "2026-12-13",
-   "terms": [
-    "self-improving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.20339",
-   "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
-   "published": "2026-12-13",
-   "terms": [
-    "self-evolving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.20049",
-   "title": "Marlin: Adaptive Sampling for Systems Optimization",
-   "published": "2026-12-12",
-   "terms": [
-    "code evolution",
-    "evolutionary search"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.18769",
-   "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-",
-   "published": "2026-12-11",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement",
-    "self-improving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.18215",
-   "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and",
-   "published": "2026-12-11",
-   "terms": [
-    "recursive self-improvement",
-    "self-evolving",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.18163",
-   "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serv",
-   "published": "2026-12-11",
-   "terms": [
-    "recursive self-improvement",
-    "self-evolving",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.19209",
-   "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verific",
-   "published": "2026-12-11",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.18192",
-   "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
-   "published": "2026-12-11",
-   "terms": [
-    "self-evolving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.15338",
-   "title": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
-   "published": "2026-12-09",
-   "terms": [
-    "self-evolving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.12902",
-   "title": "When Solver Progress Outruns Selection in Self-Evolving Agents",
-   "published": "2026-12-08",
-   "terms": [
-    "self-evolving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.12383",
-   "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
-   "published": "2026-12-08",
-   "terms": [
-    "self-evolving"
    ]
   }
  ],
  "extra": {
   "latest": [
    [
+    "2612.25122",
+    "2026-12-15",
+    "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
+   ],
+   [
+    "2612.24958",
+    "2026-12-15",
+    "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents"
+   ],
+   [
+    "2612.23954",
+    "2026-12-15",
+    "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM"
+   ],
+   [
+    "2612.23921",
+    "2026-12-15",
+    "RuleZero: Rule-First Self-Play for Visual Reasoning"
+   ],
+   [
+    "2612.23623",
+    "2026-12-15",
+    "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement"
+   ],
+   [
     "2612.21771",
     "2026-12-14",
     "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction Wh"
-   ],
-   [
-    "2612.22670",
-    "2026-12-14",
-    "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive S"
-   ],
-   [
-    "2612.21970",
-    "2026-12-14",
-    "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL"
-   ],
-   [
-    "2612.21445",
-    "2026-12-14",
-    "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp"
-   ],
-   [
-    "2612.21080",
-    "2026-12-13",
-    "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Veri"
-   ],
-   [
-    "2612.20339",
-    "2026-12-13",
-    "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarante"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 47.2,
- "at_utc": "2026-12-15T08:56:54Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
+ "secs": 46.7,
+ "at_utc": "2026-12-16T05:13:49Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
 }

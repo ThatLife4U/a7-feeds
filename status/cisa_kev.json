@@ -2,18 +2,43 @@
  "source": "cisa_kev",
  "cadence": "daily",
  "status": "ok",
- "n": 60,
- "prev_n": 62,
+ "n": 62,
+ "prev_n": 60,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 2,
+ "changes": [
+  {
+   "kind": "kev_added",
+   "key": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "added": "2026-12-15"
+  },
+  {
+   "kind": "kev_added",
+   "key": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "added": "2026-12-15"
+  }
+ ],
  "extra": {
-  "catalog_total": 1826,
-  "catalog_version": "2026.12.11",
-  "date_released": "2026-12-11T20:18:40.5654Z",
+  "catalog_total": 1828,
+  "catalog_version": "2026.12.15",
+  "date_released": "2026-12-15T17:48:53.3599Z",
   "window_days": 45,
   "latest": [
+   [
+    "CVE-2026-142119",
+    "ONLYOFFICE",
+    "2026-12-15"
+   ],
+   [
+    "CVE-2026-123903",
+    "Broadcom",
+    "2026-12-15"
+   ],
    [
     "CVE-2026-140097",
     "Vite",
@@ -28,21 +53,11 @@
     "CVE-2026-147577",
     "Fortinet",
     "2026-12-10"
-   ],
-   [
-    "CVE-2026-0342",
-    "Palo Alto Networks",
-    "2026-12-10"
-   ],
-   [
-    "CVE-2026-105519",
-    "Microsoft",
-    "2026-12-10"
    ]
   ]
  },
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-15T08:56:07Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
+ "secs": 0.2,
+ "at_utc": "2026-12-16T05:13:02Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
 }

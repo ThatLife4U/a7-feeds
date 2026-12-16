@@ -6,104 +6,104 @@
  "prev_n": 45,
  "error": null,
  "first_run": false,
- "n_changes": 53,
+ "n_changes": 50,
  "changes": [
   {
    "kind": "release",
    "key": "langchain-ai/langgraph",
-   "from": "1.3.3",
-   "to": "checkpointconformance==0.0.3"
-  },
-  {
-   "kind": "release",
-   "key": "langchain-ai/langchain",
-   "from": "langchain-openai==1.8.9",
-   "to": "langchain==1.7.0"
+   "from": "checkpointconformance==0.0.3",
+   "to": "cli==0.5.2"
   },
   {
    "kind": "release",
    "key": "ggml-org/llama.cpp",
-   "from": "b13171",
-   "to": "b13304"
-  },
-  {
-   "kind": "release",
-   "key": "ollama/ollama",
-   "from": "v0.40.22",
-   "to": "v0.40.23-rc0"
-  },
-  {
-   "kind": "release",
-   "key": "openai/openai-agents-python",
-   "from": "v1.0.0-alpha.6",
-   "to": "v1.0.0-alpha.7"
+   "from": "b13304",
+   "to": "b13360"
   },
   {
    "kind": "release",
    "key": "openai/codex",
-   "from": "rust-v0.177.4",
-   "to": "rust-v0.179.0-alpha.3"
+   "from": "rust-v0.179.0-alpha.3",
+   "to": "rust-v0.180.0-alpha.2"
   },
   {
    "kind": "release",
    "key": "google-gemini/gemini-cli",
-   "from": "v0.75.0-nightly.20261214.g1ae374fd5",
-   "to": "v0.75.0-nightly.20261215.ga637190d5"
+   "from": "v0.75.0-nightly.20261215.ga637190d5",
+   "to": "v0.76.0-nightly.20261216.g92fd5619b"
   },
   {
    "kind": "release",
    "key": "anthropics/claude-code",
-   "from": "v2.1.346",
-   "to": "v2.1.347"
+   "from": "v2.1.347",
+   "to": "v2.1.348"
   },
   {
    "kind": "release",
-   "key": "agno-agi/agno",
-   "from": "v3.3.3",
-   "to": "v3.3.4"
-  },
-  {
-   "kind": "release",
-   "key": "BerriAI/litellm",
-   "from": "v1.113.4",
-   "to": "v1.113.5"
+   "key": "strands-agents/sdk-python",
+   "from": "typescript/v1.28.0",
+   "to": "typescript/v1.29.0"
   },
   {
    "kind": "stars",
    "key": "sst/opencode",
-   "delta": 303,
-   "stars": 233181
+   "delta": 212,
+   "stars": 233393
   },
   {
    "kind": "stars",
    "key": "openai/codex",
-   "delta": 258,
-   "stars": 138561
+   "delta": 142,
+   "stars": 138703
   },
   {
    "kind": "stars",
-   "key": "browser-use/browser-use",
-   "delta": 141,
-   "stars": 123542
+   "key": "ollama/ollama",
+   "delta": 119,
+   "stars": 190321
+  },
+  {
+   "kind": "stars",
+   "key": "ggml-org/llama.cpp",
+   "delta": 109,
+   "stars": 139340
   },
   {
    "kind": "stars",
    "key": "anthropics/claude-code",
-   "delta": 133,
-   "stars": 159318
+   "delta": 98,
+   "stars": 159416
   },
   {
    "kind": "stars",
-   "key": "geekan/MetaGPT",
-   "delta": 114,
-   "stars": 71749
+   "key": "browser-use/browser-use",
+   "delta": 78,
+   "stars": 123620
+  },
+  {
+   "kind": "stars",
+   "key": "vllm-project/vllm",
+   "delta": 64,
+   "stars": 98915
+  },
+  {
+   "kind": "stars",
+   "key": "BerriAI/litellm",
+   "delta": 54,
+   "stars": 65110
+  },
+  {
+   "kind": "stars",
+   "key": "promptfoo/promptfoo",
+   "delta": 52,
+   "stars": 28481
   }
  ],
  "extra": {
   "errors": []
  },
  "regressed": false,
- "secs": 37.1,
- "at_utc": "2026-12-15T08:55:59Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
+ "secs": 27.4,
+ "at_utc": "2026-12-16T05:12:57Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
 }

@@ -2,107 +2,106 @@
  "source": "lmarena",
  "cadence": "daily",
  "status": "ok",
- "n": 421,
+ "n": 422,
  "prev_n": 421,
  "error": null,
  "first_run": false,
- "n_changes": 100,
+ "n_changes": 229,
  "changes": [
   {
    "kind": "new",
-   "key": "webdev|GPT-6.3 Astra (Max)",
-   "rank": 1
+   "key": "text|GPT-6.3 Astra (Max)",
+   "rank": 1.0
   },
   {
    "kind": "moved",
-   "key": "webdev|Claude Opus 5.5 (Max)",
-   "from": 1,
-   "to": 2
+   "key": "text|Gemini 4 Carbon (High)",
+   "from": 1.0,
+   "to": 2.0
   },
   {
    "kind": "moved",
-   "key": "webdev|Claude Fable 5.2 (xHigh)",
-   "from": 2,
-   "to": 3
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|GPT-6.2 Astra (Max)",
-   "from": 3,
-   "to": 4
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Claude Sonnet 5.5 (xHigh)",
-   "from": 4,
-   "to": 5
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|GPT-6 Astra (Max)",
-   "from": 5,
-   "to": 6
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Gemini 4 Neon (xHigh)",
-   "from": 6,
-   "to": 8
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|GPT-6.2 Sol (Max)",
-   "from": 8,
-   "to": 9
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|GPT-6.1 Sol (Max)",
-   "from": 9,
-   "to": 10
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Claude Fable 5.1 (Max)",
-   "from": 10,
-   "to": 11
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|Qwen4-Max (xHigh)",
-   "from": 11,
-   "to": 12
-  },
-  {
-   "kind": "moved",
-   "key": "webdev|MiniMax-M4",
-   "from": 12,
-   "to": 13
+   "key": "text|Gemini 4 Argon (High)",
+   "from": 2.0,
+   "to": 3.0
   },
   {
    "kind": "new",
-   "key": "webdev|MAI-Code-2.1",
-   "rank": 14
+   "key": "text|Gemini 4 Neon (xHigh)",
+   "rank": 4.0
   },
   {
    "kind": "moved",
-   "key": "webdev|Muse Wonder Full (Max)",
-   "from": 13,
-   "to": 15
+   "key": "text|Claude Opus 5.5 (High)",
+   "from": 4.0,
+   "to": 5.0
   },
   {
    "kind": "moved",
-   "key": "webdev|Claude Sonnet 5.5 (High)",
-   "from": 14,
-   "to": 16
+   "key": "text|Claude Fable 5.1 (Max)",
+   "from": 5.0,
+   "to": 6.0
+  },
+  {
+   "kind": "new",
+   "key": "text|Gemini 4 Hydrogen (xHigh)",
+   "rank": 7.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Claude Opus 5 (Max)",
+   "from": 6.0,
+   "to": 8.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Muse Wonder (Max)",
+   "from": 7.0,
+   "to": 9.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Claude Opus 5 (High)",
+   "from": 8.0,
+   "to": 10.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Claude Opus 4.6 (High)",
+   "from": 10.0,
+   "to": 11.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Gemini 3.8 Flash (High)",
+   "from": 11.0,
+   "to": 12.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Claude Opus 4.6",
+   "from": 12.0,
+   "to": 13.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Muse Spark 1.3 (Max)",
+   "from": 13.0,
+   "to": 14.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|MiMo-V2.6-Pro",
+   "from": 14.0,
+   "to": 15.0
   }
  ],
  "extra": {
   "top3": {
    "text": [
+    "GPT-6.3 Astra (Max)",
     "Gemini 4 Carbon (High)",
-    "Gemini 4 Argon (High)",
-    "Gemini 4 Neon (High)"
+    "Gemini 4 Argon (High)"
    ],
    "webdev": [
     "GPT-6.3 Astra (Max)",
@@ -121,13 +120,13 @@
    ],
    "agent": [
     "Claude Fable 5.2 (Max)",
-    "GPT-6.3 Astra (Max)",
-    "Claude Opus 5.5 (Max)"
+    "Claude Opus 5.5 (Max)",
+    "GPT-6.3 Astra (Max)"
    ]
   }
  },
  "regressed": false,
- "secs": 0.8,
- "at_utc": "2026-12-15T08:55:22Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
+ "secs": 0.7,
+ "at_utc": "2026-12-16T05:12:29Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
 }

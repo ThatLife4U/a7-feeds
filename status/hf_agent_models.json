@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 160,
- "prev_n": 157,
+ "n": 157,
+ "prev_n": 160,
  "error": null,
  "first_run": false,
- "n_changes": 42,
+ "n_changes": 17,
  "changes": [
   {
    "kind": "new",
-   "key": "Gajju1/my-pc-agent-brain-v2",
-   "created": "2026-12-15T08:55:21.000Z"
+   "key": "SHIRMTRY/datamate-agent-zalo2026",
+   "created": "2026-12-16T04:26:44.000Z"
   },
   {
    "kind": "new",
-   "key": "heartandkarma/voice-agent-auditor-1.5b-GGUF",
-   "created": "2026-12-15T08:54:17.000Z"
+   "key": "Piotrekdg88/ML-Agents-SnowballTarget",
+   "created": "2026-12-16T02:53:47.000Z"
   },
   {
    "kind": "new",
-   "key": "Asteromorph/rngd-kernel-agent-qwen3.8-27b-FP8",
-   "created": "2026-12-15T07:51:30.000Z"
+   "key": "Archmage64/AgentAgro",
+   "created": "2026-12-16T01:35:51.000Z"
   },
   {
    "kind": "new",
-   "key": "Gajju1/my-pc-agent-brain",
-   "created": "2026-12-15T07:48:45.000Z"
+   "key": "Piotrekdg88/ML-Agents-SoccerTwos",
+   "created": "2026-12-15T23:51:19.000Z"
   },
   {
    "kind": "new",
-   "key": "oreriano/qwen3.5-9b-agent-rsi-round3",
-   "created": "2026-12-15T07:27:26.000Z"
+   "key": "Piotrekdg88/ML-Agents-Pyramids",
+   "created": "2026-12-15T23:51:17.000Z"
   },
   {
    "kind": "new",
-   "key": "jstarks/Nanbeige4.3-3B-Agentic-Cache-Weight-Space-Programming",
-   "created": "2026-12-15T05:04:37.000Z"
+   "key": "rafy2342/agent-trace-eval",
+   "created": "2026-12-15T23:12:23.000Z"
   },
   {
    "kind": "new",
-   "key": "NN3321/MMCLIP4D_for_Agent",
-   "created": "2026-12-15T04:48:12.000Z"
+   "key": "smehtagarv/agenttune-functiongemma-270m-v2",
+   "created": "2026-12-15T22:49:44.000Z"
   },
   {
    "kind": "new",
-   "key": "loom-draft/cyjin-yl-Qwen3.8-27B-Uncensored-Cyber-agentic-imatrix-loom",
-   "created": "2026-12-15T04:36:01.000Z"
+   "key": "moltherm5/zen-agent-4b",
+   "created": "2026-12-15T22:06:47.000Z"
   },
   {
    "kind": "new",
-   "key": "loom-draft/agentionai-Qwen3.8-27B-AP-loom",
-   "created": "2026-12-15T04:25:11.000Z"
+   "key": "joliang17/agent-line-artifacts",
+   "created": "2026-12-15T20:03:42.000Z"
   },
   {
    "kind": "new",
-   "key": "gong0907/Qwen4-35B-A3B-AgentMix-LoRA",
-   "created": "2026-12-15T02:08:41.000Z"
+   "key": "ortexvortex/LFM3-1.7B-Agentic-Coding",
+   "created": "2026-12-15T18:23:33.000Z"
   },
   {
    "kind": "new",
-   "key": "wyylinn/agentic-robotics-group14-pa2",
-   "created": "2026-12-14T19:16:15.000Z"
+   "key": "xheng1934/Agentic-Robotics-Group18-Assignment2",
+   "created": "2026-12-15T17:07:35.000Z"
   },
   {
    "kind": "new",
-   "key": "TrojEnv/trojenv-muse-glimmer-30b-agentic-attacker-grpo-r1-lora",
-   "created": "2026-12-14T19:01:15.000Z"
+   "key": "davidstroka/agentic-robotics-group27-pa2",
+   "created": "2026-12-15T15:25:22.000Z"
   },
   {
    "kind": "new",
-   "key": "vivi-yu/alignbench-agent-ccevolve-opus55-qwen3-1.7b-2h-r9-websearch-s92201",
-   "created": "2026-12-14T17:54:28.000Z"
+   "key": "kondurivarun/qwen2.5-1.5b-react-agent-grpo",
+   "created": "2026-12-15T10:22:33.000Z"
   },
   {
    "kind": "new",
-   "key": "vivi-yu/alignbench-agent-ccevolve-opus55-qwen3-1.7b-2h-r9-websearch-s38992",
-   "created": "2026-12-14T17:53:33.000Z"
+   "key": "Gajju1/my-pc-agent-brain-v4-gguf",
+   "created": "2026-12-15T10:12:29.000Z"
   },
   {
    "kind": "new",
-   "key": "vivi-yu/alignbench-agent-ccevolve-opus55-qwen3-1.7b-2h-r9-websearch-s13818",
-   "created": "2026-12-14T17:52:38.000Z"
+   "key": "zyr-AGENT/PYRAX-2.1-Preview",
+   "created": "2026-12-15T09:44:55.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-15T08:56:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
+ "secs": 0.1,
+ "at_utc": "2026-12-16T05:12:57Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
 }

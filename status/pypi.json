@@ -6,32 +6,26 @@
  "prev_n": 27,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "moved",
-   "key": "langchain-core",
-   "from": "1.9.4",
-   "to": "1.9.5"
+   "key": "fastmcp",
+   "from": "4.2.9",
+   "to": "4.2.10"
   },
   {
    "kind": "moved",
-   "key": "agno",
-   "from": "3.3.3",
-   "to": "3.3.4"
-  },
-  {
-   "kind": "moved",
-   "key": "litellm",
-   "from": "1.113.4",
-   "to": "1.113.5"
+   "key": "strands-agents",
+   "from": "1.69.0",
+   "to": "1.70.0"
   }
  ],
  "extra": {
   "watched": 27
  },
  "regressed": false,
- "secs": 2.2,
- "at_utc": "2026-12-15T08:56:02Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
+ "secs": 1.1,
+ "at_utc": "2026-12-16T05:12:58Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
 }

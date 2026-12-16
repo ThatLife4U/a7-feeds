@@ -6,87 +6,87 @@
  "prev_n": 100,
  "error": null,
  "first_run": false,
- "n_changes": 76,
+ "n_changes": 29,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.21970",
+   "key": "2612.15996",
    "upvotes": 2
   },
   {
    "kind": "new",
-   "key": "2612.22772",
+   "key": "2612.22573",
+   "upvotes": 13
+  },
+  {
+   "kind": "new",
+   "key": "2612.22951",
+   "upvotes": 19
+  },
+  {
+   "kind": "new",
+   "key": "2612.13532",
+   "upvotes": 4
+  },
+  {
+   "kind": "new",
+   "key": "2612.24800",
+   "upvotes": 4
+  },
+  {
+   "kind": "new",
+   "key": "2612.20844",
+   "upvotes": 2
+  },
+  {
+   "kind": "new",
+   "key": "2612.21000",
    "upvotes": 1
   },
   {
    "kind": "new",
-   "key": "2612.19103",
-   "upvotes": 0
-  },
-  {
-   "kind": "new",
-   "key": "2612.19911",
+   "key": "2612.24835",
    "upvotes": 1
   },
   {
    "kind": "new",
-   "key": "2612.19892",
-   "upvotes": 1
-  },
-  {
-   "kind": "new",
-   "key": "2612.18082",
+   "key": "2612.11004",
    "upvotes": 14
   },
   {
    "kind": "new",
-   "key": "2612.20787",
+   "key": "2612.21257",
+   "upvotes": 19
+  },
+  {
+   "kind": "new",
+   "key": "2612.04978",
    "upvotes": 1
   },
   {
    "kind": "new",
-   "key": "2612.22658",
-   "upvotes": 5
+   "key": "2612.10446",
+   "upvotes": 3
   },
   {
    "kind": "new",
-   "key": "2612.21728",
-   "upvotes": 30
+   "key": "2612.17933",
+   "upvotes": 1
   },
   {
    "kind": "new",
-   "key": "2612.19976",
-   "upvotes": 4
+   "key": "2612.22806",
+   "upvotes": 3
   },
   {
    "kind": "new",
-   "key": "2612.20551",
-   "upvotes": 22
-  },
-  {
-   "kind": "new",
-   "key": "2612.21234",
-   "upvotes": 4
-  },
-  {
-   "kind": "new",
-   "key": "2612.20721",
-   "upvotes": 10
-  },
-  {
-   "kind": "new",
-   "key": "2612.20507",
-   "upvotes": 9
-  },
-  {
-   "kind": "new",
-   "key": "2612.20776",
-   "upvotes": 8
+   "key": "2612.18291",
+   "upvotes": 1
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-15T08:56:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
+ "secs": 0.1,
+ "at_utc": "2026-12-16T05:12:57Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
 }

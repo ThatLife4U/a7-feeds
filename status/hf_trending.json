@@ -6,62 +6,57 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 10,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "models|deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "pos": 1
+   "key": "models|unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+   "pos": 23
   },
   {
    "kind": "new",
-   "key": "models|shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
-   "pos": 29
+   "key": "models|OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+   "pos": 26
   },
   {
    "kind": "new",
-   "key": "datasets|DSFFGFG456/fable-5-coding-and-debugging-traces",
-   "pos": 45
+   "key": "models|huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+   "pos": 30
   },
   {
    "kind": "new",
-   "key": "datasets|SALT-NLP/SWE-chat",
+   "key": "datasets|nvidia/PhysicalAI-Autonomous-Vehicles",
    "pos": 56
   },
   {
    "kind": "new",
-   "key": "spaces|facebook/grog3d",
-   "pos": 79
+   "key": "datasets|Spawning/PD12M",
+   "pos": 59
   },
   {
    "kind": "new",
-   "key": "spaces|Daankular/H3EROS",
-   "pos": 80
+   "key": "spaces|Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+   "pos": 84
   },
   {
    "kind": "new",
-   "key": "spaces|prashant-AI-ML/Wan-2.2-pro-Superb",
-   "pos": 83
-  },
-  {
-   "kind": "new",
-   "key": "spaces|Sarvesh213/video-face-swap",
+   "key": "spaces|JEYASEKHAR/QWEN_EDIT_IMAGE",
    "pos": 87
   },
   {
    "kind": "new",
-   "key": "spaces|cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing",
+   "key": "spaces|KSYJA/Minimax-H3-4STEP-DMAD",
    "pos": 88
   },
   {
    "kind": "new",
-   "key": "spaces|DontPlanToEnd/UGI-Leaderboard",
-   "pos": 90
+   "key": "spaces|Yarl23/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+   "pos": 89
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-15T08:56:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
+ "secs": 0.1,
+ "at_utc": "2026-12-16T05:12:57Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
 }

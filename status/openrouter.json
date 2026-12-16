@@ -2,110 +2,110 @@
  "source": "openrouter",
  "cadence": "daily",
  "status": "ok",
- "n": 470,
- "prev_n": 466,
+ "n": 473,
+ "prev_n": 470,
  "error": null,
  "first_run": false,
- "n_changes": 24,
+ "n_changes": 22,
  "changes": [
   {
    "kind": "new",
-   "key": "deepseek/deepseek-v4.1-flash-1214",
-   "price": "0.000000018/0.0000002"
+   "key": "google/lyria-4",
+   "price": "0/0"
   },
   {
    "kind": "new",
-   "key": "deepseek/deepseek-v4.1-flash-1214:batch",
-   "price": "0.00000005/0.0000002"
+   "key": "juice/juice-1",
+   "price": "0.000004/0.000022"
+  },
+  {
+   "kind": "new",
+   "key": "qwen/qwen3.8-flash-next",
+   "price": "0.00000015/0.0000005"
+  },
+  {
+   "kind": "new",
+   "key": "scaledown/toolcall-fast:free",
+   "price": "0/0"
   },
   {
    "kind": "price_change",
-   "key": "~moonshotai/kimi-pro-latest",
-   "from": "0.00000023/0.0000081",
-   "to": "0.00000021/0.0000081"
+   "key": "deepseek/deepseek-v4.1-flash-1214",
+   "from": "0.000000018/0.0000002",
+   "to": "0.00000015/0.0000006"
   },
   {
    "kind": "price_change",
-   "key": "moonshotai/kimi-k3.1-pro",
-   "from": "0.00000023/0.0000081",
-   "to": "0.00000021/0.0000081"
+   "key": "upstage/solar-mini-4-5",
+   "from": "0.00000001/0.00000004",
+   "to": "0.00000003/0.00000012"
+  },
+  {
+   "kind": "price_change",
+   "key": "thinkingmachines/inkling-2-small",
+   "from": "0.0000003/0.000001",
+   "to": "0.00000015/0.0000005"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1017",
-   "from": "0.0000003/0.0000012",
-   "to": "0.000000036/0.0000005"
-  },
-  {
-   "kind": "price_change",
-   "key": "reflection/beam-1.0-501b-a23b",
-   "from": "0.00000025/0.000001",
-   "to": "0.0000003/0.000001"
-  },
-  {
-   "kind": "price_change",
-   "key": "inclusionai/ling-3.1-flash",
-   "from": "0.0000003/0.0000009",
-   "to": "0.000000075/0.000000225"
+   "from": "0.000000036/0.0000005",
+   "to": "0.000000045/0.00000025"
   },
   {
    "kind": "price_change",
    "key": "~deepseek/deepseek-pro-latest",
-   "from": "0.00000054912/0.00000164736",
-   "to": "0.00000055/0.000002"
+   "from": "0.00000055/0.000002",
+   "to": "0.00000066/0.00000198"
   },
   {
    "kind": "price_change",
    "key": "~deepseek/deepseek-flash-latest",
-   "from": "0.000000026/0.00000026",
-   "to": "0.000000018/0.0000002"
-  },
-  {
-   "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash",
-   "from": "0.0000000498/0.0000001992",
-   "to": "0.00000005/0.00000048"
+   "from": "0.000000018/0.0000002",
+   "to": "0.00000015/0.0000006"
   },
   {
    "kind": "price_change",
    "key": "~z-ai/glm-flash-latest",
-   "from": "0.0000000356/0.0000000815",
-   "to": "0.000000042/0.000000184"
+   "from": "0.000000042/0.000000184",
+   "to": "0.000000074/0.00000024"
   },
   {
    "kind": "price_change",
    "key": "z-ai/glm-5.3-flash",
-   "from": "0.000000074/0.00000024",
-   "to": "0.000000042/0.000000184"
+   "from": "0.000000042/0.000000184",
+   "to": "0.000000074/0.00000024"
   },
   {
    "kind": "price_change",
-   "key": "~z-ai/glm-latest",
-   "from": "0.0000012/0.000004",
-   "to": "0.0000014/0.0000044"
+   "key": "deepseek/deepseek-v4-pro-0813",
+   "from": "0.00000055/0.000002",
+   "to": "0.00000066/0.00000198"
   },
   {
-   "kind": "new",
-   "key": "~z-ai/glm-latest:free",
-   "price": "0/0"
+   "kind": "price_change",
+   "key": "nvidia/nemotron-3-ultra-550b-a55b",
+   "from": "0.0000003/0.0000012",
+   "to": "0.0000005/0.0000022"
   },
   {
-   "kind": "new",
-   "key": "z-ai/glm-5.3:free",
-   "price": "0/0"
+   "kind": "price_change",
+   "key": "qwen/qwen3.6-35b-a3b",
+   "from": "0.00000012/0.0000009",
+   "to": "0.000000117/0.000000878"
   }
  ],
  "extra": {
   "newest": [
-   "deepseek/deepseek-v4.1-flash-1214",
-   "deepseek/deepseek-v4.1-flash-1214:batch",
-   "openai/gpt-6.3-astra",
-   "openai/gpt-6.3-astra:batch",
-   "google/gemini-nano-banana-3"
+   "google/lyria-4",
+   "juice/juice-1",
+   "qwen/qwen3.8-flash-next",
+   "scaledown/toolcall-fast:free",
+   "deepseek/deepseek-v4.1-flash-1214"
   ]
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-15T08:55:21Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49502178366"
+ "at_utc": "2026-12-16T05:12:29Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49724446934"
 }
