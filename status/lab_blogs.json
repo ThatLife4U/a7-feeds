@@ -2,106 +2,140 @@
  "source": "lab_blogs",
  "cadence": "6h",
  "status": "ok",
- "n": 60,
- "prev_n": 75,
+ "n": 75,
+ "prev_n": 60,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 19,
  "changes": [
   {
    "kind": "new",
-   "key": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "title": "Hugging Face Memo Series",
    "lab": "huggingface"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/index/the-judgement-bubble",
-   "title": "The judgement bubble",
+   "key": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "title": "How Deutsche Telekom turns conversation into connection",
    "lab": "openai"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/index/dynamic-weird-machine-programming",
-   "title": "Dynamic Weird Machine Programming",
+   "key": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
    "lab": "openai"
   },
   {
    "kind": "new",
-   "key": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "key": "https://huggingface.co/blog/tokenizers-v1-release",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
    "lab": "huggingface"
   },
   {
    "kind": "new",
-   "key": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "lab": "huggingface"
+   "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "lab": "deepmind"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "lab": "openai"
+   "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "lab": "deepmind"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/index/enterprise-ai-in-2027",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "lab": "openai"
+   "key": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "lab": "deepmind"
   },
   {
    "kind": "new",
-   "key": "https://huggingface.co/blog/diffusersjs",
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "lab": "huggingface"
+   "key": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "title": "Easing power grid congestion",
+   "lab": "deepmind"
   },
   {
    "kind": "new",
-   "key": "https://huggingface.co/blog/phonon-small",
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "lab": "huggingface"
+   "key": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "title": "Accurate, robust transcription for real-world audio",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "lab": "deepmind"
   }
  ],
  "extra": {
   "latest": [
    [
-    "huggingface",
-    "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to L",
-    "2026-12-15T18:00:53Z"
+    "deepmind",
+    "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "2026-12-16T20:03:38Z"
    ],
    [
-    "openai",
-    "The judgement bubble",
-    "2026-12-15T18:00:00Z"
-   ],
-   [
-    "openai",
-    "Dynamic Weird Machine Programming",
-    "2026-12-15T18:00:00Z"
+    "deepmind",
+    "Advancing frontier cyber defense with Gemini Titanium",
+    "2026-12-16T16:00:35Z"
    ],
    [
     "huggingface",
-    "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "2026-12-15T15:47:52Z"
-   ],
-   [
-    "huggingface",
-    "Building Robust and Domain-Adapted Tabular Foundation Models",
-    "2026-12-15T15:13:08Z"
+    "Hugging Face Memo Series",
+    "2026-12-16T12:20:44Z"
    ],
    [
     "openai",
-    "How Meesho lets AI clear low-risk pull requests",
-    "2026-12-15T08:00:00Z"
+    "How Deutsche Telekom turns conversation into connection",
+    "2026-12-16T00:00:00Z"
+   ],
+   [
+    "openai",
+    "How Brex is testing Daybreak to speed up security reviews",
+    "2026-12-16T00:00:00Z"
+   ],
+   [
+    "huggingface",
+    "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "2026-12-16T00:00:00Z"
    ]
   ],
-  "errors": [
-   "deepmind: not well-formed (invalid token): line 1, column 0"
-  ]
+  "errors": []
  },
  "regressed": false,
- "secs": 1.0,
- "at_utc": "2026-12-16T08:40:54Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49755690314"
+ "secs": 1.7,
+ "at_utc": "2026-12-16T21:12:28Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49906069197"
 }

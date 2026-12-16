@@ -2,106 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 21,
- "prev_n": 16,
+ "n": 25,
+ "prev_n": 21,
  "error": null,
  "first_run": false,
- "n_changes": 21,
+ "n_changes": 18,
  "changes": [
   {
    "kind": "new",
-   "key": "50913048",
-   "points": 743,
-   "title": "We call upon Congress to protect open source and open-weight A.I."
+   "key": "50917761",
+   "points": 555,
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
   },
   {
    "kind": "new",
-   "key": "50905666",
-   "points": 418,
-   "title": "Go Contributions in the LLM Era"
+   "key": "50921547",
+   "points": 554,
+   "title": "Gemini Titanium"
   },
   {
    "kind": "new",
-   "key": "50911482",
-   "points": 390,
-   "title": "Gemini Decision 2"
+   "key": "50921426",
+   "points": 465,
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
   },
   {
    "kind": "new",
-   "key": "50911359",
-   "points": 216,
-   "title": "AI was cheap until we couldn't work without it"
+   "key": "50921788",
+   "points": 327,
+   "title": "Allstate has been attacked almost continuously by AI tools"
   },
   {
    "kind": "new",
-   "key": "50906767",
-   "points": 210,
-   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
+   "key": "50920909",
+   "points": 325,
+   "title": "Opensky – Open-source alternative to OpenAI Skydive"
   },
   {
    "kind": "new",
-   "key": "50914441",
-   "points": 183,
-   "title": "AI attack tools are making margin calls on tech debt"
+   "key": "50921804",
+   "points": 226,
+   "title": "AI undermines decades of research on effective problem solving"
   },
   {
    "kind": "new",
-   "key": "50906026",
-   "points": 166,
-   "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)"
+   "key": "50922254",
+   "points": 182,
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark"
   },
   {
    "kind": "new",
-   "key": "50906936",
-   "points": 150,
-   "title": "ChatGPT: Chat, Work and Codex now share usage limits"
+   "key": "50921838",
+   "points": 171,
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI"
   },
   {
    "kind": "new",
-   "key": "50913660",
-   "points": 126,
-   "title": "Way faster lossless compression with LLMs"
+   "key": "50922488",
+   "points": 117,
+   "title": "Ask HN: Why is there such glee for AI subsuming humanity?"
   },
   {
    "kind": "new",
-   "key": "50905945",
-   "points": 91,
-   "title": "Beal's Conjecture has been solved by OpenAI [pdf]"
+   "key": "50922761",
+   "points": 115,
+   "title": "Why I believe Anthropic is not trustworthy"
   },
   {
    "kind": "new",
-   "key": "50905922",
-   "points": 91,
-   "title": "Browser in the Agent API"
+   "key": "50916885",
+   "points": 113,
+   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index"
   },
   {
    "kind": "new",
-   "key": "50913292",
-   "points": 60,
-   "title": "Can AI models think creatively? Scientists fed them fake universes to find out"
+   "key": "50925298",
+   "points": 79,
+   "title": "Gemini Live 1 and Gemini Live Duplex 1"
   },
   {
    "kind": "new",
-   "key": "50906326",
-   "points": 54,
-   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
+   "key": "50924467",
+   "points": 68,
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude"
   },
   {
    "kind": "new",
-   "key": "50907830",
+   "key": "50922922",
+   "points": 53,
+   "title": "LoomNano: Three tiny transformers you can train from scratch"
+  },
+  {
+   "kind": "new",
+   "key": "50923471",
    "points": 44,
-   "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war"
-  },
-  {
-   "kind": "new",
-   "key": "50903238",
-   "points": 42,
-   "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?"
+   "title": "Anthropic Economic Index report: Undercurrents"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-16T08:40:52Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49755690314"
+ "secs": 0.3,
+ "at_utc": "2026-12-16T21:12:26Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49906069197"
 }

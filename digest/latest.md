@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-16T20:27:04Z
+# a7-feeds digest 2026-12-16T21:12:28Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 24 | 2026-12-16T20:25:53Z |
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-16T20:25:59Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-16T20:25:53Z |
-| hn | 6h | ok | 21 | 16 | 21 | 2026-12-16T08:40:52Z |
+| hn | 6h | ok | 25 | 21 | 18 | 2026-12-16T21:12:26Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-16T12:13:01Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-16T12:13:01Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 29 | 2026-12-16T12:13:01Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-16T12:13:01Z |
-| lab_blogs | 6h | ok | 60 | 75 | 9 | 2026-12-16T08:40:54Z |
+| lab_blogs | 6h | ok | 75 | 60 | 19 | 2026-12-16T21:12:28Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-16T20:25:08Z |
 | lmarena_extra | daily | ok | 585 | 585 | 0 | 2026-12-16T20:26:02Z |
-| lobsters | 6h | ok | 53 | 52 | 1 | 2026-12-16T08:40:53Z |
+| lobsters | 6h | ok | 53 | 53 | 3 | 2026-12-16T21:12:26Z |
 | npm | daily | ok | 14 | 14 | 2 | 2026-12-16T20:25:58Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 473 | 473 | 12 | 2026-12-16T20:25:06Z |
@@ -71,11 +71,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|biglam/historical-newspaper-photographs", "pos": 41}
 - {"kind": "new", "key": "datasets|ernie-research/Unlimited-SVG-Bench", "pos": 44}
 ### hn
-- {"kind": "new", "key": "50913048", "points": 743, "title": "We call upon Congress to protect open source and open-weight A.I."}
-- {"kind": "new", "key": "50905666", "points": 418, "title": "Go Contributions in the LLM Era"}
-- {"kind": "new", "key": "50911482", "points": 390, "title": "Gemini Decision 2"}
-- {"kind": "new", "key": "50911359", "points": 216, "title": "AI was cheap until we couldn't work without it"}
-- {"kind": "new", "key": "50906767", "points": 210, "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"}
+- {"kind": "new", "key": "50917761", "points": 555, "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"}
+- {"kind": "new", "key": "50921547", "points": 554, "title": "Gemini Titanium"}
+- {"kind": "new", "key": "50921426", "points": 465, "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"}
+- {"kind": "new", "key": "50921788", "points": 327, "title": "Allstate has been attacked almost continuously by AI tools"}
+- {"kind": "new", "key": "50920909", "points": 325, "title": "Opensky – Open-source alternative to OpenAI Skydive"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.25148v1", "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation"}
 - {"kind": "new", "key": "2612.25144v1", "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"}
@@ -89,13 +89,15 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.20218", "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models"}
 - {"kind": "new", "key": "2612.24482", "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models"}
 ### lab_blogs
-- {"kind": "new", "key": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model", "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs", "l
-- {"kind": "new", "key": "https://openai.com/index/the-judgement-bubble", "title": "The judgement bubble", "lab": "openai"}
-- {"kind": "new", "key": "https://openai.com/index/dynamic-weird-machine-programming", "title": "Dynamic Weird Machine Programming", "lab": "openai"}
-- {"kind": "new", "key": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm", "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation", "lab": "huggingface"}
-- {"kind": "new", "key": "https://huggingface.co/blog/ibm-research/rad-tfm", "title": "Building Robust and Domain-Adapted Tabular Foundation Models", "lab": "huggingface"}
+- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
+- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
+- {"kind": "new", "key": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security", "title": "Hugging Face Memo Series", "lab": "huggingface"}
+- {"kind": "new", "key": "https://openai.com/business/customer-stories/deutsche-telekom-iaw", "title": "How Deutsche Telekom turns conversation into connection", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews", "title": "How Brex is testing Daybreak to speed up security reviews", "lab": "openai"}
 ### lobsters
-- {"kind": "new", "key": "wpcr2x", "score": 6}
+- {"kind": "new", "key": "e4plbx", "score": 10}
+- {"kind": "new", "key": "nzfy9w", "score": 1}
+- {"kind": "new", "key": "xajfqh", "score": 5}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.348", "to": "2.1.350"}
 - {"kind": "moved", "key": "ai", "from": "7.1.7", "to": "7.1.9"}
