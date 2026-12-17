@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-17T02:10:13Z
+# a7-feeds digest 2026-12-17T06:04:16Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 24 | 2026-12-16T20:25:53Z |
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-16T20:25:59Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-16T20:25:53Z |
-| hn | 6h | ok | 25 | 21 | 18 | 2026-12-16T21:12:26Z |
+| hn | 6h | ok | 24 | 25 | 7 | 2026-12-17T06:04:14Z |
 | hourly_arxiv | hourly | error | NOT_FOUND | 40 | NOT_FOUND | 2026-12-17T02:10:13Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 7 | 2026-12-17T02:10:13Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-17T02:10:13Z |
 | hourly_security_watch | hourly | ok | 0 | 2 | 0 | 2026-12-17T02:10:13Z |
-| lab_blogs | 6h | ok | 75 | 60 | 19 | 2026-12-16T21:12:28Z |
+| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-17T06:04:16Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-16T20:25:08Z |
 | lmarena_extra | daily | ok | 585 | 585 | 0 | 2026-12-16T20:26:02Z |
-| lobsters | 6h | ok | 53 | 53 | 3 | 2026-12-16T21:12:26Z |
+| lobsters | 6h | ok | 52 | 53 | 0 | 2026-12-17T06:04:15Z |
 | npm | daily | ok | 14 | 14 | 2 | 2026-12-16T20:25:58Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 473 | 473 | 12 | 2026-12-16T20:25:06Z |
@@ -71,11 +71,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|biglam/historical-newspaper-photographs", "pos": 41}
 - {"kind": "new", "key": "datasets|ernie-research/Unlimited-SVG-Bench", "pos": 44}
 ### hn
-- {"kind": "new", "key": "50917761", "points": 555, "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"}
-- {"kind": "new", "key": "50921547", "points": 554, "title": "Gemini Titanium"}
-- {"kind": "new", "key": "50921426", "points": 465, "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"}
-- {"kind": "new", "key": "50921788", "points": 327, "title": "Allstate has been attacked almost continuously by AI tools"}
-- {"kind": "new", "key": "50920909", "points": 325, "title": "Opensky – Open-source alternative to OpenAI Skydive"}
+- {"kind": "new", "key": "50927814", "points": 1336, "title": "I don't want your goddamn Claude output"}
+- {"kind": "new", "key": "50927560", "points": 219, "title": "Show HN: I'm 80 and built a wisdom playground with AI"}
+- {"kind": "new", "key": "50930674", "points": 84, "title": "Condemn Alpöge and Anthropic's anti-scientific behavior"}
+- {"kind": "new", "key": "50925606", "points": 45, "title": "You have to be disagreeable to use AI well"}
+- {"kind": "new", "key": "50929977", "points": 25, "title": "Safe AI bill would make frontier open weight models infeasible [pdf]"}
 ### hourly_github_trending
 - {"kind": "new", "key": "O2eg/prompt-and-agent-engineering", "title": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with "}
 - {"kind": "new", "key": "SamG-Coder/ProcThreeTree", "title": ""}
@@ -87,16 +87,6 @@ Sources ok: 26/27
 - {"kind": "new", "key": "2612.22634", "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle"}
 - {"kind": "new", "key": "2612.19799", "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects"}
 - {"kind": "new", "key": "2612.24939", "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation"}
-### lab_blogs
-- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
-- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
-- {"kind": "new", "key": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security", "title": "Hugging Face Memo Series", "lab": "huggingface"}
-- {"kind": "new", "key": "https://openai.com/business/customer-stories/deutsche-telekom-iaw", "title": "How Deutsche Telekom turns conversation into connection", "lab": "openai"}
-- {"kind": "new", "key": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews", "title": "How Brex is testing Daybreak to speed up security reviews", "lab": "openai"}
-### lobsters
-- {"kind": "new", "key": "e4plbx", "score": 10}
-- {"kind": "new", "key": "nzfy9w", "score": 1}
-- {"kind": "new", "key": "xajfqh", "score": 5}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.348", "to": "2.1.350"}
 - {"kind": "moved", "key": "ai", "from": "7.1.7", "to": "7.1.9"}

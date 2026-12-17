@@ -2,106 +2,58 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 25,
- "prev_n": 21,
+ "n": 24,
+ "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 18,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "new",
-   "key": "50917761",
-   "points": 555,
-   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
+   "key": "50927814",
+   "points": 1336,
+   "title": "I don't want your goddamn Claude output"
   },
   {
    "kind": "new",
-   "key": "50921547",
-   "points": 554,
-   "title": "Gemini Titanium"
+   "key": "50927560",
+   "points": 219,
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI"
   },
   {
    "kind": "new",
-   "key": "50921426",
-   "points": 465,
-   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+   "key": "50930674",
+   "points": 84,
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior"
   },
   {
    "kind": "new",
-   "key": "50921788",
-   "points": 327,
-   "title": "Allstate has been attacked almost continuously by AI tools"
+   "key": "50925606",
+   "points": 45,
+   "title": "You have to be disagreeable to use AI well"
   },
   {
    "kind": "new",
-   "key": "50920909",
-   "points": 325,
-   "title": "Opensky – Open-source alternative to OpenAI Skydive"
+   "key": "50929977",
+   "points": 25,
+   "title": "Safe AI bill would make frontier open weight models infeasible [pdf]"
   },
   {
    "kind": "new",
-   "key": "50921804",
-   "points": 226,
-   "title": "AI undermines decades of research on effective problem solving"
+   "key": "50925475",
+   "points": 17,
+   "title": "Evaluating AI agents on open-ended computer architecture design"
   },
   {
    "kind": "new",
-   "key": "50922254",
-   "points": 182,
-   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark"
-  },
-  {
-   "kind": "new",
-   "key": "50921838",
-   "points": 171,
-   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI"
-  },
-  {
-   "kind": "new",
-   "key": "50922488",
-   "points": 117,
-   "title": "Ask HN: Why is there such glee for AI subsuming humanity?"
-  },
-  {
-   "kind": "new",
-   "key": "50922761",
-   "points": 115,
-   "title": "Why I believe Anthropic is not trustworthy"
-  },
-  {
-   "kind": "new",
-   "key": "50916885",
-   "points": 113,
-   "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index"
-  },
-  {
-   "kind": "new",
-   "key": "50925298",
-   "points": 79,
-   "title": "Gemini Live 1 and Gemini Live Duplex 1"
-  },
-  {
-   "kind": "new",
-   "key": "50924467",
-   "points": 68,
-   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude"
-  },
-  {
-   "kind": "new",
-   "key": "50922922",
-   "points": 53,
-   "title": "LoomNano: Three tiny transformers you can train from scratch"
-  },
-  {
-   "kind": "new",
-   "key": "50923471",
-   "points": 44,
-   "title": "Anthropic Economic Index report: Undercurrents"
+   "key": "50923129",
+   "points": 17,
+   "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-16T21:12:26Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49906069197"
+ "secs": 0.7,
+ "at_utc": "2026-12-17T06:04:14Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49988749125"
 }
