@@ -1,7 +1,7 @@
 {
   "source": "github_trending",
-  "fetched_at_pt": "2026-12-16 18:10:07 PT",
-  "fetched_at_utc": "2026-12-17T02:10:07Z",
+  "fetched_at_pt": "2026-12-17 01:32:38 PT",
+  "fetched_at_utc": "2026-12-17T09:32:38Z",
   "url": "https://api.github.com/search/repositories?q=created%3A%3E%3D2026-12-10+stars%3A%3E10&sort=stars&order=desc&per_page=25",
   "http_status": 200,
   "n_items": 25,
@@ -11,10 +11,10 @@
       "html_url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stargazers_count": 18970,
-      "forks_count": 3392,
+      "stargazers_count": 22108,
+      "forks_count": 3983,
       "created_at": "2026-12-15T00:03:35Z",
-      "pushed_at": "2026-12-16T21:40:52Z",
+      "pushed_at": "2026-12-17T06:28:26Z",
       "topics": [
         "ai-agent",
         "claude",
@@ -35,8 +35,8 @@
       "html_url": "https://github.com/51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "language": "Python",
-      "stargazers_count": 7167,
-      "forks_count": 743,
+      "stargazers_count": 7209,
+      "forks_count": 751,
       "created_at": "2026-12-10T16:25:28Z",
       "pushed_at": "2026-12-14T08:12:37Z",
       "topics": [
@@ -55,28 +55,14 @@
       ]
     },
     {
-      "full_name": "RitOnchain/awesome-free-ai-apis",
-      "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "language": "Python",
-      "stargazers_count": 3044,
-      "forks_count": 365,
-      "created_at": "2026-12-10T15:21:20Z",
-      "pushed_at": "2026-12-10T21:54:21Z",
-      "topics": [
-        "awesome-list",
-        "free-llm-api"
-      ]
-    },
-    {
       "full_name": "saadkamal/opensky",
       "html_url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stargazers_count": 3035,
-      "forks_count": 438,
+      "stargazers_count": 3862,
+      "forks_count": 563,
       "created_at": "2026-12-14T22:23:08Z",
-      "pushed_at": "2026-12-17T01:52:40Z",
+      "pushed_at": "2026-12-17T08:50:33Z",
       "topics": [
         "ai-agent",
         "chatgpt",
@@ -97,10 +83,10 @@
       "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "language": "Python",
-      "stargazers_count": 2955,
-      "forks_count": 243,
+      "stargazers_count": 3626,
+      "forks_count": 256,
       "created_at": "2026-12-11T04:21:45Z",
-      "pushed_at": "2026-12-16T09:16:13Z",
+      "pushed_at": "2026-12-17T08:59:57Z",
       "topics": [
         "llama-cpp",
         "local-ai",
@@ -114,11 +100,25 @@
       ]
     },
     {
+      "full_name": "RitOnchain/awesome-free-ai-apis",
+      "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "language": "Python",
+      "stargazers_count": 3079,
+      "forks_count": 367,
+      "created_at": "2026-12-10T15:21:20Z",
+      "pushed_at": "2026-12-10T21:54:21Z",
+      "topics": [
+        "awesome-list",
+        "free-llm-api"
+      ]
+    },
+    {
       "full_name": "anomalyco/blood",
       "html_url": "https://github.com/anomalyco/blood",
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "language": null,
-      "stargazers_count": 2271,
+      "stargazers_count": 2302,
       "forks_count": 31,
       "created_at": "2026-12-12T01:26:58Z",
       "pushed_at": "2026-12-13T22:36:04Z",
@@ -133,25 +133,25 @@
       ]
     },
     {
-      "full_name": "petergpt/cpp-3d-styles",
-      "html_url": "https://github.com/petergpt/cpp-3d-styles",
-      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "language": "C++",
-      "stargazers_count": 2111,
-      "forks_count": 273,
-      "created_at": "2026-12-11T16:31:45Z",
-      "pushed_at": "2026-12-12T23:04:18Z",
-      "topics": []
-    },
-    {
       "full_name": "lostfnm/hotd0g",
       "html_url": "https://github.com/lostfnm/hotd0g",
       "description": "",
       "language": "Objective-C",
-      "stargazers_count": 2038,
-      "forks_count": 380,
+      "stargazers_count": 2210,
+      "forks_count": 406,
       "created_at": "2026-12-11T20:58:48Z",
       "pushed_at": "2026-12-11T23:09:26Z",
+      "topics": []
+    },
+    {
+      "full_name": "petergpt/cpp-3d-styles",
+      "html_url": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "language": "C++",
+      "stargazers_count": 2145,
+      "forks_count": 279,
+      "created_at": "2026-12-11T16:31:45Z",
+      "pushed_at": "2026-12-12T23:04:18Z",
       "topics": []
     },
     {
@@ -159,41 +159,21 @@
       "html_url": "https://github.com/anomalyco/tear",
       "description": "Deterministic simulation and model-based testing. Verify your code.",
       "language": "TypeScript",
-      "stargazers_count": 1965,
-      "forks_count": 59,
+      "stargazers_count": 1977,
+      "forks_count": 61,
       "created_at": "2026-12-10T17:27:35Z",
-      "pushed_at": "2026-12-17T02:01:33Z",
+      "pushed_at": "2026-12-17T09:24:59Z",
       "topics": []
-    },
-    {
-      "full_name": "future-agi/omega",
-      "html_url": "https://github.com/future-agi/omega",
-      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "language": "TypeScript",
-      "stargazers_count": 1474,
-      "forks_count": 52,
-      "created_at": "2026-12-10T07:24:56Z",
-      "pushed_at": "2026-12-16T22:03:20Z",
-      "topics": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent",
-        "open-source",
-        "python",
-        "typescript"
-      ]
     },
     {
       "full_name": "lymvista/DeskDive",
       "html_url": "https://github.com/lymvista/DeskDive",
-      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "language": "Rust",
-      "stargazers_count": 1229,
-      "forks_count": 133,
+      "stargazers_count": 1667,
+      "forks_count": 184,
       "created_at": "2026-12-15T09:45:49Z",
-      "pushed_at": "2026-12-17T01:27:48Z",
+      "pushed_at": "2026-12-17T09:06:57Z",
       "topics": [
         "codex",
         "computer-use",
@@ -210,12 +190,32 @@
       ]
     },
     {
+      "full_name": "future-agi/omega",
+      "html_url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "stargazers_count": 1616,
+      "forks_count": 57,
+      "created_at": "2026-12-10T07:24:56Z",
+      "pushed_at": "2026-12-17T09:31:33Z",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ]
+    },
+    {
       "full_name": "huami1314/Facet",
       "html_url": "https://github.com/huami1314/Facet",
       "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
       "language": "Swift",
-      "stargazers_count": 1154,
-      "forks_count": 77,
+      "stargazers_count": 1213,
+      "forks_count": 85,
       "created_at": "2026-12-12T11:38:12Z",
       "pushed_at": "2026-12-16T08:41:36Z",
       "topics": []
@@ -225,8 +225,8 @@
       "html_url": "https://github.com/51bodila/awesome-chatgpt-trading",
       "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading",
       "language": "Python",
-      "stargazers_count": 1153,
-      "forks_count": 138,
+      "stargazers_count": 1155,
+      "forks_count": 137,
       "created_at": "2026-12-11T21:31:11Z",
       "pushed_at": "2026-12-14T19:25:22Z",
       "topics": [
@@ -245,14 +245,36 @@
       ]
     },
     {
+      "full_name": "azakhary/humanoit",
+      "html_url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "stargazers_count": 1123,
+      "forks_count": 161,
+      "created_at": "2026-12-15T16:09:30Z",
+      "pushed_at": "2026-12-16T22:46:38Z",
+      "topics": []
+    },
+    {
+      "full_name": "zhenbai123/GPT-code-video-skills",
+      "html_url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "language": "Python",
+      "stargazers_count": 1059,
+      "forks_count": 132,
+      "created_at": "2026-12-12T08:03:30Z",
+      "pushed_at": "2026-12-12T10:33:25Z",
+      "topics": []
+    },
+    {
       "full_name": "ShintoKosei/Opusetta",
       "html_url": "https://github.com/ShintoKosei/Opusetta",
       "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
       "language": "Kotlin",
-      "stargazers_count": 1029,
+      "stargazers_count": 1039,
       "forks_count": 92,
       "created_at": "2026-12-11T22:53:47Z",
-      "pushed_at": "2026-12-16T14:40:34Z",
+      "pushed_at": "2026-12-17T04:07:16Z",
       "topics": [
         "android",
         "claude",
@@ -267,25 +289,14 @@
       ]
     },
     {
-      "full_name": "zhenbai123/GPT-code-video-skills",
-      "html_url": "https://github.com/zhenbai123/GPT-code-video-skills",
-      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "language": "Python",
-      "stargazers_count": 1015,
-      "forks_count": 129,
-      "created_at": "2026-12-12T08:03:30Z",
-      "pushed_at": "2026-12-12T10:33:25Z",
-      "topics": []
-    },
-    {
       "full_name": "cayden970207/nb3-pixel-character-craft",
       "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
       "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
       "language": "Python",
-      "stargazers_count": 951,
-      "forks_count": 109,
+      "stargazers_count": 1006,
+      "forks_count": 119,
       "created_at": "2026-12-13T03:00:55Z",
-      "pushed_at": "2026-12-16T13:35:23Z",
+      "pushed_at": "2026-12-17T08:21:27Z",
       "topics": [
         "agent-skill",
         "cc0",
@@ -300,12 +311,23 @@
       ]
     },
     {
+      "full_name": "SirilLM/siri-llm",
+      "html_url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "language": "JavaScript",
+      "stargazers_count": 896,
+      "forks_count": 109,
+      "created_at": "2026-12-16T14:01:50Z",
+      "pushed_at": "2026-12-17T06:43:43Z",
+      "topics": []
+    },
+    {
       "full_name": "O2eg/prompt-and-agent-engineering",
       "html_url": "https://github.com/O2eg/prompt-and-agent-engineering",
       "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
       "language": "Python",
-      "stargazers_count": 867,
-      "forks_count": 8,
+      "stargazers_count": 892,
+      "forks_count": 9,
       "created_at": "2026-12-10T21:52:25Z",
       "pushed_at": "2026-12-15T22:03:49Z",
       "topics": [
@@ -319,6 +341,29 @@
         "prompt-engineering",
         "spec-driven-development",
         "textbook"
+      ]
+    },
+    {
+      "full_name": "hejingzhouai/geminidock",
+      "html_url": "https://github.com/hejingzhouai/geminidock",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "language": "Python",
+      "stargazers_count": 874,
+      "forks_count": 109,
+      "created_at": "2026-12-12T03:51:51Z",
+      "pushed_at": "2026-12-16T09:59:13Z",
+      "topics": [
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "geminidock",
+        "macos",
+        "mcp",
+        "subagent",
+        "swift"
       ]
     },
     {
@@ -346,37 +391,14 @@
       ]
     },
     {
-      "full_name": "hejingzhouai/geminidock",
-      "html_url": "https://github.com/hejingzhouai/geminidock",
-      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "language": "Python",
-      "stargazers_count": 849,
-      "forks_count": 108,
-      "created_at": "2026-12-12T03:51:51Z",
-      "pushed_at": "2026-12-16T09:59:13Z",
-      "topics": [
-        "ai-coding",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "gemini",
-        "geminidock",
-        "macos",
-        "mcp",
-        "subagent",
-        "swift"
-      ]
-    },
-    {
       "full_name": "SamG-Coder/ProcThreeTree",
       "html_url": "https://github.com/SamG-Coder/ProcThreeTree",
       "description": "",
       "language": "JavaScript",
-      "stargazers_count": 839,
+      "stargazers_count": 856,
       "forks_count": 124,
       "created_at": "2026-12-11T20:35:36Z",
-      "pushed_at": "2026-12-16T20:44:58Z",
+      "pushed_at": "2026-12-17T09:12:16Z",
       "topics": []
     },
     {
@@ -384,7 +406,7 @@
       "html_url": "https://github.com/lovisdotio/cloud-lab",
       "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
       "language": "JavaScript",
-      "stargazers_count": 835,
+      "stargazers_count": 846,
       "forks_count": 88,
       "created_at": "2026-12-12T17:49:42Z",
       "pushed_at": "2026-12-14T19:06:23Z",
@@ -419,8 +441,8 @@
       "html_url": "https://github.com/Exploit-Garbage/Plumb",
       "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "language": "Python",
-      "stargazers_count": 773,
-      "forks_count": 270,
+      "stargazers_count": 788,
+      "forks_count": 276,
       "created_at": "2026-12-12T12:06:44Z",
       "pushed_at": "2026-12-15T12:12:01Z",
       "topics": [
@@ -436,37 +458,6 @@
         "offensive-security",
         "rce",
         "reverse-engineering"
-      ]
-    },
-    {
-      "full_name": "lmdk321321/AI-API-Gateway-Rankings",
-      "html_url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-      "description": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison ·",
-      "language": "HTML",
-      "stargazers_count": 732,
-      "forks_count": 34,
-      "created_at": "2026-12-11T07:08:41Z",
-      "pushed_at": "2026-12-14T02:20:01Z",
-      "topics": []
-    },
-    {
-      "full_name": "xsser/agx",
-      "html_url": "https://github.com/xsser/agx",
-      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "language": "Python",
-      "stargazers_count": 701,
-      "forks_count": 78,
-      "created_at": "2026-12-12T09:11:12Z",
-      "pushed_at": "2026-12-16T10:39:34Z",
-      "topics": [
-        "antigravity",
-        "cli",
-        "gemini",
-        "mcp-server",
-        "subagents",
-        "tailscale",
-        "tui",
-        "vertex-ai"
       ]
     }
   ],

@@ -6,35 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 30,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.14252",
-   "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception"
+   "key": "2612.27224",
+   "title": "NanoRelive: Interactive Video Replay in Real Time"
   },
   {
    "kind": "new",
-   "key": "2612.22634",
-   "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle"
+   "key": "2612.09835",
+   "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases"
   },
   {
    "kind": "new",
-   "key": "2612.19799",
-   "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects"
+   "key": "2612.19034",
+   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
   },
   {
    "kind": "new",
-   "key": "2612.24939",
-   "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation"
+   "key": "2612.26249",
+   "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing"
+  },
+  {
+   "kind": "new",
+   "key": "2612.27229",
+   "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination"
+  },
+  {
+   "kind": "new",
+   "key": "2612.07094",
+   "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration"
+  },
+  {
+   "kind": "new",
+   "key": "2611.09218",
+   "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization"
+  },
+  {
+   "kind": "new",
+   "key": "2612.26213",
+   "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure"
+  },
+  {
+   "kind": "new",
+   "key": "2612.25958",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.27231",
+   "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"
   }
  ],
  "extra": {
-  "n_new": 4,
-  "rolling_72h": 161
+  "n_new": 30,
+  "rolling_72h": 156
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-17T02:10:13Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49956871575"
+ "at_utc": "2026-12-17T09:32:43Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50021511729"
 }

@@ -1,13 +1,783 @@
 {
   "source": "arxiv",
-  "fetched_at_pt": "2026-12-16 18:10:06 PT",
-  "fetched_at_utc": "2026-12-17T02:10:06Z",
+  "fetched_at_pt": "2026-12-17 01:32:37 PT",
+  "fetched_at_utc": "2026-12-17T09:32:37Z",
   "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.MA+OR+cat%3Acs.CR+OR+cat%3Acs.SE+OR+cat%3Acs.DC+OR+cat%3Astat.ML&sortBy=submittedDate&sortOrder=descending&max_results=40",
-  "http_status": "NOT_FOUND",
-  "n_items": "NOT_FOUND",
-  "items": [],
-  "error": "TimeoutError: The read operation timed out",
-  "ok": false,
+  "http_status": 200,
+  "n_items": 40,
+  "items": [
+    {
+      "arxiv_id": "2612.27231v1",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "published": "2026-12-16T18:59:56Z",
+      "updated": "2026-12-16T18:59:56Z",
+      "authors": [
+        "Shilong Zhang",
+        "Shoufa Chen",
+        "Yatai Ji",
+        "Hui Ding",
+        "Wei Peng",
+        "Fanny Yang",
+        "Lu Guo",
+        "Mindi Yuan"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.MM"
+      ],
+      "summary_head": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue",
+      "link": "http://arxiv.org/abs/2612.27231v1"
+    },
+    {
+      "arxiv_id": "2612.27227v1",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "published": "2026-12-16T18:59:34Z",
+      "updated": "2026-12-16T18:59:34Z",
+      "authors": [
+        "Akshat Gupta",
+        "Alexander Lu",
+        "Janice May Lin",
+        "Marquita Ellis",
+        "Leshem Choshen",
+        "Gopala Anumanchipalli",
+        "Chun-Liang Li"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "summary_head": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a ",
+      "link": "http://arxiv.org/abs/2612.27227v1"
+    },
+    {
+      "arxiv_id": "2612.27226v1",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "published": "2026-12-16T18:59:31Z",
+      "updated": "2026-12-16T18:59:31Z",
+      "authors": [
+        "Tingyi Yang",
+        "Yinghua Zhou",
+        "Hao Gu",
+        "Hao Dong",
+        "Maulik Bhatt",
+        "Thang Vu",
+        "Charles Ochoa",
+        "Rowan McAllister"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "summary_head": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insuff",
+      "link": "http://arxiv.org/abs/2612.27226v1"
+    },
+    {
+      "arxiv_id": "2612.27220v1",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "published": "2026-12-16T18:59:00Z",
+      "updated": "2026-12-16T18:59:00Z",
+      "authors": [
+        "Or Tal",
+        "Yossi Adi"
+      ],
+      "categories": [
+        "cs.SD",
+        "cs.LG"
+      ],
+      "summary_head": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals a",
+      "link": "http://arxiv.org/abs/2612.27220v1"
+    },
+    {
+      "arxiv_id": "2612.27215v1",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "published": "2026-12-16T18:58:10Z",
+      "updated": "2026-12-16T18:58:10Z",
+      "authors": [
+        "Chao Liu",
+        "Ying Shen",
+        "Shaowei Liu",
+        "Julius Berner",
+        "Amirmojtaba Sabour",
+        "Liyuan Zhu",
+        "Alex Trevithick",
+        "Rafał Karp"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "summary_head": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time ",
+      "link": "http://arxiv.org/abs/2612.27215v1"
+    },
+    {
+      "arxiv_id": "2612.27214v1",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "published": "2026-12-16T18:58:06Z",
+      "updated": "2026-12-16T18:58:06Z",
+      "authors": [
+        "Mantas Mazeika",
+        "Addison J. Wu",
+        "Richard Ren",
+        "Matei Anghel",
+        "Zhengyang Shan",
+        "Kaijian Zou",
+        "Jaehyuk J. Lim",
+        "Long Phan"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "summary_head": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, conseq",
+      "link": "http://arxiv.org/abs/2612.27214v1"
+    },
+    {
+      "arxiv_id": "2612.27211v1",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "published": "2026-12-16T18:56:23Z",
+      "updated": "2026-12-16T18:56:23Z",
+      "authors": [
+        "Ruirong Huang",
+        "Zhe Ou",
+        "Jienan Chen",
+        "Zihan Wang",
+        "Renjie Zhao"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.AR",
+        "cs.SE"
+      ],
+      "summary_head": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUni",
+      "link": "http://arxiv.org/abs/2612.27211v1"
+    },
+    {
+      "arxiv_id": "2612.27198v1",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "published": "2026-12-16T18:53:39Z",
+      "updated": "2026-12-16T18:53:39Z",
+      "authors": [
+        "Tom Hickling",
+        "Justin Sirignano",
+        "Jonathan MacArt"
+      ],
+      "categories": [
+        "physics.flu-dyn",
+        "cs.LG"
+      ],
+      "summary_head": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractabl",
+      "link": "http://arxiv.org/abs/2612.27198v1"
+    },
+    {
+      "arxiv_id": "2612.27189v1",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "published": "2026-12-16T18:51:33Z",
+      "updated": "2026-12-16T18:51:33Z",
+      "authors": [
+        "Renjitha Kulavil",
+        "Hari Prasad"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "summary_head": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage re",
+      "link": "http://arxiv.org/abs/2612.27189v1"
+    },
+    {
+      "arxiv_id": "2612.27167v1",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "published": "2026-12-16T18:43:22Z",
+      "updated": "2026-12-16T18:43:22Z",
+      "authors": [
+        "Jiaxing Wu",
+        "Wenqi Zhang",
+        "Yucheng Wang",
+        "Rui Lin",
+        "Guancheng Zhou",
+        "Junping Zhang",
+        "Min Zhang",
+        "Xipeng Qiu"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "summary_head": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representatio",
+      "link": "http://arxiv.org/abs/2612.27167v1"
+    },
+    {
+      "arxiv_id": "2612.27152v1",
+      "title": "The Synchronic Web: Version 2",
+      "published": "2026-12-16T18:35:34Z",
+      "updated": "2026-12-16T18:35:34Z",
+      "authors": [
+        "Thien-Nam Dinh",
+        "Nicholas Pattengale",
+        "Mitch Negus"
+      ],
+      "categories": [
+        "cs.CR"
+      ],
+      "summary_head": "Networked information is easy to publish and difficult to keep intelligible over time. Content changes, software evolves, institutions disappear, and evidence usually remains bound to its current operator. The Synchronic Web addresses this fragility by making digital state itself",
+      "link": "http://arxiv.org/abs/2612.27152v1"
+    },
+    {
+      "arxiv_id": "2612.27149v1",
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "published": "2026-12-16T18:34:52Z",
+      "updated": "2026-12-16T18:34:52Z",
+      "authors": [
+        "Jing Wang",
+        "Jie Shen",
+        "Amar Sra",
+        "Yiming Luo",
+        "Qiaomin Xie",
+        "Jeremy C. Weiss"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "stat.ML"
+      ],
+      "summary_head": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While",
+      "link": "http://arxiv.org/abs/2612.27149v1"
+    },
+    {
+      "arxiv_id": "2612.27143v1",
+      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+      "published": "2026-12-16T18:31:25Z",
+      "updated": "2026-12-16T18:31:25Z",
+      "authors": [
+        "Mauricio Gonzalez-Soto"
+      ],
+      "categories": [
+        "math.ST",
+        "cs.AI",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "summary_head": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined",
+      "link": "http://arxiv.org/abs/2612.27143v1"
+    },
+    {
+      "arxiv_id": "2612.27116v1",
+      "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+      "published": "2026-12-16T18:20:58Z",
+      "updated": "2026-12-16T18:20:58Z",
+      "authors": [
+        "Yupeng Qiu",
+        "Han Fang",
+        "Ee-Chien Chang"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.CL"
+      ],
+      "summary_head": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential d",
+      "link": "http://arxiv.org/abs/2612.27116v1"
+    },
+    {
+      "arxiv_id": "2612.27115v1",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "published": "2026-12-16T18:20:35Z",
+      "updated": "2026-12-16T18:20:35Z",
+      "authors": [
+        "Xinkun Wang",
+        "Linjie Li",
+        "Jiawei Gu",
+        "Ranjay Krishna"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "summary_head": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning mod",
+      "link": "http://arxiv.org/abs/2612.27115v1"
+    },
+    {
+      "arxiv_id": "2612.27114v1",
+      "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+      "published": "2026-12-16T18:20:30Z",
+      "updated": "2026-12-16T18:20:30Z",
+      "authors": [
+        "Chengtai Li",
+        "Huiwen Chen",
+        "Jianfeng Ren",
+        "Ruibin Bai",
+        "Yitian Zhao",
+        "Xudong Jiang"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "summary_head": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains req",
+      "link": "http://arxiv.org/abs/2612.27114v1"
+    },
+    {
+      "arxiv_id": "2612.27113v1",
+      "title": "Feature Selection for Trajectory Inference",
+      "published": "2026-12-16T18:19:47Z",
+      "updated": "2026-12-16T18:19:47Z",
+      "authors": [
+        "Jing Wang",
+        "Jie Shen",
+        "Sayantan Kumar",
+        "Misaki Matsuura",
+        "Jeremy C. Weiss"
+      ],
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "summary_head": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of the solar cycle. The measured features arrive in groups, are noisy, and contain on",
+      "link": "http://arxiv.org/abs/2612.27113v1"
+    },
+    {
+      "arxiv_id": "2612.27110v1",
+      "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+      "published": "2026-12-16T18:16:10Z",
+      "updated": "2026-12-16T18:16:10Z",
+      "authors": [
+        "Gabriel D{í}az Ramos",
+        "Debshila Basu Mallick",
+        "Lorenzo Luzi",
+        "Richard G. Baraniuk"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "summary_head": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Privacy risks often restrict sharing or analysis of such data.",
+      "link": "http://arxiv.org/abs/2612.27110v1"
+    },
+    {
+      "arxiv_id": "2612.27099v1",
+      "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+      "published": "2026-12-16T18:10:43Z",
+      "updated": "2026-12-16T18:10:43Z",
+      "authors": [
+        "Davis Marc Vigneault",
+        "Nina Maria Kerschbaumer",
+        "Charles Sillett",
+        "Gabriel Mistelbauer",
+        "Veit Sandfort",
+        "Dominik Fleischmann"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "eess.IV"
+      ],
+      "summary_head": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on time. However, its network is large (five hidden layers of 512 units) and slow to o",
+      "link": "http://arxiv.org/abs/2612.27099v1"
+    },
+    {
+      "arxiv_id": "2612.27098v1",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+      "published": "2026-12-16T18:10:35Z",
+      "updated": "2026-12-16T18:10:35Z",
+      "authors": [
+        "Qize Yu",
+        "Ziteng Cui",
+        "Yue Chen",
+        "Alex You",
+        "Haojun Zhang",
+        "Duyu Chen",
+        "Jiarui Lu",
+        "Yan Qin"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "summary_head": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment",
+      "link": "http://arxiv.org/abs/2612.27098v1"
+    },
+    {
+      "arxiv_id": "2612.27096v1",
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "published": "2026-12-16T18:10:16Z",
+      "updated": "2026-12-16T18:10:16Z",
+      "authors": [
+        "Giovanni Dettori",
+        "Matteo Boffa",
+        "Danilo Giordano",
+        "Marco Mellia",
+        "Than Bui Minh",
+        "Dario Rossi"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "summary_head": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) chal",
+      "link": "http://arxiv.org/abs/2612.27096v1"
+    },
+    {
+      "arxiv_id": "2612.27093v1",
+      "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
+      "published": "2026-12-16T18:08:02Z",
+      "updated": "2026-12-16T18:08:02Z",
+      "authors": [
+        "Andrew T. Cadotte"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "summary_head": "Every descendant of self-replicating artificial intelligence can inherit a successful method of defeating a defense. Reports of an AI-discovered weakness in elliptic-curve cryptography illustrate this risk, although the weakness remains unconfirmed. We calculate the cost of three",
+      "link": "http://arxiv.org/abs/2612.27093v1"
+    },
+    {
+      "arxiv_id": "2612.27088v1",
+      "title": "Exploring Natural Language Interfaces for Storage Systems",
+      "published": "2026-12-16T18:05:59Z",
+      "updated": "2026-12-16T18:05:59Z",
+      "authors": [
+        "Yanzhao Wu",
+        "Raju Rangaswami"
+      ],
+      "categories": [
+        "cs.OS",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "summary_head": "Storage systems traditionally expose structured APIs with explicitly defined operation semantics. As generative AI (GenAI) increasingly mediates user interactions, users implicitly rely on natural language requests to store and manage information. However, systematic studies are ",
+      "link": "http://arxiv.org/abs/2612.27088v1"
+    },
+    {
+      "arxiv_id": "2612.27086v1",
+      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+      "published": "2026-12-16T18:05:17Z",
+      "updated": "2026-12-16T18:05:17Z",
+      "authors": [
+        "Qizhen Lan",
+        "Hang Zhang",
+        "Xiangchen Guan",
+        "Jingwei Duan",
+        "Yao Zhao",
+        "Mengchen Fan",
+        "Ruiqi Chen",
+        "Shuheng Cao"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "summary_head": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchm",
+      "link": "http://arxiv.org/abs/2612.27086v1"
+    },
+    {
+      "arxiv_id": "2612.27085v1",
+      "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+      "published": "2026-12-16T18:04:13Z",
+      "updated": "2026-12-16T18:04:13Z",
+      "authors": [
+        "Dai Ba Nguyen",
+        "Tin Van Huynh",
+        "Kiet Van Nguyen",
+        "Ngan Luu-Thuy Nguyen"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "summary_head": "Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the best of our knowledge the first Vietnamese benchmark for cita",
+      "link": "http://arxiv.org/abs/2612.27085v1"
+    },
+    {
+      "arxiv_id": "2612.27083v1",
+      "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+      "published": "2026-12-16T18:03:42Z",
+      "updated": "2026-12-16T18:03:42Z",
+      "authors": [
+        "Avyav Kumar Singh",
+        "Alejo López-Ávila",
+        "Jose Luis Cantarero Delgado",
+        "Carlos Moral-Rubio",
+        "Rodrigo Agerri",
+        "Jezabel R. García",
+        "Antonio Tiene",
+        "Román Orús"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "summary_head": "Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to harmful ones (under-refusal, UR). We introduce SPAL-EU, a benchmark of 7,901 synthe",
+      "link": "http://arxiv.org/abs/2612.27083v1"
+    },
+    {
+      "arxiv_id": "2612.27082v1",
+      "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+      "published": "2026-12-16T18:03:34Z",
+      "updated": "2026-12-16T18:03:34Z",
+      "authors": [
+        "Yifeng Liu",
+        "Yuzhen Chen",
+        "Bingyang Wang",
+        "Chengqi Li",
+        "Jingyi Lu",
+        "Han Li",
+        "Yuelei Li",
+        "Mazeyu Ji"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "summary_head": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and inte",
+      "link": "http://arxiv.org/abs/2612.27082v1"
+    },
+    {
+      "arxiv_id": "2612.27078v1",
+      "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
+      "published": "2026-12-16T18:00:57Z",
+      "updated": "2026-12-16T18:00:57Z",
+      "authors": [
+        "Joséphine Pazem",
+        "Hans J. Briegel",
+        "Lukas J. Fiderer"
+      ],
+      "categories": [
+        "cs.AI",
+        "nlin.AO",
+        "stat.ME"
+      ],
+      "summary_head": "Characterizing natural and artificial systems in terms of their agential properties is an interdisciplinary challenge. Part of the difficulty is that, even for the same observable process, what we regard as the agent can depend on the scale of organization we consider and on wher",
+      "link": "http://arxiv.org/abs/2612.27078v1"
+    },
+    {
+      "arxiv_id": "2612.27075v1",
+      "title": "Are we aligned yet?",
+      "published": "2026-12-16T18:00:29Z",
+      "updated": "2026-12-16T18:00:29Z",
+      "authors": [
+        "Shiyun Dong",
+        "Minh Vu Pham",
+        "Jie Mei"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "q-bio.NC"
+      ],
+      "summary_head": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brain",
+      "link": "http://arxiv.org/abs/2612.27075v1"
+    },
+    {
+      "arxiv_id": "2612.27068v1",
+      "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+      "published": "2026-12-16T17:55:25Z",
+      "updated": "2026-12-16T17:55:25Z",
+      "authors": [
+        "Shihao Xu",
+        "Weiling Chen",
+        "Zhenlin Zhang",
+        "Xinying Zhang",
+        "Mingcong Zuo",
+        "He Hu",
+        "Yuqi Zhang",
+        "Yuting Yan"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "summary_head": "In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond to its own interventions. ",
+      "link": "http://arxiv.org/abs/2612.27068v1"
+    },
+    {
+      "arxiv_id": "2612.27067v1",
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "published": "2026-12-16T17:54:57Z",
+      "updated": "2026-12-16T17:54:57Z",
+      "authors": [
+        "Peter Sushko",
+        "Guang Yang",
+        "Mingqian Zheng",
+        "Shakti Senthil",
+        "Zixian Ma",
+        "Harsh Trivedi",
+        "Taylor Blanton",
+        "Taira Anderson"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "summary_head": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners witho",
+      "link": "http://arxiv.org/abs/2612.27067v1"
+    },
+    {
+      "arxiv_id": "2612.27064v1",
+      "title": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+      "published": "2026-12-16T17:53:18Z",
+      "updated": "2026-12-16T17:53:18Z",
+      "authors": [
+        "Jonas Schröder",
+        "Jonas Schweisthal",
+        "Philip Heesen",
+        "Martin Bendszus",
+        "Stefan Feuerriegel"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.MA"
+      ],
+      "summary_head": "Real-world data offer substantial opportunities to generate evidence for clinical treatment decisions, particularly when randomized controlled trials (RCTs) are unavailable or infeasible. However, translating a clinical question into a rigorous target trial emulation (TTE) remain",
+      "link": "http://arxiv.org/abs/2612.27064v1"
+    },
+    {
+      "arxiv_id": "2612.27063v1",
+      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+      "published": "2026-12-16T17:52:58Z",
+      "updated": "2026-12-16T17:52:58Z",
+      "authors": [
+        "Jiajie Mei"
+      ],
+      "categories": [
+        "hep-th",
+        "cs.AI"
+      ],
+      "summary_head": "In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance. We explore how AI research systems can pursue such questions, and how scientific investigatio",
+      "link": "http://arxiv.org/abs/2612.27063v1"
+    },
+    {
+      "arxiv_id": "2612.27056v1",
+      "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+      "published": "2026-12-16T17:50:44Z",
+      "updated": "2026-12-16T17:50:44Z",
+      "authors": [
+        "Milan Ganai",
+        "Jadelynn Dao",
+        "Finley R. Holt",
+        "Anushka Verma",
+        "John Irvin Alora",
+        "Reza Bosagh Zadeh",
+        "Clark Barrett",
+        "Marco Pavone"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "summary_head": "As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of autonomy. Conventional safety mechanisms provide physically grounded guarantees but struggle to accommodate implicit, context-dependent, and dy",
+      "link": "http://arxiv.org/abs/2612.27056v1"
+    },
+    {
+      "arxiv_id": "2612.27053v1",
+      "title": "Search-and-Learn Faster by Rerooting Levin Tree Search",
+      "published": "2026-12-16T17:49:50Z",
+      "updated": "2026-12-16T17:49:50Z",
+      "authors": [
+        "Laurent Orseau",
+        "Marcus Hutter",
+        "Levi H. S. Lelis"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "summary_head": "In the bootstrap search-and-learn setting, an algorithm must learn to solve a set of unsolved problems using a search procedure guided by learnt policies or heuristics. In this setting, Levin Tree Search (LTS) has proved effective on challenging combinatorial domains such as Rubi",
+      "link": "http://arxiv.org/abs/2612.27053v1"
+    },
+    {
+      "arxiv_id": "2612.27045v1",
+      "title": "Scheduler-Aware Evaluation of Job Duration Prediction in HPC Scheduling",
+      "published": "2026-12-16T17:46:51Z",
+      "updated": "2026-12-16T17:46:51Z",
+      "authors": [
+        "Davide Leone",
+        "Andrea Borghesi",
+        "Zeynep Kiziltan",
+        "Francesco Antici",
+        "Andrea Acquaviva"
+      ],
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ],
+      "summary_head": "Job duration prediction plays a central role in High-Performance Computing (HPC) job scheduling, as many scheduling policies rely on user-provided duration estimates that are often inaccurate. Although recent advances in machine learning have substantially improved duration predi",
+      "link": "http://arxiv.org/abs/2612.27045v1"
+    },
+    {
+      "arxiv_id": "2612.27042v1",
+      "title": "Sampling Rate Scaling in Automatic Modulation Classification",
+      "published": "2026-12-16T17:45:19Z",
+      "updated": "2026-12-16T17:45:19Z",
+      "authors": [
+        "Andr{é}a Joly",
+        "Ana Luiza Girio Berlingieri",
+        "Leonardo S. Cardoso"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.NI"
+      ],
+      "summary_head": "Receiver oversampling increases the number of \\ac{IQ} samples within a fixed observation interval. We compare a Transformer and a bidirectional Mamba for \\ac{AMC} using paired \\ac{OTA} recordings collected over four days. At sampling rates from 0.5 to 20~MS/s, Mamba achieves 56.9",
+      "link": "http://arxiv.org/abs/2612.27042v1"
+    },
+    {
+      "arxiv_id": "2612.27039v1",
+      "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+      "published": "2026-12-16T17:44:31Z",
+      "updated": "2026-12-16T17:44:31Z",
+      "authors": [
+        "Abhishek Tyagi",
+        "Bharadwaj Veeravalli",
+        "Xuanyao Fong"
+      ],
+      "categories": [
+        "cs.AR",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "summary_head": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before executi",
+      "link": "http://arxiv.org/abs/2612.27039v1"
+    },
+    {
+      "arxiv_id": "2612.27035v1",
+      "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+      "published": "2026-12-16T17:40:35Z",
+      "updated": "2026-12-16T17:40:35Z",
+      "authors": [
+        "Walther Litteri",
+        "Massimiliano Vasile"
+      ],
+      "categories": [
+        "cs.LG",
+        "eess.SY"
+      ],
+      "summary_head": "This work advances the field of Generative Astrodynamics by extending generative modeling to the problem of angles-only orbit determination in the cislunar environment. The estimation problem is expressed as conditional density estimation, whereby the probability distribution of ",
+      "link": "http://arxiv.org/abs/2612.27035v1"
+    },
+    {
+      "arxiv_id": "2612.27029v1",
+      "title": "Fast Weight External Memory",
+      "published": "2026-12-16T17:37:31Z",
+      "updated": "2026-12-16T17:37:31Z",
+      "authors": [
+        "Samuel Yuan",
+        "Hongning Wang",
+        "Kaku Benti"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "summary_head": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight progr",
+      "link": "http://arxiv.org/abs/2612.27029v1"
+    }
+  ],
+  "error": null,
+  "ok": true,
   "runner": "github-actions-stdlib",
-  "model_calls": 0
+  "model_calls": 0,
+  "query": "cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA OR cat:cs.CR OR cat:cs.SE OR cat:cs.DC OR cat:stat.ML"
 }

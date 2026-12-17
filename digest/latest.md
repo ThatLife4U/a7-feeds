@@ -1,6 +1,6 @@
-# a7-feeds digest 2026-12-17T06:04:16Z
+# a7-feeds digest 2026-12-17T09:32:43Z
 
-Sources ok: 26/27
+Sources ok: 27/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-16T20:25:59Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-16T20:25:53Z |
 | hn | 6h | ok | 24 | 25 | 7 | 2026-12-17T06:04:14Z |
-| hourly_arxiv | hourly | error | NOT_FOUND | 40 | NOT_FOUND | 2026-12-17T02:10:13Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 7 | 2026-12-17T02:10:13Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-17T02:10:13Z |
-| hourly_security_watch | hourly | ok | 0 | 2 | 0 | 2026-12-17T02:10:13Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-17T09:32:43Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-17T09:32:43Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 30 | 2026-12-17T09:32:43Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-17T09:32:43Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-17T06:04:16Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-16T20:25:08Z |
 | lmarena_extra | daily | ok | 585 | 585 | 0 | 2026-12-16T20:26:02Z |
@@ -76,17 +76,21 @@ Sources ok: 26/27
 - {"kind": "new", "key": "50930674", "points": 84, "title": "Condemn Alpöge and Anthropic's anti-scientific behavior"}
 - {"kind": "new", "key": "50925606", "points": 45, "title": "You have to be disagreeable to use AI well"}
 - {"kind": "new", "key": "50929977", "points": 25, "title": "Safe AI bill would make frontier open weight models infeasible [pdf]"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.27231v1", "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"}
+- {"kind": "new", "key": "2612.27227v1", "title": "Sampling a Language Model by Perturbing Its Weights"}
+- {"kind": "new", "key": "2612.27226v1", "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"}
+- {"kind": "new", "key": "2612.27220v1", "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"}
+- {"kind": "new", "key": "2612.27215v1", "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation"}
 ### hourly_github_trending
-- {"kind": "new", "key": "O2eg/prompt-and-agent-engineering", "title": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with "}
-- {"kind": "new", "key": "SamG-Coder/ProcThreeTree", "title": ""}
-- {"kind": "new", "key": "lovisdotio/cloud-lab", "title": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline."}
-- {"kind": "new", "key": "11charts/11charts-app", "title": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS."}
-- {"kind": "new", "key": "Exploit-Garbage/Plumb", "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification,"}
+- {"kind": "new", "key": "azakhary/humanoit", "title": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."}
+- {"kind": "new", "key": "SirilLM/siri-llm", "title": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.14252", "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception"}
-- {"kind": "new", "key": "2612.22634", "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle"}
-- {"kind": "new", "key": "2612.19799", "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects"}
-- {"kind": "new", "key": "2612.24939", "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation"}
+- {"kind": "new", "key": "2612.27224", "title": "NanoRelive: Interactive Video Replay in Real Time"}
+- {"kind": "new", "key": "2612.09835", "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases"}
+- {"kind": "new", "key": "2612.19034", "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"}
+- {"kind": "new", "key": "2612.26249", "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing"}
+- {"kind": "new", "key": "2612.27229", "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination"}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.348", "to": "2.1.350"}
 - {"kind": "moved", "key": "ai", "from": "7.1.7", "to": "7.1.9"}
