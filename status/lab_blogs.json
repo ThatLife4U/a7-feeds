@@ -2,140 +2,88 @@
  "source": "lab_blogs",
  "cadence": "6h",
  "status": "ok",
- "n": 75,
- "prev_n": 60,
+ "n": 60,
+ "prev_n": 75,
  "error": null,
  "first_run": false,
- "n_changes": 16,
+ "n_changes": 6,
  "changes": [
   {
    "kind": "new",
-   "key": "https://openai.com/business/customer-stories/perfectted",
-   "title": "PerfectTed is making AI everyone’s advantage",
+   "key": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "lab": "huggingface"
+  },
+  {
+   "kind": "new",
+   "key": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "lab": "huggingface"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/global-post-election-report",
+   "title": "Global post-election report",
    "lab": "openai"
   },
   {
    "kind": "new",
-   "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "lab": "deepmind"
+   "key": "https://mistral.ai/news/mistral-5/",
+   "title": "Mistral 5. Nano and Flash",
+   "lab": "mistral"
   },
   {
    "kind": "new",
-   "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "lab": "deepmind"
+   "key": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "lab": "huggingface"
   },
   {
    "kind": "new",
-   "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "title": "Easing power grid congestion",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "title": "Accurate, robust transcription for real-world audio",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "lab": "deepmind"
-  },
-  {
-   "kind": "new",
-   "key": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "title": "Introducing Gemini 4 Neon",
-   "lab": "deepmind"
+   "key": "https://huggingface.co/blog/smolswarm",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "lab": "huggingface"
   }
  ],
  "extra": {
   "latest": [
    [
-    "openai",
-    "PerfectTed is making AI everyone’s advantage",
-    "2026-12-17T00:00:00Z"
-   ],
-   [
-    "deepmind",
-    "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "2026-12-16T20:03:38Z"
-   ],
-   [
-    "deepmind",
-    "Advancing frontier cyber defense with Gemini Titanium",
-    "2026-12-16T16:00:35Z"
+    "huggingface",
+    "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "2026-12-17T19:24:18Z"
    ],
    [
     "huggingface",
-    "Hugging Face Memo Series",
-    "2026-12-16T12:20:44Z"
+    "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "2026-12-17T17:52:43Z"
+   ],
+   [
+    "nvidia",
+    "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "2026-12-17T17:00:35Z"
    ],
    [
     "openai",
-    "How Deutsche Telekom turns conversation into connection",
-    "2026-12-16T00:00:00Z"
+    "Global post-election report",
+    "2026-12-17T17:00:00Z"
+   ],
+   [
+    "mistral",
+    "Mistral 5. Nano and Flash",
+    "2026-12-17T12:00:06Z"
    ],
    [
     "openai",
-    "How Brex is testing Daybreak to speed up security reviews",
-    "2026-12-16T00:00:00Z"
+    "PerfectTed is making AI everyone’s advantage",
+    "2026-12-17T00:00:00Z"
    ]
   ],
-  "errors": []
+  "errors": [
+   "deepmind: not well-formed (invalid token): line 1, column 0"
+  ]
  },
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-17T13:23:55Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50063093382"
+ "secs": 0.7,
+ "at_utc": "2026-12-17T22:13:53Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50170390252"
 }

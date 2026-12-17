@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-17T21:03:48Z
+# a7-feeds digest 2026-12-17T22:13:53Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 40 | 2026-12-17T17:20:51Z |
 | hf_lab_models | daily | ok | 122 | 122 | 9 | 2026-12-17T17:20:57Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-17T17:20:51Z |
-| hn | 6h | ok | 22 | 24 | 1 | 2026-12-17T13:23:54Z |
+| hn | 6h | ok | 15 | 22 | 10 | 2026-12-17T22:13:52Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-17T21:03:48Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-17T21:03:48Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2026-12-17T21:03:48Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-17T21:03:48Z |
-| lab_blogs | 6h | ok | 75 | 60 | 16 | 2026-12-17T13:23:55Z |
+| lab_blogs | 6h | ok | 60 | 75 | 6 | 2026-12-17T22:13:53Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-17T17:20:16Z |
 | lmarena_extra | daily | ok | 588 | 585 | 195 | 2026-12-17T17:20:58Z |
-| lobsters | 6h | ok | 51 | 52 | 0 | 2026-12-17T13:23:54Z |
+| lobsters | 6h | ok | 50 | 51 | 0 | 2026-12-17T22:13:53Z |
 | npm | daily | ok | 14 | 14 | 6 | 2026-12-17T17:20:55Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 473 | 473 | 21 | 2026-12-17T17:20:15Z |
@@ -68,7 +68,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|ego-ai/Gemma-4-31B-Persona-Voice-GGUF", "pos": 30}
 - {"kind": "new", "key": "datasets|austin-starks/nexustrade-aurora-executor-v1", "pos": 58}
 ### hn
-- {"kind": "new", "key": "50933107", "points": 288, "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"}
+- {"kind": "new", "key": "50938868", "points": 392, "title": "Claude Conjectures"}
+- {"kind": "new", "key": "50938539", "points": 369, "title": "Google suspended our whole GCP project on a suspected Gemini terms violation"}
+- {"kind": "new", "key": "50935726", "points": 90, "title": "Christianity as an alignment technology"}
+- {"kind": "new", "key": "50935626", "points": 89, "title": "If AI takes all the jobs, what will people do all day?"}
+- {"kind": "new", "key": "50943084", "points": 50, "title": "AI companies said the quiet part out loud"}
 ### hourly_hf_papers
 - {"kind": "new", "key": "2612.25282", "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"}
 - {"kind": "new", "key": "2612.21142", "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design"}
@@ -76,11 +80,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.24873", "title": "Memory Enables Continual Improvement of Biomedical AI Agents"}
 - {"kind": "new", "key": "2612.15943", "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles"}
 ### lab_blogs
-- {"kind": "new", "key": "https://openai.com/business/customer-stories/perfectted", "title": "PerfectTed is making AI everyone’s advantage", "lab": "openai"}
-- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
-- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
+- {"kind": "new", "key": "https://huggingface.co/blog/allenai/molmo3-vllm", "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3", "lab": "huggingface"}
+- {"kind": "new", "key": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2", "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch", "lab": "huggingface"}
+- {"kind": "new", "key": "https://openai.com/index/global-post-election-report", "title": "Global post-election report", "lab": "openai"}
+- {"kind": "new", "key": "https://mistral.ai/news/mistral-5/", "title": "Mistral 5. Nano and Flash", "lab": "mistral"}
+- {"kind": "new", "key": "https://huggingface.co/blog/mapping-evaluation-ecosystem", "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness", "lab": "huggingface"}
 ### lmarena_extra
 - {"kind": "new", "key": "text_to_video|Muse Video 2", "rank": 1}
 - {"kind": "new", "key": "text_to_video|Gemini Omni Flash", "rank": 4}
