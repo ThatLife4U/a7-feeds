@@ -2,122 +2,24 @@
  "source": "cisa_kev",
  "cadence": "daily",
  "status": "ok",
- "n": 83,
- "prev_n": 62,
+ "n": 84,
+ "prev_n": 83,
  "error": null,
  "first_run": false,
- "n_changes": 21,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "kev_added",
-   "key": "CVE-2022-32793",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2022-26771",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2024-3157",
-   "vendor": "Google",
-   "product": "Chromium",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-120017",
-   "vendor": "SAP",
-   "product": "NetWeaver AS ABAP and ABAP Platform",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2025-29927",
-   "vendor": "Vercel",
-   "product": "Next.js",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-86934",
-   "vendor": "Claris",
-   "product": "FileMaker Server",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-58072",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-58073",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-41225",
-   "vendor": "F5",
-   "product": "BIG-IP",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2025-54249",
-   "vendor": "Adobe",
-   "product": "Experience Manager",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2025-4576",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2025-4123",
-   "vendor": "Grafana",
-   "product": "Grafana",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2025-4388",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2025-46337",
-   "vendor": "ADOdb",
-   "product": "ADOdb",
-   "added": "2026-12-16"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2024-38474",
-   "vendor": "Apache",
-   "product": "HTTP Server",
+   "key": "CVE-2026-145705",
+   "vendor": "Microsoft",
+   "product": "Windows",
    "added": "2026-12-16"
   }
  ],
  "extra": {
-  "catalog_total": 1849,
+  "catalog_total": 1850,
   "catalog_version": "2026.12.16",
-  "date_released": "2026-12-16T17:50:52.8355Z",
+  "date_released": "2026-12-16T20:17:57.528Z",
   "window_days": 45,
   "latest": [
    [
@@ -149,6 +51,6 @@
  },
  "regressed": false,
  "secs": 0.2,
- "at_utc": "2026-12-16T20:26:03Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
+ "at_utc": "2026-12-17T17:20:58Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50112287853"
 }

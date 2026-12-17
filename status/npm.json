@@ -6,26 +6,50 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 6,
  "changes": [
   {
    "kind": "moved",
    "key": "@anthropic-ai/claude-code",
-   "from": "2.1.348",
-   "to": "2.1.350"
+   "from": "2.1.350",
+   "to": "2.1.351"
+  },
+  {
+   "kind": "moved",
+   "key": "@mastra/core",
+   "from": "1.89.0",
+   "to": "1.90.0"
+  },
+  {
+   "kind": "moved",
+   "key": "@langchain/core",
+   "from": "1.5.5",
+   "to": "1.5.6"
   },
   {
    "kind": "moved",
    "key": "ai",
-   "from": "7.1.7",
-   "to": "7.1.9"
+   "from": "7.1.9",
+   "to": "7.1.11"
+  },
+  {
+   "kind": "moved",
+   "key": "mcp-remote",
+   "from": "0.18.3",
+   "to": "0.19.0"
+  },
+  {
+   "kind": "moved",
+   "key": "fastmcp",
+   "from": "4.30.35",
+   "to": "4.30.37"
   }
  ],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 1.6,
- "at_utc": "2026-12-16T20:25:58Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
+ "secs": 1.2,
+ "at_utc": "2026-12-17T17:20:55Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50112287853"
 }

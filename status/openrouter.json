@@ -6,89 +6,108 @@
  "prev_n": 473,
  "error": null,
  "first_run": false,
- "n_changes": 12,
+ "n_changes": 21,
  "changes": [
   {
-   "kind": "price_change",
-   "key": "juice/juice-1",
-   "from": "0.000004/0.000022",
-   "to": "0.0000032/0.0000176"
+   "kind": "new",
+   "key": "mistralai/mistral-5-flash",
+   "price": "0.000000105/0.0000003"
+  },
+  {
+   "kind": "new",
+   "key": "mistralai/mistral-5-nano",
+   "price": "0.0000000525/0.00000015"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1214",
-   "from": "0.00000015/0.0000006",
-   "to": "0.000000035/0.00000022"
+   "from": "0.000000035/0.00000022",
+   "to": "0.000000034/0.00000046"
   },
   {
    "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash-1214:batch",
-   "from": "0.00000005/0.0000002",
-   "to": "0.00000005/0.00000015"
-  },
-  {
-   "kind": "new",
-   "key": "meta/muse-ember-1.1",
-   "price": "0.00000007/0.00000035"
+   "key": "qwen/qwen4-35b-a3b",
+   "from": "0.000000024/0.000000144",
+   "to": "0.00000002/0.00000015"
   },
   {
    "kind": "price_change",
-   "key": "minimax/minimax-m3.1-flash",
-   "from": "0.00000015/0.0000006",
-   "to": "0.000000075/0.0000003"
+   "key": "~moonshotai/kimi-pro-latest",
+   "from": "0.00000021/0.0000081",
+   "to": "0.000000207/0.0000081"
+  },
+  {
+   "kind": "price_change",
+   "key": "radixark/daisyrose-27b",
+   "from": "0.00000015/0.000001875",
+   "to": "0.0000002/0.0000025"
+  },
+  {
+   "kind": "price_change",
+   "key": "moonshotai/kimi-k3.1-pro",
+   "from": "0.00000021/0.0000081",
+   "to": "0.000000207/0.0000081"
+  },
+  {
+   "kind": "price_change",
+   "key": "reflection/beam-1.0-501b-a23b",
+   "from": "0.0000003/0.000001",
+   "to": "0.000000125/0.0000004"
   },
   {
    "kind": "price_change",
    "key": "~deepseek/deepseek-flash-latest",
-   "from": "0.00000015/0.0000006",
-   "to": "0.000000035/0.00000022"
+   "from": "0.000000035/0.00000022",
+   "to": "0.000000034/0.00000046"
+  },
+  {
+   "kind": "price_change",
+   "key": "~z-ai/glm-flash-latest",
+   "from": "0.000000074/0.00000024",
+   "to": "0.000000042/0.000000184"
+  },
+  {
+   "kind": "price_change",
+   "key": "z-ai/glm-5.3-flash",
+   "from": "0.000000074/0.00000024",
+   "to": "0.000000042/0.000000184"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3.8-27b",
+   "from": "0.000000035/0.0000015",
+   "to": "0.00000045/0.000003"
+  },
+  {
+   "kind": "price_change",
+   "key": "nvidia/nemotron-3-ultra-550b-a55b",
+   "from": "0.0000005/0.0000022",
+   "to": "0.0000003/0.0000012"
   },
   {
    "kind": "price_change",
    "key": "qwen/qwen3.6-35b-a3b",
-   "from": "0.000000117/0.000000878",
-   "to": "0.00000012/0.0000009"
+   "from": "0.00000012/0.0000009",
+   "to": "0.000000117/0.000000878"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4-pro",
-   "from": "0.00000050038/0.0000015027",
-   "to": "0.000000733502/0.0000015087"
-  },
-  {
-   "kind": "price_change",
-   "key": "qwen/qwen3.5-35b-a3b",
-   "from": "0.00000015/0.000001",
-   "to": "0.000000065/0.00000075"
-  },
-  {
-   "kind": "price_change",
-   "key": "qwen/qwen3-vl-235b-a22b-instruct",
-   "from": "0.0000002/0.00000088",
-   "to": "0.00000021/0.0000019"
-  },
-  {
-   "kind": "price_change",
-   "key": "qwen/qwen3-next-80b-a3b-instruct",
-   "from": "0.00000009/0.0000011",
-   "to": "0.0000001/0.0000011"
-  },
-  {
-   "kind": "dropped",
-   "key": "meta/muse-ember-1.1:free"
+   "from": "0.000000733502/0.0000015087",
+   "to": "0.00000084347/0.0000015381"
   }
  ],
  "extra": {
   "newest": [
+   "mistralai/mistral-5-flash",
+   "mistralai/mistral-5-nano",
    "google/lyria-4",
    "juice/juice-1",
-   "qwen/qwen3.8-flash-next",
-   "scaledown/toolcall-fast:free",
-   "deepseek/deepseek-v4.1-flash-1214"
+   "scaledown/toolcall-fast:free"
   ]
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-16T20:25:06Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
+ "at_utc": "2026-12-17T17:20:15Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50112287853"
 }

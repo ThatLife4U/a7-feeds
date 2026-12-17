@@ -2,14 +2,72 @@
  "source": "rsi_arxiv",
  "cadence": "daily",
  "status": "ok",
- "n": 177,
+ "n": 178,
  "prev_n": 177,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 4,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.27214",
+   "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+   "published": "2026-12-16",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.26721",
+   "title": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models",
+   "published": "2026-12-16",
+   "terms": [
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.26709",
+   "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+   "published": "2026-12-16",
+   "terms": [
+    "self-evolving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.26190",
+   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+   "published": "2026-12-16",
+   "terms": [
+    "self-evolving"
+   ]
+  }
+ ],
  "extra": {
   "latest": [
+   [
+    "2612.27214",
+    "2026-12-16",
+    "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development"
+   ],
+   [
+    "2612.26721",
+    "2026-12-16",
+    "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and "
+   ],
+   [
+    "2612.26709",
+    "2026-12-16",
+    "AuraWorld: An Agent Harness for Self-Evolving Code to World"
+   ],
+   [
+    "2612.26190",
+    "2026-12-16",
+    "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection "
+   ],
    [
     "2612.25122",
     "2026-12-15",
@@ -19,33 +77,13 @@
     "2612.24958",
     "2026-12-15",
     "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents"
-   ],
-   [
-    "2612.23954",
-    "2026-12-15",
-    "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM"
-   ],
-   [
-    "2612.23921",
-    "2026-12-15",
-    "RuleZero: Rule-First Self-Play for Visual Reasoning"
-   ],
-   [
-    "2612.23623",
-    "2026-12-15",
-    "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement"
-   ],
-   [
-    "2612.21771",
-    "2026-12-14",
-    "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction Wh"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 47.0,
- "at_utc": "2026-12-16T20:26:50Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
+ "secs": 48.2,
+ "at_utc": "2026-12-17T17:21:46Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50112287853"
 }

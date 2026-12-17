@@ -6,87 +6,87 @@
  "prev_n": 100,
  "error": null,
  "first_run": false,
- "n_changes": 24,
+ "n_changes": 40,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.22969",
+   "key": "2612.27029",
    "upvotes": 1
   },
   {
    "kind": "new",
-   "key": "2612.25075",
-   "upvotes": 4
+   "key": "2612.26372",
+   "upvotes": 0
   },
   {
    "kind": "new",
-   "key": "2612.12715",
-   "upvotes": 1
+   "key": "2612.26861",
+   "upvotes": 0
   },
   {
    "kind": "new",
-   "key": "2612.25078",
-   "upvotes": 2
+   "key": "2612.27220",
+   "upvotes": 12
   },
   {
    "kind": "new",
-   "key": "2612.12963",
-   "upvotes": 2
-  },
-  {
-   "kind": "new",
-   "key": "2612.21921",
+   "key": "2612.26601",
    "upvotes": 3
   },
   {
    "kind": "new",
-   "key": "2612.20089",
+   "key": "2612.27224",
    "upvotes": 2
   },
   {
    "kind": "new",
-   "key": "2612.18018",
+   "key": "2612.09835",
    "upvotes": 2
   },
   {
    "kind": "new",
-   "key": "2612.20218",
-   "upvotes": 1
-  },
-  {
-   "kind": "new",
-   "key": "2612.24482",
-   "upvotes": 1
-  },
-  {
-   "kind": "new",
-   "key": "2612.15111",
+   "key": "2612.19034",
    "upvotes": 6
   },
   {
    "kind": "new",
-   "key": "2612.24280",
+   "key": "2612.26249",
+   "upvotes": 13
+  },
+  {
+   "kind": "new",
+   "key": "2612.27229",
+   "upvotes": 1
+  },
+  {
+   "kind": "new",
+   "key": "2612.07094",
+   "upvotes": 1
+  },
+  {
+   "kind": "new",
+   "key": "2611.09218",
+   "upvotes": 27
+  },
+  {
+   "kind": "new",
+   "key": "2612.26213",
    "upvotes": 6
   },
   {
    "kind": "new",
-   "key": "2612.24625",
-   "upvotes": 7
+   "key": "2612.25958",
+   "upvotes": 53
   },
   {
    "kind": "new",
-   "key": "2612.24502",
-   "upvotes": 10
-  },
-  {
-   "kind": "new",
-   "key": "2612.24271",
-   "upvotes": 7
+   "key": "2612.27231",
+   "upvotes": 6
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.1,
- "at_utc": "2026-12-16T20:25:53Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49896562706"
+ "secs": 0.2,
+ "at_utc": "2026-12-17T17:20:51Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50112287853"
 }
