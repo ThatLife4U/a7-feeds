@@ -1,6 +1,6 @@
-# a7-feeds digest 2026-12-16T21:37:34Z
+# a7-feeds digest 2026-12-17T02:10:13Z
 
-Sources ok: 27/27
+Sources ok: 26/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-16T20:25:59Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-16T20:25:53Z |
 | hn | 6h | ok | 25 | 21 | 18 | 2026-12-16T21:12:26Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-16T21:37:34Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-16T21:37:34Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 6 | 2026-12-16T21:37:34Z |
-| hourly_security_watch | hourly | ok | 2 | 0 | 2 | 2026-12-16T21:37:34Z |
+| hourly_arxiv | hourly | error | NOT_FOUND | 40 | NOT_FOUND | 2026-12-17T02:10:13Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 7 | 2026-12-17T02:10:13Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-17T02:10:13Z |
+| hourly_security_watch | hourly | ok | 0 | 2 | 0 | 2026-12-17T02:10:13Z |
 | lab_blogs | 6h | ok | 75 | 60 | 19 | 2026-12-16T21:12:28Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-16T20:25:08Z |
 | lmarena_extra | daily | ok | 585 | 585 | 0 | 2026-12-16T20:26:02Z |
@@ -77,16 +77,16 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50921788", "points": 327, "title": "Allstate has been attacked almost continuously by AI tools"}
 - {"kind": "new", "key": "50920909", "points": 325, "title": "Opensky – Open-source alternative to OpenAI Skydive"}
 ### hourly_github_trending
-- {"kind": "new", "key": "lymvista/DeskDive", "title": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model "}
+- {"kind": "new", "key": "O2eg/prompt-and-agent-engineering", "title": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with "}
+- {"kind": "new", "key": "SamG-Coder/ProcThreeTree", "title": ""}
+- {"kind": "new", "key": "lovisdotio/cloud-lab", "title": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline."}
+- {"kind": "new", "key": "11charts/11charts-app", "title": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS."}
+- {"kind": "new", "key": "Exploit-Garbage/Plumb", "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification,"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.25016", "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing"}
-- {"kind": "new", "key": "2612.22969", "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces"}
-- {"kind": "new", "key": "2612.25075", "title": "Theta: A Foundation Model of Neural Networks"}
-- {"kind": "new", "key": "2612.12715", "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning"}
-- {"kind": "new", "key": "2612.25078", "title": "Estimating LLM Serving Latency Near and Beyond the Training Data"}
-### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-v267-gpq6-pvhv", "title": "vllm: Oversized images can exhaust server memory and disrupt service"}
-- {"kind": "advisory", "key": "GHSA-984c-w4rc-mv87", "title": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption"}
+- {"kind": "new", "key": "2612.14252", "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception"}
+- {"kind": "new", "key": "2612.22634", "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle"}
+- {"kind": "new", "key": "2612.19799", "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects"}
+- {"kind": "new", "key": "2612.24939", "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
 - {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}

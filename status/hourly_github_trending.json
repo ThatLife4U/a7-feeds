@@ -6,20 +6,50 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "new",
-   "key": "lymvista/DeskDive",
-   "title": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model "
+   "key": "O2eg/prompt-and-agent-engineering",
+   "title": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with "
+  },
+  {
+   "kind": "new",
+   "key": "SamG-Coder/ProcThreeTree",
+   "title": ""
+  },
+  {
+   "kind": "new",
+   "key": "lovisdotio/cloud-lab",
+   "title": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline."
+  },
+  {
+   "kind": "new",
+   "key": "11charts/11charts-app",
+   "title": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS."
+  },
+  {
+   "kind": "new",
+   "key": "Exploit-Garbage/Plumb",
+   "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification,"
+  },
+  {
+   "kind": "new",
+   "key": "lmdk321321/AI-API-Gateway-Rankings",
+   "title": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking ·"
+  },
+  {
+   "kind": "new",
+   "key": "xsser/agx",
+   "title": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex A"
   }
  ],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 37
+  "n_new": 7,
+  "rolling_72h": 44
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-16T21:37:34Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49911050753"
+ "at_utc": "2026-12-17T02:10:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49956871575"
 }

@@ -1,37 +1,10 @@
 {
   "kind": "security-watch",
-  "as_of_utc": "2026-12-16T21:37:34Z",
+  "as_of_utc": "2026-12-17T02:10:13Z",
   "cold_start": false,
   "state_load_error": null,
-  "new_count": 2,
-  "items": [
-    {
-      "source": "ghsa",
-      "kind": "watch",
-      "id": "GHSA-v267-gpq6-pvhv",
-      "cve": "CVE-2026-59719",
-      "severity": "high",
-      "packages": [
-        "vllm"
-      ],
-      "summary": "vllm: Oversized images can exhaust server memory and disrupt service",
-      "published_at": "2026-12-16T18:30:48Z",
-      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv"
-    },
-    {
-      "source": "ghsa",
-      "kind": "watch",
-      "id": "GHSA-984c-w4rc-mv87",
-      "cve": "CVE-2026-59718",
-      "severity": "medium",
-      "packages": [
-        "vllm"
-      ],
-      "summary": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
-      "published_at": "2026-12-16T18:29:17Z",
-      "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87"
-    }
-  ],
+  "new_count": 0,
+  "items": [],
   "checks": {
     "ghsa_pip": {
       "status": 200,
@@ -62,7 +35,7 @@
     "kev": {
       "status": 200,
       "n_total": 1850,
-      "new_since_last_run_all_vendors": 22,
+      "new_since_last_run_all_vendors": 0,
       "error": null
     }
   },

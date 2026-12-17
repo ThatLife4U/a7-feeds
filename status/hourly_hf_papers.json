@@ -6,45 +6,35 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 6,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.25016",
-   "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing"
+   "key": "2612.14252",
+   "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception"
   },
   {
    "kind": "new",
-   "key": "2612.22969",
-   "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces"
+   "key": "2612.22634",
+   "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle"
   },
   {
    "kind": "new",
-   "key": "2612.25075",
-   "title": "Theta: A Foundation Model of Neural Networks"
+   "key": "2612.19799",
+   "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects"
   },
   {
    "kind": "new",
-   "key": "2612.12715",
-   "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25078",
-   "title": "Estimating LLM Serving Latency Near and Beyond the Training Data"
-  },
-  {
-   "kind": "new",
-   "key": "2612.12963",
-   "title": "WildTrack3D: Metric 3D Tracking in the Wild"
+   "key": "2612.24939",
+   "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation"
   }
  ],
  "extra": {
-  "n_new": 6,
-  "rolling_72h": 157
+  "n_new": 4,
+  "rolling_72h": 161
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-16T21:37:34Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49911050753"
+ "at_utc": "2026-12-17T02:10:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49956871575"
 }

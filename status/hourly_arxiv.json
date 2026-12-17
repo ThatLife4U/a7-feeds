@@ -1,19 +1,19 @@
 {
  "source": "hourly_arxiv",
  "cadence": "hourly",
- "status": "ok",
- "n": 40,
+ "status": "error",
+ "n": "NOT_FOUND",
  "prev_n": 40,
- "error": null,
+ "error": "TimeoutError: The read operation timed out",
  "first_run": false,
- "n_changes": 0,
+ "n_changes": "NOT_FOUND",
  "changes": [],
  "extra": {
-  "n_new": 0,
+  "n_new": "NOT_FOUND",
   "rolling_72h": 160
  },
- "regressed": false,
+ "regressed": true,
  "secs": null,
- "at_utc": "2026-12-16T21:37:34Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49911050753"
+ "at_utc": "2026-12-17T02:10:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49956871575"
 }

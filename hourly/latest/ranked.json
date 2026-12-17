@@ -1,110 +1,7 @@
 {
   "schema": "a7-ranked-v1",
   "top": {
-    "arxiv": [
-      {
-        "id": "2612.25122v1",
-        "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-        "url": "http://arxiv.org/abs/2612.25122v1",
-        "score": 7.0,
-        "terms": [
-          "self_improvement:self-improv|recursive self|rsi"
-        ],
-        "published": "2026-12-15T18:54:04Z"
-      },
-      {
-        "id": "2612.24958v1",
-        "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
-        "url": "http://arxiv.org/abs/2612.24958v1",
-        "score": 5.0,
-        "terms": [
-          "self_improvement:self-improv|recursive self"
-        ],
-        "published": "2026-12-15T17:38:39Z"
-      },
-      {
-        "id": "2612.25039v1",
-        "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
-        "url": "http://arxiv.org/abs/2612.25039v1",
-        "score": 4.333,
-        "terms": [
-          "agent_evals:benchmark",
-          "harness:harness",
-          "memory:agent memory"
-        ],
-        "published": "2026-12-15T18:20:59Z"
-      },
-      {
-        "id": "2612.24974v1",
-        "title": "ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models",
-        "url": "http://arxiv.org/abs/2612.24974v1",
-        "score": 4.167,
-        "terms": [
-          "multi_agent:multi-agent|debate"
-        ],
-        "published": "2026-12-15T17:47:07Z"
-      },
-      {
-        "id": "2612.24993v1",
-        "title": "Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links",
-        "url": "http://arxiv.org/abs/2612.24993v1",
-        "score": 3.0,
-        "terms": [
-          "agent_evals:benchmark"
-        ],
-        "published": "2026-12-15T17:57:23Z"
-      },
-      {
-        "id": "2612.25069v1",
-        "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-        "url": "http://arxiv.org/abs/2612.25069v1",
-        "score": 3.0,
-        "terms": [
-          "harness:runtime"
-        ],
-        "published": "2026-12-15T18:36:47Z"
-      },
-      {
-        "id": "2612.25133v1",
-        "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-        "url": "http://arxiv.org/abs/2612.25133v1",
-        "score": 2.0,
-        "terms": [
-          "agent_evals:benchmark"
-        ],
-        "published": "2026-12-15T18:56:58Z"
-      },
-      {
-        "id": "2612.25038v1",
-        "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
-        "url": "http://arxiv.org/abs/2612.25038v1",
-        "score": 1.667,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "published": "2026-12-15T18:20:46Z"
-      },
-      {
-        "id": "2612.25084v1",
-        "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-        "url": "http://arxiv.org/abs/2612.25084v1",
-        "score": 1.333,
-        "terms": [
-          "memory:retrieval"
-        ],
-        "published": "2026-12-15T18:42:20Z"
-      },
-      {
-        "id": "2612.25035v1",
-        "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
-        "url": "http://arxiv.org/abs/2612.25035v1",
-        "score": 1.0,
-        "terms": [
-          "mcp_security:jailbreak"
-        ],
-        "published": "2026-12-15T18:18:34Z"
-      }
-    ],
+    "arxiv": [],
     "hf_papers": [
       {
         "id": "2612.24800",
@@ -114,7 +11,7 @@
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 33
+        "upvotes": 36
       },
       {
         "id": "2612.24280",
@@ -130,11 +27,11 @@
         "id": "2612.24625",
         "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
         "url": "https://huggingface.co/papers/2612.24625",
-        "score": 1.683,
+        "score": 1.783,
         "terms": [
           "memory:long-term memory"
         ],
-        "upvotes": 7
+        "upvotes": 9
       },
       {
         "id": "2612.04978",
@@ -145,14 +42,6 @@
           "memory:agent memory"
         ],
         "upvotes": 2
-      },
-      {
-        "id": "2607.27955",
-        "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
-        "url": "https://huggingface.co/papers/2607.27955",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 3
       },
       {
         "id": "2612.04027",
@@ -176,7 +65,7 @@
         "url": "https://huggingface.co/papers/2612.07945",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
+        "upvotes": 3
       },
       {
         "id": "2612.10446",
@@ -192,41 +81,79 @@
         "url": "https://huggingface.co/papers/2612.11004",
         "score": 0.0,
         "terms": [],
-        "upvotes": 39
+        "upvotes": 41
+      },
+      {
+        "id": "2612.12715",
+        "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+        "url": "https://huggingface.co/papers/2612.12715",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
       }
     ],
     "github_trending": [
       {
+        "id": "hejingzhouai/geminidock",
+        "title": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+        "url": "https://github.com/hejingzhouai/geminidock",
+        "score": 3.879,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 849
+      },
+      {
         "id": "future-agi/omega",
         "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
         "url": "https://github.com/future-agi/omega",
-        "score": 3.781,
+        "score": 3.784,
         "terms": [
           "self_improvement:self-improv",
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 1443
+        "stars": 1474
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 2.901,
+        "score": 2.927,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1007
+        "stars": 1229
+      },
+      {
+        "id": "xsser/agx",
+        "title": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+        "url": "https://github.com/xsser/agx",
+        "score": 2.854,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 701
+      },
+      {
+        "id": "Exploit-Garbage/Plumb",
+        "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software \u2014 real deployment, live RCE verification, and full reasoning traces.",
+        "url": "https://github.com/Exploit-Garbage/Plumb",
+        "score": 2.533,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "stars": 773
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.274,
+        "score": 2.283,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 17689
+        "stars": 18970
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
@@ -236,7 +163,15 @@
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1149
+        "stars": 1153
+      },
+      {
+        "id": "11charts/11charts-app",
+        "title": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+        "url": "https://github.com/11charts/11charts-app",
+        "score": 0.0,
+        "terms": [],
+        "stars": 834
       },
       {
         "id": "51bodila/all-uncensored-ai",
@@ -244,15 +179,7 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "score": 0.0,
         "terms": [],
-        "stars": 7151
-      },
-      {
-        "id": "51bodila/quant-trading-math",
-        "title": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-        "url": "https://github.com/51bodila/quant-trading-math",
-        "score": 0.0,
-        "terms": [],
-        "stars": 4044
+        "stars": 7167
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -260,42 +187,18 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 2914
-      },
-      {
-        "id": "Jaksenc/icon-design",
-        "title": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
-        "url": "https://github.com/Jaksenc/icon-design",
-        "score": 0.0,
-        "terms": [],
-        "stars": 896
-      },
-      {
-        "id": "Misakago/langcore-live2d-studio",
-        "title": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
-        "url": "https://github.com/Misakago/langcore-live2d-studio",
-        "score": 0.0,
-        "terms": [],
-        "stars": 3533
-      },
-      {
-        "id": "RitOnchain/awesome-free-ai-apis",
-        "title": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-        "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-        "score": 0.0,
-        "terms": [],
-        "stars": 3040
+        "stars": 2955
       }
     ]
   },
   "n_scored": {
-    "arxiv": 40,
+    "arxiv": 0,
     "hf_papers": 50,
     "github_trending": 25
   },
   "n_nonzero": {
-    "arxiv": 11,
+    "arxiv": 0,
     "hf_papers": 4,
-    "github_trending": 4
+    "github_trending": 7
   }
 }
