@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-17 01:32:38 PT",
-  "fetched_at_utc": "2026-12-17T09:32:38Z",
+  "fetched_at_pt": "2026-12-17 08:24:56 PT",
+  "fetched_at_utc": "2026-12-17T16:24:56Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -127,26 +127,26 @@
     ],
     "hf_papers": [
       {
-        "id": "2611.09218",
-        "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-        "url": "https://huggingface.co/papers/2611.09218",
-        "score": 5.2,
-        "terms": [
-          "harness:harness",
-          "self_improvement:self-improv"
-        ],
-        "upvotes": 24
-      },
-      {
         "id": "2612.26709",
         "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
         "url": "https://huggingface.co/papers/2612.26709",
-        "score": 4.8,
+        "score": 5.5,
         "terms": [
           "harness:harness",
           "self_improvement:self-evolv"
         ],
-        "upvotes": 16
+        "upvotes": 32
+      },
+      {
+        "id": "2611.09218",
+        "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+        "url": "https://huggingface.co/papers/2611.09218",
+        "score": 5.35,
+        "terms": [
+          "harness:harness",
+          "self_improvement:self-improv"
+        ],
+        "upvotes": 27
       },
       {
         "id": "2612.25663",
@@ -177,7 +177,7 @@
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 34
+        "upvotes": 190
       },
       {
         "id": "2612.26190",
@@ -190,34 +190,14 @@
         "upvotes": 18
       },
       {
-        "id": "2612.24280",
-        "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-        "url": "https://huggingface.co/papers/2612.24280",
-        "score": 2.017,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "upvotes": 7
-      },
-      {
-        "id": "2612.24625",
-        "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
-        "url": "https://huggingface.co/papers/2612.24625",
-        "score": 1.783,
-        "terms": [
-          "memory:long-term memory"
-        ],
-        "upvotes": 9
-      },
-      {
         "id": "2612.19034",
         "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
         "url": "https://huggingface.co/papers/2612.19034",
-        "score": 1.717,
+        "score": 1.967,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 1
+        "upvotes": 6
       },
       {
         "id": "2612.00919",
@@ -226,6 +206,22 @@
         "score": 0.0,
         "terms": [],
         "upvotes": 1
+      },
+      {
+        "id": "2612.07094",
+        "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+        "url": "https://huggingface.co/papers/2612.07094",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
+      },
+      {
+        "id": "2612.09835",
+        "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+        "url": "https://huggingface.co/papers/2612.09835",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 2
       }
     ],
     "github_trending": [
@@ -233,53 +229,53 @@
         "id": "hejingzhouai/geminidock",
         "title": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
         "url": "https://github.com/hejingzhouai/geminidock",
-        "score": 3.883,
+        "score": 3.884,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 874
+        "stars": 884
       },
       {
         "id": "future-agi/omega",
         "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
         "url": "https://github.com/future-agi/omega",
-        "score": 3.796,
+        "score": 3.807,
         "terms": [
           "self_improvement:self-improv",
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 1616
+        "stars": 1762
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 2.967,
+        "score": 2.991,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1667
-      },
-      {
-        "id": "Exploit-Garbage/Plumb",
-        "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software \u2014 real deployment, live RCE verification, and full reasoning traces.",
-        "url": "https://github.com/Exploit-Garbage/Plumb",
-        "score": 2.536,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "stars": 788
+        "stars": 2003
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.303,
+        "score": 2.315,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 22108
+        "stars": 24199
+      },
+      {
+        "id": "nexu-io/opentv",
+        "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
+        "url": "https://github.com/nexu-io/opentv",
+        "score": 1.888,
+        "terms": [
+          "harness:harness"
+        ],
+        "stars": 913
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
@@ -289,7 +285,7 @@
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1155
+        "stars": 1157
       },
       {
         "id": "11charts/11charts-app",
@@ -297,7 +293,7 @@
         "url": "https://github.com/11charts/11charts-app",
         "score": 0.0,
         "terms": [],
-        "stars": 834
+        "stars": 833
       },
       {
         "id": "51bodila/all-uncensored-ai",
@@ -305,7 +301,7 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "score": 0.0,
         "terms": [],
-        "stars": 7209
+        "stars": 7321
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -313,7 +309,7 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 3626
+        "stars": 3706
       },
       {
         "id": "O2eg/prompt-and-agent-engineering",
@@ -321,7 +317,7 @@
         "url": "https://github.com/O2eg/prompt-and-agent-engineering",
         "score": 0.0,
         "terms": [],
-        "stars": 892
+        "stars": 936
       }
     ]
   },

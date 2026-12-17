@@ -6,65 +6,35 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 30,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.27224",
-   "title": "NanoRelive: Interactive Video Replay in Real Time"
+   "key": "2612.26372",
+   "title": "Online Context Distillation: Learning from a Single Forward Pass"
   },
   {
    "kind": "new",
-   "key": "2612.09835",
-   "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases"
+   "key": "2612.26861",
+   "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search"
   },
   {
    "kind": "new",
-   "key": "2612.19034",
-   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
+   "key": "2612.27220",
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
   },
   {
    "kind": "new",
-   "key": "2612.26249",
-   "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27229",
-   "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination"
-  },
-  {
-   "kind": "new",
-   "key": "2612.07094",
-   "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration"
-  },
-  {
-   "kind": "new",
-   "key": "2611.09218",
-   "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization"
-  },
-  {
-   "kind": "new",
-   "key": "2612.26213",
-   "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25958",
-   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27231",
-   "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"
+   "key": "2612.26601",
+   "title": "Implicit Neural Tokenizers"
   }
  ],
  "extra": {
-  "n_new": 30,
-  "rolling_72h": 156
+  "n_new": 4,
+  "rolling_72h": 160
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-17T09:32:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50021511729"
+ "at_utc": "2026-12-17T16:25:02Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50100487818"
 }

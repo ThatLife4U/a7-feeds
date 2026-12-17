@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-17T13:23:55Z
+# a7-feeds digest 2026-12-17T16:25:02Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-16T20:25:59Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-16T20:25:53Z |
 | hn | 6h | ok | 22 | 24 | 1 | 2026-12-17T13:23:54Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-17T09:32:43Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-17T09:32:43Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 30 | 2026-12-17T09:32:43Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-17T09:32:43Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-17T16:25:02Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-17T16:25:02Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-17T16:25:02Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-17T16:25:02Z |
 | lab_blogs | 6h | ok | 75 | 60 | 16 | 2026-12-17T13:23:55Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-16T20:25:08Z |
 | lmarena_extra | daily | ok | 585 | 585 | 0 | 2026-12-16T20:26:02Z |
@@ -72,21 +72,13 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|ernie-research/Unlimited-SVG-Bench", "pos": 44}
 ### hn
 - {"kind": "new", "key": "50933107", "points": 288, "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.27231v1", "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"}
-- {"kind": "new", "key": "2612.27227v1", "title": "Sampling a Language Model by Perturbing Its Weights"}
-- {"kind": "new", "key": "2612.27226v1", "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"}
-- {"kind": "new", "key": "2612.27220v1", "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"}
-- {"kind": "new", "key": "2612.27215v1", "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation"}
 ### hourly_github_trending
-- {"kind": "new", "key": "azakhary/humanoit", "title": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."}
-- {"kind": "new", "key": "SirilLM/siri-llm", "title": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"}
+- {"kind": "new", "key": "nexu-io/opentv", "title": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.27224", "title": "NanoRelive: Interactive Video Replay in Real Time"}
-- {"kind": "new", "key": "2612.09835", "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases"}
-- {"kind": "new", "key": "2612.19034", "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"}
-- {"kind": "new", "key": "2612.26249", "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing"}
-- {"kind": "new", "key": "2612.27229", "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination"}
+- {"kind": "new", "key": "2612.26372", "title": "Online Context Distillation: Learning from a Single Forward Pass"}
+- {"kind": "new", "key": "2612.26861", "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search"}
+- {"kind": "new", "key": "2612.27220", "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"}
+- {"kind": "new", "key": "2612.26601", "title": "Implicit Neural Tokenizers"}
 ### lab_blogs
 - {"kind": "new", "key": "https://openai.com/business/customer-stories/perfectted", "title": "PerfectTed is making AI everyone’s advantage", "lab": "openai"}
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee

@@ -6,65 +6,14 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.27231v1",
-   "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27227v1",
-   "title": "Sampling a Language Model by Perturbing Its Weights"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27226v1",
-   "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27220v1",
-   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27215v1",
-   "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27214v1",
-   "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27211v1",
-   "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27198v1",
-   "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27189v1",
-   "title": "Conformal Prediction Under Calibration Data Leakage in Language Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27167v1",
-   "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
+  "n_new": 0,
   "rolling_72h": 160
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-17T09:32:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50021511729"
+ "at_utc": "2026-12-17T16:25:02Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50100487818"
 }

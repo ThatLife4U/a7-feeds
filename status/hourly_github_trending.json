@@ -6,25 +6,20 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "azakhary/humanoit",
-   "title": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
-  },
-  {
-   "kind": "new",
-   "key": "SirilLM/siri-llm",
-   "title": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+   "key": "nexu-io/opentv",
+   "title": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for"
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 42
+  "n_new": 1,
+  "rolling_72h": 43
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-17T09:32:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50021511729"
+ "at_utc": "2026-12-17T16:25:02Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50100487818"
 }
