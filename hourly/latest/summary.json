@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-17 08:24:56 PT",
-  "fetched_at_utc": "2026-12-17T16:24:56Z",
+  "fetched_at_pt": "2026-12-17 13:03:43 PT",
+  "fetched_at_utc": "2026-12-17T21:03:43Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -149,6 +149,27 @@
         "upvotes": 27
       },
       {
+        "id": "2612.10899",
+        "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+        "url": "https://huggingface.co/papers/2612.10899",
+        "score": 4.117,
+        "terms": [
+          "harness:harness",
+          "multi_agent:multi-agent"
+        ],
+        "upvotes": 9
+      },
+      {
+        "id": "2612.25282",
+        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+        "url": "https://huggingface.co/papers/2612.25282",
+        "score": 4.1,
+        "terms": [
+          "self_improvement:self-improv|recursive self"
+        ],
+        "upvotes": 2
+      },
+      {
         "id": "2612.25663",
         "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
         "url": "https://huggingface.co/papers/2612.25663",
@@ -159,17 +180,6 @@
         "upvotes": 2
       },
       {
-        "id": "2612.10899",
-        "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
-        "url": "https://huggingface.co/papers/2612.10899",
-        "score": 4.067,
-        "terms": [
-          "harness:harness",
-          "multi_agent:multi-agent"
-        ],
-        "upvotes": 8
-      },
-      {
         "id": "2612.21936",
         "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
         "url": "https://huggingface.co/papers/2612.21936",
@@ -177,7 +187,7 @@
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 190
+        "upvotes": 191
       },
       {
         "id": "2612.26190",
@@ -200,28 +210,22 @@
         "upvotes": 6
       },
       {
+        "id": "2612.15943",
+        "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+        "url": "https://huggingface.co/papers/2612.15943",
+        "score": 1.817,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "upvotes": 3
+      },
+      {
         "id": "2612.00919",
         "title": "Residual Ordered Action Tokenization",
         "url": "https://huggingface.co/papers/2612.00919",
         "score": 0.0,
         "terms": [],
         "upvotes": 1
-      },
-      {
-        "id": "2612.07094",
-        "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
-        "url": "https://huggingface.co/papers/2612.07094",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 1
-      },
-      {
-        "id": "2612.09835",
-        "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
-        "url": "https://huggingface.co/papers/2612.09835",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 2
       }
     ],
     "github_trending": [
@@ -233,59 +237,59 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 884
+        "stars": 886
       },
       {
         "id": "future-agi/omega",
         "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
         "url": "https://github.com/future-agi/omega",
-        "score": 3.807,
+        "score": 3.812,
         "terms": [
           "self_improvement:self-improv",
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 1762
+        "stars": 1822
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 2.991,
+        "score": 3.0,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2003
+        "stars": 2157
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.315,
+        "score": 2.321,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 24199
+        "stars": 25236
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.888,
+        "score": 1.898,
         "terms": [
           "harness:harness"
         ],
-        "stars": 913
+        "stars": 987
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
         "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading",
         "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-        "score": 1.752,
+        "score": 1.753,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1157
+        "stars": 1160
       },
       {
         "id": "11charts/11charts-app",
@@ -293,7 +297,7 @@
         "url": "https://github.com/11charts/11charts-app",
         "score": 0.0,
         "terms": [],
-        "stars": 833
+        "stars": 831
       },
       {
         "id": "51bodila/all-uncensored-ai",
@@ -301,7 +305,7 @@
         "url": "https://github.com/51bodila/all-uncensored-ai",
         "score": 0.0,
         "terms": [],
-        "stars": 7321
+        "stars": 7368
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -309,7 +313,7 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 3706
+        "stars": 3738
       },
       {
         "id": "O2eg/prompt-and-agent-engineering",
@@ -317,7 +321,7 @@
         "url": "https://github.com/O2eg/prompt-and-agent-engineering",
         "score": 0.0,
         "terms": [],
-        "stars": 936
+        "stars": 951
       }
     ]
   },

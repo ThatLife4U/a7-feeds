@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-17T18:02:33Z
+# a7-feeds digest 2026-12-17T21:03:48Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 9 | 2026-12-17T17:20:57Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-17T17:20:51Z |
 | hn | 6h | ok | 22 | 24 | 1 | 2026-12-17T13:23:54Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-17T16:25:02Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-17T16:25:02Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-17T16:25:02Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-17T16:25:02Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-17T21:03:48Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-17T21:03:48Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2026-12-17T21:03:48Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-17T21:03:48Z |
 | lab_blogs | 6h | ok | 75 | 60 | 16 | 2026-12-17T13:23:55Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-17T17:20:16Z |
 | lmarena_extra | daily | ok | 588 | 585 | 195 | 2026-12-17T17:20:58Z |
@@ -69,13 +69,12 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|austin-starks/nexustrade-aurora-executor-v1", "pos": 58}
 ### hn
 - {"kind": "new", "key": "50933107", "points": 288, "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"}
-### hourly_github_trending
-- {"kind": "new", "key": "nexu-io/opentv", "title": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.26372", "title": "Online Context Distillation: Learning from a Single Forward Pass"}
-- {"kind": "new", "key": "2612.26861", "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search"}
-- {"kind": "new", "key": "2612.27220", "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"}
-- {"kind": "new", "key": "2612.26601", "title": "Implicit Neural Tokenizers"}
+- {"kind": "new", "key": "2612.25282", "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"}
+- {"kind": "new", "key": "2612.21142", "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design"}
+- {"kind": "new", "key": "2612.25388", "title": "Magnitude-preserving Discriminators Enable Efficient GANs"}
+- {"kind": "new", "key": "2612.24873", "title": "Memory Enables Continual Improvement of Biomedical AI Agents"}
+- {"kind": "new", "key": "2612.15943", "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles"}
 ### lab_blogs
 - {"kind": "new", "key": "https://openai.com/business/customer-stories/perfectted", "title": "PerfectTed is making AI everyone’s advantage", "lab": "openai"}
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee

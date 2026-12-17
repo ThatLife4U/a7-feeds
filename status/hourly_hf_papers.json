@@ -6,35 +6,50 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.26372",
-   "title": "Online Context Distillation: Learning from a Single Forward Pass"
+   "key": "2612.25282",
+   "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"
   },
   {
    "kind": "new",
-   "key": "2612.26861",
-   "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search"
+   "key": "2612.21142",
+   "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design"
   },
   {
    "kind": "new",
-   "key": "2612.27220",
-   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
+   "key": "2612.25388",
+   "title": "Magnitude-preserving Discriminators Enable Efficient GANs"
   },
   {
    "kind": "new",
-   "key": "2612.26601",
-   "title": "Implicit Neural Tokenizers"
+   "key": "2612.24873",
+   "title": "Memory Enables Continual Improvement of Biomedical AI Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.15943",
+   "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles"
+  },
+  {
+   "kind": "new",
+   "key": "2612.25636",
+   "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.27029",
+   "title": "Fast Weight External Memory"
   }
  ],
  "extra": {
-  "n_new": 4,
-  "rolling_72h": 160
+  "n_new": 7,
+  "rolling_72h": 167
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-17T16:25:02Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50100487818"
+ "at_utc": "2026-12-17T21:03:48Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50157051618"
 }

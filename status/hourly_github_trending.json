@@ -6,20 +6,14 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "new",
-   "key": "nexu-io/opentv",
-   "title": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 1,
+  "n_new": 0,
   "rolling_72h": 43
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-17T16:25:02Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50100487818"
+ "at_utc": "2026-12-17T21:03:48Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50157051618"
 }
