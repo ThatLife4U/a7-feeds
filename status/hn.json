@@ -2,58 +2,22 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 24,
- "prev_n": 25,
+ "n": 22,
+ "prev_n": 24,
  "error": null,
  "first_run": false,
- "n_changes": 7,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "50927814",
-   "points": 1336,
-   "title": "I don't want your goddamn Claude output"
-  },
-  {
-   "kind": "new",
-   "key": "50927560",
-   "points": 219,
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI"
-  },
-  {
-   "kind": "new",
-   "key": "50930674",
-   "points": 84,
-   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior"
-  },
-  {
-   "kind": "new",
-   "key": "50925606",
-   "points": 45,
-   "title": "You have to be disagreeable to use AI well"
-  },
-  {
-   "kind": "new",
-   "key": "50929977",
-   "points": 25,
-   "title": "Safe AI bill would make frontier open weight models infeasible [pdf]"
-  },
-  {
-   "kind": "new",
-   "key": "50925475",
-   "points": 17,
-   "title": "Evaluating AI agents on open-ended computer architecture design"
-  },
-  {
-   "kind": "new",
-   "key": "50923129",
-   "points": 17,
-   "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks"
+   "key": "50933107",
+   "points": 288,
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.7,
- "at_utc": "2026-12-17T06:04:14Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49988749125"
+ "secs": 0.4,
+ "at_utc": "2026-12-17T13:23:54Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50063093382"
 }

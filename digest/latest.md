@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-17T09:32:43Z
+# a7-feeds digest 2026-12-17T13:23:55Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 24 | 2026-12-16T20:25:53Z |
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-16T20:25:59Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2026-12-16T20:25:53Z |
-| hn | 6h | ok | 24 | 25 | 7 | 2026-12-17T06:04:14Z |
+| hn | 6h | ok | 22 | 24 | 1 | 2026-12-17T13:23:54Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-17T09:32:43Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-17T09:32:43Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 30 | 2026-12-17T09:32:43Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-17T09:32:43Z |
-| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-17T06:04:16Z |
+| lab_blogs | 6h | ok | 75 | 60 | 16 | 2026-12-17T13:23:55Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-16T20:25:08Z |
 | lmarena_extra | daily | ok | 585 | 585 | 0 | 2026-12-16T20:26:02Z |
-| lobsters | 6h | ok | 52 | 53 | 0 | 2026-12-17T06:04:15Z |
+| lobsters | 6h | ok | 51 | 52 | 0 | 2026-12-17T13:23:54Z |
 | npm | daily | ok | 14 | 14 | 2 | 2026-12-16T20:25:58Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 473 | 473 | 12 | 2026-12-16T20:25:06Z |
@@ -71,11 +71,7 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|biglam/historical-newspaper-photographs", "pos": 41}
 - {"kind": "new", "key": "datasets|ernie-research/Unlimited-SVG-Bench", "pos": 44}
 ### hn
-- {"kind": "new", "key": "50927814", "points": 1336, "title": "I don't want your goddamn Claude output"}
-- {"kind": "new", "key": "50927560", "points": 219, "title": "Show HN: I'm 80 and built a wisdom playground with AI"}
-- {"kind": "new", "key": "50930674", "points": 84, "title": "Condemn Alpöge and Anthropic's anti-scientific behavior"}
-- {"kind": "new", "key": "50925606", "points": 45, "title": "You have to be disagreeable to use AI well"}
-- {"kind": "new", "key": "50929977", "points": 25, "title": "Safe AI bill would make frontier open weight models infeasible [pdf]"}
+- {"kind": "new", "key": "50933107", "points": 288, "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.27231v1", "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis"}
 - {"kind": "new", "key": "2612.27227v1", "title": "Sampling a Language Model by Perturbing Its Weights"}
@@ -91,6 +87,12 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.19034", "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"}
 - {"kind": "new", "key": "2612.26249", "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing"}
 - {"kind": "new", "key": "2612.27229", "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination"}
+### lab_blogs
+- {"kind": "new", "key": "https://openai.com/business/customer-stories/perfectted", "title": "PerfectTed is making AI everyone’s advantage", "lab": "openai"}
+- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
+- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.348", "to": "2.1.350"}
 - {"kind": "moved", "key": "ai", "from": "7.1.7", "to": "7.1.9"}

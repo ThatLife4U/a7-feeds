@@ -2,14 +2,120 @@
  "source": "lab_blogs",
  "cadence": "6h",
  "status": "ok",
- "n": 60,
- "prev_n": 75,
+ "n": 75,
+ "prev_n": 60,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 16,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "https://openai.com/business/customer-stories/perfectted",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "lab": "openai"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "title": "Easing power grid congestion",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "title": "Accurate, robust transcription for real-world audio",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "title": "Introducing Gemini 4 Neon",
+   "lab": "deepmind"
+  }
+ ],
  "extra": {
   "latest": [
+   [
+    "openai",
+    "PerfectTed is making AI everyone’s advantage",
+    "2026-12-17T00:00:00Z"
+   ],
+   [
+    "deepmind",
+    "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "2026-12-16T20:03:38Z"
+   ],
+   [
+    "deepmind",
+    "Advancing frontier cyber defense with Gemini Titanium",
+    "2026-12-16T16:00:35Z"
+   ],
    [
     "huggingface",
     "Hugging Face Memo Series",
@@ -24,29 +130,12 @@
     "openai",
     "How Brex is testing Daybreak to speed up security reviews",
     "2026-12-16T00:00:00Z"
-   ],
-   [
-    "huggingface",
-    "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "2026-12-16T00:00:00Z"
-   ],
-   [
-    "huggingface",
-    "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to L",
-    "2026-12-15T18:00:53Z"
-   ],
-   [
-    "openai",
-    "Dynamic Weird Machine Programming",
-    "2026-12-15T18:00:00Z"
    ]
   ],
-  "errors": [
-   "deepmind: not well-formed (invalid token): line 1, column 0"
-  ]
+  "errors": []
  },
  "regressed": false,
- "secs": 1.4,
- "at_utc": "2026-12-17T06:04:16Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49988749125"
+ "secs": 0.5,
+ "at_utc": "2026-12-17T13:23:55Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50063093382"
 }
