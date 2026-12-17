@@ -9,9 +9,9 @@
         {
           "package": {
             "name": "@anthropic-ai/claude-code",
-            "version": "2.1.350",
+            "version": "2.1.351",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.350"
+            "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.351"
           }
         },
         {
@@ -25,9 +25,9 @@
         {
           "package": {
             "name": "@langchain/core",
-            "version": "1.5.5",
+            "version": "1.5.6",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40langchain/core@1.5.5"
+            "purl": "pkg:npm/%40langchain/core@1.5.6"
           }
         },
         {
@@ -41,9 +41,9 @@
         {
           "package": {
             "name": "@mastra/core",
-            "version": "1.89.0",
+            "version": "1.90.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40mastra/core@1.89.0"
+            "purl": "pkg:npm/%40mastra/core@1.90.0"
           }
         },
         {
@@ -97,9 +97,9 @@
         {
           "package": {
             "name": "ai",
-            "version": "7.1.9",
+            "version": "7.1.11",
             "ecosystem": "npm",
-            "purl": "pkg:npm/ai@7.1.9"
+            "purl": "pkg:npm/ai@7.1.11"
           }
         },
         {
@@ -169,9 +169,9 @@
         {
           "package": {
             "name": "github.com/ollama/ollama",
-            "version": "v0.40.22",
+            "version": "v0.40.23",
             "ecosystem": "Go",
-            "purl": "pkg:golang/github.com/ollama/ollama@v0.40.22"
+            "purl": "pkg:golang/github.com/ollama/ollama@v0.40.23"
           },
           "groups": [
             {
@@ -771,9 +771,9 @@
         {
           "package": {
             "name": "google-adk",
-            "version": "2.16.1",
+            "version": "2.17.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/google-adk@2.16.1"
+            "purl": "pkg:pypi/google-adk@2.17.0"
           }
         },
         {
@@ -875,9 +875,9 @@
         {
           "package": {
             "name": "mcp-remote",
-            "version": "0.18.3",
+            "version": "0.19.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/mcp-remote@0.18.3"
+            "purl": "pkg:npm/mcp-remote@0.19.0"
           }
         },
         {
@@ -899,9 +899,9 @@
         {
           "package": {
             "name": "n8n",
-            "version": "2.50.14",
+            "version": "2.50.15",
             "ecosystem": "npm",
-            "purl": "pkg:npm/n8n@2.50.14"
+            "purl": "pkg:npm/n8n@2.50.15"
           }
         },
         {
@@ -947,9 +947,9 @@
         {
           "package": {
             "name": "pydantic-ai",
-            "version": "2.81.0",
+            "version": "2.82.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/pydantic-ai@2.81.0"
+            "purl": "pkg:pypi/pydantic-ai@2.82.0"
           }
         },
         {

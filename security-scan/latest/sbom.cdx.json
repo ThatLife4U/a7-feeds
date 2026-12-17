@@ -69,16 +69,16 @@
   {
    "type": "library",
    "name": "google-adk",
-   "version": "2.16.1",
-   "purl": "pkg:pypi/google-adk@2.16.1",
-   "bom-ref": "pkg:pypi/google-adk@2.16.1"
+   "version": "2.17.0",
+   "purl": "pkg:pypi/google-adk@2.17.0",
+   "bom-ref": "pkg:pypi/google-adk@2.17.0"
   },
   {
    "type": "library",
    "name": "pydantic-ai",
-   "version": "2.81.0",
-   "purl": "pkg:pypi/pydantic-ai@2.81.0",
-   "bom-ref": "pkg:pypi/pydantic-ai@2.81.0"
+   "version": "2.82.0",
+   "purl": "pkg:pypi/pydantic-ai@2.82.0",
+   "bom-ref": "pkg:pypi/pydantic-ai@2.82.0"
   },
   {
    "type": "library",
@@ -244,9 +244,9 @@
   {
    "type": "library",
    "name": "@anthropic-ai/claude-code",
-   "version": "2.1.350",
-   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.350",
-   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.350"
+   "version": "2.1.351",
+   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.351",
+   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.351"
   },
   {
    "type": "library",
@@ -265,9 +265,9 @@
   {
    "type": "library",
    "name": "@mastra/core",
-   "version": "1.89.0",
-   "purl": "pkg:npm/%40mastra/core@1.89.0",
-   "bom-ref": "pkg:npm/%40mastra/core@1.89.0"
+   "version": "1.90.0",
+   "purl": "pkg:npm/%40mastra/core@1.90.0",
+   "bom-ref": "pkg:npm/%40mastra/core@1.90.0"
   },
   {
    "type": "library",
@@ -300,9 +300,9 @@
   {
    "type": "library",
    "name": "@langchain/core",
-   "version": "1.5.5",
-   "purl": "pkg:npm/%40langchain/core@1.5.5",
-   "bom-ref": "pkg:npm/%40langchain/core@1.5.5"
+   "version": "1.5.6",
+   "purl": "pkg:npm/%40langchain/core@1.5.6",
+   "bom-ref": "pkg:npm/%40langchain/core@1.5.6"
   },
   {
    "type": "library",
@@ -314,16 +314,16 @@
   {
    "type": "library",
    "name": "n8n",
-   "version": "2.50.14",
-   "purl": "pkg:npm/n8n@2.50.14",
-   "bom-ref": "pkg:npm/n8n@2.50.14"
+   "version": "2.50.15",
+   "purl": "pkg:npm/n8n@2.50.15",
+   "bom-ref": "pkg:npm/n8n@2.50.15"
   },
   {
    "type": "library",
    "name": "ai",
-   "version": "7.1.9",
-   "purl": "pkg:npm/ai@7.1.9",
-   "bom-ref": "pkg:npm/ai@7.1.9"
+   "version": "7.1.11",
+   "purl": "pkg:npm/ai@7.1.11",
+   "bom-ref": "pkg:npm/ai@7.1.11"
   },
   {
    "type": "library",
@@ -335,16 +335,16 @@
   {
    "type": "library",
    "name": "mcp-remote",
-   "version": "0.18.3",
-   "purl": "pkg:npm/mcp-remote@0.18.3",
-   "bom-ref": "pkg:npm/mcp-remote@0.18.3"
+   "version": "0.19.0",
+   "purl": "pkg:npm/mcp-remote@0.19.0",
+   "bom-ref": "pkg:npm/mcp-remote@0.19.0"
   },
   {
    "type": "library",
    "name": "github.com/ollama/ollama",
-   "version": "v0.40.22",
-   "purl": "pkg:golang/github.com/ollama/ollama@v0.40.22",
-   "bom-ref": "pkg:golang/github.com/ollama/ollama@v0.40.22"
+   "version": "v0.40.23",
+   "purl": "pkg:golang/github.com/ollama/ollama@v0.40.23",
+   "bom-ref": "pkg:golang/github.com/ollama/ollama@v0.40.23"
   },
   {
    "type": "library",
