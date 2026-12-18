@@ -6,65 +6,45 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 27,
+ "n_changes": 6,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.28814",
-   "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation"
+   "key": "2612.29393",
+   "title": "Benchmarking Embodied Fluid Intelligence"
   },
   {
    "kind": "new",
-   "key": "2612.28817",
-   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
+   "key": "2612.25628",
+   "title": "FEAL: The First Exam for Agentic Laboratories"
   },
   {
    "kind": "new",
-   "key": "2612.29437",
-   "title": "Joint Discrete Diffusion"
+   "key": "2612.29367",
+   "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies"
   },
   {
    "kind": "new",
-   "key": "2612.28870",
-   "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models"
+   "key": "2612.28528",
+   "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models"
   },
   {
    "kind": "new",
-   "key": "2612.27545",
-   "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation"
+   "key": "2612.28106",
+   "title": "DECIDE Benchmark: Decision Evaluation in Calls"
   },
   {
    "kind": "new",
-   "key": "2612.29449",
-   "title": "AMoMo: The Future as a Query for World Motion Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.23820",
-   "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search"
-  },
-  {
-   "kind": "new",
-   "key": "2612.23279",
-   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks"
-  },
-  {
-   "kind": "new",
-   "key": "2612.29327",
-   "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.28044",
-   "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents"
+   "key": "2612.29445",
+   "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation"
   }
  ],
  "extra": {
-  "n_new": 27,
-  "rolling_72h": 183
+  "n_new": 6,
+  "rolling_72h": 189
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T13:44:18Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50307741475"
+ "at_utc": "2026-12-18T18:44:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50363642351"
 }

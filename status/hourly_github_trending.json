@@ -10,21 +10,21 @@
  "changes": [
   {
    "kind": "new",
-   "key": "jonathanmuller/NoModem",
-   "title": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP "
+   "key": "anthropics/rattle",
+   "title": ""
   },
   {
    "kind": "new",
-   "key": "xzx34/PaperDraw",
-   "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
+   "key": "51bodila/101-percent-of-astra-6.3",
+   "title": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
   }
  ],
  "extra": {
   "n_new": 2,
-  "rolling_72h": 42
+  "rolling_72h": 44
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T13:44:18Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50307741475"
+ "at_utc": "2026-12-18T18:44:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50363642351"
 }

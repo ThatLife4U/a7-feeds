@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-18T17:51:35Z
+# a7-feeds digest 2026-12-18T18:44:19Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-18T16:55:32Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-18T16:55:24Z |
 | hn | 6h | ok | 14 | 12 | 4 | 2026-12-18T12:58:07Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-18T13:44:18Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-18T13:44:18Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 27 | 2026-12-18T13:44:18Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-18T13:44:18Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-18T18:44:19Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-18T18:44:19Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 6 | 2026-12-18T18:44:19Z |
+| hourly_security_watch | hourly | ok | 1 | 0 | 1 | 2026-12-18T18:44:19Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-18T12:58:08Z |
 | lmarena | daily | ok | 420 | 422 | 67 | 2026-12-18T16:54:42Z |
 | lmarena_extra | daily | ok | 586 | 588 | 204 | 2026-12-18T16:55:34Z |
@@ -71,14 +71,16 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50946711", "points": 23, "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement"}
 - {"kind": "new", "key": "50949205", "points": 19, "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose"}
 ### hourly_github_trending
-- {"kind": "new", "key": "jonathanmuller/NoModem", "title": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP "}
-- {"kind": "new", "key": "xzx34/PaperDraw", "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"}
+- {"kind": "new", "key": "anthropics/rattle", "title": ""}
+- {"kind": "new", "key": "51bodila/101-percent-of-astra-6.3", "title": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.28814", "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation"}
-- {"kind": "new", "key": "2612.28817", "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"}
-- {"kind": "new", "key": "2612.29437", "title": "Joint Discrete Diffusion"}
-- {"kind": "new", "key": "2612.28870", "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models"}
-- {"kind": "new", "key": "2612.27545", "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation"}
+- {"kind": "new", "key": "2612.29393", "title": "Benchmarking Embodied Fluid Intelligence"}
+- {"kind": "new", "key": "2612.25628", "title": "FEAL: The First Exam for Agentic Laboratories"}
+- {"kind": "new", "key": "2612.29367", "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies"}
+- {"kind": "new", "key": "2612.28528", "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models"}
+- {"kind": "new", "key": "2612.28106", "title": "DECIDE Benchmark: Decision Evaluation in Calls"}
+### hourly_security_watch
+- {"kind": "advisory", "key": "GHSA-r4wp-gg33-whwg", "title": "Ollama Model Pull API server-side request forgery"}
 ### lmarena
 - {"kind": "moved", "key": "agent|GPT-6.3 Astra (Max)", "from": 3, "to": 2}
 - {"kind": "moved", "key": "agent|Claude Opus 5.5 (Max)", "from": 2, "to": 3}

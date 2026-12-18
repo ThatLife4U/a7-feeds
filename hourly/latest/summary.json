@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-18 05:44:13 PT",
-  "fetched_at_utc": "2026-12-18T13:44:13Z",
+  "fetched_at_pt": "2026-12-18 10:44:13 PT",
+  "fetched_at_utc": "2026-12-18T18:44:13Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -129,7 +129,7 @@
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 42
+        "upvotes": 44
       },
       {
         "id": "2612.29238",
@@ -139,7 +139,7 @@
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 52
+        "upvotes": 56
       },
       {
         "id": "2612.27404",
@@ -149,7 +149,7 @@
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 44
+        "upvotes": 46
       },
       {
         "id": "2612.24235",
@@ -182,22 +182,24 @@
         "upvotes": 2
       },
       {
-        "id": "2612.11030",
-        "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
-        "url": "https://huggingface.co/papers/2612.11030",
-        "score": 1.717,
+        "id": "2612.28106",
+        "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+        "url": "https://huggingface.co/papers/2612.28106",
+        "score": 2.05,
         "terms": [
-          "time_horizon:long-horizon"
+          "agent_evals:benchmark"
         ],
         "upvotes": 1
       },
       {
-        "id": "2612.06836",
-        "title": "\u03a6-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
-        "url": "https://huggingface.co/papers/2612.06836",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 9
+        "id": "2612.11030",
+        "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+        "url": "https://huggingface.co/papers/2612.11030",
+        "score": 1.767,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "upvotes": 2
       },
       {
         "id": "2612.09051",
@@ -205,15 +207,15 @@
         "url": "https://huggingface.co/papers/2612.09051",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
+        "upvotes": 4
       },
       {
-        "id": "2612.09152",
-        "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
-        "url": "https://huggingface.co/papers/2612.09152",
+        "id": "2612.17766",
+        "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+        "url": "https://huggingface.co/papers/2612.17766",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
+        "upvotes": 5
       }
     ],
     "github_trending": [
@@ -225,67 +227,57 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 901
+        "stars": 906
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.034,
+        "score": 3.048,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2802
-      },
-      {
-        "id": "Exploit-Garbage/Plumb",
-        "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software \u2014 real deployment, live RCE verification, and full reasoning traces.",
-        "url": "https://github.com/Exploit-Garbage/Plumb",
-        "score": 2.543,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "stars": 835
+        "stars": 3103
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.338,
+        "score": 2.343,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 28829
+        "stars": 29932
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.94,
+        "score": 1.947,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1356
+        "stars": 1430
       },
       {
         "id": "xzx34/PaperDraw",
         "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
         "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.874,
+        "score": 1.879,
         "terms": [
           "harness:harness"
         ],
-        "stars": 819
+        "stars": 853
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
         "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading",
         "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-        "score": 1.754,
+        "score": 1.755,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1172
+        "stars": 1178
       },
       {
         "id": "11charts/11charts-app",
@@ -293,7 +285,15 @@
         "url": "https://github.com/11charts/11charts-app",
         "score": 0.0,
         "terms": [],
-        "stars": 832
+        "stars": 994
+      },
+      {
+        "id": "51bodila/101-percent-of-astra-6.3",
+        "title": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+        "score": 0.0,
+        "terms": [],
+        "stars": 909
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -301,7 +301,7 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 4581
+        "stars": 4610
       },
       {
         "id": "SamG-Coder/ProcThreeTree",
@@ -309,13 +309,27 @@
         "url": "https://github.com/SamG-Coder/ProcThreeTree",
         "score": 0.0,
         "terms": [],
-        "stars": 906
+        "stars": 916
       }
     ]
   },
   "security": {
-    "new_count": 0,
-    "items": [],
+    "new_count": 1,
+    "items": [
+      {
+        "source": "ghsa",
+        "kind": "watch",
+        "id": "GHSA-r4wp-gg33-whwg",
+        "cve": "CVE-2026-5530",
+        "severity": "medium",
+        "packages": [
+          "github.com/ollama/ollama"
+        ],
+        "summary": "Ollama Model Pull API server-side request forgery",
+        "published_at": "2026-04-05T03:30:23Z",
+        "url": "https://github.com/advisories/GHSA-r4wp-gg33-whwg"
+      }
+    ],
     "cold_start": false,
     "all_checks_ok": true,
     "checks": {
