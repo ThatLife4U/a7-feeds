@@ -1,7 +1,7 @@
 {
  "schema": "a7-scan-summary-v1",
  "manifest": {
-  "built_utc": "2026-12-17T18:01:32Z",
+  "built_utc": "2026-12-18T17:50:56Z",
   "n_requested": 51,
   "n_resolved": 50,
   "unresolved": [
@@ -21,7 +21,7 @@
    "UNSPECIFIED": 9
   },
   "affected": [
-   "Go:github.com/ollama/ollama@v0.40.23"
+   "Go:github.com/ollama/ollama@v0.40.24"
   ],
   "ids_sample": [
    "GO-2025-3557",
@@ -78,7 +78,7 @@
  "tools": {
   "osv-scanner": "v2.7.1",
   "cisco-ai-mcp-scanner": "4.8.9",
-  "uv": "0.13.17"
+  "uv": "0.14.0"
  },
  "keys_used": [],
  "model_calls": 0
