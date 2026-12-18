@@ -1,16 +1,24 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-17 13:03:42 PT",
-  "fetched_at_utc": "2026-12-17T21:03:42Z",
+  "fetched_at_pt": "2026-12-17 16:23:37 PT",
+  "fetched_at_utc": "2026-12-18T00:23:37Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
     {
+      "id": "2612.25854",
+      "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+      "published_at": "2026-12-15T23:09:21.000Z",
+      "upvotes": 1,
+      "submitted_by": "fromthesky",
+      "url": "https://huggingface.co/papers/2612.25854"
+    },
+    {
       "id": "2612.25282",
       "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
       "published_at": "2026-12-15T13:31:32.000Z",
-      "upvotes": 2,
+      "upvotes": 11,
       "submitted_by": "layneins",
       "url": "https://huggingface.co/papers/2612.25282"
     },
@@ -18,7 +26,7 @@
       "id": "2612.21142",
       "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
       "published_at": "2026-12-12T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "cw9420",
       "url": "https://huggingface.co/papers/2612.21142"
     },
@@ -26,7 +34,7 @@
       "id": "2612.25388",
       "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
       "published_at": "2026-12-14T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 7,
       "submitted_by": "Skylion007",
       "url": "https://huggingface.co/papers/2612.25388"
     },
@@ -34,7 +42,7 @@
       "id": "2612.24873",
       "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
       "published_at": "2026-12-15T11:54:03.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "lxasqjc",
       "url": "https://huggingface.co/papers/2612.24873"
     },
@@ -50,7 +58,7 @@
       "id": "2612.25636",
       "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
       "published_at": "2026-12-14T19:00:00.000Z",
-      "upvotes": 22,
+      "upvotes": 24,
       "submitted_by": "shruthan-r",
       "url": "https://huggingface.co/papers/2612.25636"
     },
@@ -74,7 +82,7 @@
       "id": "2612.26861",
       "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
       "published_at": "2026-12-16T11:05:24.000Z",
-      "upvotes": 0,
+      "upvotes": 1,
       "submitted_by": "michaeldinzinger",
       "url": "https://huggingface.co/papers/2612.26861"
     },
@@ -82,7 +90,7 @@
       "id": "2612.27220",
       "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
       "published_at": "2026-12-15T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "ortal1602",
       "url": "https://huggingface.co/papers/2612.27220"
     },
@@ -122,7 +130,7 @@
       "id": "2612.26249",
       "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
       "published_at": "2026-12-15T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "Jason159254",
       "url": "https://huggingface.co/papers/2612.26249"
     },
@@ -138,7 +146,7 @@
       "id": "2612.07094",
       "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
       "published_at": "2026-12-03T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "hongyiY",
       "url": "https://huggingface.co/papers/2612.07094"
     },
@@ -146,7 +154,7 @@
       "id": "2611.09218",
       "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
       "published_at": "2026-12-13T19:00:00.000Z",
-      "upvotes": 27,
+      "upvotes": 28,
       "submitted_by": "Johan27B",
       "url": "https://huggingface.co/papers/2611.09218"
     },
@@ -162,7 +170,7 @@
       "id": "2612.25958",
       "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
       "published_at": "2026-12-15T19:00:00.000Z",
-      "upvotes": 53,
+      "upvotes": 54,
       "submitted_by": "lionelyf10",
       "url": "https://huggingface.co/papers/2612.25958"
     },
@@ -178,7 +186,7 @@
       "id": "2612.10899",
       "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
       "published_at": "2026-12-06T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "Diff6652",
       "url": "https://huggingface.co/papers/2612.10899"
     },
@@ -218,7 +226,7 @@
       "id": "2612.26709",
       "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
       "published_at": "2026-12-15T19:00:00.000Z",
-      "upvotes": 32,
+      "upvotes": 33,
       "submitted_by": "MiaTiancai",
       "url": "https://huggingface.co/papers/2612.26709"
     },
@@ -226,7 +234,7 @@
       "id": "2612.26255",
       "title": "JevAgent: Bringing Decision Models into Agent Systems",
       "published_at": "2026-12-15T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "taoszhang",
       "url": "https://huggingface.co/papers/2612.26255"
     },
@@ -234,7 +242,7 @@
       "id": "2612.27215",
       "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
       "published_at": "2026-12-15T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "julberner",
       "url": "https://huggingface.co/papers/2612.27215"
     },
@@ -250,7 +258,7 @@
       "id": "2612.11568",
       "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
       "published_at": "2026-12-06T19:00:00.000Z",
-      "upvotes": 97,
+      "upvotes": 98,
       "submitted_by": "LinXiii",
       "url": "https://huggingface.co/papers/2612.11568"
     },
@@ -290,7 +298,7 @@
       "id": "2612.21936",
       "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
       "published_at": "2026-12-13T19:00:00.000Z",
-      "upvotes": 191,
+      "upvotes": 192,
       "submitted_by": "syangliu123",
       "url": "https://huggingface.co/papers/2612.21936"
     },
@@ -397,14 +405,6 @@
       "upvotes": 1,
       "submitted_by": "Barry-Menglong-Yao",
       "url": "https://huggingface.co/papers/2612.12715"
-    },
-    {
-      "id": "2612.25078",
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-      "published_at": "2026-12-14T19:00:00.000Z",
-      "upvotes": 3,
-      "submitted_by": "ymoslem",
-      "url": "https://huggingface.co/papers/2612.25078"
     }
   ],
   "error": null,

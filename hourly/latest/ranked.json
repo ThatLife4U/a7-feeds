@@ -108,39 +108,39 @@
           "harness:harness",
           "self_improvement:self-evolv"
         ],
-        "upvotes": 32
+        "upvotes": 33
       },
       {
         "id": "2611.09218",
         "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
         "url": "https://huggingface.co/papers/2611.09218",
-        "score": 5.35,
+        "score": 5.4,
         "terms": [
           "harness:harness",
           "self_improvement:self-improv"
         ],
-        "upvotes": 27
-      },
-      {
-        "id": "2612.10899",
-        "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
-        "url": "https://huggingface.co/papers/2612.10899",
-        "score": 4.117,
-        "terms": [
-          "harness:harness",
-          "multi_agent:multi-agent"
-        ],
-        "upvotes": 9
+        "upvotes": 28
       },
       {
         "id": "2612.25282",
         "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
         "url": "https://huggingface.co/papers/2612.25282",
-        "score": 4.1,
+        "score": 4.55,
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 2
+        "upvotes": 11
+      },
+      {
+        "id": "2612.10899",
+        "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+        "url": "https://huggingface.co/papers/2612.10899",
+        "score": 4.167,
+        "terms": [
+          "harness:harness",
+          "multi_agent:multi-agent"
+        ],
+        "upvotes": 10
       },
       {
         "id": "2612.25663",
@@ -160,7 +160,7 @@
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 191
+        "upvotes": 192
       },
       {
         "id": "2612.26190",
@@ -206,53 +206,61 @@
         "id": "hejingzhouai/geminidock",
         "title": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
         "url": "https://github.com/hejingzhouai/geminidock",
-        "score": 3.884,
+        "score": 3.885,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 886
-      },
-      {
-        "id": "future-agi/omega",
-        "title": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-        "url": "https://github.com/future-agi/omega",
-        "score": 3.812,
-        "terms": [
-          "self_improvement:self-improv",
-          "mcp_security:mcp",
-          "multi_agent:multi-agent"
-        ],
-        "stars": 1822
+        "stars": 887
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.0,
+        "score": 3.006,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2157
+        "stars": 2260
+      },
+      {
+        "id": "xsser/agx",
+        "title": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+        "url": "https://github.com/xsser/agx",
+        "score": 2.861,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 740
+      },
+      {
+        "id": "Exploit-Garbage/Plumb",
+        "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software \u2014 real deployment, live RCE verification, and full reasoning traces.",
+        "url": "https://github.com/Exploit-Garbage/Plumb",
+        "score": 2.541,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "stars": 818
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.321,
+        "score": 2.324,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 25236
+        "stars": 25807
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.898,
+        "score": 1.903,
         "terms": [
           "harness:harness"
         ],
-        "stars": 987
+        "stars": 1024
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
@@ -262,7 +270,7 @@
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1160
+        "stars": 1164
       },
       {
         "id": "11charts/11charts-app",
@@ -270,15 +278,7 @@
         "url": "https://github.com/11charts/11charts-app",
         "score": 0.0,
         "terms": [],
-        "stars": 831
-      },
-      {
-        "id": "51bodila/all-uncensored-ai",
-        "title": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-        "url": "https://github.com/51bodila/all-uncensored-ai",
-        "score": 0.0,
-        "terms": [],
-        "stars": 7368
+        "stars": 832
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -286,15 +286,15 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 3738
+        "stars": 3792
       },
       {
-        "id": "O2eg/prompt-and-agent-engineering",
-        "title": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-        "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+        "id": "SamG-Coder/ProcThreeTree",
+        "title": "",
+        "url": "https://github.com/SamG-Coder/ProcThreeTree",
         "score": 0.0,
         "terms": [],
-        "stars": 951
+        "stars": 873
       }
     ]
   },
@@ -306,6 +306,6 @@
   "n_nonzero": {
     "arxiv": 7,
     "hf_papers": 9,
-    "github_trending": 6
+    "github_trending": 7
   }
 }

@@ -6,50 +6,20 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 7,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.25282",
-   "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"
-  },
-  {
-   "kind": "new",
-   "key": "2612.21142",
-   "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25388",
-   "title": "Magnitude-preserving Discriminators Enable Efficient GANs"
-  },
-  {
-   "kind": "new",
-   "key": "2612.24873",
-   "title": "Memory Enables Continual Improvement of Biomedical AI Agents"
-  },
-  {
-   "kind": "new",
-   "key": "2612.15943",
-   "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25636",
-   "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27029",
-   "title": "Fast Weight External Memory"
+   "key": "2612.25854",
+   "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention"
   }
  ],
  "extra": {
-  "n_new": 7,
-  "rolling_72h": 167
+  "n_new": 1,
+  "rolling_72h": 168
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-17T21:03:48Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50157051618"
+ "at_utc": "2026-12-18T00:23:43Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50191858527"
 }

@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-17T22:13:53Z
+# a7-feeds digest 2026-12-18T00:23:43Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 9 | 2026-12-17T17:20:57Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-17T17:20:51Z |
 | hn | 6h | ok | 15 | 22 | 10 | 2026-12-17T22:13:52Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-17T21:03:48Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-17T21:03:48Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2026-12-17T21:03:48Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-17T21:03:48Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-18T00:23:43Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-18T00:23:43Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 1 | 2026-12-18T00:23:43Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-18T00:23:43Z |
 | lab_blogs | 6h | ok | 60 | 75 | 6 | 2026-12-17T22:13:53Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-17T17:20:16Z |
 | lmarena_extra | daily | ok | 588 | 585 | 195 | 2026-12-17T17:20:58Z |
@@ -73,12 +73,12 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50935726", "points": 90, "title": "Christianity as an alignment technology"}
 - {"kind": "new", "key": "50935626", "points": 89, "title": "If AI takes all the jobs, what will people do all day?"}
 - {"kind": "new", "key": "50943084", "points": 50, "title": "AI companies said the quiet part out loud"}
+### hourly_github_trending
+- {"kind": "new", "key": "vanwayplus/open_solved_jepa", "title": "Open 'Solved JEPA'"}
+- {"kind": "new", "key": "ds-kimi/keytremor", "title": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full "}
+- {"kind": "new", "key": "naklecha/caramel-2", "title": "Caramel-2, a voice model that runs on your MacBook"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.25282", "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"}
-- {"kind": "new", "key": "2612.21142", "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design"}
-- {"kind": "new", "key": "2612.25388", "title": "Magnitude-preserving Discriminators Enable Efficient GANs"}
-- {"kind": "new", "key": "2612.24873", "title": "Memory Enables Continual Improvement of Biomedical AI Agents"}
-- {"kind": "new", "key": "2612.15943", "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles"}
+- {"kind": "new", "key": "2612.25854", "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention"}
 ### lab_blogs
 - {"kind": "new", "key": "https://huggingface.co/blog/allenai/molmo3-vllm", "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3", "lab": "huggingface"}
 - {"kind": "new", "key": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2", "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch", "lab": "huggingface"}
