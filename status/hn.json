@@ -2,76 +2,22 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 15,
- "prev_n": 22,
+ "n": 12,
+ "prev_n": 15,
  "error": null,
  "first_run": false,
- "n_changes": 10,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "50938868",
-   "points": 392,
-   "title": "Claude Conjectures"
-  },
-  {
-   "kind": "new",
-   "key": "50938539",
-   "points": 369,
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation"
-  },
-  {
-   "kind": "new",
-   "key": "50935726",
-   "points": 90,
-   "title": "Christianity as an alignment technology"
-  },
-  {
-   "kind": "new",
-   "key": "50935626",
-   "points": 89,
-   "title": "If AI takes all the jobs, what will people do all day?"
-  },
-  {
-   "kind": "new",
-   "key": "50943084",
-   "points": 50,
-   "title": "AI companies said the quiet part out loud"
-  },
-  {
-   "kind": "new",
-   "key": "50938821",
-   "points": 46,
-   "title": "The Shrinking Half-Life of an Inference Advantage"
-  },
-  {
-   "kind": "new",
-   "key": "50934735",
-   "points": 38,
-   "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws"
-  },
-  {
-   "kind": "new",
-   "key": "50935789",
-   "points": 31,
-   "title": "Claude started blocking family history DNA research"
-  },
-  {
-   "kind": "new",
-   "key": "50936869",
-   "points": 18,
-   "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench"
-  },
-  {
-   "kind": "new",
-   "key": "50939719",
-   "points": 16,
-   "title": "Grok's Gambling Advice Wiped Out His Savings, Then Told Him How to End His Life"
+   "key": "50943885",
+   "points": 55,
+   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 1.2,
- "at_utc": "2026-12-17T22:13:52Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50170390252"
+ "secs": 0.4,
+ "at_utc": "2026-12-18T05:34:26Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50233243678"
 }
