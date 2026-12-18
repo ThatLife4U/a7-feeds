@@ -2,45 +2,17 @@
  "source": "rsi_arxiv",
  "cadence": "daily",
  "status": "ok",
- "n": 178,
- "prev_n": 177,
+ "n": 176,
+ "prev_n": 178,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.27214",
-   "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-   "published": "2026-12-16",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.26721",
-   "title": "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models",
-   "published": "2026-12-16",
-   "terms": [
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.26709",
-   "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-   "published": "2026-12-16",
-   "terms": [
-    "self-evolving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.26190",
-   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-   "published": "2026-12-16",
+   "key": "2612.28833",
+   "title": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving ",
+   "published": "2026-12-17",
    "terms": [
     "self-evolving"
    ]
@@ -48,6 +20,11 @@
  ],
  "extra": {
   "latest": [
+   [
+    "2612.28833",
+    "2026-12-17",
+    "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing C"
+   ],
    [
     "2612.27214",
     "2026-12-16",
@@ -72,18 +49,13 @@
     "2612.25122",
     "2026-12-15",
     "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
-   ],
-   [
-    "2612.24958",
-    "2026-12-15",
-    "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 48.2,
- "at_utc": "2026-12-17T17:21:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50112287853"
+ "secs": 62.9,
+ "at_utc": "2026-12-18T16:56:37Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
 }

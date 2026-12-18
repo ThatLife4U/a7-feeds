@@ -6,62 +6,77 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 10,
+ "n_changes": 13,
  "changes": [
   {
    "kind": "new",
-   "key": "models|banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-   "pos": 20
+   "key": "models|mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "pos": 3
   },
   {
    "kind": "new",
-   "key": "models|Sandflow/dust-research-v1-9b",
-   "pos": 26
+   "key": "models|mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "pos": 9
   },
   {
    "kind": "new",
-   "key": "models|ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "pos": 27
+   "key": "models|apple/FLiTo",
+   "pos": 16
   },
   {
    "kind": "new",
-   "key": "models|ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
-   "pos": 30
+   "key": "models|nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+   "pos": 28
   },
   {
    "kind": "new",
-   "key": "datasets|austin-starks/nexustrade-aurora-executor-v1",
-   "pos": 58
+   "key": "datasets|nvidia/Nemotron-Personas-Malaysia",
+   "pos": 51
   },
   {
    "kind": "new",
-   "key": "datasets|NousResearch/hermes-function-calling-v1",
+   "key": "datasets|AgentCyberRange/WebExploitBench-v1.2",
+   "pos": 53
+  },
+  {
+   "kind": "new",
+   "key": "datasets|Voidreaper2026/cybersec-master-dataset",
+   "pos": 59
+  },
+  {
+   "kind": "new",
+   "key": "datasets|LouisGeist/MALiBU3D",
    "pos": 60
   },
   {
    "kind": "new",
-   "key": "spaces|Amazon-FAR/Ora",
-   "pos": 83
+   "key": "spaces|KingNish/Chotu-TTS",
+   "pos": 79
   },
   {
    "kind": "new",
-   "key": "spaces|Poij3012/Myspace",
-   "pos": 87
+   "key": "spaces|prashant-AI-ML/Wan-2.2-pro-Superb",
+   "pos": 86
   },
   {
    "kind": "new",
-   "key": "spaces|webgpu-kernels/diffusers.js",
+   "key": "spaces|tencent/Hunyuan3D-2.1",
    "pos": 88
   },
   {
    "kind": "new",
-   "key": "spaces|Bambangd3/Qwen-Image-Edit-2509-Custom",
+   "key": "spaces|weikaih/BLIP-3D",
+   "pos": 89
+  },
+  {
+   "kind": "new",
+   "key": "spaces|townbox/FLiTo",
    "pos": 90
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.3,
- "at_utc": "2026-12-17T17:20:51Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50112287853"
+ "at_utc": "2026-12-18T16:55:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
 }

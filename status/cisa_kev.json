@@ -2,26 +2,55 @@
  "source": "cisa_kev",
  "cadence": "daily",
  "status": "ok",
- "n": 84,
- "prev_n": 83,
+ "n": 87,
+ "prev_n": 84,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "kev_added",
-   "key": "CVE-2026-145705",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "added": "2026-12-16"
+   "key": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "added": "2026-12-17"
+  },
+  {
+   "kind": "kev_added",
+   "key": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "added": "2026-12-17"
+  },
+  {
+   "kind": "kev_added",
+   "key": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "added": "2026-12-17"
   }
  ],
  "extra": {
-  "catalog_total": 1850,
-  "catalog_version": "2026.12.16",
-  "date_released": "2026-12-16T20:17:57.528Z",
+  "catalog_total": 1853,
+  "catalog_version": "2026.12.17",
+  "date_released": "2026-12-17T20:04:47.4534Z",
   "window_days": 45,
   "latest": [
+   [
+    "CVE-2026-151754",
+    "Barracuda Networks",
+    "2026-12-17"
+   ],
+   [
+    "CVE-2026-154269",
+    "Drupal",
+    "2026-12-17"
+   ],
+   [
+    "CVE-2026-133146",
+    "Ping Identity",
+    "2026-12-17"
+   ],
    [
     "CVE-2022-32793",
     "Apple",
@@ -31,26 +60,11 @@
     "CVE-2022-26771",
     "Apple",
     "2026-12-16"
-   ],
-   [
-    "CVE-2024-3157",
-    "Google",
-    "2026-12-16"
-   ],
-   [
-    "CVE-2026-120017",
-    "SAP",
-    "2026-12-16"
-   ],
-   [
-    "CVE-2025-29927",
-    "Vercel",
-    "2026-12-16"
    ]
   ]
  },
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-17T17:20:58Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50112287853"
+ "secs": 0.3,
+ "at_utc": "2026-12-18T16:55:34Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
 }

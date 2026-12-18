@@ -6,65 +6,21 @@
  "prev_n": 122,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "created": "2026-12-16T13:29:19.000Z",
-   "lab": "mistralai"
-  },
-  {
-   "kind": "new",
-   "key": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "created": "2026-12-16T13:27:53.000Z",
-   "lab": "mistralai"
-  },
-  {
-   "kind": "new",
-   "key": "google/gmr-v4",
-   "created": "2026-12-16T11:04:45.000Z",
-   "lab": "google"
-  },
-  {
-   "kind": "new",
-   "key": "google/glr-v4",
-   "created": "2026-12-16T11:03:05.000Z",
-   "lab": "google"
-  },
-  {
-   "kind": "new",
-   "key": "google/gnm-expression-mapper-v4",
-   "created": "2026-12-16T11:01:30.000Z",
-   "lab": "google"
-  },
-  {
-   "kind": "new",
-   "key": "google/gnm-v4",
-   "created": "2026-12-15T15:45:16.000Z",
-   "lab": "google"
-  },
-  {
-   "kind": "new",
-   "key": "ibm-granite/granite-switch-4.2-preview",
-   "created": "2026-12-14T17:45:28.000Z",
-   "lab": "ibm-granite"
-  },
-  {
-   "kind": "new",
-   "key": "nvidia/DenseReward",
-   "created": "2026-12-08T21:25:41.000Z",
-   "lab": "nvidia"
-  },
-  {
-   "kind": "new",
-   "key": "google/embeddinggemma-biomed",
-   "created": "2026-11-20T23:42:26.000Z",
-   "lab": "google"
+   "key": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+   "created": "2026-12-17T11:44:28.000Z",
+   "lab": "tencent"
   }
  ],
  "extra": {
   "latest": [
+   [
+    "tencent/Qwen4-35B-A3B-DSpine2-b8",
+    "2026-12-17T11:44:28.000Z"
+   ],
    [
     "allenai/SamudrACE2-CM4",
     "2026-12-16T19:37:04.000Z"
@@ -84,16 +40,12 @@
    [
     "google/glr-v4",
     "2026-12-16T11:03:05.000Z"
-   ],
-   [
-    "google/gnm-expression-mapper-v4",
-    "2026-12-16T11:01:30.000Z"
    ]
   ],
   "errors": []
  },
  "regressed": false,
- "secs": 1.8,
- "at_utc": "2026-12-17T17:20:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50112287853"
+ "secs": 1.6,
+ "at_utc": "2026-12-18T16:55:32Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
 }
