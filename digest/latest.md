@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-18T06:24:58Z
+# a7-feeds digest 2026-12-18T12:58:08Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 40 | 2026-12-17T17:20:51Z |
 | hf_lab_models | daily | ok | 122 | 122 | 9 | 2026-12-17T17:20:57Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-17T17:20:51Z |
-| hn | 6h | ok | 12 | 15 | 1 | 2026-12-18T05:34:26Z |
+| hn | 6h | ok | 14 | 12 | 4 | 2026-12-18T12:58:07Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-18T06:24:58Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-18T06:24:58Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 25 | 2026-12-18T06:24:58Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-18T06:24:58Z |
-| lab_blogs | 6h | ok | 75 | 60 | 16 | 2026-12-18T05:34:27Z |
+| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-18T12:58:08Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-17T17:20:16Z |
 | lmarena_extra | daily | ok | 588 | 585 | 195 | 2026-12-17T17:20:58Z |
-| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-18T05:34:26Z |
+| lobsters | 6h | ok | 50 | 50 | 0 | 2026-12-18T12:58:07Z |
 | npm | daily | ok | 14 | 14 | 6 | 2026-12-17T17:20:55Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 473 | 473 | 21 | 2026-12-17T17:20:15Z |
@@ -68,7 +68,10 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|ego-ai/Gemma-4-31B-Persona-Voice-GGUF", "pos": 30}
 - {"kind": "new", "key": "datasets|austin-starks/nexustrade-aurora-executor-v1", "pos": 58}
 ### hn
-- {"kind": "new", "key": "50943885", "points": 55, "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"}
+- {"kind": "new", "key": "50948647", "points": 166, "title": "Lies, Damned Lies, and AI Benchmarks"}
+- {"kind": "new", "key": "50947359", "points": 159, "title": "Open-source ~30 MB Go alternative to OpenAI Skydive"}
+- {"kind": "new", "key": "50946711", "points": 23, "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement"}
+- {"kind": "new", "key": "50949205", "points": 19, "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.29450v1", "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings"}
 - {"kind": "new", "key": "2612.29447v1", "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"}
@@ -83,20 +86,12 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.26425", "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators"}
 - {"kind": "new", "key": "2612.29238", "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"}
 - {"kind": "new", "key": "2612.28028", "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs"}
-### lab_blogs
-- {"kind": "new", "key": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts", "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters", "lab": "huggingface"}
-- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
-- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
 ### lmarena_extra
 - {"kind": "new", "key": "text_to_video|Muse Video 2", "rank": 1}
 - {"kind": "new", "key": "text_to_video|Gemini Omni Flash", "rank": 4}
 - {"kind": "new", "key": "text_to_image|Muse Image 2", "rank": 7}
 - {"kind": "new", "key": "image_edit|Muse Image 2", "rank": 7}
 - {"kind": "moved", "key": "text_to_video|Muse Video", "from": 9, "to": 12}
-### lobsters
-- {"kind": "new", "key": "bbduva", "score": 0}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.350", "to": "2.1.351"}
 - {"kind": "moved", "key": "@mastra/core", "from": "1.89.0", "to": "1.90.0"}

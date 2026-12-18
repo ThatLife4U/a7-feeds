@@ -6,17 +6,11 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "new",
-   "key": "bbduva",
-   "score": 0
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {},
  "regressed": false,
- "secs": 0.6,
- "at_utc": "2026-12-18T05:34:26Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50233243678"
+ "secs": 0.3,
+ "at_utc": "2026-12-18T12:58:07Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50300036745"
 }

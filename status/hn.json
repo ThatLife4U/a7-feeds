@@ -2,22 +2,40 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 12,
- "prev_n": 15,
+ "n": 14,
+ "prev_n": 12,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "50943885",
-   "points": 55,
-   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
+   "key": "50948647",
+   "points": 166,
+   "title": "Lies, Damned Lies, and AI Benchmarks"
+  },
+  {
+   "kind": "new",
+   "key": "50947359",
+   "points": 159,
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive"
+  },
+  {
+   "kind": "new",
+   "key": "50946711",
+   "points": 23,
+   "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement"
+  },
+  {
+   "kind": "new",
+   "key": "50949205",
+   "points": 19,
+   "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-18T05:34:26Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50233243678"
+ "secs": 0.5,
+ "at_utc": "2026-12-18T12:58:07Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50300036745"
 }
