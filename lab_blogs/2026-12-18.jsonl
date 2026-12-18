@@ -73,3 +73,9 @@
 {"id": "https://mistral.ai/news/mistral-large-4/", "lab": "mistral", "title": "Introducing Mistral Large 4", "published": "2026-10-06T12:00:27Z", "_at": "2026-12-18T05:34:27Z"}
 {"id": "https://mistral.ai/news/hallo-deutschland/", "lab": "mistral", "title": "Hallo, Deutschland!", "published": "2026-09-28T15:57:59Z", "_at": "2026-12-18T05:34:27Z"}
 {"id": "https://mistral.ai/news/mistral-x-mozilla/", "lab": "mistral", "title": "Mistral and Mozilla are bringing open, private and multilingual AI to your web browser", "published": "2026-09-16T12:00:00Z", "_at": "2026-12-18T05:34:27Z"}
+{"id": "https://openai.com/index/human-oversight-of-ai-research", "lab": "openai", "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research", "published": "2026-12-18T11:30:00Z", "_at": "2026-12-18T22:08:34Z"}
+{"id": "https://openai.com/index/how-we-built-intelligent-ui", "lab": "openai", "title": "How we built Intelligent UI in ChatGPT", "published": "2026-12-18T08:00:00Z", "_at": "2026-12-18T22:08:34Z"}
+{"id": "https://openai.com/index/introducing-gpt-live-1-2", "lab": "openai", "title": "Introducing GPT-Live-1.2 with full-duplex video", "published": "2026-12-18T08:00:00Z", "_at": "2026-12-18T22:08:34Z"}
+{"id": "https://openai.com/index/market-beyond-your-means", "lab": "openai", "title": "Market beyond your means", "published": "2026-12-18T00:00:00Z", "_at": "2026-12-18T22:08:34Z"}
+{"id": "https://deepmind.google/blog/introducing-gemini-helium/", "lab": "deepmind", "title": "Introducing Gemini Helium", "published": "2026-12-08T14:20:38Z", "_at": "2026-12-18T22:08:34Z"}
+{"id": "https://huggingface.co/blog/qwen4-harness-adapters", "lab": "huggingface", "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level", "published": "2026-12-18T00:00:00Z", "_at": "2026-12-18T22:08:34Z"}

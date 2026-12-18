@@ -2,40 +2,76 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 14,
- "prev_n": 12,
+ "n": 15,
+ "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 10,
  "changes": [
   {
    "kind": "new",
-   "key": "50948647",
-   "points": 166,
-   "title": "Lies, Damned Lies, and AI Benchmarks"
+   "key": "50953587",
+   "points": 510,
+   "title": "Gemini Helium"
   },
   {
    "kind": "new",
-   "key": "50947359",
-   "points": 159,
-   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive"
+   "key": "50953345",
+   "points": 467,
+   "title": "Anthropic's Rattle Language"
   },
   {
    "kind": "new",
-   "key": "50946711",
-   "points": 23,
-   "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement"
+   "key": "50956920",
+   "points": 123,
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years"
   },
   {
    "kind": "new",
-   "key": "50949205",
-   "points": 19,
-   "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose"
+   "key": "50954030",
+   "points": 100,
+   "title": "Ask HN: What is the point of LICENCE in the AI age?"
+  },
+  {
+   "kind": "new",
+   "key": "50955160",
+   "points": 87,
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests"
+  },
+  {
+   "kind": "new",
+   "key": "50953462",
+   "points": 82,
+   "title": "Gemini Helium"
+  },
+  {
+   "kind": "new",
+   "key": "50949692",
+   "points": 44,
+   "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out"
+  },
+  {
+   "kind": "new",
+   "key": "50955073",
+   "points": 20,
+   "title": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi"
+  },
+  {
+   "kind": "new",
+   "key": "50953138",
+   "points": 16,
+   "title": "Gemini Helium"
+  },
+  {
+   "kind": "new",
+   "key": "50947294",
+   "points": 16,
+   "title": "Eric Raymond on Using AI in Open Source Projects"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-18T12:58:07Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50300036745"
+ "secs": 0.4,
+ "at_utc": "2026-12-18T22:08:32Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50398612043"
 }

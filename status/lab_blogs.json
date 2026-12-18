@@ -2,51 +2,140 @@
  "source": "lab_blogs",
  "cadence": "6h",
  "status": "ok",
- "n": 60,
- "prev_n": 75,
+ "n": 75,
+ "prev_n": 60,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 20,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/human-oversight-of-ai-research",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "lab": "openai"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/how-we-built-intelligent-ui",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "lab": "openai"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/introducing-gpt-live-1-2",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "lab": "openai"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/market-beyond-your-means",
+   "title": "Market beyond your means",
+   "lab": "openai"
+  },
+  {
+   "kind": "new",
+   "key": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "lab": "huggingface"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "title": "Easing power grid congestion",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "title": "Accurate, robust transcription for real-world audio",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "lab": "deepmind"
+  },
+  {
+   "kind": "new",
+   "key": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "title": "Introducing Gemini Helium",
+   "lab": "deepmind"
+  }
+ ],
  "extra": {
   "latest": [
+   [
+    "openai",
+    "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "2026-12-18T11:30:00Z"
+   ],
+   [
+    "openai",
+    "How we built Intelligent UI in ChatGPT",
+    "2026-12-18T08:00:00Z"
+   ],
+   [
+    "openai",
+    "Introducing GPT-Live-1.2 with full-duplex video",
+    "2026-12-18T08:00:00Z"
+   ],
    [
     "huggingface",
     "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "2026-12-18T05:00:13Z"
    ],
    [
-    "huggingface",
-    "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "2026-12-17T19:24:18Z"
-   ],
-   [
-    "huggingface",
-    "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "2026-12-17T17:52:43Z"
-   ],
-   [
-    "nvidia",
-    "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "2026-12-17T17:00:35Z"
-   ],
-   [
     "openai",
-    "Global post-election report",
-    "2026-12-17T17:00:00Z"
+    "Market beyond your means",
+    "2026-12-18T00:00:00Z"
    ],
    [
-    "mistral",
-    "Mistral 5. Nano and Flash",
-    "2026-12-17T12:00:06Z"
+    "huggingface",
+    "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at e",
+    "2026-12-18T00:00:00Z"
    ]
   ],
-  "errors": [
-   "deepmind: not well-formed (invalid token): line 1, column 0"
-  ]
+  "errors": []
  },
  "regressed": false,
- "secs": 0.8,
- "at_utc": "2026-12-18T12:58:08Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50300036745"
+ "secs": 0.9,
+ "at_utc": "2026-12-18T22:08:34Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50398612043"
 }
