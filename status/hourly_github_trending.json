@@ -10,21 +10,21 @@
  "changes": [
   {
    "kind": "new",
-   "key": "anthropics/rattle",
-   "title": ""
+   "key": "stefaniaeth2/uncensored-ai-photo-video-generator",
+   "title": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aic"
   },
   {
    "kind": "new",
-   "key": "51bodila/101-percent-of-astra-6.3",
-   "title": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
+   "key": "TiElixir/blender-anything",
+   "title": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
   }
  ],
  "extra": {
   "n_new": 2,
-  "rolling_72h": 44
+  "rolling_72h": 46
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T18:44:19Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50363642351"
+ "at_utc": "2026-12-18T22:41:26Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50403689888"
 }

@@ -6,45 +6,30 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 6,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.29393",
-   "title": "Benchmarking Embodied Fluid Intelligence"
+   "key": "2612.22924",
+   "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning"
   },
   {
    "kind": "new",
-   "key": "2612.25628",
-   "title": "FEAL: The First Exam for Agentic Laboratories"
+   "key": "2612.27739",
+   "title": "BSM Atlas: Forces and Matter Beyond the Standard Model"
   },
   {
    "kind": "new",
-   "key": "2612.29367",
-   "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies"
-  },
-  {
-   "kind": "new",
-   "key": "2612.28528",
-   "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.28106",
-   "title": "DECIDE Benchmark: Decision Evaluation in Calls"
-  },
-  {
-   "kind": "new",
-   "key": "2612.29445",
-   "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation"
+   "key": "2612.28290",
+   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis"
   }
  ],
  "extra": {
-  "n_new": 6,
-  "rolling_72h": 189
+  "n_new": 3,
+  "rolling_72h": 192
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T18:44:19Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50363642351"
+ "at_utc": "2026-12-18T22:41:26Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50403689888"
 }

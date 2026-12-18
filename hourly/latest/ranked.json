@@ -102,7 +102,7 @@
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 44
+        "upvotes": 47
       },
       {
         "id": "2612.29238",
@@ -115,39 +115,39 @@
         "upvotes": 56
       },
       {
-        "id": "2612.27404",
-        "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-        "url": "https://huggingface.co/papers/2612.27404",
-        "score": 3.167,
+        "id": "2612.28290",
+        "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+        "url": "https://huggingface.co/papers/2612.28290",
+        "score": 2.3,
         "terms": [
-          "time_horizon:long-horizon"
+          "self_improvement:self-improv"
         ],
-        "upvotes": 46
-      },
-      {
-        "id": "2612.24235",
-        "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-        "url": "https://huggingface.co/papers/2612.24235",
-        "score": 2.65,
-        "terms": [
-          "self_improvement:self-evolv"
-        ],
-        "upvotes": 13
+        "upvotes": 6
       },
       {
         "id": "2612.29446",
         "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
         "url": "https://huggingface.co/papers/2612.29446",
-        "score": 2.15,
+        "score": 2.2,
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 3
+        "upvotes": 4
       },
       {
         "id": "2612.29327",
         "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
         "url": "https://huggingface.co/papers/2612.29327",
+        "score": 2.15,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "upvotes": 3
+      },
+      {
+        "id": "2612.28106",
+        "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+        "url": "https://huggingface.co/papers/2612.28106",
         "score": 2.1,
         "terms": [
           "agent_evals:benchmark"
@@ -155,24 +155,14 @@
         "upvotes": 2
       },
       {
-        "id": "2612.28106",
-        "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-        "url": "https://huggingface.co/papers/2612.28106",
-        "score": 2.05,
-        "terms": [
-          "agent_evals:benchmark"
-        ],
-        "upvotes": 1
-      },
-      {
         "id": "2612.11030",
         "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
         "url": "https://huggingface.co/papers/2612.11030",
-        "score": 1.767,
+        "score": 1.817,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 2
+        "upvotes": 3
       },
       {
         "id": "2612.09051",
@@ -189,6 +179,14 @@
         "score": 0.0,
         "terms": [],
         "upvotes": 5
+      },
+      {
+        "id": "2612.21511",
+        "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+        "url": "https://huggingface.co/papers/2612.21511",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 3
       }
     ],
     "github_trending": [
@@ -200,47 +198,37 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 906
+        "stars": 907
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.048,
+        "score": 3.053,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3103
+        "stars": 3232
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.343,
+        "score": 2.345,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 29932
+        "stars": 30424
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.947,
+        "score": 1.949,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1430
-      },
-      {
-        "id": "xzx34/PaperDraw",
-        "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-        "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.879,
-        "terms": [
-          "harness:harness"
-        ],
-        "stars": 853
+        "stars": 1455
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
@@ -250,7 +238,7 @@
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1178
+        "stars": 1183
       },
       {
         "id": "11charts/11charts-app",
@@ -258,7 +246,7 @@
         "url": "https://github.com/11charts/11charts-app",
         "score": 0.0,
         "terms": [],
-        "stars": 994
+        "stars": 993
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -266,7 +254,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 909
+        "stars": 978
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -274,7 +262,7 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 4610
+        "stars": 4625
       },
       {
         "id": "SamG-Coder/ProcThreeTree",
@@ -282,7 +270,15 @@
         "url": "https://github.com/SamG-Coder/ProcThreeTree",
         "score": 0.0,
         "terms": [],
-        "stars": 916
+        "stars": 925
+      },
+      {
+        "id": "ShintoKosei/Opusetta",
+        "title": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+        "url": "https://github.com/ShintoKosei/Opusetta",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1072
       }
     ]
   },
@@ -293,7 +289,7 @@
   },
   "n_nonzero": {
     "arxiv": 5,
-    "hf_papers": 8,
-    "github_trending": 6
+    "hf_papers": 7,
+    "github_trending": 5
   }
 }

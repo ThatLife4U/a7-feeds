@@ -1,24 +1,10 @@
 {
   "kind": "security-watch",
-  "as_of_utc": "2026-12-18T18:44:19Z",
+  "as_of_utc": "2026-12-18T22:41:26Z",
   "cold_start": false,
   "state_load_error": null,
-  "new_count": 1,
-  "items": [
-    {
-      "source": "ghsa",
-      "kind": "watch",
-      "id": "GHSA-r4wp-gg33-whwg",
-      "cve": "CVE-2026-5530",
-      "severity": "medium",
-      "packages": [
-        "github.com/ollama/ollama"
-      ],
-      "summary": "Ollama Model Pull API server-side request forgery",
-      "published_at": "2026-04-05T03:30:23Z",
-      "url": "https://github.com/advisories/GHSA-r4wp-gg33-whwg"
-    }
-  ],
+  "new_count": 0,
+  "items": [],
   "checks": {
     "ghsa_pip": {
       "status": 200,
@@ -48,8 +34,8 @@
     },
     "kev": {
       "status": 200,
-      "n_total": 1853,
-      "new_since_last_run_all_vendors": 0,
+      "n_total": 1861,
+      "new_since_last_run_all_vendors": 10,
       "error": null
     }
   },
