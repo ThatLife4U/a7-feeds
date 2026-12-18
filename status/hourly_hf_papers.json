@@ -6,20 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 25,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.25854",
-   "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention"
+   "key": "2612.29253",
+   "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards"
+  },
+  {
+   "kind": "new",
+   "key": "2612.28983",
+   "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
+  },
+  {
+   "kind": "new",
+   "key": "2612.26425",
+   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators"
+  },
+  {
+   "kind": "new",
+   "key": "2612.29238",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"
+  },
+  {
+   "kind": "new",
+   "key": "2612.28028",
+   "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs"
+  },
+  {
+   "kind": "new",
+   "key": "2612.28590",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments"
+  },
+  {
+   "kind": "new",
+   "key": "2612.24627",
+   "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies"
+  },
+  {
+   "kind": "new",
+   "key": "2612.29160",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
+  },
+  {
+   "kind": "new",
+   "key": "2612.11030",
+   "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It"
+  },
+  {
+   "kind": "new",
+   "key": "2612.29142",
+   "title": "EMCoP: Efficient Multi-Task Cooperative Perception"
   }
  ],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 168
+  "n_new": 25,
+  "rolling_72h": 156
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T00:23:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50191858527"
+ "at_utc": "2026-12-18T06:24:58Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50239748297"
 }

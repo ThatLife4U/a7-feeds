@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-17 16:23:38 PT",
-  "fetched_at_utc": "2026-12-18T00:23:38Z",
+  "fetched_at_pt": "2026-12-17 22:24:52 PT",
+  "fetched_at_utc": "2026-12-18T06:24:52Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -30,174 +30,158 @@
   "ranking": {
     "arxiv": [
       {
-        "id": "2612.27214v1",
-        "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-        "url": "http://arxiv.org/abs/2612.27214v1",
-        "score": 5.0,
+        "id": "2612.29384v1",
+        "title": "Self-Induced Livelock in LLM Agent Harnesses",
+        "url": "http://arxiv.org/abs/2612.29384v1",
+        "score": 3.0,
         "terms": [
-          "self_improvement:self-improv|recursive self|rsi"
+          "harness:harness|coding agent"
         ],
-        "published": "2026-12-16T18:58:06Z"
+        "published": "2026-12-17T18:49:50Z"
       },
       {
-        "id": "2612.27085v1",
-        "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
-        "url": "http://arxiv.org/abs/2612.27085v1",
-        "score": 3.0,
+        "id": "2612.29327v1",
+        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+        "url": "http://arxiv.org/abs/2612.29327v1",
+        "score": 2.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-16T18:04:13Z"
+        "published": "2026-12-17T18:27:25Z"
       },
       {
-        "id": "2612.27114v1",
-        "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
-        "url": "http://arxiv.org/abs/2612.27114v1",
-        "score": 2.667,
-        "terms": [
-          "agent_evals:benchmark",
-          "time_horizon:multi-step"
-        ],
-        "published": "2026-12-16T18:20:30Z"
-      },
-      {
-        "id": "2612.27115v1",
-        "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
-        "url": "http://arxiv.org/abs/2612.27115v1",
-        "score": 2.5,
-        "terms": [
-          "tool_use:tool use"
-        ],
-        "published": "2026-12-16T18:20:35Z"
-      },
-      {
-        "id": "2612.27098v1",
-        "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
-        "url": "http://arxiv.org/abs/2612.27098v1",
+        "id": "2612.29397v1",
+        "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+        "url": "http://arxiv.org/abs/2612.29397v1",
         "score": 2.0,
         "terms": [
-          "harness:harness"
+          "harness:orchestration"
         ],
-        "published": "2026-12-16T18:10:35Z"
+        "published": "2026-12-17T18:52:00Z"
       },
       {
-        "id": "2612.27083v1",
-        "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
-        "url": "http://arxiv.org/abs/2612.27083v1",
+        "id": "2612.29393v1",
+        "title": "Benchmarking Embodied Fluid Intelligence",
+        "url": "http://arxiv.org/abs/2612.29393v1",
         "score": 1.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-16T18:03:42Z"
+        "published": "2026-12-17T18:51:00Z"
       },
       {
-        "id": "2612.27167v1",
-        "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-        "url": "http://arxiv.org/abs/2612.27167v1",
-        "score": 0.833,
+        "id": "2612.29450v1",
+        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+        "url": "http://arxiv.org/abs/2612.29450v1",
+        "score": 0.667,
         "terms": [
-          "multi_agent:multi-agent"
+          "memory:retrieval"
         ],
-        "published": "2026-12-16T18:43:22Z"
+        "published": "2026-12-17T18:59:59Z"
       },
       {
-        "id": "2612.27029v1",
-        "title": "Fast Weight External Memory",
-        "url": "http://arxiv.org/abs/2612.27029v1",
+        "id": "2612.29308v1",
+        "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+        "url": "http://arxiv.org/abs/2612.29308v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-16T17:37:31Z"
+        "published": "2026-12-17T18:15:51Z"
       },
       {
-        "id": "2612.27035v1",
-        "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
-        "url": "http://arxiv.org/abs/2612.27035v1",
+        "id": "2612.29311v1",
+        "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+        "url": "http://arxiv.org/abs/2612.29311v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-16T17:40:35Z"
+        "published": "2026-12-17T18:18:16Z"
       },
       {
-        "id": "2612.27039v1",
-        "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
-        "url": "http://arxiv.org/abs/2612.27039v1",
+        "id": "2612.29319v1",
+        "title": "Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold",
+        "url": "http://arxiv.org/abs/2612.29319v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-16T17:44:31Z"
+        "published": "2026-12-17T18:21:47Z"
+      },
+      {
+        "id": "2612.29323v1",
+        "title": "How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words",
+        "url": "http://arxiv.org/abs/2612.29323v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-17T18:24:14Z"
+      },
+      {
+        "id": "2612.29325v1",
+        "title": "Negotiation-Based Attacks on Language Model Agents",
+        "url": "http://arxiv.org/abs/2612.29325v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-17T18:25:04Z"
       }
     ],
     "hf_papers": [
       {
-        "id": "2612.26709",
-        "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-        "url": "https://huggingface.co/papers/2612.26709",
-        "score": 5.5,
-        "terms": [
-          "harness:harness",
-          "self_improvement:self-evolv"
-        ],
-        "upvotes": 33
-      },
-      {
         "id": "2611.09218",
         "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
         "url": "https://huggingface.co/papers/2611.09218",
-        "score": 5.4,
+        "score": 5.45,
         "terms": [
           "harness:harness",
           "self_improvement:self-improv"
         ],
-        "upvotes": 28
+        "upvotes": 29
       },
       {
         "id": "2612.25282",
         "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
         "url": "https://huggingface.co/papers/2612.25282",
-        "score": 4.55,
+        "score": 4.8,
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 11
+        "upvotes": 16
       },
       {
         "id": "2612.10899",
         "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
         "url": "https://huggingface.co/papers/2612.10899",
-        "score": 4.167,
+        "score": 4.317,
         "terms": [
           "harness:harness",
           "multi_agent:multi-agent"
         ],
-        "upvotes": 10
+        "upvotes": 13
       },
       {
-        "id": "2612.25663",
-        "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
-        "url": "https://huggingface.co/papers/2612.25663",
-        "score": 4.1,
+        "id": "2612.27404",
+        "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+        "url": "https://huggingface.co/papers/2612.27404",
+        "score": 3.167,
         "terms": [
-          "self_improvement:self-improv|recursive self"
+          "time_horizon:long-horizon"
         ],
-        "upvotes": 2
+        "upvotes": 34
       },
       {
-        "id": "2612.21936",
-        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-        "url": "https://huggingface.co/papers/2612.21936",
-        "score": 3.5,
+        "id": "2612.29238",
+        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "url": "https://huggingface.co/papers/2612.29238",
+        "score": 3.05,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 192
+        "upvotes": 21
       },
       {
-        "id": "2612.26190",
-        "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-        "url": "https://huggingface.co/papers/2612.26190",
-        "score": 2.9,
+        "id": "2612.24235",
+        "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+        "url": "https://huggingface.co/papers/2612.24235",
+        "score": 2.55,
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 18
+        "upvotes": 11
       },
       {
         "id": "2612.19034",
@@ -213,19 +197,29 @@
         "id": "2612.15943",
         "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
         "url": "https://huggingface.co/papers/2612.15943",
-        "score": 1.817,
+        "score": 1.917,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 3
+        "upvotes": 5
       },
       {
-        "id": "2612.00919",
-        "title": "Residual Ordered Action Tokenization",
-        "url": "https://huggingface.co/papers/2612.00919",
+        "id": "2612.11030",
+        "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+        "url": "https://huggingface.co/papers/2612.11030",
+        "score": 1.667,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "upvotes": 0
+      },
+      {
+        "id": "2612.06836",
+        "title": "\u03a6-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+        "url": "https://huggingface.co/papers/2612.06836",
         "score": 0.0,
         "terms": [],
-        "upvotes": 1
+        "upvotes": 9
       }
     ],
     "github_trending": [
@@ -233,21 +227,21 @@
         "id": "hejingzhouai/geminidock",
         "title": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
         "url": "https://github.com/hejingzhouai/geminidock",
-        "score": 3.885,
+        "score": 3.886,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 887
+        "stars": 896
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.006,
+        "score": 3.017,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2260
+        "stars": 2460
       },
       {
         "id": "xsser/agx",
@@ -257,47 +251,47 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 740
+        "stars": 741
       },
       {
         "id": "Exploit-Garbage/Plumb",
         "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software \u2014 real deployment, live RCE verification, and full reasoning traces.",
         "url": "https://github.com/Exploit-Garbage/Plumb",
-        "score": 2.541,
+        "score": 2.542,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 818
+        "stars": 828
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.324,
+        "score": 2.33,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 25807
+        "stars": 27168
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.903,
+        "score": 1.923,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1024
+        "stars": 1191
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
         "title": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading",
         "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-        "score": 1.753,
+        "score": 1.754,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1164
+        "stars": 1167
       },
       {
         "id": "11charts/11charts-app",
@@ -313,7 +307,7 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 3792
+        "stars": 4187
       },
       {
         "id": "SamG-Coder/ProcThreeTree",
@@ -321,7 +315,7 @@
         "url": "https://github.com/SamG-Coder/ProcThreeTree",
         "score": 0.0,
         "terms": [],
-        "stars": 873
+        "stars": 887
       }
     ]
   },

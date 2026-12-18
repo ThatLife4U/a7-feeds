@@ -6,30 +6,20 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "vanwayplus/open_solved_jepa",
-   "title": "Open 'Solved JEPA'"
-  },
-  {
-   "kind": "new",
-   "key": "ds-kimi/keytremor",
-   "title": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full "
-  },
-  {
-   "kind": "new",
-   "key": "naklecha/caramel-2",
-   "title": "Caramel-2, a voice model that runs on your MacBook"
+   "key": "yushu-ing/MacOverseas",
+   "title": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 46
+  "n_new": 1,
+  "rolling_72h": 40
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T00:23:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50191858527"
+ "at_utc": "2026-12-18T06:24:58Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50239748297"
 }

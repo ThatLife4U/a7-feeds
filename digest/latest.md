@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-18T05:34:27Z
+# a7-feeds digest 2026-12-18T06:24:58Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 9 | 2026-12-17T17:20:57Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-17T17:20:51Z |
 | hn | 6h | ok | 12 | 15 | 1 | 2026-12-18T05:34:26Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-18T00:23:43Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-18T00:23:43Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 1 | 2026-12-18T00:23:43Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-18T00:23:43Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-18T06:24:58Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-18T06:24:58Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 25 | 2026-12-18T06:24:58Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-18T06:24:58Z |
 | lab_blogs | 6h | ok | 75 | 60 | 16 | 2026-12-18T05:34:27Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-17T17:20:16Z |
 | lmarena_extra | daily | ok | 588 | 585 | 195 | 2026-12-17T17:20:58Z |
@@ -69,12 +69,20 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|austin-starks/nexustrade-aurora-executor-v1", "pos": 58}
 ### hn
 - {"kind": "new", "key": "50943885", "points": 55, "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.29450v1", "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings"}
+- {"kind": "new", "key": "2612.29447v1", "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"}
+- {"kind": "new", "key": "2612.29444v1", "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring"}
+- {"kind": "new", "key": "2612.29437v1", "title": "Joint Discrete Diffusion"}
+- {"kind": "new", "key": "2612.29435v1", "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes"}
 ### hourly_github_trending
-- {"kind": "new", "key": "vanwayplus/open_solved_jepa", "title": "Open 'Solved JEPA'"}
-- {"kind": "new", "key": "ds-kimi/keytremor", "title": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full "}
-- {"kind": "new", "key": "naklecha/caramel-2", "title": "Caramel-2, a voice model that runs on your MacBook"}
+- {"kind": "new", "key": "yushu-ing/MacOverseas", "title": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.25854", "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention"}
+- {"kind": "new", "key": "2612.29253", "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards"}
+- {"kind": "new", "key": "2612.28983", "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"}
+- {"kind": "new", "key": "2612.26425", "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators"}
+- {"kind": "new", "key": "2612.29238", "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"}
+- {"kind": "new", "key": "2612.28028", "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs"}
 ### lab_blogs
 - {"kind": "new", "key": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts", "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters", "lab": "huggingface"}
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
