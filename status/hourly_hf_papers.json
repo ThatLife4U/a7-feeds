@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 25,
+ "n_changes": 27,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.29253",
-   "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards"
+   "key": "2612.28814",
+   "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation"
   },
   {
    "kind": "new",
-   "key": "2612.28983",
-   "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
+   "key": "2612.28817",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
   },
   {
    "kind": "new",
-   "key": "2612.26425",
-   "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators"
+   "key": "2612.29437",
+   "title": "Joint Discrete Diffusion"
   },
   {
    "kind": "new",
-   "key": "2612.29238",
-   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"
+   "key": "2612.28870",
+   "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models"
   },
   {
    "kind": "new",
-   "key": "2612.28028",
-   "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs"
+   "key": "2612.27545",
+   "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation"
   },
   {
    "kind": "new",
-   "key": "2612.28590",
-   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments"
+   "key": "2612.29449",
+   "title": "AMoMo: The Future as a Query for World Motion Models"
   },
   {
    "kind": "new",
-   "key": "2612.24627",
-   "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies"
+   "key": "2612.23820",
+   "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search"
   },
   {
    "kind": "new",
-   "key": "2612.29160",
-   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
+   "key": "2612.23279",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks"
   },
   {
    "kind": "new",
-   "key": "2612.11030",
-   "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It"
+   "key": "2612.29327",
+   "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation"
   },
   {
    "kind": "new",
-   "key": "2612.29142",
-   "title": "EMCoP: Efficient Multi-Task Cooperative Perception"
+   "key": "2612.28044",
+   "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents"
   }
  ],
  "extra": {
-  "n_new": 25,
-  "rolling_72h": 156
+  "n_new": 27,
+  "rolling_72h": 183
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T06:24:58Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50239748297"
+ "at_utc": "2026-12-18T13:44:18Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50307741475"
 }

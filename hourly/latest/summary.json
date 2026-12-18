@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-17 22:24:52 PT",
-  "fetched_at_utc": "2026-12-18T06:24:52Z",
+  "fetched_at_pt": "2026-12-18 05:44:13 PT",
+  "fetched_at_utc": "2026-12-18T13:44:13Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -122,36 +122,24 @@
     ],
     "hf_papers": [
       {
-        "id": "2611.09218",
-        "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-        "url": "https://huggingface.co/papers/2611.09218",
-        "score": 5.45,
-        "terms": [
-          "harness:harness",
-          "self_improvement:self-improv"
-        ],
-        "upvotes": 29
-      },
-      {
-        "id": "2612.25282",
-        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-        "url": "https://huggingface.co/papers/2612.25282",
-        "score": 4.8,
+        "id": "2612.29132",
+        "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+        "url": "https://huggingface.co/papers/2612.29132",
+        "score": 5.5,
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 16
+        "upvotes": 42
       },
       {
-        "id": "2612.10899",
-        "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
-        "url": "https://huggingface.co/papers/2612.10899",
-        "score": 4.317,
+        "id": "2612.29238",
+        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "url": "https://huggingface.co/papers/2612.29238",
+        "score": 3.5,
         "terms": [
-          "harness:harness",
-          "multi_agent:multi-agent"
+          "agent_evals:benchmark"
         ],
-        "upvotes": 13
+        "upvotes": 52
       },
       {
         "id": "2612.27404",
@@ -161,57 +149,47 @@
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 34
-      },
-      {
-        "id": "2612.29238",
-        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-        "url": "https://huggingface.co/papers/2612.29238",
-        "score": 3.05,
-        "terms": [
-          "agent_evals:benchmark"
-        ],
-        "upvotes": 21
+        "upvotes": 44
       },
       {
         "id": "2612.24235",
         "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
         "url": "https://huggingface.co/papers/2612.24235",
-        "score": 2.55,
+        "score": 2.65,
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 11
+        "upvotes": 13
       },
       {
-        "id": "2612.19034",
-        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-        "url": "https://huggingface.co/papers/2612.19034",
-        "score": 1.967,
+        "id": "2612.29446",
+        "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+        "url": "https://huggingface.co/papers/2612.29446",
+        "score": 2.15,
         "terms": [
-          "time_horizon:long-horizon"
+          "self_improvement:self-evolv"
         ],
-        "upvotes": 6
+        "upvotes": 3
       },
       {
-        "id": "2612.15943",
-        "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
-        "url": "https://huggingface.co/papers/2612.15943",
-        "score": 1.917,
+        "id": "2612.29327",
+        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+        "url": "https://huggingface.co/papers/2612.29327",
+        "score": 2.1,
         "terms": [
-          "time_horizon:long-horizon"
+          "agent_evals:benchmark"
         ],
-        "upvotes": 5
+        "upvotes": 2
       },
       {
         "id": "2612.11030",
         "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
         "url": "https://huggingface.co/papers/2612.11030",
-        "score": 1.667,
+        "score": 1.717,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 0
+        "upvotes": 1
       },
       {
         "id": "2612.06836",
@@ -220,6 +198,22 @@
         "score": 0.0,
         "terms": [],
         "upvotes": 9
+      },
+      {
+        "id": "2612.09051",
+        "title": "WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning",
+        "url": "https://huggingface.co/papers/2612.09051",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 2
+      },
+      {
+        "id": "2612.09152",
+        "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+        "url": "https://huggingface.co/papers/2612.09152",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 2
       }
     ],
     "github_trending": [
@@ -227,61 +221,61 @@
         "id": "hejingzhouai/geminidock",
         "title": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
         "url": "https://github.com/hejingzhouai/geminidock",
-        "score": 3.886,
+        "score": 3.887,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 896
+        "stars": 901
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.017,
+        "score": 3.034,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2460
-      },
-      {
-        "id": "xsser/agx",
-        "title": "2x your Antigravity & Gemini quota \u2014 Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-        "url": "https://github.com/xsser/agx",
-        "score": 2.861,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 741
+        "stars": 2802
       },
       {
         "id": "Exploit-Garbage/Plumb",
         "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software \u2014 real deployment, live RCE verification, and full reasoning traces.",
         "url": "https://github.com/Exploit-Garbage/Plumb",
-        "score": 2.542,
+        "score": 2.543,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 828
+        "stars": 835
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.33,
+        "score": 2.338,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 27168
+        "stars": 28829
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.923,
+        "score": 1.94,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1191
+        "stars": 1356
+      },
+      {
+        "id": "xzx34/PaperDraw",
+        "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+        "url": "https://github.com/xzx34/PaperDraw",
+        "score": 1.874,
+        "terms": [
+          "harness:harness"
+        ],
+        "stars": 819
       },
       {
         "id": "51bodila/awesome-chatgpt-trading",
@@ -291,7 +285,7 @@
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "stars": 1167
+        "stars": 1172
       },
       {
         "id": "11charts/11charts-app",
@@ -307,7 +301,7 @@
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
         "score": 0.0,
         "terms": [],
-        "stars": 4187
+        "stars": 4581
       },
       {
         "id": "SamG-Coder/ProcThreeTree",
@@ -315,7 +309,7 @@
         "url": "https://github.com/SamG-Coder/ProcThreeTree",
         "score": 0.0,
         "terms": [],
-        "stars": 887
+        "stars": 906
       }
     ]
   },

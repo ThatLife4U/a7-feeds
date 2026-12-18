@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-18T12:58:08Z
+# a7-feeds digest 2026-12-18T13:44:18Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 9 | 2026-12-17T17:20:57Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-17T17:20:51Z |
 | hn | 6h | ok | 14 | 12 | 4 | 2026-12-18T12:58:07Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-18T06:24:58Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-18T06:24:58Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 25 | 2026-12-18T06:24:58Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-18T06:24:58Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-18T13:44:18Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-18T13:44:18Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 27 | 2026-12-18T13:44:18Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-18T13:44:18Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-18T12:58:08Z |
 | lmarena | daily | ok | 422 | 422 | 0 | 2026-12-17T17:20:16Z |
 | lmarena_extra | daily | ok | 588 | 585 | 195 | 2026-12-17T17:20:58Z |
@@ -72,20 +72,15 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50947359", "points": 159, "title": "Open-source ~30 MB Go alternative to OpenAI Skydive"}
 - {"kind": "new", "key": "50946711", "points": 23, "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement"}
 - {"kind": "new", "key": "50949205", "points": 19, "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.29450v1", "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings"}
-- {"kind": "new", "key": "2612.29447v1", "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"}
-- {"kind": "new", "key": "2612.29444v1", "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring"}
-- {"kind": "new", "key": "2612.29437v1", "title": "Joint Discrete Diffusion"}
-- {"kind": "new", "key": "2612.29435v1", "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes"}
 ### hourly_github_trending
-- {"kind": "new", "key": "yushu-ing/MacOverseas", "title": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）"}
+- {"kind": "new", "key": "jonathanmuller/NoModem", "title": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP "}
+- {"kind": "new", "key": "xzx34/PaperDraw", "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.29253", "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards"}
-- {"kind": "new", "key": "2612.28983", "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"}
-- {"kind": "new", "key": "2612.26425", "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators"}
-- {"kind": "new", "key": "2612.29238", "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"}
-- {"kind": "new", "key": "2612.28028", "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs"}
+- {"kind": "new", "key": "2612.28814", "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation"}
+- {"kind": "new", "key": "2612.28817", "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"}
+- {"kind": "new", "key": "2612.29437", "title": "Joint Discrete Diffusion"}
+- {"kind": "new", "key": "2612.28870", "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models"}
+- {"kind": "new", "key": "2612.27545", "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation"}
 ### lmarena_extra
 - {"kind": "new", "key": "text_to_video|Muse Video 2", "rank": 1}
 - {"kind": "new", "key": "text_to_video|Gemini Omni Flash", "rank": 4}

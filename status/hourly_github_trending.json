@@ -6,20 +6,25 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "yushu-ing/MacOverseas",
-   "title": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）"
+   "key": "jonathanmuller/NoModem",
+   "title": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP "
+  },
+  {
+   "kind": "new",
+   "key": "xzx34/PaperDraw",
+   "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
   }
  ],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 40
+  "n_new": 2,
+  "rolling_72h": 42
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T06:24:58Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50239748297"
+ "at_utc": "2026-12-18T13:44:18Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50307741475"
 }
