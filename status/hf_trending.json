@@ -6,77 +6,52 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 13,
+ "n_changes": 8,
  "changes": [
   {
    "kind": "new",
-   "key": "models|mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "pos": 3
+   "key": "models|meta-models/Muse-Glimmer-1.5-30B",
+   "pos": 4
   },
   {
    "kind": "new",
-   "key": "models|mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "pos": 9
+   "key": "models|unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "pos": 24
   },
   {
    "kind": "new",
-   "key": "models|apple/FLiTo",
-   "pos": 16
-  },
-  {
-   "kind": "new",
-   "key": "models|nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+   "key": "models|nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
    "pos": 28
   },
   {
    "kind": "new",
-   "key": "datasets|nvidia/Nemotron-Personas-Malaysia",
-   "pos": 51
+   "key": "models|naklecha/caramel-2",
+   "pos": 29
   },
   {
    "kind": "new",
-   "key": "datasets|AgentCyberRange/WebExploitBench-v1.2",
-   "pos": 53
+   "key": "datasets|cyberplayground-bench/cyberplayground",
+   "pos": 41
   },
   {
    "kind": "new",
-   "key": "datasets|Voidreaper2026/cybersec-master-dataset",
-   "pos": 59
-  },
-  {
-   "kind": "new",
-   "key": "datasets|LouisGeist/MALiBU3D",
-   "pos": 60
-  },
-  {
-   "kind": "new",
-   "key": "spaces|KingNish/Chotu-TTS",
-   "pos": 79
-  },
-  {
-   "kind": "new",
-   "key": "spaces|prashant-AI-ML/Wan-2.2-pro-Superb",
+   "key": "spaces|harness-hub/traj-analyser",
    "pos": 86
   },
   {
    "kind": "new",
-   "key": "spaces|tencent/Hunyuan3D-2.1",
+   "key": "spaces|Pablo2815/H3EROS",
    "pos": 88
   },
   {
    "kind": "new",
-   "key": "spaces|weikaih/BLIP-3D",
+   "key": "spaces|makes-sense/keyboard",
    "pos": 89
-  },
-  {
-   "kind": "new",
-   "key": "spaces|townbox/FLiTo",
-   "pos": 90
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.3,
- "at_utc": "2026-12-18T16:55:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
+ "at_utc": "2026-12-19T16:02:33Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
 }

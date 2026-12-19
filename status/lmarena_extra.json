@@ -2,99 +2,93 @@
  "source": "lmarena_extra",
  "cadence": "daily",
  "status": "ok",
- "n": 586,
- "prev_n": 588,
+ "n": 595,
+ "prev_n": 586,
  "error": null,
  "first_run": false,
- "n_changes": 204,
+ "n_changes": 274,
  "changes": [
   {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|Claude Fable 5.2 (Max)",
-   "from": 4,
-   "to": 1
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|Claude Opus 5.5 (High)",
-   "from": 7,
-   "to": 4
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|Claude Fable 5.1 (Max)",
-   "from": 12,
-   "to": 5
+   "kind": "new",
+   "key": "text_factuality|Gemini Helium (xHigh)",
+   "rank": 5
   },
   {
    "kind": "new",
-   "key": "agent_capability|GPT-6.3 Astra (Medium)",
-   "rank": 6
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|Claude Fable 5 (High)",
-   "from": 11,
-   "to": 6
+   "key": "agent_task_outcome|Gemini Helium (xHigh)",
+   "rank": 7
   },
   {
    "kind": "new",
-   "key": "agent_task_outcome|GPT-6.3 Astra (Medium)",
-   "rank": 6
+   "key": "agent_capability|Gemini Helium (xHigh)",
+   "rank": 9
   },
   {
    "kind": "moved",
-   "key": "agent_tool_efficiency|Claude Sonnet 5.5 (High)",
-   "from": 25,
-   "to": 8
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|Claude Opus 5 (Max)",
-   "from": 14,
+   "key": "text_factuality|Gemini 4 Hydrogen (xHigh)",
+   "from": 6,
    "to": 9
   },
   {
    "kind": "moved",
-   "key": "agent_tool_efficiency|GPT-6.1 Terra (Max)",
-   "from": 3,
-   "to": 10
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|GPT-6.3 Astra (Max)",
-   "from": 22,
-   "to": 11
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|Claude Haiku 5.5 (High)",
-   "from": 24,
+   "key": "agent_capability|Claude Fable 5.1 (Max)",
+   "from": 9,
    "to": 12
   },
   {
    "kind": "moved",
-   "key": "agent_tool_efficiency|GPT-6.1 Sol (Medium)",
-   "from": 20,
+   "key": "agent_task_outcome|Claude Fable 5.1 (Max)",
+   "from": 11,
    "to": 14
   },
   {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|GPT-6.2 Sol (Max)",
-   "from": 34,
-   "to": 15
+   "kind": "new",
+   "key": "agent_tool_efficiency|Mistral 5 Flash (max)",
+   "rank": 22
+  },
+  {
+   "kind": "new",
+   "key": "agent_tool_efficiency|Mistral 5 Nano (max)",
+   "rank": 24
+  },
+  {
+   "kind": "new",
+   "key": "agent_capability|Mistral 5 Flash (max)",
+   "rank": 26
+  },
+  {
+   "kind": "new",
+   "key": "agent_tool_efficiency|Gemini Helium (xHigh)",
+   "rank": 26
   },
   {
    "kind": "moved",
-   "key": "agent_tool_efficiency|GPT-5.6 Sol (xHigh)",
-   "from": 10,
-   "to": 16
+   "key": "agent_tool_efficiency|DeepSeek-V4.1-Flash-20261214 (Max)",
+   "from": 24,
+   "to": 27
   },
   {
    "kind": "moved",
-   "key": "agent_capability|GPT-6.2 Sol (Max)",
-   "from": 21,
-   "to": 17
+   "key": "agent_tool_efficiency|Kimi K3.1 Pro (Max)",
+   "from": 25,
+   "to": 28
+  },
+  {
+   "kind": "new",
+   "key": "agent_task_outcome|Mistral 5 Flash (max)",
+   "rank": 28
+  },
+  {
+   "kind": "moved",
+   "key": "agent_tool_efficiency|Muse Ember 1.0 (Max)",
+   "from": 26,
+   "to": 29
+  },
+  {
+   "kind": "moved",
+   "key": "agent_tool_efficiency|Muse Wonder (Max)",
+   "from": 27,
+   "to": 30
   }
  ],
  "extra": {
@@ -143,7 +137,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 1.6,
- "at_utc": "2026-12-18T16:55:34Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
+ "secs": 1.4,
+ "at_utc": "2026-12-19T16:02:40Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
 }

@@ -3,21 +3,11 @@
  "cadence": "daily",
  "status": "ok",
  "n": 176,
- "prev_n": 178,
+ "prev_n": 176,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.28833",
-   "title": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving ",
-   "published": "2026-12-17",
-   "terms": [
-    "self-evolving"
-   ]
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "latest": [
    [
@@ -55,7 +45,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 62.9,
- "at_utc": "2026-12-18T16:56:37Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
+ "secs": 46.6,
+ "at_utc": "2026-12-19T16:03:27Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
 }

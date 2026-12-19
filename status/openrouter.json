@@ -2,112 +2,106 @@
  "source": "openrouter",
  "cadence": "daily",
  "status": "ok",
- "n": 473,
+ "n": 479,
  "prev_n": 473,
  "error": null,
  "first_run": false,
- "n_changes": 26,
+ "n_changes": 31,
  "changes": [
   {
    "kind": "new",
-   "key": "google/gemini-helium",
+   "key": "prime-intellect/intellect-4",
+   "price": "0.0000001/0.0000004"
+  },
+  {
+   "kind": "new",
+   "key": "prime-intellect/intellect-4:free",
+   "price": "0/0"
+  },
+  {
+   "kind": "new",
+   "key": "meta/muse-glimmer-1.5",
+   "price": "0.0000003/0.0000012"
+  },
+  {
+   "kind": "new",
+   "key": "~google/gemini-helium-latest",
    "price": "0.0000015/0.0000075"
   },
   {
-   "kind": "price_change",
-   "key": "mistralai/mistral-5-flash",
-   "from": "0.000000105/0.0000003",
-   "to": "0.000000084/0.00000024"
+   "kind": "new",
+   "key": "google/gemini-helium:batch",
+   "price": "0.00000075/0.00000375"
   },
   {
-   "kind": "price_change",
-   "key": "mistralai/mistral-5-nano",
-   "from": "0.0000000525/0.00000015",
-   "to": "0.000000042/0.00000012"
+   "kind": "new",
+   "key": "nex-agi/nex-ic",
+   "price": "0.0000006/0.0000024"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1214",
-   "from": "0.000000034/0.00000046",
-   "to": "0.000000034/0.0000006"
+   "from": "0.000000034/0.0000006",
+   "to": "0.00000015/0.0000006"
   },
   {
-   "kind": "new",
+   "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1214:tee",
-   "price": "0.0000006/0.00000145"
+   "from": "0.0000006/0.00000145",
+   "to": "0.00000055/0.0000014"
   },
   {
    "kind": "price_change",
    "key": "qwen/qwen4-35b-a3b",
-   "from": "0.00000002/0.00000015",
-   "to": "0.00000006/0.00000036"
+   "from": "0.00000006/0.00000036",
+   "to": "0.00000002/0.00000015"
+  },
+  {
+   "kind": "new",
+   "key": "qwen/qwen4-35b-a3b:batch",
+   "price": "0.00000003/0.00000018"
   },
   {
    "kind": "price_change",
    "key": "qwen/qwen4-35b-a3b:tee",
-   "from": "0.000000029/0.000000175",
-   "to": "0.000000036/0.00000022"
+   "from": "0.000000036/0.00000022",
+   "to": "0.000000029/0.000000175"
   },
   {
-   "kind": "price_change",
-   "key": "amazon/ergo-1.0",
-   "from": "0.000001/0.000003",
-   "to": "0.00000078/0.00000234"
-  },
-  {
-   "kind": "price_change",
-   "key": "amazon/ergo-1.0:tee",
-   "from": "0.0000006375/0.0000019875",
-   "to": "0.00000085/0.00000265"
-  },
-  {
-   "kind": "price_change",
-   "key": "thinkingmachines/inkling-2-mini",
-   "from": "0.000000075/0.0000003",
-   "to": "0.00000002475/0.000000099"
-  },
-  {
-   "kind": "price_change",
-   "key": "thinkingmachines/inkling-2-mini:tee",
-   "from": "0.0000000241/0.0000000965",
-   "to": "0.00000006/0.00000024"
-  },
-  {
-   "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash-1017",
-   "from": "0.000000045/0.00000025",
-   "to": "0.0000001/0.0000004"
+   "kind": "new",
+   "key": "amazon/ergo-1.0:batch",
+   "price": "0.0000005/0.0000015"
   },
   {
    "kind": "price_change",
    "key": "~deepseek/deepseek-flash-latest",
-   "from": "0.000000034/0.00000046",
-   "to": "0.000000034/0.0000006"
+   "from": "0.000000034/0.0000006",
+   "to": "0.00000015/0.0000006"
   },
   {
    "kind": "price_change",
    "key": "~deepseek/deepseek-flash-latest:tee",
-   "from": "0.0000003/0.0000012",
-   "to": "0.0000006/0.00000145"
+   "from": "0.0000006/0.00000145",
+   "to": "0.00000055/0.0000014"
   },
   {
    "kind": "price_change",
    "key": "qwen/qwen3.8-27b",
-   "from": "0.00000045/0.000003",
-   "to": "0.00000004/0.00000135"
+   "from": "0.00000004/0.00000135",
+   "to": "0.00000006/0.00000196"
   }
  ],
  "extra": {
   "newest": [
-   "google/gemini-helium",
-   "mistralai/mistral-5-flash",
-   "mistralai/mistral-5-nano",
-   "google/lyria-4",
-   "juice/juice-1"
+   "prime-intellect/intellect-4",
+   "prime-intellect/intellect-4:free",
+   "meta/muse-glimmer-1.5",
+   "~google/gemini-helium-latest",
+   "google/gemini-helium"
   ]
  },
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-18T16:54:41Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
+ "secs": 0.1,
+ "at_utc": "2026-12-19T16:01:56Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
 }

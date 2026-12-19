@@ -45,7 +45,7 @@
   "note": "scores are as published by each leaderboard; LiveCodeBench mean is computed here from the public per-question file, not an official score"
  },
  "regressed": false,
- "secs": 0.6,
- "at_utc": "2026-12-18T16:56:51Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
+ "secs": 0.4,
+ "at_utc": "2026-12-19T16:03:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
 }

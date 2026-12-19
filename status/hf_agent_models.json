@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 153,
- "prev_n": 149,
+ "n": 155,
+ "prev_n": 153,
  "error": null,
  "first_run": false,
- "n_changes": 45,
+ "n_changes": 16,
  "changes": [
   {
    "kind": "new",
-   "key": "VisualInference/Sabi-Noema-1.5-MLX-Agent-Mixed",
-   "created": "2026-12-18T16:41:12.000Z"
+   "key": "agentlime8824/limegate-relay",
+   "created": "2026-12-19T11:53:30.000Z"
   },
   {
    "kind": "new",
-   "key": "qufiare/agents-course-gaia-local-code",
-   "created": "2026-12-18T15:09:35.000Z"
+   "key": "imonetizeitbd/brain-hacker-agentic-3b",
+   "created": "2026-12-19T11:27:04.000Z"
   },
   {
    "kind": "new",
-   "key": "muahmed7338/agentghost-low-adaptive-lam1e-3",
-   "created": "2026-12-18T14:37:45.000Z"
+   "key": "RWKV-Agent-Lab/RWKV-Duplex-OpenSource",
+   "created": "2026-12-19T11:18:05.000Z"
   },
   {
    "kind": "new",
-   "key": "agentMAD03/rag-faithfulness-grader",
-   "created": "2026-12-18T13:46:22.000Z"
+   "key": "tynel/Agents-A1-4B",
+   "created": "2026-12-19T09:35:29.000Z"
   },
   {
    "kind": "new",
-   "key": "mradermacher/Indraa-Agent-2B-GGUF",
-   "created": "2026-12-18T13:28:31.000Z"
+   "key": "waitoumiu/BioInteract-Qwen3-8B-Agent",
+   "created": "2026-12-19T08:07:40.000Z"
   },
   {
    "kind": "new",
-   "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step3-hf",
-   "created": "2026-12-18T13:21:31.000Z"
+   "key": "gavinlaw/gui-agent-rl-weights",
+   "created": "2026-12-19T08:07:24.000Z"
   },
   {
    "kind": "new",
-   "key": "ghostcitadel/factory-scheduling-agent",
-   "created": "2026-12-18T12:40:04.000Z"
+   "key": "Magma-Studios/VERO-Ember-Agent",
+   "created": "2026-12-19T04:08:43.000Z"
   },
   {
    "kind": "new",
-   "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step6-hf",
-   "created": "2026-12-18T12:39:39.000Z"
+   "key": "L3GION323/gowy-agent-270m",
+   "created": "2026-12-19T03:08:56.000Z"
   },
   {
    "kind": "new",
-   "key": "ARRANCORE/DFlash2-Qwen4-35B-A3B-Agent-Merge",
-   "created": "2026-12-18T10:39:36.000Z"
+   "key": "Terno2005/tetris_agent",
+   "created": "2026-12-18T23:55:27.000Z"
   },
   {
    "kind": "new",
-   "key": "hashharit/Bonsai-2.5-27B-Uncensored-WSP-Agentic-GGUF",
-   "created": "2026-12-18T09:38:08.000Z"
+   "key": "ML-T1/ML-T1-8B-Uncensored-Agent-GGUF",
+   "created": "2026-12-18T18:12:07.000Z"
   },
   {
    "kind": "new",
-   "key": "lalalamdbf/AgentSafeEvo-Defender-Qwen3-14B",
-   "created": "2026-12-18T09:16:29.000Z"
+   "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step10-hf",
+   "created": "2026-12-18T17:54:04.000Z"
   },
   {
    "kind": "new",
-   "key": "lalalamdbf/AgentSafeEvo-Defender-Gemma4-E4B",
-   "created": "2026-12-18T09:04:35.000Z"
+   "key": "mradermacher/AgentSafeEvo-Defender-Qwen3-14B-GGUF",
+   "created": "2026-12-18T17:47:29.000Z"
   },
   {
    "kind": "new",
-   "key": "IteraCompute/Apriel-Agent-26B-A4B-Preview-MXFP4",
-   "created": "2026-12-18T07:03:58.000Z"
+   "key": "hmkz-1981/gemma-4-e4b-agentic-rl-think-r7",
+   "created": "2026-12-18T00:11:41.000Z"
   },
   {
    "kind": "new",
-   "key": "IteraCompute/Apriel-Agent-26B-A4B-Preview-NVFP4",
-   "created": "2026-12-18T06:57:46.000Z"
+   "key": "Anannya31/adaption_tool_use_action_decisions",
+   "created": "2026-12-19T15:29:43.000Z"
   },
   {
    "kind": "new",
-   "key": "Henil1/Indraa-Agent-2B-GGUF",
-   "created": "2026-12-18T06:28:43.000Z"
+   "key": "rickkdev/sap-odata-tooluse-7b",
+   "created": "2026-12-19T14:59:51.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-18T16:55:25Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
+ "secs": 0.3,
+ "at_utc": "2026-12-19T16:02:33Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
 }

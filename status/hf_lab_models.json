@@ -6,17 +6,27 @@
  "prev_n": 122,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "tencent/Qwen4-35B-A3B-DSpine2-b8",
-   "created": "2026-12-17T11:44:28.000Z",
-   "lab": "tencent"
+   "key": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "created": "2026-12-18T05:31:50.000Z",
+   "lab": "nvidia"
+  },
+  {
+   "kind": "new",
+   "key": "allenai/Olmo-Research-Preview-72B-A4B-Base",
+   "created": "2026-12-15T00:58:46.000Z",
+   "lab": "allenai"
   }
  ],
  "extra": {
   "latest": [
+   [
+    "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "2026-12-18T05:31:50.000Z"
+   ],
    [
     "tencent/Qwen4-35B-A3B-DSpine2-b8",
     "2026-12-17T11:44:28.000Z"
@@ -36,16 +46,12 @@
    [
     "google/gmr-v4",
     "2026-12-16T11:04:45.000Z"
-   ],
-   [
-    "google/glr-v4",
-    "2026-12-16T11:03:05.000Z"
    ]
   ],
   "errors": []
  },
  "regressed": false,
- "secs": 1.6,
- "at_utc": "2026-12-18T16:55:32Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50343262413"
+ "secs": 1.2,
+ "at_utc": "2026-12-19T16:02:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
 }
