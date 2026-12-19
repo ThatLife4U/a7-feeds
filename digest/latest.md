@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-19T12:28:03Z
+# a7-feeds digest 2026-12-19T13:59:06Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-18T16:55:32Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-18T16:55:24Z |
 | hn | 6h | ok | 15 | 17 | 2 | 2026-12-19T12:28:02Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T07:41:19Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-19T07:41:19Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T07:41:19Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T07:41:19Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T13:59:06Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-19T13:59:06Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T13:59:06Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T13:59:06Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-19T12:28:03Z |
 | lmarena | daily | ok | 420 | 422 | 67 | 2026-12-18T16:54:42Z |
 | lmarena_extra | daily | ok | 586 | 588 | 204 | 2026-12-18T16:55:34Z |
@@ -68,8 +68,6 @@ Sources ok: 27/27
 ### hn
 - {"kind": "new", "key": "50961357", "points": 20, "title": "Anthropic Expands Blocks on LLM Research"}
 - {"kind": "new", "key": "50955200", "points": 20, "title": "How we moved 80% of our AI workload to a 4B model"}
-### hourly_github_trending
-- {"kind": "new", "key": "IA-pour-adultes/ai-best-video-tool", "title": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Tr"}
 ### lmarena
 - {"kind": "moved", "key": "agent|GPT-6.3 Astra (Max)", "from": 3, "to": 2}
 - {"kind": "moved", "key": "agent|Claude Opus 5.5 (Max)", "from": 2, "to": 3}
