@@ -2,31 +2,12 @@
  "source": "lab_blogs",
  "cadence": "6h",
  "status": "ok",
- "n": 75,
+ "n": 60,
  "prev_n": 75,
  "error": null,
  "first_run": false,
- "n_changes": 3,
- "changes": [
-  {
-   "kind": "new",
-   "key": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "lab": "openai"
-  },
-  {
-   "kind": "new",
-   "key": "https://openai.com/business/customer-stories/qodo",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "lab": "openai"
-  },
-  {
-   "kind": "new",
-   "key": "https://openai.com/index/faster-inference-with-etched",
-   "title": "From better models to faster inference with Etched",
-   "lab": "openai"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "latest": [
    [
@@ -60,10 +41,12 @@
     "2026-12-18T00:00:00Z"
    ]
   ],
-  "errors": []
+  "errors": [
+   "deepmind: not well-formed (invalid token): line 1, column 0"
+  ]
  },
  "regressed": false,
  "secs": 0.7,
- "at_utc": "2026-12-19T05:25:30Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50448727981"
+ "at_utc": "2026-12-19T12:28:03Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50487305344"
 }

@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-19T07:41:20Z
+# a7-feeds digest 2026-12-19T12:28:03Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 63 | 2026-12-18T16:55:25Z |
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-18T16:55:32Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-18T16:55:24Z |
-| hn | 6h | ok | 17 | 15 | 5 | 2026-12-19T05:25:28Z |
+| hn | 6h | ok | 15 | 17 | 2 | 2026-12-19T12:28:02Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T07:41:19Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-19T07:41:19Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T07:41:19Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T07:41:19Z |
-| lab_blogs | 6h | ok | 75 | 75 | 3 | 2026-12-19T05:25:30Z |
+| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-19T12:28:03Z |
 | lmarena | daily | ok | 420 | 422 | 67 | 2026-12-18T16:54:42Z |
 | lmarena_extra | daily | ok | 586 | 588 | 204 | 2026-12-18T16:55:34Z |
-| lobsters | 6h | ok | 51 | 50 | 4 | 2026-12-19T05:25:29Z |
+| lobsters | 6h | ok | 51 | 51 | 0 | 2026-12-19T12:28:03Z |
 | npm | daily | ok | 14 | 14 | 8 | 2026-12-18T16:55:31Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 473 | 473 | 26 | 2026-12-18T16:54:41Z |
@@ -66,17 +66,10 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4", "pos": 28}
 - {"kind": "new", "key": "datasets|nvidia/Nemotron-Personas-Malaysia", "pos": 51}
 ### hn
-- {"kind": "new", "key": "50958822", "points": 388, "title": "Three bugs in Anthropic's verified Rattle parser"}
-- {"kind": "new", "key": "50960304", "points": 242, "title": "Expanding our safeguards on AI research"}
-- {"kind": "new", "key": "50958206", "points": 18, "title": "Youtubers using AI to generate videos"}
-- {"kind": "new", "key": "50957731", "points": 16, "title": "AIs Shouldn't Be Landlords"}
-- {"kind": "new", "key": "50956464", "points": 16, "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'"}
+- {"kind": "new", "key": "50961357", "points": 20, "title": "Anthropic Expands Blocks on LLM Research"}
+- {"kind": "new", "key": "50955200", "points": 20, "title": "How we moved 80% of our AI workload to a 4B model"}
 ### hourly_github_trending
 - {"kind": "new", "key": "IA-pour-adultes/ai-best-video-tool", "title": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Tr"}
-### lab_blogs
-- {"kind": "new", "key": "https://openai.com/business/customer-stories/abundance-wealth-counselors", "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work", "lab": "openai"}
-- {"kind": "new", "key": "https://openai.com/business/customer-stories/qodo", "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens", "lab": "openai"}
-- {"kind": "new", "key": "https://openai.com/index/faster-inference-with-etched", "title": "From better models to faster inference with Etched", "lab": "openai"}
 ### lmarena
 - {"kind": "moved", "key": "agent|GPT-6.3 Astra (Max)", "from": 3, "to": 2}
 - {"kind": "moved", "key": "agent|Claude Opus 5.5 (Max)", "from": 2, "to": 3}
@@ -89,11 +82,6 @@ Sources ok: 27/27
 - {"kind": "moved", "key": "agent_tool_efficiency|Claude Fable 5.1 (Max)", "from": 12, "to": 5}
 - {"kind": "new", "key": "agent_capability|GPT-6.3 Astra (Medium)", "rank": 6}
 - {"kind": "moved", "key": "agent_tool_efficiency|Claude Fable 5 (High)", "from": 11, "to": 6}
-### lobsters
-- {"kind": "new", "key": "rwmfbm", "score": 2}
-- {"kind": "new", "key": "l5k7yc", "score": 4}
-- {"kind": "new", "key": "lyxdyo", "score": 1}
-- {"kind": "new", "key": "22yiyc", "score": 27}
 ### npm
 - {"kind": "moved", "key": "@modelcontextprotocol/sdk", "from": "1.32.2", "to": "1.32.3"}
 - {"kind": "moved", "key": "@modelcontextprotocol/inspector", "from": "2.19.0", "to": "2.20.0"}
