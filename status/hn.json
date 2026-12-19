@@ -2,28 +2,100 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 15,
- "prev_n": 17,
+ "n": 19,
+ "prev_n": 15,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 14,
  "changes": [
   {
    "kind": "new",
-   "key": "50961357",
-   "points": 20,
-   "title": "Anthropic Expands Blocks on LLM Research"
+   "key": "50965083",
+   "points": 1564,
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom"
   },
   {
    "kind": "new",
-   "key": "50955200",
-   "points": 20,
-   "title": "How we moved 80% of our AI workload to a 4B model"
+   "key": "50966598",
+   "points": 1364,
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)"
+  },
+  {
+   "kind": "new",
+   "key": "50964854",
+   "points": 312,
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety"
+  },
+  {
+   "kind": "new",
+   "key": "50968602",
+   "points": 147,
+   "title": "It's Time to Declaude"
+  },
+  {
+   "kind": "new",
+   "key": "50967147",
+   "points": 81,
+   "title": "Google releases an open-source tool that reduces coding agent token usage"
+  },
+  {
+   "kind": "new",
+   "key": "50964415",
+   "points": 72,
+   "title": "Claude Conjectures copies unpublished results, and presents them as its own"
+  },
+  {
+   "kind": "new",
+   "key": "50966878",
+   "points": 45,
+   "title": "Why Anthropic is in panic now"
+  },
+  {
+   "kind": "new",
+   "key": "50967788",
+   "points": 43,
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks"
+  },
+  {
+   "kind": "new",
+   "key": "50964502",
+   "points": 36,
+   "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality"
+  },
+  {
+   "kind": "new",
+   "key": "50966500",
+   "points": 28,
+   "title": "Linux in the Land of LLMs [video]"
+  },
+  {
+   "kind": "new",
+   "key": "50964416",
+   "points": 19,
+   "title": "Show HN: A live map of what your agents are doing"
+  },
+  {
+   "kind": "new",
+   "key": "50967763",
+   "points": 17,
+   "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'"
+  },
+  {
+   "kind": "new",
+   "key": "50965255",
+   "points": 17,
+   "title": "Notes from Atop the AI Summit"
+  },
+  {
+   "kind": "new",
+   "key": "50968446",
+   "points": 16,
+   "title": "US retail investors' exposure to AI stocks grows to more than a third"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-19T12:28:02Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50487305344"
+ "secs": 0.4,
+ "at_utc": "2026-12-19T21:27:33Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50541850441"
 }

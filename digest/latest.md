@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-19T18:11:55Z
+# a7-feeds digest 2026-12-19T21:27:35Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 6 | 2026-12-19T16:02:33Z |
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-19T16:02:39Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-19T16:02:33Z |
-| hn | 6h | ok | 15 | 17 | 2 | 2026-12-19T12:28:02Z |
+| hn | 6h | ok | 19 | 15 | 14 | 2026-12-19T21:27:33Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T18:11:55Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-19T18:11:55Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T18:11:55Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T18:11:55Z |
-| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-19T12:28:03Z |
+| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-19T21:27:35Z |
 | lmarena | daily | ok | 423 | 420 | 252 | 2026-12-19T16:01:57Z |
 | lmarena_extra | daily | ok | 595 | 586 | 274 | 2026-12-19T16:02:40Z |
-| lobsters | 6h | ok | 51 | 51 | 0 | 2026-12-19T12:28:03Z |
+| lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-19T21:27:34Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-19T16:02:38Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 479 | 473 | 31 | 2026-12-19T16:01:56Z |
@@ -69,10 +69,19 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|naklecha/caramel-2", "pos": 29}
 - {"kind": "new", "key": "datasets|cyberplayground-bench/cyberplayground", "pos": 41}
 ### hn
-- {"kind": "new", "key": "50961357", "points": 20, "title": "Anthropic Expands Blocks on LLM Research"}
-- {"kind": "new", "key": "50955200", "points": 20, "title": "How we moved 80% of our AI workload to a 4B model"}
+- {"kind": "new", "key": "50965083", "points": 1564, "title": "Anthropic is becoming one of the greatest threats to scientific freedom"}
+- {"kind": "new", "key": "50966598", "points": 1364, "title": "MIT + NO CLAUDE License (MITNC-1.0)"}
+- {"kind": "new", "key": "50964854", "points": 312, "title": "Former employees say OpenAI and Anthropic prioritized winning over safety"}
+- {"kind": "new", "key": "50968602", "points": 147, "title": "It's Time to Declaude"}
+- {"kind": "new", "key": "50967147", "points": 81, "title": "Google releases an open-source tool that reduces coding agent token usage"}
 ### hourly_github_trending
 - {"kind": "new", "key": "heartchameleonneedle/Lossless-Scaling-2026", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
+### lab_blogs
+- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
+- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/", "title": "Gemini Decision 2: A frontier decision model", "lab": "deepmind"}
 ### lmarena
 - {"kind": "moved", "key": "text|Claude Opus 5 (Max)", "from": 8.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}
@@ -85,6 +94,8 @@ Sources ok: 27/27
 - {"kind": "new", "key": "agent_capability|Gemini Helium (xHigh)", "rank": 9}
 - {"kind": "moved", "key": "text_factuality|Gemini 4 Hydrogen (xHigh)", "from": 6, "to": 9}
 - {"kind": "moved", "key": "agent_capability|Claude Fable 5.1 (Max)", "from": 9, "to": 12}
+### lobsters
+- {"kind": "new", "key": "ch8s9i", "score": 1}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.352", "to": "2.1.353"}
 - {"kind": "moved", "key": "ai", "from": "7.1.14", "to": "7.1.15"}
