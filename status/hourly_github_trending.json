@@ -10,21 +10,21 @@
  "changes": [
   {
    "kind": "new",
-   "key": "stefaniaeth2/uncensored-ai-photo-video-generator",
-   "title": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aic"
+   "key": "MURAD135/AgeBloom",
+   "title": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser."
   },
   {
    "kind": "new",
-   "key": "TiElixir/blender-anything",
-   "title": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
+   "key": "web-casa/divemakeup",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-"
   }
  ],
  "extra": {
   "n_new": 2,
-  "rolling_72h": 46
+  "rolling_72h": 48
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T22:41:26Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50403689888"
+ "at_utc": "2026-12-19T01:57:57Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50428545590"
 }

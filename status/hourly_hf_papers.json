@@ -6,30 +6,20 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.22924",
-   "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27739",
-   "title": "BSM Atlas: Forces and Matter Beyond the Standard Model"
-  },
-  {
-   "kind": "new",
-   "key": "2612.28290",
-   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis"
+   "key": "2612.23707",
+   "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 192
+  "n_new": 1,
+  "rolling_72h": 164
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-18T22:41:26Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50403689888"
+ "at_utc": "2026-12-19T01:57:57Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50428545590"
 }

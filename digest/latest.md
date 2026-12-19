@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-18T22:41:26Z
+# a7-feeds digest 2026-12-19T01:57:57Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-18T16:55:32Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-18T16:55:24Z |
 | hn | 6h | ok | 15 | 14 | 10 | 2026-12-18T22:08:32Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-18T22:41:26Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-18T22:41:26Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 3 | 2026-12-18T22:41:26Z |
-| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-18T22:41:26Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T01:57:57Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-19T01:57:57Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 1 | 2026-12-19T01:57:57Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T01:57:57Z |
 | lab_blogs | 6h | ok | 75 | 60 | 20 | 2026-12-18T22:08:34Z |
 | lmarena | daily | ok | 420 | 422 | 67 | 2026-12-18T16:54:42Z |
 | lmarena_extra | daily | ok | 586 | 588 | 204 | 2026-12-18T16:55:34Z |
@@ -72,12 +72,10 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50954030", "points": 100, "title": "Ask HN: What is the point of LICENCE in the AI age?"}
 - {"kind": "new", "key": "50955160", "points": 87, "title": "Major US retailers pull AI chatbot toys after troubling consumer tests"}
 ### hourly_github_trending
-- {"kind": "new", "key": "stefaniaeth2/uncensored-ai-photo-video-generator", "title": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https:
-- {"kind": "new", "key": "TiElixir/blender-anything", "title": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."}
+- {"kind": "new", "key": "MURAD135/AgeBloom", "title": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser."}
+- {"kind": "new", "key": "web-casa/divemakeup", "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.22924", "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning"}
-- {"kind": "new", "key": "2612.27739", "title": "BSM Atlas: Forces and Matter Beyond the Standard Model"}
-- {"kind": "new", "key": "2612.28290", "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis"}
+- {"kind": "new", "key": "2612.23707", "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety"}
 ### lab_blogs
 - {"kind": "new", "key": "https://openai.com/index/human-oversight-of-ai-research", "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research", "lab": "openai"}
 - {"kind": "new", "key": "https://openai.com/index/how-we-built-intelligent-ui", "title": "How we built Intelligent UI in ChatGPT", "lab": "openai"}

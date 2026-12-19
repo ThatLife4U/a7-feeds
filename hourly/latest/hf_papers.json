@@ -1,11 +1,19 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-18 14:41:20 PT",
-  "fetched_at_utc": "2026-12-18T22:41:20Z",
+  "fetched_at_pt": "2026-12-18 17:57:51 PT",
+  "fetched_at_utc": "2026-12-19T01:57:51Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
+    {
+      "id": "2612.23707",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "published_at": "2026-12-14T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "mickelliu",
+      "url": "https://huggingface.co/papers/2612.23707"
+    },
     {
       "id": "2612.22924",
       "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
@@ -26,7 +34,7 @@
       "id": "2612.28290",
       "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "published_at": "2026-12-17T04:52:55.000Z",
-      "upvotes": 6,
+      "upvotes": 8,
       "submitted_by": "siqim311",
       "url": "https://huggingface.co/papers/2612.28290"
     },
@@ -34,7 +42,7 @@
       "id": "2612.29393",
       "title": "Benchmarking Embodied Fluid Intelligence",
       "published_at": "2026-12-17T13:51:00.000Z",
-      "upvotes": 6,
+      "upvotes": 7,
       "submitted_by": "bydeng",
       "url": "https://huggingface.co/papers/2612.29393"
     },
@@ -42,7 +50,7 @@
       "id": "2612.25628",
       "title": "FEAL: The First Exam for Agentic Laboratories",
       "published_at": "2026-12-14T19:00:00.000Z",
-      "upvotes": 12,
+      "upvotes": 23,
       "submitted_by": "renxiong",
       "url": "https://huggingface.co/papers/2612.25628"
     },
@@ -138,7 +146,7 @@
       "id": "2612.23279",
       "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "published_at": "2026-12-13T19:00:00.000Z",
-      "upvotes": 336,
+      "upvotes": 338,
       "submitted_by": "korallll",
       "url": "https://huggingface.co/papers/2612.23279"
     },
@@ -154,7 +162,7 @@
       "id": "2612.28044",
       "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
       "published_at": "2026-12-17T01:55:04.000Z",
-      "upvotes": 7,
+      "upvotes": 8,
       "submitted_by": "JunhaoZhuo",
       "url": "https://huggingface.co/papers/2612.28044"
     },
@@ -178,7 +186,7 @@
       "id": "2612.29446",
       "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
       "published_at": "2026-12-17T13:59:57.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "SLMLAH",
       "url": "https://huggingface.co/papers/2612.29446"
     },
@@ -186,7 +194,7 @@
       "id": "2612.29360",
       "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
       "published_at": "2026-12-17T13:41:32.000Z",
-      "upvotes": 10,
+      "upvotes": 12,
       "submitted_by": "gwkrsrch",
       "url": "https://huggingface.co/papers/2612.29360"
     },
@@ -194,7 +202,7 @@
       "id": "2612.26210",
       "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
       "published_at": "2026-12-16T04:25:33.000Z",
-      "upvotes": 18,
+      "upvotes": 19,
       "submitted_by": "Zuica96",
       "url": "https://huggingface.co/papers/2612.26210"
     },
@@ -298,7 +306,7 @@
       "id": "2612.29253",
       "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
       "published_at": "2026-12-17T12:52:14.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "MichaelErchi",
       "url": "https://huggingface.co/papers/2612.29253"
     },
@@ -314,7 +322,7 @@
       "id": "2612.26425",
       "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
       "published_at": "2026-12-15T19:00:00.000Z",
-      "upvotes": 12,
+      "upvotes": 13,
       "submitted_by": "Capturee",
       "url": "https://huggingface.co/papers/2612.26425"
     },
@@ -397,14 +405,6 @@
       "upvotes": 3,
       "submitted_by": "JustinTX",
       "url": "https://huggingface.co/papers/2612.21511"
-    },
-    {
-      "id": "2612.21694",
-      "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
-      "published_at": "2026-12-14T02:54:28.000Z",
-      "upvotes": 15,
-      "submitted_by": "Orannue",
-      "url": "https://huggingface.co/papers/2612.21694"
     }
   ],
   "error": null,
