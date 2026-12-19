@@ -9,9 +9,9 @@
         {
           "package": {
             "name": "@anthropic-ai/claude-code",
-            "version": "2.1.352",
+            "version": "2.1.353",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.352"
+            "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.353"
           }
         },
         {
@@ -89,9 +89,9 @@
         {
           "package": {
             "name": "agno",
-            "version": "3.3.4",
+            "version": "3.3.5",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/agno@3.3.4"
+            "purl": "pkg:pypi/agno@3.3.5"
           }
         },
         {
@@ -129,17 +129,17 @@
         {
           "package": {
             "name": "crewai",
-            "version": "1.15.52",
+            "version": "1.15.54",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/crewai@1.15.52"
+            "purl": "pkg:pypi/crewai@1.15.54"
           }
         },
         {
           "package": {
             "name": "dspy",
-            "version": "3.5.0",
+            "version": "3.5.1",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/dspy@3.5.0"
+            "purl": "pkg:pypi/dspy@3.5.1"
           }
         },
         {
@@ -851,9 +851,9 @@
         {
           "package": {
             "name": "litellm",
-            "version": "1.114.1",
+            "version": "1.114.2",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/litellm@1.114.1"
+            "purl": "pkg:pypi/litellm@1.114.2"
           }
         },
         {
@@ -867,9 +867,9 @@
         {
           "package": {
             "name": "mcp",
-            "version": "2.3.0",
+            "version": "2.4.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/mcp@2.3.0"
+            "purl": "pkg:pypi/mcp@2.4.0"
           }
         },
         {
@@ -947,9 +947,9 @@
         {
           "package": {
             "name": "pydantic-ai",
-            "version": "2.82.0",
+            "version": "2.83.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/pydantic-ai@2.82.0"
+            "purl": "pkg:pypi/pydantic-ai@2.83.0"
           }
         },
         {
@@ -963,9 +963,9 @@
         {
           "package": {
             "name": "sglang",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/sglang@1.0.0"
+            "purl": "pkg:pypi/sglang@1.0.1"
           }
         },
         {

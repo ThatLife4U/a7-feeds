@@ -34,9 +34,9 @@
   {
    "type": "library",
    "name": "crewai",
-   "version": "1.15.52",
-   "purl": "pkg:pypi/crewai@1.15.52",
-   "bom-ref": "pkg:pypi/crewai@1.15.52"
+   "version": "1.15.54",
+   "purl": "pkg:pypi/crewai@1.15.54",
+   "bom-ref": "pkg:pypi/crewai@1.15.54"
   },
   {
    "type": "library",
@@ -55,9 +55,9 @@
   {
    "type": "library",
    "name": "mcp",
-   "version": "2.3.0",
-   "purl": "pkg:pypi/mcp@2.3.0",
-   "bom-ref": "pkg:pypi/mcp@2.3.0"
+   "version": "2.4.0",
+   "purl": "pkg:pypi/mcp@2.4.0",
+   "bom-ref": "pkg:pypi/mcp@2.4.0"
   },
   {
    "type": "library",
@@ -76,9 +76,9 @@
   {
    "type": "library",
    "name": "pydantic-ai",
-   "version": "2.82.0",
-   "purl": "pkg:pypi/pydantic-ai@2.82.0",
-   "bom-ref": "pkg:pypi/pydantic-ai@2.82.0"
+   "version": "2.83.0",
+   "purl": "pkg:pypi/pydantic-ai@2.83.0",
+   "bom-ref": "pkg:pypi/pydantic-ai@2.83.0"
   },
   {
    "type": "library",
@@ -90,9 +90,9 @@
   {
    "type": "library",
    "name": "agno",
-   "version": "3.3.4",
-   "purl": "pkg:pypi/agno@3.3.4",
-   "bom-ref": "pkg:pypi/agno@3.3.4"
+   "version": "3.3.5",
+   "purl": "pkg:pypi/agno@3.3.5",
+   "bom-ref": "pkg:pypi/agno@3.3.5"
   },
   {
    "type": "library",
@@ -104,9 +104,9 @@
   {
    "type": "library",
    "name": "litellm",
-   "version": "1.114.1",
-   "purl": "pkg:pypi/litellm@1.114.1",
-   "bom-ref": "pkg:pypi/litellm@1.114.1"
+   "version": "1.114.2",
+   "purl": "pkg:pypi/litellm@1.114.2",
+   "bom-ref": "pkg:pypi/litellm@1.114.2"
   },
   {
    "type": "library",
@@ -118,9 +118,9 @@
   {
    "type": "library",
    "name": "sglang",
-   "version": "1.0.0",
-   "purl": "pkg:pypi/sglang@1.0.0",
-   "bom-ref": "pkg:pypi/sglang@1.0.0"
+   "version": "1.0.1",
+   "purl": "pkg:pypi/sglang@1.0.1",
+   "bom-ref": "pkg:pypi/sglang@1.0.1"
   },
   {
    "type": "library",
@@ -167,9 +167,9 @@
   {
    "type": "library",
    "name": "dspy",
-   "version": "3.5.0",
-   "purl": "pkg:pypi/dspy@3.5.0",
-   "bom-ref": "pkg:pypi/dspy@3.5.0"
+   "version": "3.5.1",
+   "purl": "pkg:pypi/dspy@3.5.1",
+   "bom-ref": "pkg:pypi/dspy@3.5.1"
   },
   {
    "type": "library",
@@ -244,9 +244,9 @@
   {
    "type": "library",
    "name": "@anthropic-ai/claude-code",
-   "version": "2.1.352",
-   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.352",
-   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.352"
+   "version": "2.1.353",
+   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
+   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.353"
   },
   {
    "type": "library",
