@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-19T17:16:10Z
+# a7-feeds digest 2026-12-19T18:11:55Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-19T16:02:39Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-19T16:02:33Z |
 | hn | 6h | ok | 15 | 17 | 2 | 2026-12-19T12:28:02Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T13:59:06Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-19T13:59:06Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T13:59:06Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T13:59:06Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T18:11:55Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-19T18:11:55Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T18:11:55Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T18:11:55Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-19T12:28:03Z |
 | lmarena | daily | ok | 423 | 420 | 252 | 2026-12-19T16:01:57Z |
 | lmarena_extra | daily | ok | 595 | 586 | 274 | 2026-12-19T16:02:40Z |
@@ -71,6 +71,8 @@ Sources ok: 27/27
 ### hn
 - {"kind": "new", "key": "50961357", "points": 20, "title": "Anthropic Expands Blocks on LLM Research"}
 - {"kind": "new", "key": "50955200", "points": 20, "title": "How we moved 80% of our AI workload to a 4B model"}
+### hourly_github_trending
+- {"kind": "new", "key": "heartchameleonneedle/Lossless-Scaling-2026", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
 ### lmarena
 - {"kind": "moved", "key": "text|Claude Opus 5 (Max)", "from": 8.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}

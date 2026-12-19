@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-19 05:59:01 PT",
-  "fetched_at_utc": "2026-12-19T13:59:01Z",
+  "fetched_at_pt": "2026-12-19 10:11:50 PT",
+  "fetched_at_utc": "2026-12-19T18:11:50Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -145,21 +145,21 @@
         "id": "2612.28290",
         "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
         "url": "https://huggingface.co/papers/2612.28290",
-        "score": 2.5,
+        "score": 2.55,
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 10
+        "upvotes": 11
       },
       {
         "id": "2612.29446",
         "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
         "url": "https://huggingface.co/papers/2612.29446",
-        "score": 2.3,
+        "score": 2.35,
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 6
+        "upvotes": 7
       },
       {
         "id": "2612.28106",
@@ -223,71 +223,61 @@
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.892,
+        "score": 3.898,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 941
+        "stars": 984
       },
       {
         "id": "hejingzhouai/geminidock",
         "title": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
         "url": "https://github.com/hejingzhouai/geminidock",
-        "score": 3.889,
+        "score": 3.89,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 920
+        "stars": 925
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.073,
+        "score": 3.077,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3776
-      },
-      {
-        "id": "Exploit-Garbage/Plumb",
-        "title": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software \u2014 real deployment, live RCE verification, and full reasoning traces.",
-        "url": "https://github.com/Exploit-Garbage/Plumb",
-        "score": 2.548,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "stars": 865
+        "stars": 3886
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.354,
+        "score": 2.357,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 32579
+        "stars": 33262
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.959,
+        "score": 1.961,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1570
+        "stars": 1597
       },
       {
         "id": "xzx34/PaperDraw",
         "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
         "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.891,
+        "score": 1.893,
         "terms": [
           "harness:harness"
         ],
-        "stars": 932
+        "stars": 945
       },
       {
         "id": "11charts/11charts-app",
@@ -303,7 +293,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1199
+        "stars": 1249
       },
       {
         "id": "IA-pour-adultes/ai-best-video-tool",
@@ -312,6 +302,14 @@
         "score": 0.0,
         "terms": [],
         "stars": 997
+      },
+      {
+        "id": "MURAD135/AgeBloom",
+        "title": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+        "url": "https://github.com/MURAD135/AgeBloom",
+        "score": 0.0,
+        "terms": [],
+        "stars": 956
       }
     ]
   },
