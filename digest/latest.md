@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-19T21:27:35Z
+# a7-feeds digest 2026-12-19T21:58:15Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-19T16:02:39Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-19T16:02:33Z |
 | hn | 6h | ok | 19 | 15 | 14 | 2026-12-19T21:27:33Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T18:11:55Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-19T18:11:55Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T18:11:55Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T18:11:55Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T21:58:15Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-19T21:58:15Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T21:58:15Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T21:58:15Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-19T21:27:35Z |
 | lmarena | daily | ok | 423 | 420 | 252 | 2026-12-19T16:01:57Z |
 | lmarena_extra | daily | ok | 595 | 586 | 274 | 2026-12-19T16:02:40Z |
@@ -75,7 +75,8 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50968602", "points": 147, "title": "It's Time to Declaude"}
 - {"kind": "new", "key": "50967147", "points": 81, "title": "Google releases an open-source tool that reduces coding agent token usage"}
 ### hourly_github_trending
-- {"kind": "new", "key": "heartchameleonneedle/Lossless-Scaling-2026", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
+- {"kind": "new", "key": "the-shop/mitnc", "title": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"}
+- {"kind": "new", "key": "Bndrwe/bob", "title": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender."}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
 - {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}

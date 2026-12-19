@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-19 10:11:50 PT",
-  "fetched_at_utc": "2026-12-19T18:11:50Z",
+  "fetched_at_pt": "2026-12-19 13:58:09 PT",
+  "fetched_at_utc": "2026-12-19T21:58:09Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -129,7 +129,7 @@
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 48
+        "upvotes": 49
       },
       {
         "id": "2612.29238",
@@ -139,17 +139,17 @@
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 57
+        "upvotes": 58
       },
       {
         "id": "2612.28290",
         "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
         "url": "https://huggingface.co/papers/2612.28290",
-        "score": 2.55,
+        "score": 2.6,
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 11
+        "upvotes": 12
       },
       {
         "id": "2612.29446",
@@ -165,11 +165,11 @@
         "id": "2612.28106",
         "title": "DECIDE Benchmark: Decision Evaluation in Calls",
         "url": "https://huggingface.co/papers/2612.28106",
-        "score": 2.15,
+        "score": 2.2,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 3
+        "upvotes": 4
       },
       {
         "id": "2612.29327",
@@ -185,11 +185,11 @@
         "id": "2612.23707",
         "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
         "url": "https://huggingface.co/papers/2612.23707",
-        "score": 2.0,
+        "score": 2.05,
         "terms": [
           "self_improvement:self-play"
         ],
-        "upvotes": 0
+        "upvotes": 1
       },
       {
         "id": "2612.11030",
@@ -223,11 +223,11 @@
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.898,
+        "score": 3.902,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 984
+        "stars": 1014
       },
       {
         "id": "hejingzhouai/geminidock",
@@ -243,41 +243,51 @@
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.077,
+        "score": 3.079,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3886
+        "stars": 3959
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.357,
+        "score": 2.358,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 33262
+        "stars": 33613
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.961,
+        "score": 1.962,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1597
+        "stars": 1614
+      },
+      {
+        "id": "Bndrwe/bob",
+        "title": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+        "url": "https://github.com/Bndrwe/bob",
+        "score": 1.911,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 1086
       },
       {
         "id": "xzx34/PaperDraw",
         "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
         "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.893,
+        "score": 1.894,
         "terms": [
           "harness:harness"
         ],
-        "stars": 945
+        "stars": 952
       },
       {
         "id": "11charts/11charts-app",
@@ -293,7 +303,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1249
+        "stars": 1263
       },
       {
         "id": "IA-pour-adultes/ai-best-video-tool",
@@ -302,14 +312,6 @@
         "score": 0.0,
         "terms": [],
         "stars": 997
-      },
-      {
-        "id": "MURAD135/AgeBloom",
-        "title": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
-        "url": "https://github.com/MURAD135/AgeBloom",
-        "score": 0.0,
-        "terms": [],
-        "stars": 956
       }
     ]
   },
