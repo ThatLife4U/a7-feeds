@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-18 17:57:51 PT",
-  "fetched_at_utc": "2026-12-19T01:57:51Z",
+  "fetched_at_pt": "2026-12-18 23:41:15 PT",
+  "fetched_at_utc": "2026-12-19T07:41:15Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -18,7 +18,7 @@
       "id": "2612.22924",
       "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
       "published_at": "2026-12-14T13:55:40.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "kvuong2711",
       "url": "https://huggingface.co/papers/2612.22924"
     },
@@ -34,7 +34,7 @@
       "id": "2612.28290",
       "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "published_at": "2026-12-17T04:52:55.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "siqim311",
       "url": "https://huggingface.co/papers/2612.28290"
     },
@@ -50,7 +50,7 @@
       "id": "2612.25628",
       "title": "FEAL: The First Exam for Agentic Laboratories",
       "published_at": "2026-12-14T19:00:00.000Z",
-      "upvotes": 23,
+      "upvotes": 40,
       "submitted_by": "renxiong",
       "url": "https://huggingface.co/papers/2612.25628"
     },
@@ -66,7 +66,7 @@
       "id": "2612.28528",
       "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
       "published_at": "2026-12-17T07:24:06.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "lj24",
       "url": "https://huggingface.co/papers/2612.28528"
     },
@@ -98,7 +98,7 @@
       "id": "2612.28817",
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
       "published_at": "2026-12-17T09:40:56.000Z",
-      "upvotes": 69,
+      "upvotes": 73,
       "submitted_by": "IntJudge",
       "url": "https://huggingface.co/papers/2612.28817"
     },
@@ -146,7 +146,7 @@
       "id": "2612.23279",
       "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "published_at": "2026-12-13T19:00:00.000Z",
-      "upvotes": 338,
+      "upvotes": 341,
       "submitted_by": "korallll",
       "url": "https://huggingface.co/papers/2612.23279"
     },
@@ -186,7 +186,7 @@
       "id": "2612.29446",
       "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
       "published_at": "2026-12-17T13:59:57.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "SLMLAH",
       "url": "https://huggingface.co/papers/2612.29446"
     },
@@ -202,7 +202,7 @@
       "id": "2612.26210",
       "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
       "published_at": "2026-12-16T04:25:33.000Z",
-      "upvotes": 19,
+      "upvotes": 20,
       "submitted_by": "Zuica96",
       "url": "https://huggingface.co/papers/2612.26210"
     },
@@ -234,7 +234,7 @@
       "id": "2612.27258",
       "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
       "published_at": "2026-12-16T07:46:14.000Z",
-      "upvotes": 3,
+      "upvotes": 4,
       "submitted_by": "ahykw",
       "url": "https://huggingface.co/papers/2612.27258"
     },
@@ -266,7 +266,7 @@
       "id": "2612.29132",
       "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
       "published_at": "2026-12-17T11:56:37.000Z",
-      "upvotes": 47,
+      "upvotes": 48,
       "submitted_by": "sapphirex",
       "url": "https://huggingface.co/papers/2612.29132"
     },
@@ -274,7 +274,7 @@
       "id": "2612.29005",
       "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
       "published_at": "2026-12-17T10:58:28.000Z",
-      "upvotes": 38,
+      "upvotes": 41,
       "submitted_by": "coderchen01",
       "url": "https://huggingface.co/papers/2612.29005"
     },
@@ -282,7 +282,7 @@
       "id": "2612.29408",
       "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
       "published_at": "2026-12-17T13:54:49.000Z",
-      "upvotes": 38,
+      "upvotes": 41,
       "submitted_by": "Hanoona",
       "url": "https://huggingface.co/papers/2612.29408"
     },
@@ -298,7 +298,7 @@
       "id": "2612.29037",
       "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
       "published_at": "2026-12-17T11:11:43.000Z",
-      "upvotes": 17,
+      "upvotes": 18,
       "submitted_by": "whyu",
       "url": "https://huggingface.co/papers/2612.29037"
     },
@@ -346,7 +346,7 @@
       "id": "2612.28590",
       "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
       "published_at": "2026-12-17T08:00:36.000Z",
-      "upvotes": 21,
+      "upvotes": 22,
       "submitted_by": "Lp256",
       "url": "https://huggingface.co/papers/2612.28590"
     },
@@ -362,7 +362,7 @@
       "id": "2612.29160",
       "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
       "published_at": "2026-12-17T12:08:15.000Z",
-      "upvotes": 61,
+      "upvotes": 63,
       "submitted_by": "lionelyf10",
       "url": "https://huggingface.co/papers/2612.29160"
     },
@@ -378,7 +378,7 @@
       "id": "2612.29142",
       "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
       "published_at": "2026-12-16T19:00:00.000Z",
-      "upvotes": 15,
+      "upvotes": 16,
       "submitted_by": "advaitgupta",
       "url": "https://huggingface.co/papers/2612.29142"
     },
@@ -386,7 +386,7 @@
       "id": "2612.29072",
       "title": "PEAR-Go: Learning to Use Robots Efficiently",
       "published_at": "2026-12-17T11:26:37.000Z",
-      "upvotes": 40,
+      "upvotes": 41,
       "submitted_by": "Zigeng",
       "url": "https://huggingface.co/papers/2612.29072"
     },

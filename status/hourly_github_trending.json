@@ -6,25 +6,20 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "MURAD135/AgeBloom",
-   "title": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser."
-  },
-  {
-   "kind": "new",
-   "key": "web-casa/divemakeup",
-   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-"
+   "key": "IA-pour-adultes/ai-best-video-tool",
+   "title": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Tr"
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 48
+  "n_new": 1,
+  "rolling_72h": 49
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-19T01:57:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50428545590"
+ "at_utc": "2026-12-19T07:41:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50461067970"
 }

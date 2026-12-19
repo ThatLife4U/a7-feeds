@@ -6,20 +6,14 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.23707",
-   "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 1,
+  "n_new": 0,
   "rolling_72h": 164
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-19T01:57:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50428545590"
+ "at_utc": "2026-12-19T07:41:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50461067970"
 }

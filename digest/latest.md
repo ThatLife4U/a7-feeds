@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-19T05:25:30Z
+# a7-feeds digest 2026-12-19T07:41:20Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-18T16:55:32Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-18T16:55:24Z |
 | hn | 6h | ok | 17 | 15 | 5 | 2026-12-19T05:25:28Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T01:57:57Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-19T01:57:57Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 1 | 2026-12-19T01:57:57Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T01:57:57Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T07:41:19Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-19T07:41:19Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T07:41:19Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T07:41:19Z |
 | lab_blogs | 6h | ok | 75 | 75 | 3 | 2026-12-19T05:25:30Z |
 | lmarena | daily | ok | 420 | 422 | 67 | 2026-12-18T16:54:42Z |
 | lmarena_extra | daily | ok | 586 | 588 | 204 | 2026-12-18T16:55:34Z |
@@ -72,10 +72,7 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50957731", "points": 16, "title": "AIs Shouldn't Be Landlords"}
 - {"kind": "new", "key": "50956464", "points": 16, "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'"}
 ### hourly_github_trending
-- {"kind": "new", "key": "MURAD135/AgeBloom", "title": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser."}
-- {"kind": "new", "key": "web-casa/divemakeup", "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-"}
-### hourly_hf_papers
-- {"kind": "new", "key": "2612.23707", "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety"}
+- {"kind": "new", "key": "IA-pour-adultes/ai-best-video-tool", "title": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Tr"}
 ### lab_blogs
 - {"kind": "new", "key": "https://openai.com/business/customer-stories/abundance-wealth-counselors", "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work", "lab": "openai"}
 - {"kind": "new", "key": "https://openai.com/business/customer-stories/qodo", "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens", "lab": "openai"}
