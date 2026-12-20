@@ -342,9 +342,9 @@
   {
    "type": "library",
    "name": "github.com/ollama/ollama",
-   "version": "v0.40.24",
-   "purl": "pkg:golang/github.com/ollama/ollama@v0.40.24",
-   "bom-ref": "pkg:golang/github.com/ollama/ollama@v0.40.24"
+   "version": "v0.40.25",
+   "purl": "pkg:golang/github.com/ollama/ollama@v0.40.25",
+   "bom-ref": "pkg:golang/github.com/ollama/ollama@v0.40.25"
   },
   {
    "type": "library",

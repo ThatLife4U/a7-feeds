@@ -1,7 +1,7 @@
 {
  "schema": "a7-scan-summary-v1",
  "manifest": {
-  "built_utc": "2026-12-19T17:15:18Z",
+  "built_utc": "2026-12-20T17:28:38Z",
   "n_requested": 51,
   "n_resolved": 50,
   "unresolved": [
@@ -21,7 +21,7 @@
    "UNSPECIFIED": 9
   },
   "affected": [
-   "Go:github.com/ollama/ollama@v0.40.24"
+   "Go:github.com/ollama/ollama@v0.40.25"
   ],
   "ids_sample": [
    "GO-2025-3557",

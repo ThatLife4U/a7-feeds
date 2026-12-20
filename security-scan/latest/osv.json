@@ -169,9 +169,9 @@
         {
           "package": {
             "name": "github.com/ollama/ollama",
-            "version": "v0.40.24",
+            "version": "v0.40.25",
             "ecosystem": "Go",
-            "purl": "pkg:golang/github.com/ollama/ollama@v0.40.24"
+            "purl": "pkg:golang/github.com/ollama/ollama@v0.40.25"
           },
           "groups": [
             {
