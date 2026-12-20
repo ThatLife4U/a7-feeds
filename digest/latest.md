@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-20T05:15:32Z
+# a7-feeds digest 2026-12-20T06:00:49Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-19T16:02:39Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-19T16:02:33Z |
 | hn | 6h | ok | 24 | 19 | 10 | 2026-12-20T05:15:31Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T00:40:24Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-20T00:40:24Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T00:40:24Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T00:40:24Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T06:00:48Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-20T06:00:48Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T06:00:48Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T06:00:48Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-20T05:15:32Z |
 | lmarena | daily | ok | 423 | 420 | 252 | 2026-12-19T16:01:57Z |
 | lmarena_extra | daily | ok | 595 | 586 | 274 | 2026-12-19T16:02:40Z |
@@ -74,10 +74,6 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50972876", "points": 125, "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"}
 - {"kind": "new", "key": "50972351", "points": 83, "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ"}
 - {"kind": "new", "key": "50969502", "points": 61, "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right"}
-### hourly_github_trending
-- {"kind": "new", "key": "emberian/swarmholler", "title": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI."}
-- {"kind": "new", "key": "huizhi-ai/AI-IAM", "title": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"}
-- {"kind": "new", "key": "IdentityCop/car-negotiation-skill", "title": ""}
 ### lmarena
 - {"kind": "moved", "key": "text|Claude Opus 5 (Max)", "from": 8.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}

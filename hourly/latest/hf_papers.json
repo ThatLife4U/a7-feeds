@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-19 16:40:19 PT",
-  "fetched_at_utc": "2026-12-20T00:40:19Z",
+  "fetched_at_pt": "2026-12-19 22:00:43 PT",
+  "fetched_at_utc": "2026-12-20T06:00:43Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -58,7 +58,7 @@
       "id": "2612.29367",
       "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
       "published_at": "2026-12-16T19:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 5,
       "submitted_by": "ShuhongZheng",
       "url": "https://huggingface.co/papers/2612.29367"
     },
@@ -82,7 +82,7 @@
       "id": "2612.29445",
       "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
       "published_at": "2026-12-16T19:00:00.000Z",
-      "upvotes": 10,
+      "upvotes": 11,
       "submitted_by": "tahirakazimi77",
       "url": "https://huggingface.co/papers/2612.29445"
     },
@@ -98,7 +98,7 @@
       "id": "2612.28817",
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
       "published_at": "2026-12-17T09:40:56.000Z",
-      "upvotes": 82,
+      "upvotes": 83,
       "submitted_by": "IntJudge",
       "url": "https://huggingface.co/papers/2612.28817"
     },
@@ -146,7 +146,7 @@
       "id": "2612.23279",
       "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "published_at": "2026-12-13T19:00:00.000Z",
-      "upvotes": 77,
+      "upvotes": 78,
       "submitted_by": "korallll",
       "url": "https://huggingface.co/papers/2612.23279"
     },
@@ -266,7 +266,7 @@
       "id": "2612.29132",
       "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
       "published_at": "2026-12-17T11:56:37.000Z",
-      "upvotes": 50,
+      "upvotes": 51,
       "submitted_by": "sapphirex",
       "url": "https://huggingface.co/papers/2612.29132"
     },
@@ -386,7 +386,7 @@
       "id": "2612.29072",
       "title": "PEAR-Go: Learning to Use Robots Efficiently",
       "published_at": "2026-12-17T11:26:37.000Z",
-      "upvotes": 46,
+      "upvotes": 47,
       "submitted_by": "Zigeng",
       "url": "https://huggingface.co/papers/2612.29072"
     },
