@@ -10,48 +10,48 @@
  "changes": [
   {
    "kind": "new",
-   "key": "models|meta-models/Muse-Glimmer-1.5-30B",
-   "pos": 4
+   "key": "models|AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+   "pos": 22
   },
   {
    "kind": "new",
-   "key": "models|unsloth/Muse-Glimmer-1.5-30B-GGUF",
-   "pos": 24
+   "key": "models|unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+   "pos": 25
   },
   {
    "kind": "new",
-   "key": "models|nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "key": "models|GeneralReasoning/Relic-Y2K-20B-Chat",
+   "pos": 26
+  },
+  {
+   "kind": "new",
+   "key": "models|meta-models/Muse-Glimmer-1.5-30B-GGUF",
    "pos": 28
   },
   {
    "kind": "new",
-   "key": "models|naklecha/caramel-2",
-   "pos": 29
+   "key": "datasets|PleIAs/SYNTH-OCR",
+   "pos": 59
   },
   {
    "kind": "new",
-   "key": "datasets|cyberplayground-bench/cyberplayground",
-   "pos": 41
+   "key": "datasets|ILSVRC/imagenet-1k",
+   "pos": 60
   },
   {
    "kind": "new",
-   "key": "spaces|harness-hub/traj-analyser",
-   "pos": 86
+   "key": "spaces|PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
+   "pos": 84
   },
   {
    "kind": "new",
-   "key": "spaces|Pablo2815/H3EROS",
-   "pos": 88
-  },
-  {
-   "kind": "new",
-   "key": "spaces|makes-sense/keyboard",
+   "key": "spaces|webml-community/songpress-studio",
    "pos": 89
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.3,
- "at_utc": "2026-12-19T16:02:33Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
+ "at_utc": "2026-12-20T16:18:26Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50649227685"
 }

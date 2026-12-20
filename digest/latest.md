@@ -1,112 +1,72 @@
-# a7-feeds digest 2026-12-20T12:34:00Z
+# a7-feeds digest 2026-12-20T16:19:36Z
 
 Sources ok: 27/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
-| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-19T16:01:56Z |
-| cisa_kev | daily | ok | 94 | 87 | 10 | 2026-12-19T16:02:41Z |
+| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-20T16:17:58Z |
+| cisa_kev | daily | ok | 93 | 94 | 0 | 2026-12-20T16:18:41Z |
 | epoch_models | weekly | ok | 1104 | 1103 | 1 | 2026-12-15T10:21:51Z |
-| gh_repos | daily | ok | 45 | 45 | 56 | 2026-12-19T16:02:32Z |
-| hf_agent_models | daily | ok | 155 | 153 | 16 | 2026-12-19T16:02:33Z |
-| hf_daily_papers | daily | ok | 100 | 100 | 6 | 2026-12-19T16:02:33Z |
-| hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-19T16:02:39Z |
-| hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-19T16:02:33Z |
+| gh_repos | daily | ok | 45 | 45 | 47 | 2026-12-20T16:18:26Z |
+| hf_agent_models | daily | ok | 156 | 155 | 19 | 2026-12-20T16:18:26Z |
+| hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-20T16:18:26Z |
+| hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-20T16:18:32Z |
+| hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-20T16:18:26Z |
 | hn | 6h | ok | 25 | 24 | 1 | 2026-12-20T12:33:59Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T11:54:59Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-20T11:54:59Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T11:54:59Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T11:54:59Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-20T12:34:00Z |
-| lmarena | daily | ok | 423 | 420 | 252 | 2026-12-19T16:01:57Z |
-| lmarena_extra | daily | ok | 595 | 586 | 274 | 2026-12-19T16:02:40Z |
+| lmarena | daily | ok | 423 | 423 | 0 | 2026-12-20T16:17:59Z |
+| lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-20T16:18:41Z |
 | lobsters | 6h | ok | 51 | 51 | 0 | 2026-12-20T12:34:00Z |
-| npm | daily | ok | 14 | 14 | 3 | 2026-12-19T16:02:38Z |
+| npm | daily | ok | 14 | 14 | 0 | 2026-12-20T16:18:31Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
-| openrouter | daily | ok | 479 | 473 | 31 | 2026-12-19T16:01:56Z |
-| pypi | daily | ok | 27 | 27 | 9 | 2026-12-19T16:02:36Z |
-| rsi_arxiv | daily | ok | 176 | 176 | 0 | 2026-12-19T16:03:27Z |
-| rsi_benchmarks | daily | ok | 65 | 65 | 0 | 2026-12-19T16:03:39Z |
-| rsi_repos | daily | ok | 15 | 15 | 5 | 2026-12-19T16:03:39Z |
+| openrouter | daily | ok | 479 | 479 | 11 | 2026-12-20T16:17:58Z |
+| pypi | daily | ok | 27 | 27 | 0 | 2026-12-20T16:18:29Z |
+| rsi_arxiv | daily | ok | 176 | 176 | 0 | 2026-12-20T16:19:27Z |
+| rsi_benchmarks | daily | ok | 65 | 65 | 0 | 2026-12-20T16:19:36Z |
+| rsi_repos | daily | ok | 15 | 15 | 2 | 2026-12-20T16:19:36Z |
 | s2_citations | weekly | ok | 54 | 62 | 19 | 2026-12-15T10:21:51Z |
 | security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-19T17:16:10Z |
-| swebench | daily | ok | 323 | 323 | 0 | 2026-12-19T16:01:56Z |
+| swebench | daily | ok | 323 | 323 | 0 | 2026-12-20T16:17:58Z |
 
 ## Top changes
-### cisa_kev
-- {"kind": "kev_added", "key": "CVE-2026-152070", "vendor": "Acronis", "product": "Acronis Backup", "added": "2026-12-18"}
-- {"kind": "kev_added", "key": "CVE-2026-152079", "vendor": "Acronis", "product": "Acronis Backup", "added": "2026-12-18"}
-- {"kind": "kev_added", "key": "CVE-2026-146888", "vendor": "Mitel", "product": "MiCollab", "added": "2026-12-18"}
-- {"kind": "kev_added", "key": "CVE-2026-146879", "vendor": "Mitel", "product": "MiCollab", "added": "2026-12-18"}
-- {"kind": "kev_added", "key": "CVE-2026-146868", "vendor": "Mitel", "product": "MiCollab and MiVoice", "added": "2026-12-18"}
 ### epoch_models
 - {"kind": "new", "key": "Beam 1.0|Reflection", "train_flop": "3.2844e+24"}
 ### gh_repos
-- {"kind": "release", "key": "crewAIInc/crewAI", "from": "1.15.52", "to": "1.15.54"}
-- {"kind": "release", "key": "All-Hands-AI/OpenHands", "from": "v1.55.0", "to": "v1.57.0"}
-- {"kind": "release", "key": "SWE-agent/mini-swe-agent", "from": "v2.4.6", "to": "v3.1.0"}
-- {"kind": "release", "key": "stanfordnlp/dspy", "from": "3.5.0", "to": "3.5.1"}
-- {"kind": "release", "key": "modelcontextprotocol/python-sdk", "from": "v2.3.0", "to": "v2.4.0"}
+- {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13518", "to": "b13548"}
+- {"kind": "release", "key": "ollama/ollama", "from": "v0.40.25-rc0", "to": "v0.40.25"}
+- {"kind": "release", "key": "pydantic/pydantic-ai", "from": "v2.83.0", "to": "clai2-bleeding"}
+- {"kind": "release", "key": "sst/opencode", "from": "v2.6.4", "to": "v2.6.6"}
+- {"kind": "stars", "key": "sst/opencode", "delta": 275, "stars": 234715}
 ### hf_agent_models
-- {"kind": "new", "key": "agentlime8824/limegate-relay", "created": "2026-12-19T11:53:30.000Z"}
-- {"kind": "new", "key": "imonetizeitbd/brain-hacker-agentic-3b", "created": "2026-12-19T11:27:04.000Z"}
-- {"kind": "new", "key": "RWKV-Agent-Lab/RWKV-Duplex-OpenSource", "created": "2026-12-19T11:18:05.000Z"}
-- {"kind": "new", "key": "tynel/Agents-A1-4B", "created": "2026-12-19T09:35:29.000Z"}
-- {"kind": "new", "key": "waitoumiu/BioInteract-Qwen3-8B-Agent", "created": "2026-12-19T08:07:40.000Z"}
-### hf_daily_papers
-- {"kind": "new", "key": "2612.23707", "upvotes": 0}
-- {"kind": "new", "key": "2612.22924", "upvotes": 3}
-- {"kind": "new", "key": "2612.27739", "upvotes": 1}
-- {"kind": "new", "key": "2612.28290", "upvotes": 10}
-- {"kind": "new", "key": "2612.29393", "upvotes": 8}
-### hf_lab_models
-- {"kind": "new", "key": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B", "created": "2026-12-18T05:31:50.000Z", "lab": "nvidia"}
-- {"kind": "new", "key": "allenai/Olmo-Research-Preview-72B-A4B-Base", "created": "2026-12-15T00:58:46.000Z", "lab": "allenai"}
+- {"kind": "new", "key": "mradermacher/brain-hacker-agentic-3b-GGUF", "created": "2026-12-20T15:44:31.000Z"}
+- {"kind": "new", "key": "vednig/adaption_agentic_cyber_defense", "created": "2026-12-20T12:56:46.000Z"}
+- {"kind": "new", "key": "orthia/qwen2.5-5.15b-rag-agent", "created": "2026-12-20T09:42:35.000Z"}
+- {"kind": "new", "key": "Sandpinn06/adaption_ai_agent_failure_diagnosis", "created": "2026-12-20T08:52:13.000Z"}
+- {"kind": "new", "key": "Enaas/hlo-s2-agent-mt5", "created": "2026-12-20T07:29:02.000Z"}
 ### hf_trending
-- {"kind": "new", "key": "models|meta-models/Muse-Glimmer-1.5-30B", "pos": 4}
-- {"kind": "new", "key": "models|unsloth/Muse-Glimmer-1.5-30B-GGUF", "pos": 24}
-- {"kind": "new", "key": "models|nvidia/Nemotron-Labs-Cascade-3-30B-A3B", "pos": 28}
-- {"kind": "new", "key": "models|naklecha/caramel-2", "pos": 29}
-- {"kind": "new", "key": "datasets|cyberplayground-bench/cyberplayground", "pos": 41}
+- {"kind": "new", "key": "models|AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF", "pos": 22}
+- {"kind": "new", "key": "models|unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF", "pos": 25}
+- {"kind": "new", "key": "models|GeneralReasoning/Relic-Y2K-20B-Chat", "pos": 26}
+- {"kind": "new", "key": "models|meta-models/Muse-Glimmer-1.5-30B-GGUF", "pos": 28}
+- {"kind": "new", "key": "datasets|PleIAs/SYNTH-OCR", "pos": 59}
 ### hn
 - {"kind": "new", "key": "50973966", "points": 29, "title": "Claude Sabotaged Latest Strata Release"}
 ### hourly_github_trending
 - {"kind": "new", "key": "khanhduytran0/3uFPSync", "title": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"}
 - {"kind": "new", "key": "xuliang2024/lowb", "title": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API "}
-### lmarena
-- {"kind": "moved", "key": "text|Claude Opus 5 (Max)", "from": 8.0, "to": 7.0}
-- {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}
-- {"kind": "new", "key": "text|Gemini Helium (xHigh)", "rank": 10.0}
-- {"kind": "moved", "key": "text|Claude Opus 5 (High)", "from": 10.0, "to": 11.0}
-- {"kind": "moved", "key": "text|Claude Opus 4.6 (High)", "from": 11.0, "to": 12.0}
-### lmarena_extra
-- {"kind": "new", "key": "text_factuality|Gemini Helium (xHigh)", "rank": 5}
-- {"kind": "new", "key": "agent_task_outcome|Gemini Helium (xHigh)", "rank": 7}
-- {"kind": "new", "key": "agent_capability|Gemini Helium (xHigh)", "rank": 9}
-- {"kind": "moved", "key": "text_factuality|Gemini 4 Hydrogen (xHigh)", "from": 6, "to": 9}
-- {"kind": "moved", "key": "agent_capability|Claude Fable 5.1 (Max)", "from": 9, "to": 12}
-### npm
-- {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.352", "to": "2.1.353"}
-- {"kind": "moved", "key": "ai", "from": "7.1.14", "to": "7.1.15"}
-- {"kind": "moved", "key": "fastmcp", "from": "4.30.37", "to": "4.30.39"}
 ### openrouter
-- {"kind": "new", "key": "prime-intellect/intellect-4", "price": "0.0000001/0.0000004"}
-- {"kind": "new", "key": "prime-intellect/intellect-4:free", "price": "0/0"}
-- {"kind": "new", "key": "meta/muse-glimmer-1.5", "price": "0.0000003/0.0000012"}
-- {"kind": "new", "key": "~google/gemini-helium-latest", "price": "0.0000015/0.0000075"}
-- {"kind": "new", "key": "google/gemini-helium:batch", "price": "0.00000075/0.00000375"}
-### pypi
-- {"kind": "moved", "key": "crewai", "from": "1.15.52", "to": "1.15.54"}
-- {"kind": "moved", "key": "dspy", "from": "3.5.0", "to": "3.5.1"}
-- {"kind": "moved", "key": "mcp", "from": "2.3.0", "to": "2.4.0"}
-- {"kind": "moved", "key": "openai-agents", "from": "0.27.0", "to": "0.28.0"}
-- {"kind": "moved", "key": "pydantic-ai", "from": "2.82.0", "to": "2.83.0"}
+- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.00000015/0.0000006", "to": "0.000000034/0.0000006"}
+- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214:batch", "from": "0.00000005/0.00000015", "to": "0.000000045/0.0000002"}
+- {"kind": "price_change", "key": "amazon/ergo-1.0", "from": "0.00000078/0.00000234", "to": "0.000001/0.000003"}
+- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1017", "from": "0.0000001/0.0000004", "to": "0.000000098/0.000000294"}
+- {"kind": "price_change", "key": "~deepseek/deepseek-flash-latest", "from": "0.00000015/0.0000006", "to": "0.000000034/0.0000006"}
 ### rsi_repos
-- {"kind": "release", "key": "All-Hands-AI/OpenHands", "from": "v1.55.0", "to": "v1.57.0"}
-- {"kind": "release", "key": "SWE-agent/mini-swe-agent", "from": "v2.4.6", "to": "v3.1.0"}
-- {"kind": "pushed", "key": "codelion/openevolve", "at": "2026-12-19T13:38:59Z"}
-- {"kind": "pushed", "key": "All-Hands-AI/OpenHands", "at": "2026-12-19T12:02:33Z"}
-- {"kind": "pushed", "key": "SWE-agent/mini-swe-agent", "at": "2026-12-18T22:49:47Z"}
+- {"kind": "pushed", "key": "codelion/openevolve", "at": "2026-12-20T14:54:24Z"}
+- {"kind": "pushed", "key": "All-Hands-AI/OpenHands", "at": "2026-12-20T14:14:44Z"}
 ### s2_citations
 - {"kind": "citations", "key": "2303.11366", "delta": 141, "to": 7448}
 - {"kind": "citations", "key": "2310.06770", "delta": 127, "to": 5496}

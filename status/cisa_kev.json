@@ -2,83 +2,12 @@
  "source": "cisa_kev",
  "cadence": "daily",
  "status": "ok",
- "n": 94,
- "prev_n": 87,
+ "n": 93,
+ "prev_n": 94,
  "error": null,
  "first_run": false,
- "n_changes": 10,
- "changes": [
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-152070",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "added": "2026-12-18"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-152079",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "added": "2026-12-18"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-146888",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "added": "2026-12-18"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-146879",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "added": "2026-12-18"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-146868",
-   "vendor": "Mitel",
-   "product": "MiCollab and MiVoice",
-   "added": "2026-12-18"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-146859",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "added": "2026-12-18"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-146857",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "added": "2026-12-18"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-155117",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "added": "2026-12-18"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-155111",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "added": "2026-12-18"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-155112",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "added": "2026-12-18"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "catalog_total": 1861,
   "catalog_version": "2026.12.18",
@@ -113,7 +42,7 @@
   ]
  },
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-19T16:02:41Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
+ "secs": 0.4,
+ "at_utc": "2026-12-20T16:18:41Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50649227685"
 }

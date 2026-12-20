@@ -6,44 +6,27 @@
  "prev_n": 15,
  "error": null,
  "first_run": false,
- "n_changes": 5,
+ "n_changes": 2,
  "changes": [
-  {
-   "kind": "release",
-   "key": "All-Hands-AI/OpenHands",
-   "from": "v1.55.0",
-   "to": "v1.57.0"
-  },
-  {
-   "kind": "release",
-   "key": "SWE-agent/mini-swe-agent",
-   "from": "v2.4.6",
-   "to": "v3.1.0"
-  },
   {
    "kind": "pushed",
    "key": "codelion/openevolve",
-   "at": "2026-12-19T13:38:59Z"
+   "at": "2026-12-20T14:54:24Z"
   },
   {
    "kind": "pushed",
    "key": "All-Hands-AI/OpenHands",
-   "at": "2026-12-19T12:02:33Z"
-  },
-  {
-   "kind": "pushed",
-   "key": "SWE-agent/mini-swe-agent",
-   "at": "2026-12-18T22:49:47Z"
+   "at": "2026-12-20T14:14:44Z"
   }
  ],
  "extra": {
   "most_recent_push": [
    [
-    "2026-12-19T13:38:59Z",
+    "2026-12-20T14:54:24Z",
     "algorithmicsuperintelligence/openevolve"
    ],
    [
-    "2026-12-19T12:02:33Z",
+    "2026-12-20T14:14:44Z",
     "OpenHands/OpenHands"
    ],
    [
@@ -62,7 +45,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 11.4,
- "at_utc": "2026-12-19T16:03:39Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
+ "secs": 8.5,
+ "at_utc": "2026-12-20T16:19:36Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50649227685"
 }

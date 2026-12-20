@@ -3,94 +3,11 @@
  "cadence": "daily",
  "status": "ok",
  "n": 595,
- "prev_n": 586,
+ "prev_n": 595,
  "error": null,
  "first_run": false,
- "n_changes": 274,
- "changes": [
-  {
-   "kind": "new",
-   "key": "text_factuality|Gemini Helium (xHigh)",
-   "rank": 5
-  },
-  {
-   "kind": "new",
-   "key": "agent_task_outcome|Gemini Helium (xHigh)",
-   "rank": 7
-  },
-  {
-   "kind": "new",
-   "key": "agent_capability|Gemini Helium (xHigh)",
-   "rank": 9
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Gemini 4 Hydrogen (xHigh)",
-   "from": 6,
-   "to": 9
-  },
-  {
-   "kind": "moved",
-   "key": "agent_capability|Claude Fable 5.1 (Max)",
-   "from": 9,
-   "to": 12
-  },
-  {
-   "kind": "moved",
-   "key": "agent_task_outcome|Claude Fable 5.1 (Max)",
-   "from": 11,
-   "to": 14
-  },
-  {
-   "kind": "new",
-   "key": "agent_tool_efficiency|Mistral 5 Flash (max)",
-   "rank": 22
-  },
-  {
-   "kind": "new",
-   "key": "agent_tool_efficiency|Mistral 5 Nano (max)",
-   "rank": 24
-  },
-  {
-   "kind": "new",
-   "key": "agent_capability|Mistral 5 Flash (max)",
-   "rank": 26
-  },
-  {
-   "kind": "new",
-   "key": "agent_tool_efficiency|Gemini Helium (xHigh)",
-   "rank": 26
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|DeepSeek-V4.1-Flash-20261214 (Max)",
-   "from": 24,
-   "to": 27
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|Kimi K3.1 Pro (Max)",
-   "from": 25,
-   "to": 28
-  },
-  {
-   "kind": "new",
-   "key": "agent_task_outcome|Mistral 5 Flash (max)",
-   "rank": 28
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|Muse Ember 1.0 (Max)",
-   "from": 26,
-   "to": 29
-  },
-  {
-   "kind": "moved",
-   "key": "agent_tool_efficiency|Muse Wonder (Max)",
-   "from": 27,
-   "to": 30
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "top3": {
    "agent_capability": [
@@ -137,7 +54,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 1.4,
- "at_utc": "2026-12-19T16:02:40Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50508377610"
+ "secs": 8.5,
+ "at_utc": "2026-12-20T16:18:41Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50649227685"
 }
