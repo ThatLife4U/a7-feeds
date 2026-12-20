@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-20T17:29:19Z
+# a7-feeds digest 2026-12-20T21:23:30Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-20T16:18:32Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-20T16:18:26Z |
 | hn | 6h | ok | 25 | 24 | 1 | 2026-12-20T12:33:59Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T17:07:20Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-20T17:07:20Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T17:07:20Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T17:07:20Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T21:23:30Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-20T21:23:30Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T21:23:30Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T21:23:30Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-20T12:34:00Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-20T16:17:59Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-20T16:18:41Z |
@@ -56,7 +56,8 @@ Sources ok: 27/27
 ### hn
 - {"kind": "new", "key": "50973966", "points": 29, "title": "Claude Sabotaged Latest Strata Release"}
 ### hourly_github_trending
-- {"kind": "new", "key": "RitOnchain/opentick", "title": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no"}
+- {"kind": "new", "key": "ChipBeeRegister/Lossless-Scaling-2026", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
+- {"kind": "new", "key": "rustyardorg/rustyard", "title": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry."}
 ### openrouter
 - {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.00000015/0.0000006", "to": "0.000000034/0.0000006"}
 - {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214:batch", "from": "0.00000005/0.00000015", "to": "0.000000045/0.0000002"}

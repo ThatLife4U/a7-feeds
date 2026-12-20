@@ -112,27 +112,27 @@
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 58
+        "upvotes": 59
       },
       {
         "id": "2612.28290",
         "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
         "url": "https://huggingface.co/papers/2612.28290",
-        "score": 2.6,
+        "score": 2.65,
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 12
+        "upvotes": 13
       },
       {
         "id": "2612.29446",
         "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
         "url": "https://huggingface.co/papers/2612.29446",
-        "score": 2.35,
+        "score": 2.4,
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 7
+        "upvotes": 8
       },
       {
         "id": "2612.28106",
@@ -148,31 +148,31 @@
         "id": "2612.29327",
         "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
         "url": "https://huggingface.co/papers/2612.29327",
-        "score": 2.15,
+        "score": 2.2,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 3
+        "upvotes": 4
       },
       {
         "id": "2612.23707",
         "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
         "url": "https://huggingface.co/papers/2612.23707",
-        "score": 2.05,
+        "score": 2.1,
         "terms": [
           "self_improvement:self-play"
         ],
-        "upvotes": 1
+        "upvotes": 2
       },
       {
         "id": "2612.11030",
         "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
         "url": "https://huggingface.co/papers/2612.11030",
-        "score": 1.817,
+        "score": 1.867,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 3
+        "upvotes": 4
       },
       {
         "id": "2612.09051",
@@ -196,61 +196,61 @@
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.92,
+        "score": 3.921,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1161
+        "stars": 1173
+      },
+      {
+        "id": "rustyardorg/rustyard",
+        "title": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+        "url": "https://github.com/rustyardorg/rustyard",
+        "score": 3.884,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 882
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.092,
+        "score": 3.095,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 4359
-      },
-      {
-        "id": "huizhi-ai/AI-IAM",
-        "title": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-        "url": "https://github.com/huizhi-ai/AI-IAM",
-        "score": 2.88,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 856
+        "stars": 4458
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.365,
+        "score": 2.367,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 35608
+        "stars": 35925
       },
       {
         "id": "Bndrwe/bob",
         "title": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.003,
+        "score": 2.009,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2196
+        "stars": 2312
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.971,
+        "score": 1.974,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1728
+        "stars": 1758
       },
       {
         "id": "xzx34/PaperDraw",
@@ -260,7 +260,7 @@
         "terms": [
           "harness:harness"
         ],
-        "stars": 985
+        "stars": 987
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -268,7 +268,15 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1413
+        "stars": 1427
+      },
+      {
+        "id": "ChipBeeRegister/Lossless-Scaling-2026",
+        "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1317
       },
       {
         "id": "IA-pour-adultes/ai-best-video-tool",
@@ -277,14 +285,6 @@
         "score": 0.0,
         "terms": [],
         "stars": 1241
-      },
-      {
-        "id": "MURAD135/AgeBloom",
-        "title": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
-        "url": "https://github.com/MURAD135/AgeBloom",
-        "score": 0.0,
-        "terms": [],
-        "stars": 957
       }
     ]
   },
