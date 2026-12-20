@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-20T11:54:59Z
+# a7-feeds digest 2026-12-20T12:34:00Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 6 | 2026-12-19T16:02:33Z |
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-19T16:02:39Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-19T16:02:33Z |
-| hn | 6h | ok | 24 | 19 | 10 | 2026-12-20T05:15:31Z |
+| hn | 6h | ok | 25 | 24 | 1 | 2026-12-20T12:33:59Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T11:54:59Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-20T11:54:59Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T11:54:59Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T11:54:59Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-20T05:15:32Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-20T12:34:00Z |
 | lmarena | daily | ok | 423 | 420 | 252 | 2026-12-19T16:01:57Z |
 | lmarena_extra | daily | ok | 595 | 586 | 274 | 2026-12-19T16:02:40Z |
-| lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-20T05:15:31Z |
+| lobsters | 6h | ok | 51 | 51 | 0 | 2026-12-20T12:34:00Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-19T16:02:38Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 479 | 473 | 31 | 2026-12-19T16:01:56Z |
@@ -69,11 +69,7 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|naklecha/caramel-2", "pos": 29}
 - {"kind": "new", "key": "datasets|cyberplayground-bench/cyberplayground", "pos": 41}
 ### hn
-- {"kind": "new", "key": "50971112", "points": 590, "title": "Don't pay Claude API rates"}
-- {"kind": "new", "key": "50970379", "points": 245, "title": "Cancel Claude and Keep AI Research Open"}
-- {"kind": "new", "key": "50972876", "points": 125, "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"}
-- {"kind": "new", "key": "50972351", "points": 83, "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ"}
-- {"kind": "new", "key": "50969502", "points": 61, "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right"}
+- {"kind": "new", "key": "50973966", "points": 29, "title": "Claude Sabotaged Latest Strata Release"}
 ### hourly_github_trending
 - {"kind": "new", "key": "khanhduytran0/3uFPSync", "title": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"}
 - {"kind": "new", "key": "xuliang2024/lowb", "title": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API "}
@@ -89,8 +85,6 @@ Sources ok: 27/27
 - {"kind": "new", "key": "agent_capability|Gemini Helium (xHigh)", "rank": 9}
 - {"kind": "moved", "key": "text_factuality|Gemini 4 Hydrogen (xHigh)", "from": 6, "to": 9}
 - {"kind": "moved", "key": "agent_capability|Claude Fable 5.1 (Max)", "from": 9, "to": 12}
-### lobsters
-- {"kind": "new", "key": "4ipnyn", "score": 4}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.352", "to": "2.1.353"}
 - {"kind": "moved", "key": "ai", "from": "7.1.14", "to": "7.1.15"}

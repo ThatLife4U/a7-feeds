@@ -6,17 +6,11 @@
  "prev_n": 51,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "new",
-   "key": "4ipnyn",
-   "score": 4
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {},
  "regressed": false,
  "secs": 0.5,
- "at_utc": "2026-12-20T05:15:31Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50584948374"
+ "at_utc": "2026-12-20T12:34:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50625718260"
 }

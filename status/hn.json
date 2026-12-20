@@ -2,76 +2,22 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 24,
- "prev_n": 19,
+ "n": 25,
+ "prev_n": 24,
  "error": null,
  "first_run": false,
- "n_changes": 10,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "50971112",
-   "points": 590,
-   "title": "Don't pay Claude API rates"
-  },
-  {
-   "kind": "new",
-   "key": "50970379",
-   "points": 245,
-   "title": "Cancel Claude and Keep AI Research Open"
-  },
-  {
-   "kind": "new",
-   "key": "50972876",
-   "points": 125,
-   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
-  },
-  {
-   "kind": "new",
-   "key": "50972351",
-   "points": 83,
-   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ"
-  },
-  {
-   "kind": "new",
-   "key": "50969502",
-   "points": 61,
-   "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right"
-  },
-  {
-   "kind": "new",
-   "key": "50970919",
-   "points": 47,
-   "title": "SSHush – a policy-aware SSH agent"
-  },
-  {
-   "kind": "new",
-   "key": "50970628",
-   "points": 18,
-   "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly"
-  },
-  {
-   "kind": "new",
-   "key": "50967756",
-   "points": 18,
-   "title": "HSBC blocks customers from linking AI tools to accounts"
-  },
-  {
-   "kind": "new",
-   "key": "50970720",
-   "points": 17,
-   "title": "Improve HN: Hide all AI-related posts (including this one)"
-  },
-  {
-   "kind": "new",
-   "key": "50968618",
-   "points": 16,
-   "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]"
+   "key": "50973966",
+   "points": 29,
+   "title": "Claude Sabotaged Latest Strata Release"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 1.0,
- "at_utc": "2026-12-20T05:15:31Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50584948374"
+ "secs": 0.3,
+ "at_utc": "2026-12-20T12:33:59Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50625718260"
 }
