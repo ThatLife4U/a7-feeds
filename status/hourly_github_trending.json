@@ -6,25 +6,20 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "khanhduytran0/3uFPSync",
-   "title": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
-  },
-  {
-   "kind": "new",
-   "key": "xuliang2024/lowb",
-   "title": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API "
+   "key": "RitOnchain/opentick",
+   "title": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no"
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 49
+  "n_new": 1,
+  "rolling_72h": 50
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-20T11:54:59Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50621735900"
+ "at_utc": "2026-12-20T17:07:20Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50654519583"
 }

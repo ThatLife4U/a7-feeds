@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-20T16:19:36Z
+# a7-feeds digest 2026-12-20T17:07:20Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-20T16:18:32Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-20T16:18:26Z |
 | hn | 6h | ok | 25 | 24 | 1 | 2026-12-20T12:33:59Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T11:54:59Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-20T11:54:59Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T11:54:59Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T11:54:59Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T17:07:20Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-20T17:07:20Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T17:07:20Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T17:07:20Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-20T12:34:00Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-20T16:17:59Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-20T16:18:41Z |
@@ -56,8 +56,7 @@ Sources ok: 27/27
 ### hn
 - {"kind": "new", "key": "50973966", "points": 29, "title": "Claude Sabotaged Latest Strata Release"}
 ### hourly_github_trending
-- {"kind": "new", "key": "khanhduytran0/3uFPSync", "title": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"}
-- {"kind": "new", "key": "xuliang2024/lowb", "title": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API "}
+- {"kind": "new", "key": "RitOnchain/opentick", "title": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no"}
 ### openrouter
 - {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.00000015/0.0000006", "to": "0.000000034/0.0000006"}
 - {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214:batch", "from": "0.00000005/0.00000015", "to": "0.000000045/0.0000002"}
