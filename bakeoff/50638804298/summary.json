@@ -1,0 +1,283 @@
+{
+ "schema": "a7-model-bakeoff-summary-v1",
+ "run_id": "50638804298",
+ "run_url": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50638804298",
+ "at_utc": "2026-12-20T15:19:12Z",
+ "n_models": 7,
+ "quality_rule": "mean of available components (gsm8k accuracy, ifeval prompt strict, json correct, tool-call accuracy); missing components listed in quality_missing, never scored 0",
+ "models": [
+  {
+   "name": "ctrl-gemma4-e4b",
+   "hf_repo": "ggml-org/gemma-4-E4B-it-GGUF",
+   "file": "gemma-4-E4B-it-Q4_0.gguf",
+   "file_gb": 4.59,
+   "gen_tok_s": 10.1,
+   "prompt_tok_s": 60.22,
+   "gsm8k": {
+    "match.accuracy": 0.7916666666666666,
+    "match.stderr": 0.0846811296559438
+   },
+   "gsm8k_n": 24,
+   "ifeval": {
+    "instruction_following.prompt_strict_acc": 0.7916666666666666,
+    "instruction_following.prompt_strict_stderr": 0.08468112965594381,
+    "instruction_following.prompt_loose_acc": 0.7916666666666666,
+    "instruction_following.prompt_loose_stderr": 0.08468112965594381,
+    "instruction_following.inst_strict_acc": 0.8611111111111112,
+    "instruction_following.inst_strict_stderr": 0.05511770561207105,
+    "instruction_following.inst_loose_acc": 0.8611111111111112,
+    "instruction_following.inst_loose_stderr": 0.05511770561207105,
+    "instruction_following.final_acc": 0.826388888888889,
+    "instruction_following.final_stderr": 0.0836333278850636
+   },
+   "ifeval_n": 24,
+   "json_correct": 30,
+   "json_n": 30,
+   "tool_correct": 24,
+   "tool_n": 24,
+   "quality": 0.9306,
+   "quality_missing": [
+    "gsm8k_accuracy"
+   ],
+   "total_seconds": 1769.3,
+   "billed_minutes_est": 30,
+   "quality_per_runner_minute": 0.03102,
+   "rss_peak_gb": 7.88,
+   "errors": {}
+  },
+  {
+   "name": "ctrl-qwen35-4b",
+   "hf_repo": "unsloth/Qwen3.5-4B-GGUF",
+   "file": "Qwen3.5-4B-Q4_K_M.gguf",
+   "file_gb": 2.74,
+   "gen_tok_s": 10.15,
+   "prompt_tok_s": 26.48,
+   "gsm8k": {
+    "match.accuracy": 0.9583333333333334,
+    "match.stderr": 0.04166666666666667
+   },
+   "gsm8k_n": 24,
+   "ifeval": {
+    "instruction_following.prompt_strict_acc": 0.8333333333333334,
+    "instruction_following.prompt_strict_stderr": 0.07770873402002616,
+    "instruction_following.prompt_loose_acc": 0.8333333333333334,
+    "instruction_following.prompt_loose_stderr": 0.07770873402002616,
+    "instruction_following.inst_strict_acc": 0.8888888888888888,
+    "instruction_following.inst_strict_stderr": 0.04760626569756678,
+    "instruction_following.inst_loose_acc": 0.8888888888888888,
+    "instruction_following.inst_loose_stderr": 0.04760626569756678,
+    "instruction_following.final_acc": 0.861111111111111,
+    "instruction_following.final_stderr": 0.08369598136039036
+   },
+   "ifeval_n": 24,
+   "json_correct": 30,
+   "json_n": 30,
+   "tool_correct": 24,
+   "tool_n": 24,
+   "quality": 0.9444,
+   "quality_missing": [
+    "gsm8k_accuracy"
+   ],
+   "total_seconds": 2237.1,
+   "billed_minutes_est": 38,
+   "quality_per_runner_minute": 0.02485,
+   "rss_peak_gb": 10.72,
+   "errors": {}
+  },
+  {
+   "name": "nemotron-mini-4b",
+   "hf_repo": "bartowski/Nemotron-Mini-4B-Instruct-GGUF",
+   "file": "Nemotron-Mini-4B-Instruct-Q4_K_M.gguf",
+   "file_gb": 2.7,
+   "gen_tok_s": 18.31,
+   "prompt_tok_s": 113.96,
+   "gsm8k": {
+    "match.accuracy": 0.5,
+    "match.stderr": 0.1042572070285374
+   },
+   "gsm8k_n": 24,
+   "ifeval": {
+    "instruction_following.prompt_strict_acc": 0.5416666666666666,
+    "instruction_following.prompt_strict_stderr": 0.10389457216622949,
+    "instruction_following.prompt_loose_acc": 0.5416666666666666,
+    "instruction_following.prompt_loose_stderr": 0.10389457216622949,
+    "instruction_following.inst_strict_acc": 0.4722222222222222,
+    "instruction_following.inst_strict_stderr": 0.1025084966665166,
+    "instruction_following.inst_loose_acc": 0.5,
+    "instruction_following.inst_loose_stderr": 0.09622504486493762,
+    "instruction_following.final_acc": 0.5138888888888888,
+    "instruction_following.final_stderr": 0.11396381547469331
+   },
+   "ifeval_n": 24,
+   "json_correct": 30,
+   "json_n": 30,
+   "tool_correct": 24,
+   "tool_n": 24,
+   "quality": 0.8472,
+   "quality_missing": [
+    "gsm8k_accuracy"
+   ],
+   "total_seconds": 1036.1,
+   "billed_minutes_est": 18,
+   "quality_per_runner_minute": 0.04707,
+   "rss_peak_gb": 6.13,
+   "errors": {}
+  },
+  {
+   "name": "nemotron3-nano-4b",
+   "hf_repo": "nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF",
+   "file": "NVIDIA-Nemotron3-Nano-4B-Q4_K_M.gguf",
+   "file_gb": 2.84,
+   "gen_tok_s": 7.14,
+   "prompt_tok_s": 23.76,
+   "gsm8k": {
+    "match.accuracy": 0.875,
+    "match.stderr": 0.06895966054592131
+   },
+   "gsm8k_n": 24,
+   "ifeval": {
+    "instruction_following.prompt_strict_acc": 0.7916666666666666,
+    "instruction_following.prompt_strict_stderr": 0.0846811296559438,
+    "instruction_following.prompt_loose_acc": 0.75,
+    "instruction_following.prompt_loose_stderr": 0.09028938981432691,
+    "instruction_following.inst_strict_acc": 0.8611111111111112,
+    "instruction_following.inst_strict_stderr": 0.05089847012776212,
+    "instruction_following.inst_loose_acc": 0.8333333333333334,
+    "instruction_following.inst_loose_stderr": 0.05308517143921718,
+    "instruction_following.final_acc": 0.8090277777777778,
+    "instruction_following.final_stderr": 0.09096387324269681
+   },
+   "ifeval_n": 24,
+   "json_correct": 30,
+   "json_n": 30,
+   "tool_correct": 24,
+   "tool_n": 24,
+   "quality": 0.9306,
+   "quality_missing": [
+    "gsm8k_accuracy"
+   ],
+   "total_seconds": 2069.2,
+   "billed_minutes_est": 35,
+   "quality_per_runner_minute": 0.02659,
+   "rss_peak_gb": 12.25,
+   "errors": {}
+  },
+  {
+   "name": "nemotron35-bolt-e2b",
+   "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "file": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+   "file_gb": 4.09,
+   "gen_tok_s": 18.3,
+   "prompt_tok_s": 224.12,
+   "gsm8k": {
+    "match.accuracy": 0.5833333333333334,
+    "match.stderr": 0.10279899245732686
+   },
+   "gsm8k_n": 24,
+   "ifeval": {
+    "instruction_following.prompt_strict_acc": 0.75,
+    "instruction_following.prompt_strict_stderr": 0.09028938981432691,
+    "instruction_following.prompt_loose_acc": 0.75,
+    "instruction_following.prompt_loose_stderr": 0.09028938981432691,
+    "instruction_following.inst_strict_acc": 0.8055555555555556,
+    "instruction_following.inst_strict_stderr": 0.06751893058952078,
+    "instruction_following.inst_loose_acc": 0.8333333333333334,
+    "instruction_following.inst_loose_stderr": 0.05308517143921718,
+    "instruction_following.final_acc": 0.7847222222222222,
+    "instruction_following.final_stderr": 0.09602024216709165
+   },
+   "ifeval_n": 24,
+   "json_correct": 30,
+   "json_n": 30,
+   "tool_correct": 24,
+   "tool_n": 24,
+   "quality": 0.9167,
+   "quality_missing": [
+    "gsm8k_accuracy"
+   ],
+   "total_seconds": 838.0,
+   "billed_minutes_est": 14,
+   "quality_per_runner_minute": 0.06548,
+   "rss_peak_gb": 5.45,
+   "errors": {}
+  },
+  {
+   "name": "nemotron35-bolt-e4b",
+   "hf_repo": "bartowski/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+   "file": "NVIDIA-Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+   "file_gb": 5.16,
+   "gen_tok_s": 6.95,
+   "prompt_tok_s": 132.71,
+   "gsm8k": {
+    "match.accuracy": 0.9583333333333334,
+    "match.stderr": 0.04166666666666667
+   },
+   "gsm8k_n": 24,
+   "ifeval": {
+    "instruction_following.prompt_strict_acc": 0.75,
+    "instruction_following.prompt_strict_stderr": 0.09028938981432691,
+    "instruction_following.prompt_loose_acc": 0.7916666666666666,
+    "instruction_following.prompt_loose_stderr": 0.08468112965594381,
+    "instruction_following.inst_strict_acc": 0.8055555555555556,
+    "instruction_following.inst_strict_stderr": 0.06751893058952078,
+    "instruction_following.inst_loose_acc": 0.8333333333333334,
+    "instruction_following.inst_loose_stderr": 0.06654578412539086,
+    "instruction_following.final_acc": 0.795138888888889,
+    "instruction_following.final_stderr": 0.0957915958300277
+   },
+   "ifeval_n": 24,
+   "json_correct": 30,
+   "json_n": 30,
+   "tool_correct": 24,
+   "tool_n": 24,
+   "quality": 0.9167,
+   "quality_missing": [
+    "gsm8k_accuracy"
+   ],
+   "total_seconds": 1826.3,
+   "billed_minutes_est": 31,
+   "quality_per_runner_minute": 0.02957,
+   "rss_peak_gb": 9.55,
+   "errors": {}
+  },
+  {
+   "name": "qwen25-1.5b",
+   "hf_repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "file_gb": 1.12,
+   "gen_tok_s": 33.71,
+   "prompt_tok_s": 114.36,
+   "gsm8k": {
+    "match.accuracy": 0.5,
+    "match.stderr": 0.1042572070285374
+   },
+   "gsm8k_n": 24,
+   "ifeval": {
+    "instruction_following.prompt_strict_acc": 0.3333333333333333,
+    "instruction_following.prompt_strict_stderr": 0.09829463743659811,
+    "instruction_following.prompt_loose_acc": 0.375,
+    "instruction_following.prompt_loose_stderr": 0.10094660663590604,
+    "instruction_following.inst_strict_acc": 0.4166666666666667,
+    "instruction_following.inst_strict_stderr": 0.09464315554814039,
+    "instruction_following.inst_loose_acc": 0.4444444444444444,
+    "instruction_following.inst_loose_stderr": 0.09039254235546659,
+    "instruction_following.final_acc": 0.3923611111111111,
+    "instruction_following.final_stderr": 0.09055573410093405
+   },
+   "ifeval_n": 24,
+   "json_correct": 30,
+   "json_n": 30,
+   "tool_correct": 24,
+   "tool_n": 24,
+   "quality": 0.7778,
+   "quality_missing": [
+    "gsm8k_accuracy"
+   ],
+   "total_seconds": 670.8,
+   "billed_minutes_est": 12,
+   "quality_per_runner_minute": 0.06482,
+   "rss_peak_gb": 2.27,
+   "errors": {}
+  }
+ ]
+}

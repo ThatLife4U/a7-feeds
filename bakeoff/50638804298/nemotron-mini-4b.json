@@ -1,0 +1,371 @@
+{
+ "name": "nemotron-mini-4b",
+ "hf_repo": "bartowski/Nemotron-Mini-4B-Instruct-GGUF",
+ "file": "Nemotron-Mini-4B-Instruct-Q4_K_M.gguf",
+ "llama_tag": "b12977",
+ "nproc": 4,
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 512,
+  "ctx": 4096,
+  "thinking": "off (chat_template_kwargs enable_thinking=false)",
+  "threads_server": 4,
+  "n_gsm8k": 24,
+  "n_ifeval": 24,
+  "n_json": 30
+ },
+ "errors": {},
+ "download": {
+  "seconds": 9.9,
+  "rc": 0,
+  "bytes": 2697387072
+ },
+ "file_gb": 2.7,
+ "cpu_info": "CPU(s):                                  4\nModel name:                              AMD EPYC 9V45 96-Core Processor",
+ "mem_total_gb": 16.37,
+ "bench": {
+  "t4": {
+   "prompt_tok_s": 113.96,
+   "gen_tok_s": 18.31,
+   "gen_std": 0.2
+  },
+  "t2": {
+   "prompt_tok_s": 94.7,
+   "gen_tok_s": 18.49,
+   "gen_std": 0.19
+  }
+ },
+ "load_seconds": 2.1,
+ "rss_peak_gb_after_load": 4.39,
+ "smoke": {
+  "reply": " Ready.",
+  "seconds": 0.3,
+  "reasoning_content_len": 0
+ },
+ "json_test": {
+  "n": 30,
+  "strict_valid": 30,
+  "lenient_valid": 30,
+  "schema_ok": 30,
+  "correct_values": 30,
+  "errors": 0,
+  "strict_pct": 100.0,
+  "schema_pct": 100.0,
+  "rows": [
+   {
+    "i": 0,
+    "raw_head": " {\n  \"name\": \"Maria Lopez\",\n  \"age\": 34,\n  \"city\": \"Austin\",\n  \"hobbies\": [\"chess\", \"running\"]\n}",
+    "strict": true,
+    "lenient": true,
+    "schema_ok": true,
+    "correct": true
+   },
+   {
+    "i": 1,
+    "raw_head": " {\n  \"name\": \"Kenji Sato\",\n  \"age\": 28,\n  \"city\": \"Osaka\",\n  \"hobbies\": [\"go\", \"ramen\", \"cycling\"]\n}",
+    "strict": true,
+    "lenient": true,
+    "schema_ok": true,
+    "correct": true
+   },
+   {
+    "i": 2,
+    "raw_head": " {\n  \"name\": \"Amara Okafor\",\n  \"age\": 41,\n  \"city\": \"Lagos\",\n  \"hobbies\": [\"music\"]\n}",
+    "strict": true,
+    "lenient": true,
+    "schema_ok": true,
+    "correct": true
+   },
+   {
+    "i": 3,
+    "raw_head": " {\n  \"name\": \"Liam O'Brien\",\n  \"age\": 52,\n  \"city\": \"Dublin\",\n  \"hobbies\": [\"golf\", \"history\"]\n}",
+    "strict": true,
+    "lenient": true,
+    "schema_ok": true,
+    "correct": true
+   },
+   {
+    "i": 4,
+    "raw_head": " {\n  \"name\": \"Sofia Rossi\",\n  \"age\": 23,\n  \"city\": \"Milan\",\n  \"hobbies\": [\"fashion\", \"tennis\", \"film\"]\n}",
+    "strict": true,
+    "lenient": true,
+    "schema_ok": true,
+    "correct": true
+   }
+  ],
+  "seconds": 83.4
+ },
+ "rss_peak_gb": 6.13,
+ "tool_test": {
+  "n": 24,
+  "seed": 7,
+  "name_ok": 24,
+  "args_schema_ok": 24,
+  "correct": 24,
+  "accuracy": 1.0,
+  "errors": 0,
+  "rows": [
+   {
+    "i": 0,
+    "expected": "get_weather",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 1,
+    "expected": "convert_currency",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 2,
+    "expected": "schedule_meeting",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 3,
+    "expected": "search_papers",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 4,
+    "expected": "get_weather",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 5,
+    "expected": "convert_currency",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 6,
+    "expected": "schedule_meeting",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 7,
+    "expected": "search_papers",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 8,
+    "expected": "get_weather",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 9,
+    "expected": "convert_currency",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 10,
+    "expected": "schedule_meeting",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 11,
+    "expected": "search_papers",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 12,
+    "expected": "get_weather",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 13,
+    "expected": "convert_currency",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 14,
+    "expected": "schedule_meeting",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 15,
+    "expected": "search_papers",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 16,
+    "expected": "get_weather",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 17,
+    "expected": "convert_currency",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 18,
+    "expected": "schedule_meeting",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 19,
+    "expected": "search_papers",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 20,
+    "expected": "get_weather",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 21,
+    "expected": "convert_currency",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 22,
+    "expected": "schedule_meeting",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   },
+   {
+    "i": 23,
+    "expected": "search_papers",
+    "via": "content_json",
+    "name_ok": true,
+    "args_ok": true,
+    "values_ok": true,
+    "correct": true
+   }
+  ],
+  "seconds": 53.2
+ },
+ "inspect": {
+  "gsm8k": {
+   "rc": 0,
+   "seconds": 507.3,
+   "status": "success",
+   "n": 24,
+   "metrics": {
+    "match.accuracy": 0.5,
+    "match.stderr": 0.1042572070285374
+   },
+   "mean_output_tokens": 217.0
+  },
+  "ifeval": {
+   "rc": 0,
+   "seconds": 355.0,
+   "status": "success",
+   "n": 24,
+   "metrics": {
+    "instruction_following.prompt_strict_acc": 0.5416666666666666,
+    "instruction_following.prompt_strict_stderr": 0.10389457216622949,
+    "instruction_following.prompt_loose_acc": 0.5416666666666666,
+    "instruction_following.prompt_loose_stderr": 0.10389457216622949,
+    "instruction_following.inst_strict_acc": 0.4722222222222222,
+    "instruction_following.inst_strict_stderr": 0.1025084966665166,
+    "instruction_following.inst_loose_acc": 0.5,
+    "instruction_following.inst_loose_stderr": 0.09622504486493762,
+    "instruction_following.final_acc": 0.5138888888888888,
+    "instruction_following.final_stderr": 0.11396381547469331
+   },
+   "mean_output_tokens": 232.6
+  }
+ },
+ "total_seconds": 1036.1,
+ "quality_components": {
+  "ifeval_prompt_strict": 0.5417,
+  "json_correct": 1.0,
+  "tool_call_accuracy": 1.0
+ },
+ "quality_missing": [
+  "gsm8k_accuracy"
+ ],
+ "quality": 0.8472,
+ "billed_minutes_est": 18,
+ "quality_per_runner_minute": 0.04707
+}
