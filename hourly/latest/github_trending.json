@@ -1,7 +1,7 @@
 {
   "source": "github_trending",
-  "fetched_at_pt": "2026-12-19 22:00:44 PT",
-  "fetched_at_utc": "2026-12-20T06:00:44Z",
+  "fetched_at_pt": "2026-12-20 03:54:55 PT",
+  "fetched_at_utc": "2026-12-20T11:54:55Z",
   "url": "https://api.github.com/search/repositories?q=created%3A%3E%3D2026-12-13+stars%3A%3E10&sort=stars&order=desc&per_page=25",
   "http_status": 200,
   "n_items": 25,
@@ -11,8 +11,8 @@
       "html_url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stargazers_count": 34333,
-      "forks_count": 5866,
+      "stargazers_count": 35012,
+      "forks_count": 5966,
       "created_at": "2026-12-15T00:03:35Z",
       "pushed_at": "2026-12-18T07:10:27Z",
       "topics": [
@@ -35,10 +35,32 @@
       "html_url": "https://github.com/anthropics/rattle",
       "description": "",
       "language": "Rust",
-      "stargazers_count": 21953,
-      "forks_count": 1567,
+      "stargazers_count": 23269,
+      "forks_count": 1700,
       "created_at": "2026-12-17T15:10:54Z",
       "pushed_at": "2026-12-17T18:59:46Z",
+      "topics": []
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "html_url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": null,
+      "stargazers_count": 6942,
+      "forks_count": 181,
+      "created_at": "2026-12-19T13:24:49Z",
+      "pushed_at": "2026-12-19T13:25:03Z",
+      "topics": []
+    },
+    {
+      "full_name": "jonathanmuller/NoModem",
+      "html_url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "stargazers_count": 6625,
+      "forks_count": 819,
+      "created_at": "2026-12-17T08:51:46Z",
+      "pushed_at": "2026-12-17T09:39:45Z",
       "topics": []
     },
     {
@@ -46,10 +68,10 @@
       "html_url": "https://github.com/saadkamal/opensky",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "language": "JavaScript",
-      "stargazers_count": 6276,
-      "forks_count": 901,
+      "stargazers_count": 6386,
+      "forks_count": 922,
       "created_at": "2026-12-14T22:23:08Z",
-      "pushed_at": "2026-12-20T03:40:32Z",
+      "pushed_at": "2026-12-20T08:18:12Z",
       "topics": [
         "ai-agent",
         "chatgpt",
@@ -66,25 +88,14 @@
       ]
     },
     {
-      "full_name": "jonathanmuller/NoModem",
-      "html_url": "https://github.com/jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "language": "C",
-      "stargazers_count": 6019,
-      "forks_count": 710,
-      "created_at": "2026-12-17T08:51:46Z",
-      "pushed_at": "2026-12-17T09:39:45Z",
-      "topics": []
-    },
-    {
       "full_name": "azakhary/humanoit",
       "html_url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stargazers_count": 4423,
-      "forks_count": 671,
+      "stargazers_count": 4832,
+      "forks_count": 721,
       "created_at": "2026-12-15T16:09:30Z",
-      "pushed_at": "2026-12-18T23:24:22Z",
+      "pushed_at": "2026-12-20T11:25:55Z",
       "topics": []
     },
     {
@@ -92,10 +103,10 @@
       "html_url": "https://github.com/lymvista/DeskDive",
       "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "language": "Rust",
-      "stargazers_count": 4105,
-      "forks_count": 448,
+      "stargazers_count": 4252,
+      "forks_count": 460,
       "created_at": "2026-12-15T09:45:49Z",
-      "pushed_at": "2026-12-20T01:40:05Z",
+      "pushed_at": "2026-12-20T10:50:52Z",
       "topics": [
         "codex",
         "computer-use",
@@ -112,36 +123,47 @@
       ]
     },
     {
-      "full_name": "the-shop/mitnc",
-      "html_url": "https://github.com/the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "language": null,
-      "stargazers_count": 3722,
-      "forks_count": 98,
-      "created_at": "2026-12-19T13:24:49Z",
-      "pushed_at": "2026-12-19T13:25:03Z",
-      "topics": []
-    },
-    {
       "full_name": "SirilLM/siri-llm",
       "html_url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "language": "JavaScript",
-      "stargazers_count": 2296,
-      "forks_count": 277,
+      "stargazers_count": 2340,
+      "forks_count": 284,
       "created_at": "2026-12-16T14:01:50Z",
       "pushed_at": "2026-12-20T03:08:52Z",
       "topics": []
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "html_url": "https://github.com/Bndrwe/bob",
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "language": "Python",
+      "stargazers_count": 1936,
+      "forks_count": 174,
+      "created_at": "2026-12-18T20:56:48Z",
+      "pushed_at": "2026-12-20T07:41:44Z",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ]
     },
     {
       "full_name": "nexu-io/opentv",
       "html_url": "https://github.com/nexu-io/opentv",
       "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view &",
       "language": "TypeScript",
-      "stargazers_count": 1650,
-      "forks_count": 346,
+      "stargazers_count": 1689,
+      "forks_count": 357,
       "created_at": "2026-12-14T16:35:31Z",
-      "pushed_at": "2026-12-20T06:00:29Z",
+      "pushed_at": "2026-12-20T07:49:56Z",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -158,33 +180,22 @@
       ]
     },
     {
-      "full_name": "Bndrwe/bob",
-      "html_url": "https://github.com/Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "full_name": "emberian/swarmholler",
+      "html_url": "https://github.com/emberian/swarmholler",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
       "language": "Python",
-      "stargazers_count": 1546,
-      "forks_count": 139,
-      "created_at": "2026-12-18T20:56:48Z",
-      "pushed_at": "2026-12-20T05:46:20Z",
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ]
+      "stargazers_count": 1667,
+      "forks_count": 181,
+      "created_at": "2026-12-16T21:24:57Z",
+      "pushed_at": "2026-12-17T01:41:57Z",
+      "topics": []
     },
     {
       "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
       "html_url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
       "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
       "language": null,
-      "stargazers_count": 1442,
+      "stargazers_count": 1444,
       "forks_count": 2,
       "created_at": "2026-12-18T16:12:00Z",
       "pushed_at": "2026-12-18T16:17:03Z",
@@ -199,34 +210,41 @@
       ]
     },
     {
-      "full_name": "emberian/swarmholler",
-      "html_url": "https://github.com/emberian/swarmholler",
-      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "language": "Python",
-      "stargazers_count": 1404,
-      "forks_count": 163,
-      "created_at": "2026-12-16T21:24:57Z",
-      "pushed_at": "2026-12-17T01:41:57Z",
-      "topics": []
-    },
-    {
       "full_name": "51bodila/101-percent-of-astra-6.3",
       "html_url": "https://github.com/51bodila/101-percent-of-astra-6.3",
       "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
       "language": "PowerShell",
-      "stargazers_count": 1333,
-      "forks_count": 71,
+      "stargazers_count": 1382,
+      "forks_count": 74,
       "created_at": "2026-12-17T17:43:09Z",
       "pushed_at": "2026-12-18T17:55:35Z",
       "topics": []
+    },
+    {
+      "full_name": "TiElixir/blender-anything",
+      "html_url": "https://github.com/TiElixir/blender-anything",
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "language": "Python",
+      "stargazers_count": 1300,
+      "forks_count": 96,
+      "created_at": "2026-12-16T12:56:18Z",
+      "pushed_at": "2026-12-18T18:14:00Z",
+      "topics": [
+        "3d-reconstruction",
+        "agent-skills",
+        "blender",
+        "camera-tracking",
+        "claude-code",
+        "python"
+      ]
     },
     {
       "full_name": "cayden970207/nb3-pixel-character-craft",
       "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
       "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
       "language": "Python",
-      "stargazers_count": 1259,
-      "forks_count": 144,
+      "stargazers_count": 1275,
+      "forks_count": 146,
       "created_at": "2026-12-13T03:00:55Z",
       "pushed_at": "2026-12-18T11:12:10Z",
       "topics": [
@@ -243,14 +261,27 @@
       ]
     },
     {
+      "full_name": "IA-pour-adultes/ai-best-video-tool",
+      "html_url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "language": null,
+      "stargazers_count": 1240,
+      "forks_count": 0,
+      "created_at": "2026-12-14T07:54:36Z",
+      "pushed_at": "2026-12-14T07:54:39Z",
+      "topics": [
+        "uncensored-ai-image-video-generator"
+      ]
+    },
+    {
       "full_name": "yushu-ing/MacOverseas",
       "html_url": "https://github.com/yushu-ing/MacOverseas",
       "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
       "language": "Swift",
-      "stargazers_count": 1130,
+      "stargazers_count": 1147,
       "forks_count": 92,
       "created_at": "2026-12-16T07:40:07Z",
-      "pushed_at": "2026-12-20T03:33:10Z",
+      "pushed_at": "2026-12-20T10:41:38Z",
       "topics": [
         "cat-app",
         "liquid-glass",
@@ -259,30 +290,12 @@
       ]
     },
     {
-      "full_name": "TiElixir/blender-anything",
-      "html_url": "https://github.com/TiElixir/blender-anything",
-      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "language": "Python",
-      "stargazers_count": 1126,
-      "forks_count": 80,
-      "created_at": "2026-12-16T12:56:18Z",
-      "pushed_at": "2026-12-18T18:14:00Z",
-      "topics": [
-        "3d-reconstruction",
-        "agent-skills",
-        "blender",
-        "camera-tracking",
-        "claude-code",
-        "python"
-      ]
-    },
-    {
       "full_name": "web-casa/divemakeup",
       "html_url": "https://github.com/web-casa/divemakeup",
       "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
       "language": "Go",
-      "stargazers_count": 1081,
-      "forks_count": 72,
+      "stargazers_count": 1125,
+      "forks_count": 79,
       "created_at": "2026-12-17T04:27:51Z",
       "pushed_at": "2026-12-20T05:07:26Z",
       "topics": [
@@ -301,24 +314,22 @@
       ]
     },
     {
-      "full_name": "IA-pour-adultes/ai-best-video-tool",
-      "html_url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
-      "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-      "language": null,
-      "stargazers_count": 997,
-      "forks_count": 0,
-      "created_at": "2026-12-14T07:54:36Z",
-      "pushed_at": "2026-12-14T07:54:39Z",
-      "topics": [
-        "uncensored-ai-image-video-generator"
-      ]
+      "full_name": "khanhduytran0/3uFPSync",
+      "html_url": "https://github.com/khanhduytran0/3uFPSync",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "language": "Python",
+      "stargazers_count": 1022,
+      "forks_count": 201,
+      "created_at": "2026-12-19T10:07:18Z",
+      "pushed_at": "2026-12-19T10:30:45Z",
+      "topics": []
     },
     {
       "full_name": "xzx34/PaperDraw",
       "html_url": "https://github.com/xzx34/PaperDraw",
       "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
       "language": "Python",
-      "stargazers_count": 957,
+      "stargazers_count": 970,
       "forks_count": 56,
       "created_at": "2026-12-16T21:50:17Z",
       "pushed_at": "2026-12-16T22:26:01Z",
@@ -329,10 +340,10 @@
       "html_url": "https://github.com/MURAD135/AgeBloom",
       "description": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
       "language": "HTML",
-      "stargazers_count": 956,
+      "stargazers_count": 957,
       "forks_count": 0,
       "created_at": "2026-12-15T13:46:53Z",
-      "pushed_at": "2026-12-19T23:31:26Z",
+      "pushed_at": "2026-12-20T11:17:06Z",
       "topics": []
     },
     {
@@ -340,7 +351,7 @@
       "html_url": "https://github.com/vanwayplus/open_solved_jepa",
       "description": "Open 'Solved JEPA'",
       "language": "Python",
-      "stargazers_count": 870,
+      "stargazers_count": 875,
       "forks_count": 171,
       "created_at": "2026-12-14T12:38:15Z",
       "pushed_at": "2026-12-16T08:28:12Z",
@@ -351,7 +362,7 @@
       "html_url": "https://github.com/huizhi-ai/AI-IAM",
       "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "language": "Java",
-      "stargazers_count": 842,
+      "stargazers_count": 853,
       "forks_count": 40,
       "created_at": "2026-12-16T08:59:17Z",
       "pushed_at": "2026-12-17T09:27:18Z",
@@ -369,50 +380,39 @@
       ]
     },
     {
+      "full_name": "xuliang2024/lowb",
+      "html_url": "https://github.com/xuliang2024/lowb",
+      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "language": "TypeScript",
+      "stargazers_count": 819,
+      "forks_count": 98,
+      "created_at": "2026-12-16T14:46:24Z",
+      "pushed_at": "2026-12-20T06:40:22Z",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-pricing",
+        "ai-subscription",
+        "api-relay",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "gemini"
+      ]
+    },
+    {
       "full_name": "naklecha/caramel-2",
       "html_url": "https://github.com/naklecha/caramel-2",
       "description": "Caramel-2, a voice model that runs on your MacBook",
       "language": "Python",
-      "stargazers_count": 794,
+      "stargazers_count": 800,
       "forks_count": 67,
       "created_at": "2026-12-16T01:37:29Z",
       "pushed_at": "2026-12-16T03:03:22Z",
       "topics": []
-    },
-    {
-      "full_name": "IdentityCop/car-negotiation-skill",
-      "html_url": "https://github.com/IdentityCop/car-negotiation-skill",
-      "description": "",
-      "language": null,
-      "stargazers_count": 787,
-      "forks_count": 129,
-      "created_at": "2026-12-15T00:43:49Z",
-      "pushed_at": "2026-12-15T00:58:34Z",
-      "topics": []
-    },
-    {
-      "full_name": "ds-kimi/keytremor",
-      "html_url": "https://github.com/ds-kimi/keytremor",
-      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "language": "Python",
-      "stargazers_count": 760,
-      "forks_count": 67,
-      "created_at": "2026-12-14T05:09:41Z",
-      "pushed_at": "2026-12-17T19:16:44Z",
-      "topics": [
-        "accelerometer",
-        "apple-silicon",
-        "gyroscope",
-        "keystroke-inference",
-        "macbook",
-        "machine-learning",
-        "macos",
-        "privacy",
-        "pytorch",
-        "security-research",
-        "side-channel",
-        "swift"
-      ]
     }
   ],
   "error": null,

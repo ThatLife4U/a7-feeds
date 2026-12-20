@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-19 22:00:43 PT",
-  "fetched_at_utc": "2026-12-20T06:00:43Z",
+  "fetched_at_pt": "2026-12-20 03:54:54 PT",
+  "fetched_at_utc": "2026-12-20T11:54:54Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -42,7 +42,7 @@
       "id": "2612.29393",
       "title": "Benchmarking Embodied Fluid Intelligence",
       "published_at": "2026-12-17T13:51:00.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "bydeng",
       "url": "https://huggingface.co/papers/2612.29393"
     },
@@ -98,7 +98,7 @@
       "id": "2612.28817",
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
       "published_at": "2026-12-17T09:40:56.000Z",
-      "upvotes": 83,
+      "upvotes": 84,
       "submitted_by": "IntJudge",
       "url": "https://huggingface.co/papers/2612.28817"
     },
@@ -146,7 +146,7 @@
       "id": "2612.23279",
       "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "published_at": "2026-12-13T19:00:00.000Z",
-      "upvotes": 78,
+      "upvotes": 82,
       "submitted_by": "korallll",
       "url": "https://huggingface.co/papers/2612.23279"
     },
@@ -178,7 +178,7 @@
       "id": "2612.21677",
       "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
       "published_at": "2026-12-13T19:00:00.000Z",
-      "upvotes": 17,
+      "upvotes": 19,
       "submitted_by": "lydiayy1",
       "url": "https://huggingface.co/papers/2612.21677"
     },
@@ -226,7 +226,7 @@
       "id": "2612.29130",
       "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
       "published_at": "2026-12-17T11:53:57.000Z",
-      "upvotes": 22,
+      "upvotes": 24,
       "submitted_by": "NoamIssachar",
       "url": "https://huggingface.co/papers/2612.29130"
     },
@@ -250,7 +250,7 @@
       "id": "2612.25928",
       "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
       "published_at": "2026-12-16T00:24:25.000Z",
-      "upvotes": 18,
+      "upvotes": 19,
       "submitted_by": "BUAADreamer",
       "url": "https://huggingface.co/papers/2612.25928"
     },
@@ -386,7 +386,7 @@
       "id": "2612.29072",
       "title": "PEAR-Go: Learning to Use Robots Efficiently",
       "published_at": "2026-12-17T11:26:37.000Z",
-      "upvotes": 47,
+      "upvotes": 48,
       "submitted_by": "Zigeng",
       "url": "https://huggingface.co/papers/2612.29072"
     },
