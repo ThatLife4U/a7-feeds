@@ -6,25 +6,30 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "the-shop/mitnc",
-   "title": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+   "key": "emberian/swarmholler",
+   "title": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI."
   },
   {
    "kind": "new",
-   "key": "Bndrwe/bob",
-   "title": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender."
+   "key": "huizhi-ai/AI-IAM",
+   "title": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
+  },
+  {
+   "kind": "new",
+   "key": "IdentityCop/car-negotiation-skill",
+   "title": ""
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 44
+  "n_new": 3,
+  "rolling_72h": 47
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-19T21:58:15Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50544848972"
+ "at_utc": "2026-12-20T00:40:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50560567981"
 }

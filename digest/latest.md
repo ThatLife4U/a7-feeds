@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-19T21:58:15Z
+# a7-feeds digest 2026-12-20T00:40:24Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-19T16:02:39Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-19T16:02:33Z |
 | hn | 6h | ok | 19 | 15 | 14 | 2026-12-19T21:27:33Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-19T21:58:15Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-19T21:58:15Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-19T21:58:15Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-19T21:58:15Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T00:40:24Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-20T00:40:24Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T00:40:24Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T00:40:24Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-19T21:27:35Z |
 | lmarena | daily | ok | 423 | 420 | 252 | 2026-12-19T16:01:57Z |
 | lmarena_extra | daily | ok | 595 | 586 | 274 | 2026-12-19T16:02:40Z |
@@ -75,8 +75,9 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50968602", "points": 147, "title": "It's Time to Declaude"}
 - {"kind": "new", "key": "50967147", "points": 81, "title": "Google releases an open-source tool that reduces coding agent token usage"}
 ### hourly_github_trending
-- {"kind": "new", "key": "the-shop/mitnc", "title": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"}
-- {"kind": "new", "key": "Bndrwe/bob", "title": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender."}
+- {"kind": "new", "key": "emberian/swarmholler", "title": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI."}
+- {"kind": "new", "key": "huizhi-ai/AI-IAM", "title": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"}
+- {"kind": "new", "key": "IdentityCop/car-negotiation-skill", "title": ""}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
 - {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}

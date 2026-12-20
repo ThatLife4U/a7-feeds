@@ -102,7 +102,7 @@
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 49
+        "upvotes": 50
       },
       {
         "id": "2612.29238",
@@ -196,61 +196,61 @@
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.902,
+        "score": 3.905,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1014
-      },
-      {
-        "id": "hejingzhouai/geminidock",
-        "title": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-        "url": "https://github.com/hejingzhouai/geminidock",
-        "score": 3.89,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 925
+        "stars": 1041
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.079,
+        "score": 3.081,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3959
+        "stars": 4007
+      },
+      {
+        "id": "huizhi-ai/AI-IAM",
+        "title": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+        "url": "https://github.com/huizhi-ai/AI-IAM",
+        "score": 2.875,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 827
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.358,
+        "score": 2.359,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 33613
+        "stars": 33812
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.962,
+        "score": 1.963,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1614
+        "stars": 1621
       },
       {
         "id": "Bndrwe/bob",
-        "title": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+        "title": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 1.911,
+        "score": 1.926,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1086
+        "stars": 1223
       },
       {
         "id": "xzx34/PaperDraw",
@@ -260,15 +260,7 @@
         "terms": [
           "harness:harness"
         ],
-        "stars": 952
-      },
-      {
-        "id": "11charts/11charts-app",
-        "title": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
-        "url": "https://github.com/11charts/11charts-app",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1006
+        "stars": 955
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -276,7 +268,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1263
+        "stars": 1275
       },
       {
         "id": "IA-pour-adultes/ai-best-video-tool",
@@ -285,6 +277,14 @@
         "score": 0.0,
         "terms": [],
         "stars": 997
+      },
+      {
+        "id": "IdentityCop/car-negotiation-skill",
+        "title": "",
+        "url": "https://github.com/IdentityCop/car-negotiation-skill",
+        "score": 0.0,
+        "terms": [],
+        "stars": 779
       }
     ]
   },

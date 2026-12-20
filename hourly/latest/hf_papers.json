@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-19 13:58:09 PT",
-  "fetched_at_utc": "2026-12-19T21:58:09Z",
+  "fetched_at_pt": "2026-12-19 16:40:19 PT",
+  "fetched_at_utc": "2026-12-20T00:40:19Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -106,7 +106,7 @@
       "id": "2612.29437",
       "title": "Joint Discrete Diffusion",
       "published_at": "2026-12-17T13:59:35.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "yhsure",
       "url": "https://huggingface.co/papers/2612.29437"
     },
@@ -146,7 +146,7 @@
       "id": "2612.23279",
       "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "published_at": "2026-12-13T19:00:00.000Z",
-      "upvotes": 76,
+      "upvotes": 77,
       "submitted_by": "korallll",
       "url": "https://huggingface.co/papers/2612.23279"
     },
@@ -266,7 +266,7 @@
       "id": "2612.29132",
       "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
       "published_at": "2026-12-17T11:56:37.000Z",
-      "upvotes": 49,
+      "upvotes": 50,
       "submitted_by": "sapphirex",
       "url": "https://huggingface.co/papers/2612.29132"
     },
@@ -314,7 +314,7 @@
       "id": "2612.28983",
       "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
       "published_at": "2026-12-17T10:52:42.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "ShilongZou",
       "url": "https://huggingface.co/papers/2612.28983"
     },
@@ -362,7 +362,7 @@
       "id": "2612.29160",
       "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
       "published_at": "2026-12-17T12:08:15.000Z",
-      "upvotes": 65,
+      "upvotes": 67,
       "submitted_by": "lionelyf10",
       "url": "https://huggingface.co/papers/2612.29160"
     },
