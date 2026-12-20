@@ -1,0 +1,44 @@
+name: frontier-scout + relevance-v2 harvest (AGE-23)
+
+# Public repo => free Actions minutes. No model calls. Frontier scout tracks open-weight small models, computer-use/NOCA-class harnesses
+# and RSI/eval papers. The harvest widens the arXiv pool, skips already-labelled ids and MERGES into evals/relevance-v2-additions.jsonl
+# (never overwrites), growing held-out positives toward 101+.
+on:
+  schedule:
+    - cron: "47 9 * * *"
+  workflow_dispatch:
+    inputs:
+      max_fetch:
+        description: "Max arXiv HTML fetches"
+        default: "900"
+      deadline_s:
+        description: "Wall-clock deadline for the harvest loop (seconds)"
+        default: "2700"
+permissions:
+  contents: write
+concurrency:
+  group: frontier-harvest
+  cancel-in-progress: false
+jobs:
+  scout_harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Checkout data branch
+        run: bash collect/data_branch.sh checkout
+      - name: Frontier scout
+        continue-on-error: true
+        run: python3 collect/frontier_scout.py data
+      - name: Relevance-v2 harvest (merge)
+        run: |
+          mkdir -p data/evals
+          python3 evals/harvest_relevance.py data/evals/relevance-v2-additions.jsonl "${{ inputs.max_fetch || '900' }}" "${{ inputs.deadline_s || '2700' }}"
+      - name: Push data branch
+        if: always()
+        run: bash collect/data_branch.sh push "frontier-scout + relevance-harvest ${{ github.run_id }}"

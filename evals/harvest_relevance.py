@@ -20,9 +20,9 @@ from pathlib import Path
 UA = "a7-feeds/1.0 (+https://github.com/ThatLife4U/a7-feeds; polite public research harvest; 1 req/3s)"
 ROOT = Path(__file__).resolve().parents[1]
 NS = {"a": "http://www.w3.org/2005/Atom", "ax": "http://arxiv.org/schemas/atom"}
-POOLS = [("cs.MA", 450), ("cs.AI", 150), ("cs.CL", 150), ("cs.SE", 150)]
-MAX_FETCH = int(sys.argv[2]) if len(sys.argv) > 2 else 600
-DEADLINE_S = int(sys.argv[3]) if len(sys.argv) > 3 else 2400
+POOLS = [("cs.MA", 1500), ("cs.AI", 500), ("cs.CL", 400), ("cs.SE", 400), ("cs.LG", 300)]  # AGE-23 widened pool
+MAX_FETCH = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2] else 900
+DEADLINE_S = int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3] else 2700
 GAP = 3.0
 
 
@@ -83,15 +83,29 @@ def main():
         except Exception as e: per[cat] = []; print("listing failed", cat, e)
         print(cat, len(per[cat]), "listed", flush=True)
     # interleave pools so positives (cs.MA-heavy) and hard negatives (cs.AI/CL/SE-heavy) accrue together under the fetch cap
-    order = ["cs.MA", "cs.MA", "cs.MA", "cs.AI", "cs.CL", "cs.SE"]   # positives accrue mostly from cs.MA, hard negatives from the rest
+    order = ["cs.MA", "cs.MA", "cs.MA", "cs.AI", "cs.CL", "cs.SE", "cs.LG"]   # positives accrue mostly from cs.MA, hard negatives from the rest
     while any(per.values()):
         for cat in order:
             if per.get(cat):
                 e = per[cat].pop(0)
                 if e["id"] not in seen and e["id"][:2] == "26":
                     seen.add(e["id"]); pool.append(e)
-    stats = {"pool": len(pool), "fetched": 0, "no_html": 0, "no_bib": 0, "pos": 0, "neg": 0, "uncertain": 0}
-    with out_path.open("w") as f:
+    # AGE-23: MERGE with existing labels instead of overwriting, and skip ids already decided or already checked-uncertain,
+    # so each run spends its fetch budget on new papers and the held-out pool grows across runs.
+    existing = {}
+    if out_path.exists():
+        for line in out_path.read_text().splitlines():
+            if line.strip():
+                row0 = json.loads(line); existing[row0["id"]] = row0
+    seen_path = Path(str(out_path) + ".seen.json")
+    checked = set(json.loads(seen_path.read_text())) if seen_path.exists() else set()
+    checked |= set(existing)
+    pool_before = len(pool)
+    pool = [e for e in pool if e["id"] not in checked]
+    stats = {"pool": pool_before, "pool_unchecked": len(pool), "existing_rows": len(existing), "fetched": 0, "no_html": 0, "no_bib": 0,
+             "pos_new": 0, "neg_new": 0, "uncertain": 0}
+    new_rows = []
+    if True:
         for e in pool:
             if stats["fetched"] >= MAX_FETCH or time.time() - t0 > DEADLINE_S: break
             st, b = get(f"https://arxiv.org/html/{e['id']}"); time.sleep(GAP); stats["fetched"] += 1
@@ -103,14 +117,25 @@ def main():
             mentions = len(re.findall(r"\bagent", body_l))
             row = {"id": e["id"], "title": e["title"], "body": e["body"][:1500], "published": e["published"], "categories": e["cats"],
                    "source": f"arxiv-api+https://arxiv.org/html/{e['id']}", "harvested_utc": utc()}
+            checked.add(e["id"])
             if len(hits) >= 3:
-                row.update(label=1, why="P1-bib-cites>=3-canon", evidence={"canon_cited": hits, "n_canon": len(hits), "agent_mentions": mentions}); stats["pos"] += 1
+                row.update(label=1, why="P1-bib-cites>=3-canon", evidence={"canon_cited": hits, "n_canon": len(hits), "agent_mentions": mentions}); stats["pos_new"] += 1
             elif not hits and mentions == 0 and "cs.MA" not in e["cats"]:
-                row.update(label=0, why="N1-no-canon-no-agent-fulltext", evidence={"canon_cited": [], "agent_mentions": 0}); stats["neg"] += 1
+                row.update(label=0, why="N1-no-canon-no-agent-fulltext", evidence={"canon_cited": [], "agent_mentions": 0}); stats["neg_new"] += 1
             else:
                 stats["uncertain"] += 1; continue
-            f.write(json.dumps(row, ensure_ascii=False) + "\n"); f.flush()
+            new_rows.append(row)
             if stats["fetched"] % 50 == 0: print(json.dumps(stats), flush=True)
+    merged = dict(existing)
+    for row in new_rows:
+        merged.setdefault(row["id"], row)
+    with out_path.open("w") as f:
+        for row in merged.values():
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    seen_path.write_text(json.dumps(sorted(checked)) + "\n")
+    stats["pos"] = sum(1 for r in merged.values() if r.get("label") == 1)
+    stats["neg"] = sum(1 for r in merged.values() if r.get("label") == 0)
+    stats["rows_total"] = len(merged)
     stats["elapsed_s"] = round(time.time() - t0); stats["finished_utc"] = utc()
     Path(str(out_path) + ".stats.json").write_text(json.dumps(stats, indent=1) + "\n")
     print("DONE", json.dumps(stats))

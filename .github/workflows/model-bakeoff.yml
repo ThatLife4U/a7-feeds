@@ -1,15 +1,18 @@
 name: model-bakeoff
-# Public repo => free Actions minutes. Same harness for every model: llama-bench, load time, peak RSS, inspect_evals gsm8k + ifeval, JSON reliability.
+# Public repo => free Actions minutes. Same harness for every model: llama-bench, load time, peak RSS, inspect_evals gsm8k + ifeval,
+# JSON reliability, AGE-23 tool-call slice, quality and quality per runner-minute. AGE-23: weekly schedule + results committed to data branch.
 on:
+  schedule:
+    - cron: "23 8 * * 0"
   workflow_dispatch:
     inputs:
       models:
         description: "comma list of model names to run (default all)"
         default: "all"
       n_gsm:
-        default: "30"
+        default: "24"
       n_ife:
-        default: "30"
+        default: "24"
 permissions:
   contents: write
 jobs:
@@ -44,11 +47,13 @@ jobs:
       - name: deps
         run: |
           pip install --quiet inspect-ai==0.3.295 inspect-evals==0.30.0 openai langdetect nltk immutabledict
+          pip install --quiet "git+https://github.com/josejg/instruction_following_eval.git" || echo "ifeval dep install failed (recorded by run_model as error)"
           python -c "import nltk; [nltk.download(x, quiet=True) for x in ('punkt','punkt_tab')]"
       - name: run
         env:
-          N_GSM: ${{ inputs.n_gsm }}
-          N_IFE: ${{ inputs.n_ife }}
+          N_GSM: ${{ inputs.n_gsm || '24' }}
+          N_IFE: ${{ inputs.n_ife || '24' }}
+          SEED: "7"
         run: python3 bakeoff/run_model.py "${{ matrix.name }}" "${{ matrix.repo }}" "${{ matrix.file }}"
       - uses: actions/upload-artifact@v4
         if: always()
@@ -56,3 +61,57 @@ jobs:
           name: result-${{ matrix.name }}
           path: out/${{ matrix.name }}/
           retention-days: 30
+  publish:
+    needs: bench
+    if: always() && needs.bench.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with:
+          path: _art
+      - name: Checkout data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash collect/data_branch.sh checkout
+      - name: Summarize
+        run: |
+          python3 - <<'PY'
+          import json, glob, os
+          from datetime import datetime, timezone
+          run = os.environ["GITHUB_RUN_ID"]
+          rows = []
+          for f in sorted(glob.glob("_art/result-*/result.json")):
+              d = json.load(open(f))
+              b = d.get("bench") or {}
+              t4 = b.get(f"t{d.get('nproc', 4)}") or {}
+              ins = d.get("inspect") or {}
+              rows.append({"name": d.get("name"), "hf_repo": d.get("hf_repo"), "file": d.get("file"), "file_gb": d.get("file_gb", "NOT_FOUND"),
+                           "gen_tok_s": t4.get("gen_tok_s", "NOT_FOUND"), "prompt_tok_s": t4.get("prompt_tok_s", "NOT_FOUND"),
+                           "gsm8k": (ins.get("gsm8k") or {}).get("metrics", "NOT_FOUND"), "gsm8k_n": (ins.get("gsm8k") or {}).get("n", "NOT_FOUND"),
+                           "ifeval": (ins.get("ifeval") or {}).get("metrics", "NOT_FOUND"), "ifeval_n": (ins.get("ifeval") or {}).get("n", "NOT_FOUND"),
+                           "json_correct": (d.get("json_test") or {}).get("correct_values", "NOT_FOUND"), "json_n": (d.get("json_test") or {}).get("n", "NOT_FOUND"),
+                           "tool_correct": (d.get("tool_test") or {}).get("correct", "NOT_FOUND"), "tool_n": (d.get("tool_test") or {}).get("n", "NOT_FOUND"),
+                           "quality": d.get("quality", "NOT_FOUND"), "quality_missing": d.get("quality_missing", "NOT_FOUND"),
+                           "total_seconds": d.get("total_seconds", "NOT_FOUND"), "billed_minutes_est": d.get("billed_minutes_est", "NOT_FOUND"),
+                           "quality_per_runner_minute": d.get("quality_per_runner_minute", "NOT_FOUND"),
+                           "rss_peak_gb": d.get("rss_peak_gb", "NOT_FOUND"), "errors": d.get("errors", {})})
+              dst = f"data/bakeoff/{run}/{d.get('name')}.json"
+              os.makedirs(os.path.dirname(dst), exist_ok=True)
+              json.dump(d, open(dst, "w"), indent=1)
+          summ = {"schema": "a7-model-bakeoff-summary-v1", "run_id": run,
+                  "run_url": f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{run}",
+                  "at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "n_models": len(rows),
+                  "quality_rule": "mean of available components (gsm8k accuracy, ifeval prompt strict, json correct, tool-call accuracy); missing components listed in quality_missing, never scored 0",
+                  "models": rows}
+          os.makedirs("data/bakeoff", exist_ok=True)
+          json.dump(summ, open("data/bakeoff/latest.json", "w"), indent=1)
+          json.dump(summ, open(f"data/bakeoff/{run}/summary.json", "w"), indent=1)
+          print(json.dumps([{k: r[k] for k in ("name", "gen_tok_s", "quality", "quality_per_runner_minute")} for r in rows]))
+          PY
+      - name: Push data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash collect/data_branch.sh push "model-bakeoff ${{ github.run_id }}"

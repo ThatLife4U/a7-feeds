@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One model, identical harness. Writes out/<name>/result.json. Only public data. Nothing is invented: every failure is recorded as an error string.
 usage: run_model.py NAME HF_REPO GGUF_FILE [--skip-evals]"""
-import glob, json, os, re, subprocess, sys, time, shutil, urllib.request
+import glob, json, math, os, re, subprocess, sys, time, shutil, urllib.request
 
 NAME, REPO, FILE = sys.argv[1:4]
 SKIP = "--skip-evals" in sys.argv
@@ -11,10 +11,11 @@ D = f"{HOME}/llama-cache"
 OUT = f"out/{NAME}"
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(D, exist_ok=True)
-N_GSM = int(os.environ.get("N_GSM", "30"))
-N_IFE = int(os.environ.get("N_IFE", "30"))
+N_GSM = int(os.environ.get("N_GSM", "24") or "24")
+N_IFE = int(os.environ.get("N_IFE", "24") or "24")
 N_JSON = 30
-MAXTOK = int(os.environ.get("MAXTOK", "512"))
+MAXTOK = int(os.environ.get("MAXTOK", "512") or "512")
+SEED = int(os.environ.get("SEED", "7") or "7")
 NPROC = os.cpu_count() or 4
 R = {"name": NAME, "hf_repo": REPO, "file": FILE, "llama_tag": LLAMA_TAG, "nproc": NPROC, "settings": {
     "temperature": 0, "max_tokens": MAXTOK, "ctx": 4096, "thinking": "off (chat_template_kwargs enable_thinking=false)", "threads_server": NPROC,
@@ -141,6 +142,94 @@ def json_test():
     return {"n": n, "strict_valid": f("strict"), "lenient_valid": f("lenient"), "schema_ok": f("schema_ok"), "correct_values": f("correct"), "errors": sum(1 for r in res if "error" in r),
             "strict_pct": round(100 * f("strict") / n, 1), "schema_pct": round(100 * f("schema_ok") / n, 1), "rows": res[:5]}
 
+
+# ---- AGE-23 tool-call slice: structured function-call JSON, n=24, deterministic
+TOOLS = [
+    {"type": "function", "function": {"name": "get_weather", "description": "Current weather for a city", "parameters": {"type": "object", "properties": {"city": {"type": "string"}, "units": {"type": "string", "enum": ["celsius", "fahrenheit"]}}, "required": ["city", "units"]}}},
+    {"type": "function", "function": {"name": "convert_currency", "description": "Convert an amount between currencies", "parameters": {"type": "object", "properties": {"amount": {"type": "number"}, "from_currency": {"type": "string"}, "to_currency": {"type": "string"}}, "required": ["amount", "from_currency", "to_currency"]}}},
+    {"type": "function", "function": {"name": "schedule_meeting", "description": "Schedule a meeting", "parameters": {"type": "object", "properties": {"title": {"type": "string"}, "day": {"type": "string"}, "hour": {"type": "integer"}, "attendees": {"type": "array", "items": {"type": "string"}}}, "required": ["title", "day", "hour"]}}},
+    {"type": "function", "function": {"name": "search_papers", "description": "Search research papers", "parameters": {"type": "object", "properties": {"query": {"type": "string"}, "max_results": {"type": "integer"}}, "required": ["query"]}}},
+]
+TOOL_CASES = [
+    ("get_weather", "What is the weather in {city} in {units}?", {"city": "str", "units": "str"}),
+    ("convert_currency", "Convert {amount} {fc} to {tc}.", {"amount": "num", "from_currency": "str", "to_currency": "str"}),
+    ("schedule_meeting", "Schedule a meeting called {title} on {day} at {hour}:00.", {"title": "str", "day": "str", "hour": "int"}),
+    ("search_papers", "Find up to {k} papers about {q}.", {"query": "str", "max_results": "int"}),
+]
+CITIES = ["Oslo", "Lima", "Nairobi", "Seoul", "Lisbon", "Denver"]
+CUR = [("USD", "EUR"), ("JPY", "USD"), ("GBP", "INR"), ("CAD", "MXN"), ("EUR", "CHF"), ("AUD", "NZD")]
+DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+TOPICS = ["agent evaluation", "recursive self-improvement", "computer-use agents", "small language models", "rubric judges", "sandbox security"]
+
+def _extract_call(msg):
+    tcs = msg.get("tool_calls") or []
+    if tcs:
+        fn = tcs[0].get("function") or {}
+        args = fn.get("arguments")
+        if isinstance(args, str):
+            try: args = json.loads(args)
+            except Exception: args = None
+        return fn.get("name"), args, "native_tool_calls"
+    s = msg.get("content") or ""
+    m = re.search(r"\{.*\}", s, re.S)
+    if not m: return None, None, "none"
+    try: o = json.loads(m.group(0))
+    except Exception: return None, None, "unparsable"
+    if isinstance(o, dict) and "function" in o and isinstance(o["function"], dict): o = o["function"]
+    if not isinstance(o, dict): return None, None, "not_object"
+    name = o.get("name")
+    args = o.get("arguments", o.get("parameters"))
+    if isinstance(args, str):
+        try: args = json.loads(args)
+        except Exception: args = None
+    return name, args, "content_json"
+
+def tool_test(n=24):
+    import random
+    rnd = random.Random(SEED)
+    rows = []
+    sysmsg = ("You can call tools. Available tools (JSON schema): " + json.dumps(TOOLS) +
+              "\nRespond with exactly one JSON object of the form {\"name\": <tool name>, \"arguments\": {...}} and nothing else.")
+    for i in range(n):
+        kind = i % 4
+        exp_name, templ, types = TOOL_CASES[kind]
+        if kind == 0:
+            v = {"city": CITIES[rnd.randrange(6)], "units": rnd.choice(["celsius", "fahrenheit"])}; q = templ.format(**v)
+        elif kind == 1:
+            fc, tc = CUR[rnd.randrange(6)]; v = {"amount": rnd.randrange(5, 500), "fc": fc, "tc": tc}; q = templ.format(**v)
+            v = {"amount": v["amount"], "from_currency": fc, "to_currency": tc}
+        elif kind == 2:
+            v = {"title": rnd.choice(["budget review", "paper sync", "retro", "design check"]), "day": DAYS[rnd.randrange(6)], "hour": rnd.randrange(8, 18)}; q = templ.format(**v)
+        else:
+            v = {"q": TOPICS[rnd.randrange(6)], "k": rnd.randrange(3, 12)}; q = templ.format(**v)
+            v = {"query": v["q"], "max_results": v["k"]}
+        row = {"i": i, "expected": exp_name}
+        try:
+            d = chat([{"role": "system", "content": sysmsg}, {"role": "user", "content": q}], 200, 300)
+            name, args, how = _extract_call(d["choices"][0]["message"])
+            row["via"] = how
+            row["name_ok"] = name == exp_name
+            def tok(t, x):
+                if t == "str": return isinstance(x, str)
+                if t == "num": return isinstance(x, (int, float)) and not isinstance(x, bool)
+                if t == "int": return isinstance(x, int) and not isinstance(x, bool)
+                return False
+            row["args_ok"] = isinstance(args, dict) and all(k in args and tok(t, args[k]) for k, t in types.items())
+            def eq(a, b):
+                if isinstance(b, str): return isinstance(a, str) and a.strip().lower() == b.lower()
+                if isinstance(b, (int, float)):
+                    try: return float(a) == float(b)
+                    except Exception: return False
+                return a == b
+            row["values_ok"] = bool(row["args_ok"] and all(eq(args[k], v[k]) for k in types))
+            row["correct"] = bool(row["name_ok"] and row["values_ok"])
+        except Exception as e:
+            row["error"] = str(e)[:200]
+        rows.append(row)
+    c = sum(1 for r in rows if r.get("correct"))
+    return {"n": n, "seed": SEED, "name_ok": sum(1 for r in rows if r.get("name_ok")), "args_schema_ok": sum(1 for r in rows if r.get("args_ok")),
+            "correct": c, "accuracy": round(c / n, 4), "errors": sum(1 for r in rows if "error" in r), "rows": rows}
+
 if not SKIP:
     t = time.time()
     try:
@@ -149,6 +238,13 @@ if not SKIP:
         R["errors"]["json_test"] = str(e)[:400]
     R["rss_peak_gb"] = rss_peak_gb(); save()
 
+    t = time.time()
+    try:
+        R["tool_test"] = tool_test(24); R["tool_test"]["seconds"] = round(time.time() - t, 1)
+    except Exception as e:
+        R["errors"]["tool_test"] = str(e)[:400]
+    save()
+
     # ---- inspect evals (same command for every model)
     ienv = dict(os.environ, LLAMA_BASE_URL=f"http://127.0.0.1:{PORT}/v1", LLAMA_API_KEY="x", INSPECT_LOG_FORMAT="json")
     R["inspect"] = {}
@@ -156,7 +252,7 @@ if not SKIP:
         logdir = f"{OUT}/inspect-{key}"
         t = time.time()
         try:
-            r = subprocess.run(["inspect", "eval", task, "--model", f"openai-api/llama/{NAME}", "--max-connections", "1", "--max-tokens", str(MAXTOK), "--temperature", "0",
+            r = subprocess.run(["inspect", "eval", task, "--model", f"openai-api/llama/{NAME}", "--max-connections", "1", "--max-tokens", str(MAXTOK), "--temperature", "0", "--seed", str(SEED),
                                 "--limit", str(limit), "--log-dir", logdir, "--log-format", "json"], env=ienv, capture_output=True, text=True, timeout=timeout)
             rc, tail = r.returncode, (r.stdout + r.stderr)[-700:]
         except subprocess.TimeoutExpired:
@@ -183,5 +279,31 @@ if not SKIP:
 R["rss_peak_gb"] = rss_peak_gb()
 R["total_seconds"] = round(time.time() - t0, 1)
 srv.terminate()
+# ---- AGE-23 quality and quality per runner-minute (GitHub bills each job rounded up to a whole minute)
+def _acc(d, *keys):
+    if not isinstance(d, dict): return None
+    for k in keys:
+        v = (d.get("metrics") or {}).get(k)
+        if isinstance(v, (int, float)): return float(v)
+    return None
+comps = {}
+g = _acc(R.get("inspect", {}).get("gsm8k"), "accuracy.mean", "accuracy", "exact_match.mean")
+if g is not None: comps["gsm8k_accuracy"] = round(g, 4)
+f = _acc(R.get("inspect", {}).get("ifeval"), "prompt_level_strict.mean", "prompt_strict_acc.mean", "accuracy.mean", "final_acc.mean")
+if f is None:
+    mm = (R.get("inspect", {}).get("ifeval") or {}).get("metrics") or {}
+    for k, v in mm.items():
+        if isinstance(v, (int, float)) and "strict" in k and "prompt" in k: f = float(v); break
+if f is not None: comps["ifeval_prompt_strict"] = round(f, 4)
+jt = R.get("json_test") or {}
+if jt.get("n"): comps["json_correct"] = round(jt.get("correct_values", 0) / jt["n"], 4)
+tt = R.get("tool_test") or {}
+if tt.get("n"): comps["tool_call_accuracy"] = round(tt.get("correct", 0) / tt["n"], 4)
+R["quality_components"] = comps if comps else "NOT_FOUND"
+R["quality_missing"] = [k for k in ("gsm8k_accuracy", "ifeval_prompt_strict", "json_correct", "tool_call_accuracy") if k not in comps]
+R["quality"] = round(sum(comps.values()) / len(comps), 4) if comps else "NOT_FOUND"
+billed = max(1, math.ceil(R["total_seconds"] / 60))
+R["billed_minutes_est"] = billed
+R["quality_per_runner_minute"] = round(R["quality"] / billed, 5) if comps else "NOT_FOUND"
 save()
 print("RESULT_JSON_BEGIN"); print(json.dumps(R)); print("RESULT_JSON_END")
