@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-21T21:27:54Z
+# a7-feeds digest 2026-12-21T23:30:05Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-21T20:26:13Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-21T20:26:09Z |
 | hn | 6h | ok | 23 | 23 | 7 | 2026-12-21T15:42:51Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-21T16:48:46Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-21T16:48:46Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 16 | 2026-12-21T16:48:46Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-21T16:48:46Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-21T23:30:05Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-21T23:30:05Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-21T23:30:05Z |
+| hourly_security_watch | hourly | ok | 4 | 0 | 4 | 2026-12-21T23:30:05Z |
 | lab_blogs | 6h | ok | 75 | 75 | 3 | 2026-12-21T15:42:52Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-21T20:25:41Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-21T20:26:14Z |
@@ -69,18 +69,16 @@ Sources ok: 26/27
 - {"kind": "new", "key": "50991352", "points": 153, "title": "Anthropic Wants to End Humanity's Good Fortunes"}
 - {"kind": "new", "key": "50988148", "points": 60, "title": "Epic Games Prohibits AI Models to Train on Their Content"}
 - {"kind": "new", "key": "50985192", "points": 21, "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress"}
-### hourly_github_trending
-- {"kind": "new", "key": "julianpatrick73/Anime-AI-Image-Video-Generator", "title": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a stream
-- {"kind": "new", "key": "kesnsandi/Uncensored-AI-Image-Video-Generator", "title": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them ri
-- {"kind": "new", "key": "jasersandi/AI-Girlfriend-Photo-Video-Generator", "title": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Real
-- {"kind": "new", "key": "erlansandi76/AI-Futa-Manhwa-Generator", "title": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and sh"}
-- {"kind": "new", "key": "arkanapatrick/AI-Waifu-Generator", "title": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no co"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.22925", "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors"}
-- {"kind": "new", "key": "2612.29448", "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking"}
-- {"kind": "new", "key": "2612.04365", "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models"}
-- {"kind": "new", "key": "2612.31328", "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions"}
-- {"kind": "new", "key": "2612.25872", "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?"}
+- {"kind": "new", "key": "2612.29654", "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves"}
+- {"kind": "new", "key": "2612.29781", "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets"}
+- {"kind": "new", "key": "2612.08468", "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models"}
+- {"kind": "new", "key": "2612.31221", "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities"}
+### hourly_security_watch
+- {"kind": "advisory", "key": "GHSA-4cx6-qfwr-9vfq", "title": "Gradio run-history endpoints can use the operator's Hugging Face token through a forged Host header"}
+- {"kind": "advisory", "key": "GHSA-237m-2qxv-ww7c", "title": " LiteLLM: semantic cache can return cross-tenant responses"}
+- {"kind": "advisory", "key": "GHSA-5wmf-76f4-cg47", "title": "mcp-remote OAuth authorization-server metadata allows blind SSRF"}
+- {"kind": "advisory", "key": "GHSA-4gh6-j99c-x6g2", "title": "mcp-remote: SSE bearer-token origin binding claim requires validity review"}
 ### lab_blogs
 - {"kind": "new", "key": "https://openai.com/index/voyager", "title": "Introducing OpenAI Voyager", "lab": "openai"}
 - {"kind": "new", "key": "https://openai.com/index/gpt-ada-physics", "title": "GPT-Ada helps physicists make progress on decades-old problems", "lab": "openai"}

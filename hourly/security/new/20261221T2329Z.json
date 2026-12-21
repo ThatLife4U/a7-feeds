@@ -1,0 +1,57 @@
+{
+  "as_of_utc": "2026-12-21T23:30:05Z",
+  "items": [
+    {
+      "source": "ghsa",
+      "kind": "watch",
+      "id": "GHSA-4cx6-qfwr-9vfq",
+      "cve": "CVE-2026-134825",
+      "severity": "high",
+      "packages": [
+        "gradio"
+      ],
+      "summary": "Gradio run-history endpoints can use the operator's Hugging Face token through a forged Host header",
+      "published_at": "2026-11-23T00:30:27Z",
+      "url": "https://github.com/advisories/GHSA-4cx6-qfwr-9vfq"
+    },
+    {
+      "source": "ghsa",
+      "kind": "watch",
+      "id": "GHSA-237m-2qxv-ww7c",
+      "cve": "CVE-2026-89032",
+      "severity": "high",
+      "packages": [
+        "litellm"
+      ],
+      "summary": " LiteLLM: semantic cache can return cross-tenant responses",
+      "published_at": "2026-09-25T18:31:27Z",
+      "url": "https://github.com/advisories/GHSA-237m-2qxv-ww7c"
+    },
+    {
+      "source": "ghsa",
+      "kind": "watch",
+      "id": "GHSA-5wmf-76f4-cg47",
+      "cve": "CVE-2026-51995",
+      "severity": "high",
+      "packages": [
+        "mcp-remote"
+      ],
+      "summary": "mcp-remote OAuth authorization-server metadata allows blind SSRF",
+      "published_at": "2026-09-24T15:31:34Z",
+      "url": "https://github.com/advisories/GHSA-5wmf-76f4-cg47"
+    },
+    {
+      "source": "ghsa",
+      "kind": "watch",
+      "id": "GHSA-4gh6-j99c-x6g2",
+      "cve": "CVE-2026-52001",
+      "severity": "high",
+      "packages": [
+        "mcp-remote"
+      ],
+      "summary": "mcp-remote: SSE bearer-token origin binding claim requires validity review",
+      "published_at": "2026-09-24T15:31:34Z",
+      "url": "https://github.com/advisories/GHSA-4gh6-j99c-x6g2"
+    }
+  ]
+}

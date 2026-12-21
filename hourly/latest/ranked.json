@@ -96,7 +96,7 @@
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 32
+        "upvotes": 35
       },
       {
         "id": "2612.28290",
@@ -119,14 +119,14 @@
         "upvotes": 4
       },
       {
-        "id": "2612.29327",
-        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-        "url": "https://huggingface.co/papers/2612.29327",
-        "score": 2.2,
+        "id": "2612.29781",
+        "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+        "url": "https://huggingface.co/papers/2612.29781",
+        "score": 2.15,
         "terms": [
-          "agent_evals:benchmark"
+          "harness:orchestration"
         ],
-        "upvotes": 4
+        "upvotes": 3
       },
       {
         "id": "2612.23707",
@@ -147,12 +147,20 @@
         "upvotes": 1
       },
       {
+        "id": "2612.08468",
+        "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+        "url": "https://huggingface.co/papers/2612.08468",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 8
+      },
+      {
         "id": "2612.10994",
         "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
         "url": "https://huggingface.co/papers/2612.10994",
         "score": 0.0,
         "terms": [],
-        "upvotes": 55
+        "upvotes": 68
       },
       {
         "id": "2612.11317",
@@ -168,15 +176,7 @@
         "url": "https://huggingface.co/papers/2612.12272",
         "score": 0.0,
         "terms": [],
-        "upvotes": 111
-      },
-      {
-        "id": "2612.13841",
-        "title": "Cloning Atari Worlds: Learning Games in the Weights",
-        "url": "https://huggingface.co/papers/2612.13841",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 4
+        "upvotes": 134
       }
     ],
     "github_trending": [
@@ -184,61 +184,62 @@
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.959,
+        "score": 3.964,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1577
+        "stars": 1632
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.932,
+        "score": 3.934,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1276
+        "stars": 1298
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.106,
+        "score": 3.109,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 4864
+        "stars": 4965
+      },
+      {
+        "id": "Bndrwe/bob",
+        "title": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+        "url": "https://github.com/Bndrwe/bob",
+        "score": 3.035,
+        "terms": [
+          "agent_evals:benchmark",
+          "mcp_security:mcp"
+        ],
+        "stars": 2808
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.374,
+        "score": 2.376,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 38039
-      },
-      {
-        "id": "Bndrwe/bob",
-        "title": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
-        "url": "https://github.com/Bndrwe/bob",
-        "score": 2.031,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 2723
+        "stars": 38478
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.988,
+        "score": 1.99,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1963
+        "stars": 1995
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -246,7 +247,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1489
+        "stars": 1500
       },
       {
         "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -254,15 +255,15 @@
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "score": 0.0,
         "terms": [],
-        "stars": 2460
+        "stars": 2587
       },
       {
-        "id": "IA-pour-adultes/ai-best-video-tool",
-        "title": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-        "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+        "id": "RitOnchain/opentick",
+        "title": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+        "url": "https://github.com/RitOnchain/opentick",
         "score": 0.0,
         "terms": [],
-        "stars": 1238
+        "stars": 1259
       },
       {
         "id": "SirilLM/siri-llm",
@@ -270,7 +271,7 @@
         "url": "https://github.com/SirilLM/siri-llm",
         "score": 0.0,
         "terms": [],
-        "stars": 2485
+        "stars": 2502
       }
     ]
   },

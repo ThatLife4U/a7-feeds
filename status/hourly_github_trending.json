@@ -6,40 +6,14 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 5,
- "changes": [
-  {
-   "kind": "new",
-   "key": "julianpatrick73/Anime-AI-Image-Video-Generator",
-   "title": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming"
-  },
-  {
-   "kind": "new",
-   "key": "kesnsandi/Uncensored-AI-Image-Video-Generator",
-   "title": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them righ"
-  },
-  {
-   "kind": "new",
-   "key": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-   "title": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realist"
-  },
-  {
-   "kind": "new",
-   "key": "erlansandi76/AI-Futa-Manhwa-Generator",
-   "title": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and sh"
-  },
-  {
-   "kind": "new",
-   "key": "arkanapatrick/AI-Waifu-Generator",
-   "title": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no co"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 5,
-  "rolling_72h": 54
+  "n_new": 0,
+  "rolling_72h": 47
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-21T16:48:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50850211658"
+ "at_utc": "2026-12-21T23:30:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50925564372"
 }

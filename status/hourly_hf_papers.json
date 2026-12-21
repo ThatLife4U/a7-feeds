@@ -6,65 +6,35 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 16,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.22925",
-   "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors"
+   "key": "2612.29654",
+   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves"
   },
   {
    "kind": "new",
-   "key": "2612.29448",
-   "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking"
+   "key": "2612.29781",
+   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets"
   },
   {
    "kind": "new",
-   "key": "2612.04365",
-   "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models"
+   "key": "2612.08468",
+   "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models"
   },
   {
    "kind": "new",
-   "key": "2612.31328",
-   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25872",
-   "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?"
-  },
-  {
-   "kind": "new",
-   "key": "2612.30317",
-   "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings"
-  },
-  {
-   "kind": "new",
-   "key": "2612.30467",
-   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging"
-  },
-  {
-   "kind": "new",
-   "key": "2612.30946",
-   "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors"
-  },
-  {
-   "kind": "new",
-   "key": "2612.30465",
-   "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.13841",
-   "title": "Cloning Atari Worlds: Learning Games in the Weights"
+   "key": "2612.31221",
+   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities"
   }
  ],
  "extra": {
-  "n_new": 16,
+  "n_new": 4,
   "rolling_72h": 85
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-21T16:48:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50850211658"
+ "at_utc": "2026-12-21T23:30:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50925564372"
 }
