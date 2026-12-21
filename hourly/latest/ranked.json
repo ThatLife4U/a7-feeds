@@ -89,14 +89,14 @@
     ],
     "hf_papers": [
       {
-        "id": "2612.29132",
-        "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-        "url": "https://huggingface.co/papers/2612.29132",
-        "score": 5.5,
+        "id": "2612.29491",
+        "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+        "url": "https://huggingface.co/papers/2612.29491",
+        "score": 3.167,
         "terms": [
-          "self_improvement:self-improv|recursive self"
+          "time_horizon:long-horizon"
         ],
-        "upvotes": 53
+        "upvotes": 32
       },
       {
         "id": "2612.28290",
@@ -107,26 +107,6 @@
           "self_improvement:self-improv"
         ],
         "upvotes": 14
-      },
-      {
-        "id": "2612.29491",
-        "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-        "url": "https://huggingface.co/papers/2612.29491",
-        "score": 2.667,
-        "terms": [
-          "time_horizon:long-horizon"
-        ],
-        "upvotes": 20
-      },
-      {
-        "id": "2612.29446",
-        "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-        "url": "https://huggingface.co/papers/2612.29446",
-        "score": 2.4,
-        "terms": [
-          "self_improvement:self-evolv"
-        ],
-        "upvotes": 8
       },
       {
         "id": "2612.28106",
@@ -159,12 +139,20 @@
         "upvotes": 2
       },
       {
+        "id": "2612.04365",
+        "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+        "url": "https://huggingface.co/papers/2612.04365",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
+      },
+      {
         "id": "2612.10994",
         "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
         "url": "https://huggingface.co/papers/2612.10994",
         "score": 0.0,
         "terms": [],
-        "upvotes": 33
+        "upvotes": 55
       },
       {
         "id": "2612.11317",
@@ -172,7 +160,7 @@
         "url": "https://huggingface.co/papers/2612.11317",
         "score": 0.0,
         "terms": [],
-        "upvotes": 10
+        "upvotes": 13
       },
       {
         "id": "2612.12272",
@@ -180,7 +168,15 @@
         "url": "https://huggingface.co/papers/2612.12272",
         "score": 0.0,
         "terms": [],
-        "upvotes": 7
+        "upvotes": 111
+      },
+      {
+        "id": "2612.13841",
+        "title": "Cloning Atari Worlds: Learning Games in the Weights",
+        "url": "https://huggingface.co/papers/2612.13841",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 4
       }
     ],
     "github_trending": [
@@ -188,81 +184,61 @@
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.929,
+        "score": 3.959,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1250
+        "stars": 1577
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.925,
+        "score": 3.932,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1215
-      },
-      {
-        "id": "rustyardorg/rustyard",
-        "title": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-        "url": "https://github.com/rustyardorg/rustyard",
-        "score": 3.89,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 926
+        "stars": 1276
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.1,
+        "score": 3.106,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 4647
+        "stars": 4864
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.37,
+        "score": 2.374,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 36899
+        "stars": 38039
       },
       {
         "id": "Bndrwe/bob",
-        "title": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+        "title": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.021,
+        "score": 2.031,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2539
+        "stars": 2723
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.981,
+        "score": 1.988,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1867
-      },
-      {
-        "id": "xzx34/PaperDraw",
-        "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-        "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.903,
-        "terms": [
-          "harness:harness"
-        ],
-        "stars": 1019
+        "stars": 1963
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -270,7 +246,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1465
+        "stars": 1489
       },
       {
         "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -278,7 +254,23 @@
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "score": 0.0,
         "terms": [],
-        "stars": 1407
+        "stars": 2460
+      },
+      {
+        "id": "IA-pour-adultes/ai-best-video-tool",
+        "title": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+        "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1238
+      },
+      {
+        "id": "SirilLM/siri-llm",
+        "title": "Siri \u5927\u6a21\u578b\uff1a\u628a Siri \u7684\u901a\u7528\u95ee\u7b54\u548c\u753b\u56fe\u6539\u6210\u4f60\u81ea\u5df1\u7684\u5927\u6a21\u578b",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "score": 0.0,
+        "terms": [],
+        "stars": 2485
       }
     ]
   },
@@ -289,7 +281,7 @@
   },
   "n_nonzero": {
     "arxiv": 2,
-    "hf_papers": 7,
-    "github_trending": 8
+    "hf_papers": 5,
+    "github_trending": 6
   }
 }

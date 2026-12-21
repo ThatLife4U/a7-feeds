@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-21T15:42:52Z
+# a7-feeds digest 2026-12-21T16:48:46Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-20T16:18:32Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-20T16:18:26Z |
 | hn | 6h | ok | 23 | 23 | 7 | 2026-12-21T15:42:51Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-21T07:06:22Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-21T07:06:22Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 15 | 2026-12-21T07:06:22Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-21T07:06:22Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-21T16:48:46Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-21T16:48:46Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 16 | 2026-12-21T16:48:46Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-21T16:48:46Z |
 | lab_blogs | 6h | ok | 75 | 75 | 3 | 2026-12-21T15:42:52Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-20T16:17:59Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-20T16:18:41Z |
@@ -59,22 +59,18 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50991352", "points": 153, "title": "Anthropic Wants to End Humanity's Good Fortunes"}
 - {"kind": "new", "key": "50988148", "points": 60, "title": "Epic Games Prohibits AI Models to Train on Their Content"}
 - {"kind": "new", "key": "50985192", "points": 21, "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.31361v1", "title": "CaRP: Confidence and Reliability in Parsing"}
-- {"kind": "new", "key": "2612.31360v1", "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion"}
-- {"kind": "new", "key": "2612.31358v1", "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)"}
-- {"kind": "new", "key": "2612.31356v1", "title": "Optimal Sequential Calibration"}
-- {"kind": "new", "key": "2612.31348v1", "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts"}
 ### hourly_github_trending
-- {"kind": "new", "key": "tiestorekeeperclient/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithm
-- {"kind": "new", "key": "GuangYiDing/OPPO-Pad-Mini-macOS-Release", "title": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides"}
-- {"kind": "new", "key": "Sudhendra/pretrain-index", "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S"}
+- {"kind": "new", "key": "julianpatrick73/Anime-AI-Image-Video-Generator", "title": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a stream
+- {"kind": "new", "key": "kesnsandi/Uncensored-AI-Image-Video-Generator", "title": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them ri
+- {"kind": "new", "key": "jasersandi/AI-Girlfriend-Photo-Video-Generator", "title": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Real
+- {"kind": "new", "key": "erlansandi76/AI-Futa-Manhwa-Generator", "title": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and sh"}
+- {"kind": "new", "key": "arkanapatrick/AI-Waifu-Generator", "title": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no co"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.30884", "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support"}
-- {"kind": "new", "key": "2612.31363", "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction"}
-- {"kind": "new", "key": "2612.28220", "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models"}
-- {"kind": "new", "key": "2612.27680", "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection"}
-- {"kind": "new", "key": "2612.12272", "title": "Demystifying Thinking With Images"}
+- {"kind": "new", "key": "2612.22925", "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors"}
+- {"kind": "new", "key": "2612.29448", "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking"}
+- {"kind": "new", "key": "2612.04365", "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models"}
+- {"kind": "new", "key": "2612.31328", "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions"}
+- {"kind": "new", "key": "2612.25872", "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?"}
 ### lab_blogs
 - {"kind": "new", "key": "https://openai.com/index/voyager", "title": "Introducing OpenAI Voyager", "lab": "openai"}
 - {"kind": "new", "key": "https://openai.com/index/gpt-ada-physics", "title": "GPT-Ada helps physicists make progress on decades-old problems", "lab": "openai"}

@@ -6,30 +6,40 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "new",
-   "key": "tiestorekeeperclient/Lossless-Scaling-Desktop",
-   "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
+   "key": "julianpatrick73/Anime-AI-Image-Video-Generator",
+   "title": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming"
   },
   {
    "kind": "new",
-   "key": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-   "title": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides"
+   "key": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+   "title": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them righ"
   },
   {
    "kind": "new",
-   "key": "Sudhendra/pretrain-index",
-   "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S"
+   "key": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+   "title": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realist"
+  },
+  {
+   "kind": "new",
+   "key": "erlansandi76/AI-Futa-Manhwa-Generator",
+   "title": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and sh"
+  },
+  {
+   "kind": "new",
+   "key": "arkanapatrick/AI-Waifu-Generator",
+   "title": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no co"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 49
+  "n_new": 5,
+  "rolling_72h": 54
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-21T07:06:22Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50748320736"
+ "at_utc": "2026-12-21T16:48:46Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50850211658"
 }

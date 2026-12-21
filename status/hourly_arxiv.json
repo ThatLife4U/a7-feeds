@@ -6,65 +6,14 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.31361v1",
-   "title": "CaRP: Confidence and Reliability in Parsing"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31360v1",
-   "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31358v1",
-   "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31356v1",
-   "title": "Optimal Sequential Calibration"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31348v1",
-   "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31345v1",
-   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31335v1",
-   "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31333v1",
-   "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31328v1",
-   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31324v1",
-   "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
+  "n_new": 0,
   "rolling_72h": 80
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-21T07:06:22Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50748320736"
+ "at_utc": "2026-12-21T16:48:46Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50850211658"
 }

@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 15,
+ "n_changes": 16,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.30884",
-   "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support"
+   "key": "2612.22925",
+   "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors"
   },
   {
    "kind": "new",
-   "key": "2612.31363",
-   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction"
+   "key": "2612.29448",
+   "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking"
   },
   {
    "kind": "new",
-   "key": "2612.28220",
-   "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models"
+   "key": "2612.04365",
+   "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models"
   },
   {
    "kind": "new",
-   "key": "2612.27680",
-   "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection"
+   "key": "2612.31328",
+   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions"
   },
   {
    "kind": "new",
-   "key": "2612.12272",
-   "title": "Demystifying Thinking With Images"
+   "key": "2612.25872",
+   "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?"
   },
   {
    "kind": "new",
-   "key": "2612.29867",
-   "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models"
+   "key": "2612.30317",
+   "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings"
   },
   {
    "kind": "new",
-   "key": "2612.30448",
-   "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space"
+   "key": "2612.30467",
+   "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging"
   },
   {
    "kind": "new",
-   "key": "2612.19738",
-   "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication"
+   "key": "2612.30946",
+   "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors"
   },
   {
    "kind": "new",
-   "key": "2612.29491",
-   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training"
+   "key": "2612.30465",
+   "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation"
   },
   {
    "kind": "new",
-   "key": "2612.22483",
-   "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents"
+   "key": "2612.13841",
+   "title": "Cloning Atari Worlds: Learning Games in the Weights"
   }
  ],
  "extra": {
-  "n_new": 15,
-  "rolling_72h": 75
+  "n_new": 16,
+  "rolling_72h": 85
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-21T07:06:22Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50748320736"
+ "at_utc": "2026-12-21T16:48:46Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50850211658"
 }
