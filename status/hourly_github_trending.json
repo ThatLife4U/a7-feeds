@@ -6,25 +6,14 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "new",
-   "key": "ChipBeeRegister/Lossless-Scaling-2026",
-   "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
-  },
-  {
-   "kind": "new",
-   "key": "rustyardorg/rustyard",
-   "title": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry."
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 2,
+  "n_new": 0,
   "rolling_72h": 46
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-20T21:23:30Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50681765492"
+ "at_utc": "2026-12-21T01:03:52Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50704879034"
 }

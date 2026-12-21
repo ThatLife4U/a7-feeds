@@ -102,7 +102,7 @@
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 51
+        "upvotes": 52
       },
       {
         "id": "2612.29238",
@@ -112,17 +112,17 @@
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 59
+        "upvotes": 60
       },
       {
         "id": "2612.28290",
         "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
         "url": "https://huggingface.co/papers/2612.28290",
-        "score": 2.65,
+        "score": 2.7,
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 13
+        "upvotes": 14
       },
       {
         "id": "2612.29446",
@@ -196,31 +196,41 @@
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.921,
+        "score": 3.922,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1173
+        "stars": 1184
       },
       {
         "id": "rustyardorg/rustyard",
         "title": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
         "url": "https://github.com/rustyardorg/rustyard",
-        "score": 3.884,
+        "score": 3.886,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 882
+        "stars": 899
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.095,
+        "score": 3.097,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 4458
+        "stars": 4519
+      },
+      {
+        "id": "huizhi-ai/AI-IAM",
+        "title": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+        "url": "https://github.com/huizhi-ai/AI-IAM",
+        "score": 2.883,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 874
       },
       {
         "id": "walidboulanouar/freefall",
@@ -230,37 +240,37 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 35925
+        "stars": 36163
       },
       {
         "id": "Bndrwe/bob",
-        "title": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+        "title": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.009,
+        "score": 2.013,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2312
+        "stars": 2382
       },
       {
         "id": "nexu-io/opentv",
         "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
         "url": "https://github.com/nexu-io/opentv",
-        "score": 1.974,
+        "score": 1.976,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1758
+        "stars": 1786
       },
       {
         "id": "xzx34/PaperDraw",
         "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
         "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.898,
+        "score": 1.899,
         "terms": [
           "harness:harness"
         ],
-        "stars": 987
+        "stars": 993
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -268,7 +278,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1427
+        "stars": 1433
       },
       {
         "id": "ChipBeeRegister/Lossless-Scaling-2026",
@@ -276,15 +286,7 @@
         "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
         "score": 0.0,
         "terms": [],
-        "stars": 1317
-      },
-      {
-        "id": "IA-pour-adultes/ai-best-video-tool",
-        "title": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-        "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1241
+        "stars": 2862
       }
     ]
   },
@@ -296,6 +298,6 @@
   "n_nonzero": {
     "arxiv": 5,
     "hf_papers": 8,
-    "github_trending": 7
+    "github_trending": 8
   }
 }

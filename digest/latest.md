@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-20T21:44:30Z
+# a7-feeds digest 2026-12-21T01:03:52Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-20T16:18:32Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-20T16:18:26Z |
 | hn | 6h | ok | 15 | 25 | 8 | 2026-12-20T21:44:29Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-20T21:23:30Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-20T21:23:30Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-20T21:23:30Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-20T21:23:30Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-21T01:03:52Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-21T01:03:52Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-21T01:03:52Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-21T01:03:52Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-20T21:44:30Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-20T16:17:59Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-20T16:18:41Z |
@@ -59,9 +59,6 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50980867", "points": 88, "title": "I Got a Live Feed of Everyone's Gemini Chat Titles"}
 - {"kind": "new", "key": "50974465", "points": 65, "title": "Can Archives Remain Open in the Age of AI?"}
 - {"kind": "new", "key": "50976694", "points": 35, "title": "What RLHF and human in the loop mean"}
-### hourly_github_trending
-- {"kind": "new", "key": "ChipBeeRegister/Lossless-Scaling-2026", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
-- {"kind": "new", "key": "rustyardorg/rustyard", "title": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry."}
 ### lobsters
 - {"kind": "new", "key": "x1sqit", "score": 8}
 - {"kind": "new", "key": "dqpj18", "score": 6}
