@@ -6,16 +6,16 @@
   {
    "type": "library",
    "name": "langchain",
-   "version": "1.7.0",
-   "purl": "pkg:pypi/langchain@1.7.0",
-   "bom-ref": "pkg:pypi/langchain@1.7.0"
+   "version": "1.7.1",
+   "purl": "pkg:pypi/langchain@1.7.1",
+   "bom-ref": "pkg:pypi/langchain@1.7.1"
   },
   {
    "type": "library",
    "name": "langchain-core",
-   "version": "1.9.5",
-   "purl": "pkg:pypi/langchain-core@1.9.5",
-   "bom-ref": "pkg:pypi/langchain-core@1.9.5"
+   "version": "1.9.6",
+   "purl": "pkg:pypi/langchain-core@1.9.6",
+   "bom-ref": "pkg:pypi/langchain-core@1.9.6"
   },
   {
    "type": "library",
@@ -244,9 +244,9 @@
   {
    "type": "library",
    "name": "@anthropic-ai/claude-code",
-   "version": "2.1.353",
-   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.353",
-   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.353"
+   "version": "2.1.354",
+   "purl": "pkg:npm/%40anthropic-ai/claude-code@2.1.354",
+   "bom-ref": "pkg:npm/%40anthropic-ai/claude-code@2.1.354"
   },
   {
    "type": "library",
@@ -314,16 +314,16 @@
   {
    "type": "library",
    "name": "n8n",
-   "version": "2.50.16",
-   "purl": "pkg:npm/n8n@2.50.16",
-   "bom-ref": "pkg:npm/n8n@2.50.16"
+   "version": "2.50.17",
+   "purl": "pkg:npm/n8n@2.50.17",
+   "bom-ref": "pkg:npm/n8n@2.50.17"
   },
   {
    "type": "library",
    "name": "ai",
-   "version": "7.1.15",
-   "purl": "pkg:npm/ai@7.1.15",
-   "bom-ref": "pkg:npm/ai@7.1.15"
+   "version": "7.1.17",
+   "purl": "pkg:npm/ai@7.1.17",
+   "bom-ref": "pkg:npm/ai@7.1.17"
   },
   {
    "type": "library",
