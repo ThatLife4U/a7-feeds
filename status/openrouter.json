@@ -2,90 +2,106 @@
  "source": "openrouter",
  "cadence": "daily",
  "status": "ok",
- "n": 479,
+ "n": 487,
  "prev_n": 479,
  "error": null,
  "first_run": false,
- "n_changes": 11,
+ "n_changes": 24,
  "changes": [
   {
-   "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash-1214",
-   "from": "0.00000015/0.0000006",
-   "to": "0.000000034/0.0000006"
+   "kind": "new",
+   "key": "anthropic/claude-opus-5.6",
+   "price": "0.000004/0.00002"
+  },
+  {
+   "kind": "new",
+   "key": "anthropic/claude-sonnet-5.6",
+   "price": "0.000002/0.00001"
+  },
+  {
+   "kind": "new",
+   "key": "subquadratic/subq-savant-1.5",
+   "price": "0.00000005/0.00000025"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1214:batch",
-   "from": "0.00000005/0.00000015",
-   "to": "0.000000045/0.0000002"
+   "from": "0.000000045/0.0000002",
+   "to": "0.000000045/0.000000196"
   },
   {
    "kind": "price_change",
-   "key": "amazon/ergo-1.0",
-   "from": "0.00000078/0.00000234",
-   "to": "0.000001/0.000003"
+   "key": "~moonshotai/kimi-pro-latest",
+   "from": "0.000000207/0.0000081",
+   "to": "0.0000002298/0.000008991"
+  },
+  {
+   "kind": "new",
+   "key": "~moonshotai/kimi-pro-latest:tee",
+   "price": "0.000004/0.00002"
+  },
+  {
+   "kind": "new",
+   "key": "thinkingmachines/inkling-2-small:tee",
+   "price": "0.0000003/0.000001"
   },
   {
    "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash-1017",
-   "from": "0.0000001/0.0000004",
-   "to": "0.000000098/0.000000294"
+   "key": "moonshotai/kimi-k3.1-pro",
+   "from": "0.000000207/0.0000081",
+   "to": "0.0000002298/0.000008991"
+  },
+  {
+   "kind": "new",
+   "key": "moonshotai/kimi-k3.1-pro:tee",
+   "price": "0.000004/0.00002"
   },
   {
    "kind": "price_change",
-   "key": "~deepseek/deepseek-flash-latest",
-   "from": "0.00000015/0.0000006",
-   "to": "0.000000034/0.0000006"
+   "key": "deepseek/deepseek-v4.1-flash",
+   "from": "0.00000005/0.00000048",
+   "to": "0.00000013/0.00000059"
+  },
+  {
+   "kind": "new",
+   "key": "~z-ai/glm-latest:tee",
+   "price": "0.0000018/0.00000575"
   },
   {
    "kind": "price_change",
-   "key": "qwen/qwen3.6-35b-a3b",
-   "from": "0.000000117/0.000000878",
-   "to": "0.00000012/0.0000009"
+   "key": "z-ai/glm-5.3",
+   "from": "0.0000000697/0.0000014",
+   "to": "0.0000000774/0.000001554"
+  },
+  {
+   "kind": "new",
+   "key": "z-ai/glm-5.3:tee",
+   "price": "0.0000018/0.00000575"
   },
   {
    "kind": "price_change",
-   "key": "z-ai/glm-5.1",
-   "from": "0.00000094/0.00000295",
-   "to": "0.000000966/0.000003036"
+   "key": "qwen/qwen3.8-27b:tee",
+   "from": "0.000000075/0.00000156",
+   "to": "0.00000004/0.00000125"
   },
   {
    "kind": "price_change",
-   "key": "z-ai/glm-5.1:tee",
-   "from": "0.00000094/0.00000295",
-   "to": "0.00000125/0.000004"
-  },
-  {
-   "kind": "price_change",
-   "key": "qwen/qwen3.5-9b",
-   "from": "0.000000046/0.000000068",
-   "to": "0.000000071/0.000000105"
-  },
-  {
-   "kind": "price_change",
-   "key": "google/gemma-3-4b-it",
-   "from": "0.00000005/0.0000001",
-   "to": "0.00000004/0.00000005"
-  },
-  {
-   "kind": "price_change",
-   "key": "google/gemma-3-27b-it",
-   "from": "0.00000008/0.00000016",
-   "to": "0.00000008/0.00000045"
+   "key": "nvidia/nemotron-3.5-lightning",
+   "from": "0.00000002/0.000000096",
+   "to": "0.000000025/0.0000001"
   }
  ],
  "extra": {
   "newest": [
+   "anthropic/claude-opus-5.6",
+   "anthropic/claude-sonnet-5.6",
+   "subquadratic/subq-savant-1.5",
    "prime-intellect/intellect-4",
-   "prime-intellect/intellect-4:free",
-   "meta/muse-glimmer-1.5",
-   "~google/gemini-helium-latest",
-   "google/gemini-helium"
+   "prime-intellect/intellect-4:free"
   ]
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-20T16:17:58Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50649227685"
+ "at_utc": "2026-12-21T20:25:40Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
 }

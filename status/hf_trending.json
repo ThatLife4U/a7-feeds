@@ -6,52 +6,67 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 8,
+ "n_changes": 11,
  "changes": [
   {
    "kind": "new",
-   "key": "models|AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "pos": 22
+   "key": "models|jesdga/Mistral-5-Nano-Basalt",
+   "pos": 29
   },
   {
    "kind": "new",
-   "key": "models|unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-   "pos": 25
+   "key": "models|black-forest-labs/flux-3-image-klein-comfy",
+   "pos": 30
   },
   {
    "kind": "new",
-   "key": "models|GeneralReasoning/Relic-Y2K-20B-Chat",
-   "pos": 26
+   "key": "datasets|TinyNX/GroundInstruct",
+   "pos": 49
   },
   {
    "kind": "new",
-   "key": "models|meta-models/Muse-Glimmer-1.5-30B-GGUF",
-   "pos": 28
+   "key": "datasets|bones-studio/seed",
+   "pos": 52
   },
   {
    "kind": "new",
-   "key": "datasets|PleIAs/SYNTH-OCR",
+   "key": "datasets|cais/hle",
+   "pos": 54
+  },
+  {
+   "kind": "new",
+   "key": "datasets|HuggingFaceSwarms/antbench",
+   "pos": 55
+  },
+  {
+   "kind": "new",
+   "key": "datasets|llamaindex/BackOfficeBench",
    "pos": 59
   },
   {
    "kind": "new",
-   "key": "datasets|ILSVRC/imagenet-1k",
+   "key": "datasets|Heronetic/ObviousQA",
    "pos": 60
   },
   {
    "kind": "new",
-   "key": "spaces|PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
-   "pos": 84
+   "key": "spaces|facebook/ActionMeshV2",
+   "pos": 69
   },
   {
    "kind": "new",
-   "key": "spaces|webml-community/songpress-studio",
-   "pos": 89
+   "key": "spaces|unisper/Krea2T-Revamped-unrestricted",
+   "pos": 78
+  },
+  {
+   "kind": "new",
+   "key": "spaces|KSYJA/Ksyjawan-2.2-REF",
+   "pos": 86
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-20T16:18:26Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50649227685"
+ "secs": 0.1,
+ "at_utc": "2026-12-21T20:26:09Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
 }

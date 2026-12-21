@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 156,
- "prev_n": 155,
+ "n": 157,
+ "prev_n": 156,
  "error": null,
  "first_run": false,
- "n_changes": 19,
+ "n_changes": 34,
  "changes": [
   {
    "kind": "new",
-   "key": "mradermacher/brain-hacker-agentic-3b-GGUF",
-   "created": "2026-12-20T15:44:31.000Z"
+   "key": "Sunny6938/Qwen4-35B-A3B-Unbound-Thai-Agent-GGUF",
+   "created": "2026-12-21T18:09:46.000Z"
   },
   {
    "kind": "new",
-   "key": "vednig/adaption_agentic_cyber_defense",
-   "created": "2026-12-20T12:56:46.000Z"
+   "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA-EXP",
+   "created": "2026-12-21T17:31:12.000Z"
   },
   {
    "kind": "new",
-   "key": "orthia/qwen2.5-5.15b-rag-agent",
-   "created": "2026-12-20T09:42:35.000Z"
+   "key": "KarmitDobariya/gaia-agent",
+   "created": "2026-12-21T16:45:18.000Z"
   },
   {
    "kind": "new",
-   "key": "Sandpinn06/adaption_ai_agent_failure_diagnosis",
-   "created": "2026-12-20T08:52:13.000Z"
+   "key": "AliAbid31/ML-Agents-SnowballTarget",
+   "created": "2026-12-21T16:25:52.000Z"
   },
   {
    "kind": "new",
-   "key": "Enaas/hlo-s2-agent-mt5",
-   "created": "2026-12-20T07:29:02.000Z"
+   "key": "elliott-thornley/towards-shutdownable-agents-llm-adapters",
+   "created": "2026-12-21T15:16:23.000Z"
   },
   {
    "kind": "new",
-   "key": "Avika-Agents/text-summarizer",
-   "created": "2026-12-20T07:22:58.000Z"
+   "key": "open-athena/Grug-67B-A2B-SFTScale134-OpenThoughts-Agent-n31623",
+   "created": "2026-12-21T15:13:05.000Z"
   },
   {
    "kind": "new",
-   "key": "SRIPAM/AgentCredGuard",
-   "created": "2026-12-20T05:42:07.000Z"
+   "key": "vosldtgbj/Qwen4-35B-A3B-Orenda-Harbor-AgentRL-019-V2-BF16",
+   "created": "2026-12-21T14:24:30.000Z"
   },
   {
    "kind": "new",
-   "key": "kollessisopod/openstack-readonly-agent",
-   "created": "2026-12-20T00:48:26.000Z"
+   "key": "vosldtgbj/Qwen4-35B-A3B-Orenda-Harbor-AgentRL-019-V1-BF16",
+   "created": "2026-12-21T14:24:01.000Z"
   },
   {
    "kind": "new",
-   "key": "lutfuaslan/LBA-Bilge-9B-Agent",
-   "created": "2026-12-20T00:31:23.000Z"
+   "key": "mangaba-ai/Mangaba-Agente-Zero-125M",
+   "created": "2026-12-21T13:52:30.000Z"
   },
   {
    "kind": "new",
-   "key": "TreyPrograms/Agentic-MiniCPM5-2B-GGUF",
-   "created": "2026-12-19T22:50:00.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-SFT-Mixture8-gfvak-AgentAlignBenign-lr1e-5-ep2-step1084",
+   "created": "2026-12-21T12:58:19.000Z"
   },
   {
    "kind": "new",
-   "key": "jamesarslan/sabi-noema-1.5-Pi-Agent-LoRA",
-   "created": "2026-12-19T20:53:21.000Z"
+   "key": "hxyulin/laminar-lm-458m-agent",
+   "created": "2026-12-21T12:26:22.000Z"
   },
   {
    "kind": "new",
-   "key": "jamesarslan/Muse-Glimmer-1.5-30B-Pi-Agent-LoRA",
-   "created": "2026-12-19T20:52:57.000Z"
+   "key": "orqan137/Kanana-OR137-Agent-Decisions",
+   "created": "2026-12-21T10:04:50.000Z"
   },
   {
    "kind": "new",
-   "key": "jamesarslan/Muse-Glimmer-1.5-30B-Pi-Agent-GGUF",
-   "created": "2026-12-19T20:49:07.000Z"
+   "key": "djinnn/Apriel-Agent-26B-A4B-Uncensored-GGUF",
+   "created": "2026-12-21T10:04:10.000Z"
   },
   {
    "kind": "new",
-   "key": "BH-Language-AI/bh-agentmujo-2-9b-lora",
-   "created": "2026-12-19T20:01:56.000Z"
+   "key": "ChenPansheng/DemandForecast-Agent-RSI",
+   "created": "2026-12-21T08:34:37.000Z"
   },
   {
    "kind": "new",
-   "key": "adityadutt09/agentic-data-curation",
-   "created": "2026-12-19T19:43:31.000Z"
+   "key": "williamanderson/Salesforce-Certified-Agentforce-Specialist",
+   "created": "2026-12-21T08:09:01.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-20T16:18:26Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50649227685"
+ "secs": 0.2,
+ "at_utc": "2026-12-21T20:26:09Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
 }

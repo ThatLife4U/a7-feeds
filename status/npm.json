@@ -6,13 +6,26 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 2,
+ "changes": [
+  {
+   "kind": "moved",
+   "key": "@anthropic-ai/claude-code",
+   "from": "2.1.353",
+   "to": "2.1.354"
+  },
+  {
+   "kind": "moved",
+   "key": "ai",
+   "from": "7.1.15",
+   "to": "7.1.17"
+  }
+ ],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 1.9,
- "at_utc": "2026-12-20T16:18:31Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50649227685"
+ "secs": 2.0,
+ "at_utc": "2026-12-21T20:26:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
 }
