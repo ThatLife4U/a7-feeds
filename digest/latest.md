@@ -1,12 +1,12 @@
-# a7-feeds digest 2026-12-21T21:16:50Z
+# a7-feeds digest 2026-12-21T21:27:54Z
 
-Sources ok: 27/27
+Sources ok: 26/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
 | aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-21T20:25:40Z |
 | cisa_kev | daily | ok | 93 | 93 | 0 | 2026-12-21T20:26:15Z |
-| epoch_models | weekly | ok | 1104 | 1103 | 1 | 2026-12-15T10:21:51Z |
+| epoch_models | weekly | ok | 1119 | 1104 | 15 | 2026-12-21T21:27:53Z |
 | gh_repos | daily | ok | 45 | 45 | 50 | 2026-12-21T20:26:09Z |
 | hf_agent_models | daily | ok | 157 | 156 | 34 | 2026-12-21T20:26:09Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 35 | 2026-12-21T20:26:10Z |
@@ -22,19 +22,23 @@ Sources ok: 27/27
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-21T20:26:14Z |
 | lobsters | 6h | ok | 51 | 52 | 1 | 2026-12-21T15:42:51Z |
 | npm | daily | ok | 14 | 14 | 2 | 2026-12-21T20:26:13Z |
-| openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
+| openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 487 | 479 | 24 | 2026-12-21T20:25:40Z |
 | pypi | daily | ok | 27 | 27 | 1 | 2026-12-21T20:26:11Z |
 | rsi_arxiv | daily | ok | 174 | 176 | 1 | 2026-12-21T20:27:00Z |
 | rsi_benchmarks | daily | ok | 65 | 65 | 0 | 2026-12-21T20:27:10Z |
 | rsi_repos | daily | ok | 15 | 15 | 3 | 2026-12-21T20:27:10Z |
-| s2_citations | weekly | ok | 54 | 62 | 19 | 2026-12-15T10:21:51Z |
+| s2_citations | weekly | error | NOT_FOUND | 54 | NOT_FOUND | 2026-12-21T21:27:52Z |
 | security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-21T21:16:50Z |
 | swebench | daily | ok | 323 | 323 | 0 | 2026-12-21T20:25:40Z |
 
 ## Top changes
 ### epoch_models
-- {"kind": "new", "key": "Beam 1.0|Reflection", "train_flop": "3.2844e+24"}
+- {"kind": "new", "key": "Mistral 5 Nano Preview|Mistral AI,Nvidia", "train_flop": "8.44e+23"}
+- {"kind": "new", "key": "Mistral 5 Flash Preview|Mistral AI,Nvidia", "train_flop": "4.34e+24"}
+- {"kind": "new", "key": "GPT-6.3 Astra|OpenAI", "train_flop": ""}
+- {"kind": "new", "key": "Qwen4-35B-A3B|Alibaba", "train_flop": ""}
+- {"kind": "new", "key": "Amazon Ergo|Amazon", "train_flop": ""}
 ### gh_repos
 - {"kind": "release", "key": "langchain-ai/langchain", "from": "langchain-fireworks==1.8.2", "to": "langchain==1.7.1"}
 - {"kind": "release", "key": "modelcontextprotocol/python-sdk", "from": "v2.4.0", "to": "v2.4.1"}
@@ -86,6 +90,12 @@ Sources ok: 27/27
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.353", "to": "2.1.354"}
 - {"kind": "moved", "key": "ai", "from": "7.1.15", "to": "7.1.17"}
+### openreview
+- {"kind": "new", "key": "GI7qocn6Ey", "cdate": 1788092952368}
+- {"kind": "new", "key": "PdDUEQQMrP", "cdate": 1788024637517}
+- {"kind": "new", "key": "pQS1ZhF55I", "cdate": 1788082661405}
+- {"kind": "new", "key": "BQMIorxCPq", "cdate": 1787911553291}
+- {"kind": "new", "key": "dZb7Jj805Z", "cdate": 1788074784438}
 ### openrouter
 - {"kind": "new", "key": "anthropic/claude-opus-5.6", "price": "0.000004/0.00002"}
 - {"kind": "new", "key": "anthropic/claude-sonnet-5.6", "price": "0.000002/0.00001"}
@@ -100,12 +110,6 @@ Sources ok: 27/27
 - {"kind": "pushed", "key": "codelion/openevolve", "at": "2026-12-21T13:16:41Z"}
 - {"kind": "pushed", "key": "SakanaAI/ShinkaEvolve", "at": "2026-12-21T05:06:53Z"}
 - {"kind": "pushed", "key": "All-Hands-AI/OpenHands", "at": "2026-12-21T19:02:11Z"}
-### s2_citations
-- {"kind": "citations", "key": "2303.11366", "delta": 141, "to": 7448}
-- {"kind": "citations", "key": "2310.06770", "delta": 127, "to": 5496}
-- {"kind": "citations", "key": "2405.15793", "delta": 109, "to": 2928}
-- {"kind": "citations", "key": "2302.04761", "delta": 101, "to": 7225}
-- {"kind": "citations", "key": "2305.16291", "delta": 78, "to": 3199}
 
 ## Skipped
 - hf_open_llm_leaderboard: Open LLM Leaderboard is archived (static since 2025); 4,576 frozen rows, no new data

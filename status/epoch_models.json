@@ -2,44 +2,114 @@
  "source": "epoch_models",
  "cadence": "weekly",
  "status": "ok",
- "n": 1104,
- "prev_n": 1103,
+ "n": 1119,
+ "prev_n": 1104,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 15,
  "changes": [
   {
    "kind": "new",
-   "key": "Beam 1.0|Reflection",
-   "train_flop": "3.2844e+24"
+   "key": "Mistral 5 Nano Preview|Mistral AI,Nvidia",
+   "train_flop": "8.44e+23"
+  },
+  {
+   "kind": "new",
+   "key": "Mistral 5 Flash Preview|Mistral AI,Nvidia",
+   "train_flop": "4.34e+24"
+  },
+  {
+   "kind": "new",
+   "key": "GPT-6.3 Astra|OpenAI",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "Qwen4-35B-A3B|Alibaba",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "Amazon Ergo|Amazon",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "GLM-5.4|Z.ai (Zhipu AI)",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "Inkling 2 Mini|Thinking Machines",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "Gemini 4 Neon|Google DeepMind",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "GPT-6.2 Sol|OpenAI",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "GPT-6.2 Astra|OpenAI",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "Qwen4-Max|Alibaba",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "Gemini 4 Hydrogen|Google DeepMind",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "Muse Ember|Meta AI",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "Tencent Hy4|Tencent",
+   "train_flop": ""
+  },
+  {
+   "kind": "new",
+   "key": "Genie 4|Google DeepMind",
+   "train_flop": ""
   }
  ],
  "extra": {
   "latest": [
    [
-    "Gemini 4 Carbon",
-    "2026-11-10"
+    "Mistral 5 Nano Preview",
+    "2026-12-17"
    ],
    [
-    "Claude Mythos 5.2",
-    "2026-11-09"
+    "Mistral 5 Flash Preview",
+    "2026-12-17"
    ],
    [
-    "Claude Fable 5.2",
-    "2026-11-09"
+    "GPT-6.3 Astra",
+    "2026-12-11"
    ],
    [
-    "Inkling 2 Small",
-    "2026-11-05"
+    "Qwen4-35B-A3B",
+    "2026-12-04"
    ],
    [
-    "Ripple-65B Preview",
-    "2026-11-04"
+    "Amazon Ergo",
+    "2026-12-01"
    ]
   ]
  },
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-15T10:21:51Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/49517490896"
+ "secs": 0.3,
+ "at_utc": "2026-12-21T21:27:53Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50901442707"
 }
