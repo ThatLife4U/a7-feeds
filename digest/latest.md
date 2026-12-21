@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-21T05:51:40Z
+# a7-feeds digest 2026-12-21T07:06:22Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-20T16:18:32Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-20T16:18:26Z |
 | hn | 6h | ok | 23 | 15 | 14 | 2026-12-21T05:51:39Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-21T01:03:52Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-21T01:03:52Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-21T01:03:52Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-21T01:03:52Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-21T07:06:22Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-21T07:06:22Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 15 | 2026-12-21T07:06:22Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-21T07:06:22Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-21T05:51:40Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-20T16:17:59Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-20T16:18:41Z |
@@ -59,6 +59,22 @@ Sources ok: 27/27
 - {"kind": "new", "key": "50983734", "points": 383, "title": "Anthropic's developer backlash has officially broken a GitHub record"}
 - {"kind": "new", "key": "50984048", "points": 313, "title": "Anthropic to block Claude from being used to pretrain new AI models"}
 - {"kind": "new", "key": "50984235", "points": 156, "title": "EY study: 58% employees say checking the output of AI agents takes more effort"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.31361v1", "title": "CaRP: Confidence and Reliability in Parsing"}
+- {"kind": "new", "key": "2612.31360v1", "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion"}
+- {"kind": "new", "key": "2612.31358v1", "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)"}
+- {"kind": "new", "key": "2612.31356v1", "title": "Optimal Sequential Calibration"}
+- {"kind": "new", "key": "2612.31348v1", "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts"}
+### hourly_github_trending
+- {"kind": "new", "key": "tiestorekeeperclient/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithm
+- {"kind": "new", "key": "GuangYiDing/OPPO-Pad-Mini-macOS-Release", "title": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides"}
+- {"kind": "new", "key": "Sudhendra/pretrain-index", "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S"}
+### hourly_hf_papers
+- {"kind": "new", "key": "2612.30884", "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support"}
+- {"kind": "new", "key": "2612.31363", "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction"}
+- {"kind": "new", "key": "2612.28220", "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models"}
+- {"kind": "new", "key": "2612.27680", "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection"}
+- {"kind": "new", "key": "2612.12272", "title": "Demystifying Thinking With Images"}
 ### lobsters
 - {"kind": "new", "key": "zorod5", "score": 0}
 - {"kind": "new", "key": "gn5qb1", "score": 1}

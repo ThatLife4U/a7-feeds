@@ -6,14 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 15,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.30884",
+   "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support"
+  },
+  {
+   "kind": "new",
+   "key": "2612.31363",
+   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction"
+  },
+  {
+   "kind": "new",
+   "key": "2612.28220",
+   "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.27680",
+   "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection"
+  },
+  {
+   "kind": "new",
+   "key": "2612.12272",
+   "title": "Demystifying Thinking With Images"
+  },
+  {
+   "kind": "new",
+   "key": "2612.29867",
+   "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.30448",
+   "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19738",
+   "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication"
+  },
+  {
+   "kind": "new",
+   "key": "2612.29491",
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training"
+  },
+  {
+   "kind": "new",
+   "key": "2612.22483",
+   "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 87
+  "n_new": 15,
+  "rolling_72h": 75
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-21T01:03:52Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50704879034"
+ "at_utc": "2026-12-21T07:06:22Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50748320736"
 }
