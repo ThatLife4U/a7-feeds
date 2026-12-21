@@ -2,26 +2,31 @@
  "source": "lobsters",
  "cadence": "6h",
  "status": "ok",
- "n": 51,
+ "n": 52,
  "prev_n": 51,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "x1sqit",
-   "score": 8
+   "key": "zorod5",
+   "score": 0
   },
   {
    "kind": "new",
-   "key": "dqpj18",
-   "score": 6
+   "key": "gn5qb1",
+   "score": 1
+  },
+  {
+   "kind": "new",
+   "key": "l1bhmq",
+   "score": 12
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-20T21:44:30Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50683984745"
+ "secs": 0.3,
+ "at_utc": "2026-12-21T05:51:40Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50738398551"
 }

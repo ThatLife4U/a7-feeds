@@ -2,64 +2,100 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 15,
- "prev_n": 25,
+ "n": 23,
+ "prev_n": 15,
  "error": null,
  "first_run": false,
- "n_changes": 8,
+ "n_changes": 14,
  "changes": [
   {
    "kind": "new",
-   "key": "50976255",
-   "points": 1286,
-   "title": "Block Anthropic traffic from your websites"
+   "key": "50983207",
+   "points": 876,
+   "title": "Goodbye, Anthropic"
   },
   {
    "kind": "new",
-   "key": "50977135",
-   "points": 136,
-   "title": "Ask HN: Future of AI?"
+   "key": "50983657",
+   "points": 425,
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
   },
   {
    "kind": "new",
-   "key": "50980867",
-   "points": 88,
-   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles"
+   "key": "50983734",
+   "points": 383,
+   "title": "Anthropic's developer backlash has officially broken a GitHub record"
   },
   {
    "kind": "new",
-   "key": "50974465",
-   "points": 65,
-   "title": "Can Archives Remain Open in the Age of AI?"
+   "key": "50984048",
+   "points": 313,
+   "title": "Anthropic to block Claude from being used to pretrain new AI models"
   },
   {
    "kind": "new",
-   "key": "50976694",
-   "points": 35,
-   "title": "What RLHF and human in the loop mean"
+   "key": "50984235",
+   "points": 156,
+   "title": "EY study: 58% employees say checking the output of AI agents takes more effort"
   },
   {
    "kind": "new",
-   "key": "50977005",
-   "points": 29,
-   "title": "Is Anthropic OK?"
+   "key": "50984921",
+   "points": 151,
+   "title": "Anthropic designed Rattle to prevent ML research"
   },
   {
    "kind": "new",
-   "key": "50980473",
-   "points": 19,
-   "title": "OpenAI faces harsher demands from lenders as doubts about its future grow"
+   "key": "50984133",
+   "points": 134,
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals"
   },
   {
    "kind": "new",
-   "key": "50975925",
-   "points": 18,
-   "title": "Anthropic cofounder: get some sleep over Christmas, '27 will be 10 times as hard"
+   "key": "50982646",
+   "points": 76,
+   "title": "Mixture-of-Loops Transformer"
+  },
+  {
+   "kind": "new",
+   "key": "50980549",
+   "points": 26,
+   "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone"
+  },
+  {
+   "kind": "new",
+   "key": "50982629",
+   "points": 25,
+   "title": "'Strict liability': The legal standard states are using to try to rein in AI"
+  },
+  {
+   "kind": "new",
+   "key": "50982662",
+   "points": 22,
+   "title": "Anthropic's Rattle Language Architecture Systematically Bricks ML Work"
+  },
+  {
+   "kind": "new",
+   "key": "50981622",
+   "points": 21,
+   "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering"
+  },
+  {
+   "kind": "new",
+   "key": "50982781",
+   "points": 20,
+   "title": "FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties"
+  },
+  {
+   "kind": "new",
+   "key": "50984249",
+   "points": 16,
+   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.3,
- "at_utc": "2026-12-20T21:44:29Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50683984745"
+ "at_utc": "2026-12-21T05:51:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50738398551"
 }

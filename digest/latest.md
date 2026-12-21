@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-21T01:03:52Z
+# a7-feeds digest 2026-12-21T05:51:40Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-20T16:18:26Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-20T16:18:32Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-20T16:18:26Z |
-| hn | 6h | ok | 15 | 25 | 8 | 2026-12-20T21:44:29Z |
+| hn | 6h | ok | 23 | 15 | 14 | 2026-12-21T05:51:39Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-21T01:03:52Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-21T01:03:52Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-21T01:03:52Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-21T01:03:52Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-20T21:44:30Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-21T05:51:40Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-20T16:17:59Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-20T16:18:41Z |
-| lobsters | 6h | ok | 51 | 51 | 2 | 2026-12-20T21:44:30Z |
+| lobsters | 6h | ok | 52 | 51 | 3 | 2026-12-21T05:51:40Z |
 | npm | daily | ok | 14 | 14 | 0 | 2026-12-20T16:18:31Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 479 | 479 | 11 | 2026-12-20T16:17:58Z |
@@ -54,14 +54,15 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|meta-models/Muse-Glimmer-1.5-30B-GGUF", "pos": 28}
 - {"kind": "new", "key": "datasets|PleIAs/SYNTH-OCR", "pos": 59}
 ### hn
-- {"kind": "new", "key": "50976255", "points": 1286, "title": "Block Anthropic traffic from your websites"}
-- {"kind": "new", "key": "50977135", "points": 136, "title": "Ask HN: Future of AI?"}
-- {"kind": "new", "key": "50980867", "points": 88, "title": "I Got a Live Feed of Everyone's Gemini Chat Titles"}
-- {"kind": "new", "key": "50974465", "points": 65, "title": "Can Archives Remain Open in the Age of AI?"}
-- {"kind": "new", "key": "50976694", "points": 35, "title": "What RLHF and human in the loop mean"}
+- {"kind": "new", "key": "50983207", "points": 876, "title": "Goodbye, Anthropic"}
+- {"kind": "new", "key": "50983657", "points": 425, "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"}
+- {"kind": "new", "key": "50983734", "points": 383, "title": "Anthropic's developer backlash has officially broken a GitHub record"}
+- {"kind": "new", "key": "50984048", "points": 313, "title": "Anthropic to block Claude from being used to pretrain new AI models"}
+- {"kind": "new", "key": "50984235", "points": 156, "title": "EY study: 58% employees say checking the output of AI agents takes more effort"}
 ### lobsters
-- {"kind": "new", "key": "x1sqit", "score": 8}
-- {"kind": "new", "key": "dqpj18", "score": 6}
+- {"kind": "new", "key": "zorod5", "score": 0}
+- {"kind": "new", "key": "gn5qb1", "score": 1}
+- {"kind": "new", "key": "l1bhmq", "score": 12}
 ### openrouter
 - {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.00000015/0.0000006", "to": "0.000000034/0.0000006"}
 - {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214:batch", "from": "0.00000005/0.00000015", "to": "0.000000045/0.0000002"}
