@@ -6,10 +6,44 @@
  "prev_n": 75,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 3,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/voyager",
+   "title": "Introducing OpenAI Voyager",
+   "lab": "openai"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/gpt-ada-physics",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "lab": "openai"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/next-generation-game-development",
+   "title": "The next generation of game development",
+   "lab": "openai"
+  }
+ ],
  "extra": {
   "latest": [
+   [
+    "openai",
+    "Introducing OpenAI Voyager",
+    "2026-12-21T14:00:00Z"
+   ],
+   [
+    "openai",
+    "GPT-Ada helps physicists make progress on decades-old problems",
+    "2026-12-21T06:00:00Z"
+   ],
+   [
+    "openai",
+    "The next generation of game development",
+    "2026-12-21T05:44:00Z"
+   ],
    [
     "openai",
     "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -24,27 +58,12 @@
     "openai",
     "Introducing GPT-Live-1.2 with full-duplex video",
     "2026-12-18T08:00:00Z"
-   ],
-   [
-    "huggingface",
-    "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "2026-12-18T05:00:13Z"
-   ],
-   [
-    "openai",
-    "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "2026-12-18T00:00:00Z"
-   ],
-   [
-    "openai",
-    "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "2026-12-18T00:00:00Z"
    ]
   ],
   "errors": []
  },
  "regressed": false,
- "secs": 0.7,
- "at_utc": "2026-12-21T05:51:40Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50738398551"
+ "secs": 0.8,
+ "at_utc": "2026-12-21T15:42:52Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50837083071"
 }

@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-21T07:06:22Z
+# a7-feeds digest 2026-12-21T15:42:52Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-20T16:18:26Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-20T16:18:32Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-20T16:18:26Z |
-| hn | 6h | ok | 23 | 15 | 14 | 2026-12-21T05:51:39Z |
+| hn | 6h | ok | 23 | 23 | 7 | 2026-12-21T15:42:51Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-21T07:06:22Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-21T07:06:22Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 15 | 2026-12-21T07:06:22Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-21T07:06:22Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-21T05:51:40Z |
+| lab_blogs | 6h | ok | 75 | 75 | 3 | 2026-12-21T15:42:52Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-20T16:17:59Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-20T16:18:41Z |
-| lobsters | 6h | ok | 52 | 51 | 3 | 2026-12-21T05:51:40Z |
+| lobsters | 6h | ok | 51 | 52 | 1 | 2026-12-21T15:42:51Z |
 | npm | daily | ok | 14 | 14 | 0 | 2026-12-20T16:18:31Z |
 | openreview | weekly | ok | 300 | 300 | 0 | 2026-12-15T10:21:52Z |
 | openrouter | daily | ok | 479 | 479 | 11 | 2026-12-20T16:17:58Z |
@@ -54,11 +54,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|meta-models/Muse-Glimmer-1.5-30B-GGUF", "pos": 28}
 - {"kind": "new", "key": "datasets|PleIAs/SYNTH-OCR", "pos": 59}
 ### hn
-- {"kind": "new", "key": "50983207", "points": 876, "title": "Goodbye, Anthropic"}
-- {"kind": "new", "key": "50983657", "points": 425, "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"}
-- {"kind": "new", "key": "50983734", "points": 383, "title": "Anthropic's developer backlash has officially broken a GitHub record"}
-- {"kind": "new", "key": "50984048", "points": 313, "title": "Anthropic to block Claude from being used to pretrain new AI models"}
-- {"kind": "new", "key": "50984235", "points": 156, "title": "EY study: 58% employees say checking the output of AI agents takes more effort"}
+- {"kind": "new", "key": "50988103", "points": 924, "title": "To Anthropic: \"Not a great way for paying back what you learned from others\""}
+- {"kind": "new", "key": "50990681", "points": 228, "title": "OpenAI Voyager announced"}
+- {"kind": "new", "key": "50991352", "points": 153, "title": "Anthropic Wants to End Humanity's Good Fortunes"}
+- {"kind": "new", "key": "50988148", "points": 60, "title": "Epic Games Prohibits AI Models to Train on Their Content"}
+- {"kind": "new", "key": "50985192", "points": 21, "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.31361v1", "title": "CaRP: Confidence and Reliability in Parsing"}
 - {"kind": "new", "key": "2612.31360v1", "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion"}
@@ -75,10 +75,12 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.28220", "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models"}
 - {"kind": "new", "key": "2612.27680", "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection"}
 - {"kind": "new", "key": "2612.12272", "title": "Demystifying Thinking With Images"}
+### lab_blogs
+- {"kind": "new", "key": "https://openai.com/index/voyager", "title": "Introducing OpenAI Voyager", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/index/gpt-ada-physics", "title": "GPT-Ada helps physicists make progress on decades-old problems", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/index/next-generation-game-development", "title": "The next generation of game development", "lab": "openai"}
 ### lobsters
-- {"kind": "new", "key": "zorod5", "score": 0}
-- {"kind": "new", "key": "gn5qb1", "score": 1}
-- {"kind": "new", "key": "l1bhmq", "score": 12}
+- {"kind": "new", "key": "svneem", "score": 6}
 ### openrouter
 - {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.00000015/0.0000006", "to": "0.000000034/0.0000006"}
 - {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214:batch", "from": "0.00000005/0.00000015", "to": "0.000000045/0.0000002"}
