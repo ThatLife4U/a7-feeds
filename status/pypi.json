@@ -6,20 +6,26 @@
  "prev_n": 27,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "moved",
-   "key": "langchain-core",
-   "from": "1.9.5",
-   "to": "1.9.6"
+   "key": "fastmcp",
+   "from": "4.2.10",
+   "to": "4.2.11"
+  },
+  {
+   "kind": "moved",
+   "key": "openai-agents",
+   "from": "0.28.0",
+   "to": "0.29.0"
   }
  ],
  "extra": {
   "watched": 27
  },
  "regressed": false,
- "secs": 1.1,
- "at_utc": "2026-12-21T20:26:11Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
+ "secs": 2.3,
+ "at_utc": "2026-12-22T18:14:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
 }

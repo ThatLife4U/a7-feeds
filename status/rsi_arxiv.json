@@ -2,61 +2,161 @@
  "source": "rsi_arxiv",
  "cadence": "daily",
  "status": "ok",
- "n": 174,
- "prev_n": 176,
+ "n": 173,
+ "prev_n": 174,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 11,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.29655",
-   "title": "MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization using External Knowledge",
-   "published": "2026-12-04",
+   "key": "2612.35488",
+   "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+   "published": "2026-12-21",
    "terms": [
-    "alphaevolve",
-    "evolutionary code"
+    "recursive self-improvement",
+    "self-evolving",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.35155",
+   "title": "The Winner's Curse in Recursive Self-Improvement",
+   "published": "2026-12-21",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement",
+    "self-improving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.35479",
+   "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+   "published": "2026-12-21",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.35114",
+   "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+   "published": "2026-12-21",
+   "terms": [
+    "self-improvement",
+    "self-improving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.35248",
+   "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+   "published": "2026-12-21",
+   "terms": [
+    "self-improving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.33053",
+   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+   "published": "2026-12-20",
+   "terms": [
+    "recursive self-improvement",
+    "self-evolving",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.33075",
+   "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+   "published": "2026-12-20",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.32888",
+   "title": "Code2Anything: Agent Harness and World Model Co-Evolution",
+   "published": "2026-12-20",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.32725",
+   "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
+   "published": "2026-12-20",
+   "terms": [
+    "self-improvement",
+    "self-improving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.31967",
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "published": "2026-12-19",
+   "terms": [
+    "self-evolving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.31832",
+   "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+   "published": "2026-12-19",
+   "terms": [
+    "evolutionary search"
    ]
   }
  ],
  "extra": {
   "latest": [
    [
-    "2612.28833",
-    "2026-12-17",
-    "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing C"
+    "2612.35488",
+    "2026-12-21",
+    "LLM Agents Can Beat Commercial EDA Tool from Scratch"
    ],
    [
-    "2612.27214",
-    "2026-12-16",
-    "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development"
+    "2612.35155",
+    "2026-12-21",
+    "The Winner's Curse in Recursive Self-Improvement"
    ],
    [
-    "2612.26721",
-    "2026-12-16",
-    "Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and "
+    "2612.35479",
+    "2026-12-21",
+    "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Impr"
    ],
    [
-    "2612.26709",
-    "2026-12-16",
-    "AuraWorld: An Agent Harness for Self-Evolving Code to World"
+    "2612.35114",
+    "2026-12-21",
+    "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents"
    ],
    [
-    "2612.26190",
-    "2026-12-16",
-    "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection "
+    "2612.35248",
+    "2026-12-21",
+    "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable "
    ],
    [
-    "2612.25122",
-    "2026-12-15",
-    "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
+    "2612.33053",
+    "2026-12-20",
+    "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 45.7,
- "at_utc": "2026-12-21T20:27:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
+ "secs": 47.6,
+ "at_utc": "2026-12-22T18:15:38Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
 }

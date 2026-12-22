@@ -6,104 +6,104 @@
  "prev_n": 45,
  "error": null,
  "first_run": false,
- "n_changes": 50,
+ "n_changes": 52,
  "changes": [
   {
    "kind": "release",
    "key": "langchain-ai/langchain",
-   "from": "langchain-fireworks==1.8.2",
-   "to": "langchain==1.7.1"
+   "from": "langchain==1.7.1",
+   "to": "langchain-anthropic==1.9.3"
   },
   {
    "kind": "release",
-   "key": "modelcontextprotocol/python-sdk",
-   "from": "v2.4.0",
-   "to": "v2.4.1"
+   "key": "All-Hands-AI/OpenHands",
+   "from": "v1.57.0",
+   "to": "v1.58.0"
   },
   {
    "kind": "release",
    "key": "ggml-org/llama.cpp",
-   "from": "b13548",
-   "to": "b13581"
+   "from": "b13581",
+   "to": "b13627"
+  },
+  {
+   "kind": "release",
+   "key": "sgl-project/sglang",
+   "from": "v1.0.0",
+   "to": "v1.0.1"
+  },
+  {
+   "kind": "release",
+   "key": "openai/openai-agents-python",
+   "from": "v0.28.0",
+   "to": "v0.29.0"
   },
   {
    "kind": "release",
    "key": "openai/codex",
-   "from": "rust-v0.180.0-alpha.8",
-   "to": "rust-v0.180.0-alpha.18"
+   "from": "rust-v0.180.0-alpha.18",
+   "to": "rust-v0.180.0-alpha.28"
   },
   {
    "kind": "release",
    "key": "anthropics/claude-code",
-   "from": "v2.1.353",
-   "to": "v2.1.354"
+   "from": "v2.1.354",
+   "to": "v2.1.355"
+  },
+  {
+   "kind": "release",
+   "key": "sst/opencode",
+   "from": "v2.6.6",
+   "to": "v2.6.7"
   },
   {
    "kind": "stars",
    "key": "NVIDIA/garak",
-   "delta": 1081,
-   "stars": 11747
+   "delta": 658,
+   "stars": 12405
   },
   {
    "kind": "stars",
    "key": "sst/opencode",
-   "delta": 333,
-   "stars": 235048
+   "delta": 265,
+   "stars": 235313
   },
   {
    "kind": "stars",
    "key": "openai/codex",
-   "delta": 193,
-   "stars": 139509
-  },
-  {
-   "kind": "stars",
-   "key": "anthropics/claude-code",
-   "delta": 164,
-   "stars": 160021
+   "delta": 142,
+   "stars": 139651
   },
   {
    "kind": "stars",
    "key": "ggml-org/llama.cpp",
-   "delta": 144,
-   "stars": 140106
+   "delta": 137,
+   "stars": 140243
   },
   {
    "kind": "stars",
    "key": "ollama/ollama",
-   "delta": 117,
-   "stars": 190961
+   "delta": 108,
+   "stars": 191069
   },
   {
    "kind": "stars",
    "key": "All-Hands-AI/OpenHands",
-   "delta": 99,
-   "stars": 96033
+   "delta": 94,
+   "stars": 96127
   },
   {
    "kind": "stars",
-   "key": "vllm-project/vllm",
-   "delta": 91,
-   "stars": 99282
-  },
-  {
-   "kind": "stars",
-   "key": "browser-use/browser-use",
-   "delta": 91,
-   "stars": 124058
-  },
-  {
-   "kind": "stars",
-   "key": "BerriAI/litellm",
-   "delta": 84,
-   "stars": 65464
+   "key": "anthropics/claude-code",
+   "delta": 94,
+   "stars": 160115
   }
  ],
  "extra": {
   "errors": []
  },
  "regressed": false,
- "secs": 28.5,
- "at_utc": "2026-12-21T20:26:09Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
+ "secs": 27.6,
+ "at_utc": "2026-12-22T18:14:42Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
 }

@@ -6,26 +6,44 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "moved",
    "key": "@anthropic-ai/claude-code",
-   "from": "2.1.353",
-   "to": "2.1.354"
+   "from": "2.1.354",
+   "to": "2.1.355"
+  },
+  {
+   "kind": "moved",
+   "key": "@langchain/core",
+   "from": "1.5.6",
+   "to": "1.5.7"
+  },
+  {
+   "kind": "moved",
+   "key": "@langchain/langgraph",
+   "from": "1.8.1",
+   "to": "1.8.2"
   },
   {
    "kind": "moved",
    "key": "ai",
-   "from": "7.1.15",
-   "to": "7.1.17"
+   "from": "7.1.17",
+   "to": "7.1.18"
+  },
+  {
+   "kind": "moved",
+   "key": "@openai/agents",
+   "from": "0.24.0",
+   "to": "0.25.0"
   }
  ],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 2.0,
- "at_utc": "2026-12-21T20:26:13Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
+ "secs": 2.1,
+ "at_utc": "2026-12-22T18:14:47Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
 }

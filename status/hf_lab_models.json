@@ -6,10 +6,47 @@
  "prev_n": 122,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 4,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "created": "2026-12-22T16:14:25.000Z",
+   "lab": "nvidia"
+  },
+  {
+   "kind": "new",
+   "key": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+   "created": "2026-12-20T00:57:35.000Z",
+   "lab": "nvidia"
+  },
+  {
+   "kind": "new",
+   "key": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "created": "2026-12-20T00:56:37.000Z",
+   "lab": "nvidia"
+  },
+  {
+   "kind": "new",
+   "key": "nvidia/Qwen4-35B-A3B-FP4-Local",
+   "created": "2026-12-16T03:50:17.000Z",
+   "lab": "nvidia"
+  }
+ ],
  "extra": {
   "latest": [
+   [
+    "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "2026-12-22T16:14:25.000Z"
+   ],
+   [
+    "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+    "2026-12-20T00:57:35.000Z"
+   ],
+   [
+    "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "2026-12-20T00:56:37.000Z"
+   ],
    [
     "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "2026-12-18T05:31:50.000Z"
@@ -21,24 +58,12 @@
    [
     "allenai/SamudrACE2-CM4",
     "2026-12-16T19:37:04.000Z"
-   ],
-   [
-    "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "2026-12-16T13:29:19.000Z"
-   ],
-   [
-    "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-    "2026-12-16T13:27:53.000Z"
-   ],
-   [
-    "google/gmr-v4",
-    "2026-12-16T11:04:45.000Z"
    ]
   ],
   "errors": []
  },
  "regressed": false,
- "secs": 0.6,
- "at_utc": "2026-12-21T20:26:13Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
+ "secs": 1.2,
+ "at_utc": "2026-12-22T18:14:49Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
 }

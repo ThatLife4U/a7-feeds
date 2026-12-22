@@ -3,90 +3,90 @@
  "cadence": "daily",
  "status": "ok",
  "n": 157,
- "prev_n": 156,
+ "prev_n": 157,
  "error": null,
  "first_run": false,
- "n_changes": 34,
+ "n_changes": 20,
  "changes": [
   {
    "kind": "new",
-   "key": "Sunny6938/Qwen4-35B-A3B-Unbound-Thai-Agent-GGUF",
-   "created": "2026-12-21T18:09:46.000Z"
+   "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step16-hf",
+   "created": "2026-12-22T18:07:01.000Z"
   },
   {
    "kind": "new",
-   "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA-EXP",
-   "created": "2026-12-21T17:31:12.000Z"
+   "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA",
+   "created": "2026-12-22T17:59:49.000Z"
   },
   {
    "kind": "new",
-   "key": "KarmitDobariya/gaia-agent",
-   "created": "2026-12-21T16:45:18.000Z"
+   "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step15-hf",
+   "created": "2026-12-22T17:42:34.000Z"
   },
   {
    "kind": "new",
-   "key": "AliAbid31/ML-Agents-SnowballTarget",
-   "created": "2026-12-21T16:25:52.000Z"
+   "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step14-hf",
+   "created": "2026-12-22T17:16:51.000Z"
   },
   {
    "kind": "new",
-   "key": "elliott-thornley/towards-shutdownable-agents-llm-adapters",
-   "created": "2026-12-21T15:16:23.000Z"
+   "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA-V3-masked",
+   "created": "2026-12-22T16:53:04.000Z"
   },
   {
    "kind": "new",
-   "key": "open-athena/Grug-67B-A2B-SFTScale134-OpenThoughts-Agent-n31623",
-   "created": "2026-12-21T15:13:05.000Z"
+   "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA-V2",
+   "created": "2026-12-22T16:53:01.000Z"
   },
   {
    "kind": "new",
-   "key": "vosldtgbj/Qwen4-35B-A3B-Orenda-Harbor-AgentRL-019-V2-BF16",
-   "created": "2026-12-21T14:24:30.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_06b-macro_grpo_0_6b_reasoning-6e4e741bc5be",
+   "created": "2026-12-22T15:59:26.000Z"
   },
   {
    "kind": "new",
-   "key": "vosldtgbj/Qwen4-35B-A3B-Orenda-Harbor-AgentRL-019-V1-BF16",
-   "created": "2026-12-21T14:24:01.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-macro_plus_micro_v2_1_7b_reasoning-a6ada4fa9a8e",
+   "created": "2026-12-22T15:39:27.000Z"
   },
   {
    "kind": "new",
-   "key": "mangaba-ai/Mangaba-Agente-Zero-125M",
-   "created": "2026-12-21T13:52:30.000Z"
+   "key": "DanieleGammelli/g1-agentic-qwen35-9b-r0",
+   "created": "2026-12-22T15:01:25.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-SFT-Mixture8-gfvak-AgentAlignBenign-lr1e-5-ep2-step1084",
-   "created": "2026-12-21T12:58:19.000Z"
+   "key": "davideiannelli/hf-agents-course-final",
+   "created": "2026-12-22T14:56:07.000Z"
   },
   {
    "kind": "new",
-   "key": "hxyulin/laminar-lm-458m-agent",
-   "created": "2026-12-21T12:26:22.000Z"
+   "key": "Dankpaws/NemoChonk-Nano-95B-A7B-Preview-DankAttn-Agent",
+   "created": "2026-12-22T14:27:42.000Z"
   },
   {
    "kind": "new",
-   "key": "orqan137/Kanana-OR137-Agent-Decisions",
-   "created": "2026-12-21T10:04:50.000Z"
+   "key": "RobotoDS/gemma-4-E4B-it-book-agent-5bit-mlx",
+   "created": "2026-12-22T14:24:02.000Z"
   },
   {
    "kind": "new",
-   "key": "djinnn/Apriel-Agent-26B-A4B-Uncensored-GGUF",
-   "created": "2026-12-21T10:04:10.000Z"
+   "key": "Xylolabs/Apriel-Agent-26B-A4B-Preview-GGUF",
+   "created": "2026-12-22T12:50:45.000Z"
   },
   {
    "kind": "new",
-   "key": "ChenPansheng/DemandForecast-Agent-RSI",
-   "created": "2026-12-21T08:34:37.000Z"
+   "key": "RobotoDS/gemma-4-E4B-it-book-agent-6bit-mlx",
+   "created": "2026-12-22T12:41:07.000Z"
   },
   {
    "kind": "new",
-   "key": "williamanderson/Salesforce-Certified-Agentforce-Specialist",
-   "created": "2026-12-21T08:09:01.000Z"
+   "key": "vosldtgbj/Qwen4-35B-A3B-Orenda-Harbor-AgentRL-019-V3-BF16",
+   "created": "2026-12-22T11:55:08.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-21T20:26:09Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
+ "secs": 0.4,
+ "at_utc": "2026-12-22T18:14:43Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
 }

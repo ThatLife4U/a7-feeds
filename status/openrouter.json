@@ -3,105 +3,111 @@
  "cadence": "daily",
  "status": "ok",
  "n": 487,
- "prev_n": 479,
+ "prev_n": 487,
  "error": null,
  "first_run": false,
- "n_changes": 24,
+ "n_changes": 18,
  "changes": [
   {
    "kind": "new",
-   "key": "anthropic/claude-opus-5.6",
-   "price": "0.000004/0.00002"
+   "key": "openai/gpt-6.2-cyber",
+   "price": "0.00004/0.0002"
   },
   {
-   "kind": "new",
-   "key": "anthropic/claude-sonnet-5.6",
-   "price": "0.000002/0.00001"
-  },
-  {
-   "kind": "new",
-   "key": "subquadratic/subq-savant-1.5",
-   "price": "0.00000005/0.00000025"
+   "kind": "price_change",
+   "key": "deepseek/deepseek-v4.1-flash-1214",
+   "from": "0.000000034/0.0000006",
+   "to": "0.00000015/0.0000006"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1214:batch",
-   "from": "0.000000045/0.0000002",
-   "to": "0.000000045/0.000000196"
+   "from": "0.000000045/0.000000196",
+   "to": "0.000000045/0.000000134"
   },
   {
    "kind": "price_change",
-   "key": "~moonshotai/kimi-pro-latest",
-   "from": "0.000000207/0.0000081",
-   "to": "0.0000002298/0.000008991"
+   "key": "amazon/ergo-1.0:batch",
+   "from": "0.0000005/0.0000015",
+   "to": "0.000000467/0.000001412"
   },
   {
    "kind": "new",
-   "key": "~moonshotai/kimi-pro-latest:tee",
-   "price": "0.000004/0.00002"
-  },
-  {
-   "kind": "new",
-   "key": "thinkingmachines/inkling-2-small:tee",
-   "price": "0.0000003/0.000001"
+   "key": "particle-ai/particle-1:free",
+   "price": "0/0"
   },
   {
    "kind": "price_change",
-   "key": "moonshotai/kimi-k3.1-pro",
-   "from": "0.000000207/0.0000081",
-   "to": "0.0000002298/0.000008991"
-  },
-  {
-   "kind": "new",
-   "key": "moonshotai/kimi-k3.1-pro:tee",
-   "price": "0.000004/0.00002"
+   "key": "~deepseek/deepseek-flash-latest",
+   "from": "0.000000034/0.0000006",
+   "to": "0.00000015/0.0000006"
   },
   {
    "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash",
-   "from": "0.00000005/0.00000048",
-   "to": "0.00000013/0.00000059"
-  },
-  {
-   "kind": "new",
-   "key": "~z-ai/glm-latest:tee",
-   "price": "0.0000018/0.00000575"
+   "key": "~z-ai/glm-flash-latest",
+   "from": "0.000000042/0.000000184",
+   "to": "0.00000011/0.0000006"
   },
   {
    "kind": "price_change",
-   "key": "z-ai/glm-5.3",
-   "from": "0.0000000697/0.0000014",
-   "to": "0.0000000774/0.000001554"
-  },
-  {
-   "kind": "new",
-   "key": "z-ai/glm-5.3:tee",
-   "price": "0.0000018/0.00000575"
+   "key": "z-ai/glm-5.3-flash",
+   "from": "0.000000042/0.000000184",
+   "to": "0.00000011/0.0000006"
   },
   {
    "kind": "price_change",
-   "key": "qwen/qwen3.8-27b:tee",
-   "from": "0.000000075/0.00000156",
-   "to": "0.00000004/0.00000125"
+   "key": "qwen/qwen3.6-35b-a3b",
+   "from": "0.000000117/0.000000878",
+   "to": "0.00000012/0.0000009"
   },
   {
    "kind": "price_change",
-   "key": "nvidia/nemotron-3.5-lightning",
-   "from": "0.00000002/0.000000096",
-   "to": "0.000000025/0.0000001"
+   "key": "deepseek/deepseek-v4-pro",
+   "from": "0.00000078599/0.0000015652",
+   "to": "0.00000080458/0.0000015581"
+  },
+  {
+   "kind": "price_change",
+   "key": "z-ai/glm-5.1",
+   "from": "0.000000966/0.000003036",
+   "to": "0.00000125/0.000004"
+  },
+  {
+   "kind": "price_change",
+   "key": "google/gemma-4-26b-a4b-it",
+   "from": "0.00000006375/0.00000019125",
+   "to": "0.000000075/0.000000225"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3.5-9b",
+   "from": "0.000000073/0.000000108",
+   "to": "0.000000085/0.000000125"
+  },
+  {
+   "kind": "price_change",
+   "key": "openai/gpt-oss-120b",
+   "from": "0.000000037/0.00000017",
+   "to": "0.00000009/0.00000036"
+  },
+  {
+   "kind": "price_change",
+   "key": "google/gemma-3-4b-it",
+   "from": "0.00000005/0.0000001",
+   "to": "0.00000004/0.00000005"
   }
  ],
  "extra": {
   "newest": [
+   "openai/gpt-6.2-cyber",
    "anthropic/claude-opus-5.6",
    "anthropic/claude-sonnet-5.6",
    "subquadratic/subq-savant-1.5",
-   "prime-intellect/intellect-4",
-   "prime-intellect/intellect-4:free"
+   "prime-intellect/intellect-4"
   ]
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-21T20:25:40Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
+ "at_utc": "2026-12-22T18:14:14Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
 }

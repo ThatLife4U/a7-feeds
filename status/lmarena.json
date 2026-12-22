@@ -2,12 +2,103 @@
  "source": "lmarena",
  "cadence": "daily",
  "status": "ok",
- "n": 423,
+ "n": 424,
  "prev_n": 423,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 259,
+ "changes": [
+  {
+   "kind": "moved",
+   "key": "text|Claude Fable 5.1 (Max)",
+   "from": 6.0,
+   "to": 5.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Claude Opus 5.5 (High)",
+   "from": 5.0,
+   "to": 6.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Gemini 4 Hydrogen (xHigh)",
+   "from": 8.0,
+   "to": 7.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Claude Opus 5 (Max)",
+   "from": 7.0,
+   "to": 8.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Gemini 3.1 Pro Preview",
+   "from": 25.0,
+   "to": 24.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Claude Fable 5.2 (Max)",
+   "from": 24.0,
+   "to": 25.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Muse Spark",
+   "from": 32.0,
+   "to": 31.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Kimi K3 (Max)",
+   "from": 31.0,
+   "to": 32.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GPT-5.5 (High)",
+   "from": 35.0,
+   "to": 34.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Qwen3.5-Max-Preview",
+   "from": 34.0,
+   "to": 35.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GLM-5.3-Flash",
+   "from": 38.0,
+   "to": 37.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GLM-5.2 (Max)",
+   "from": 37.0,
+   "to": 38.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GPT-5.6 Terra (xHigh)",
+   "from": 61.0,
+   "to": 60.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|amazon-nova-experimental-chat (26-02-10)",
+   "from": 60.0,
+   "to": 61.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Grok 4.20 Beta 1",
+   "from": 72.0,
+   "to": 70.0
+  }
+ ],
  "extra": {
   "top3": {
    "text": [
@@ -38,7 +129,7 @@
   }
  },
  "regressed": false,
- "secs": 0.6,
- "at_utc": "2026-12-21T20:25:41Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50891337348"
+ "secs": 0.9,
+ "at_utc": "2026-12-22T18:14:15Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
 }
