@@ -2,40 +2,19 @@
  "source": "hourly_security_watch",
  "cadence": "hourly",
  "status": "ok",
- "n": 4,
- "prev_n": 0,
+ "n": 0,
+ "prev_n": 4,
  "error": null,
  "first_run": false,
- "n_changes": 4,
- "changes": [
-  {
-   "kind": "advisory",
-   "key": "GHSA-4cx6-qfwr-9vfq",
-   "title": "Gradio run-history endpoints can use the operator's Hugging Face token through a forged Host header"
-  },
-  {
-   "kind": "advisory",
-   "key": "GHSA-237m-2qxv-ww7c",
-   "title": " LiteLLM: semantic cache can return cross-tenant responses"
-  },
-  {
-   "kind": "advisory",
-   "key": "GHSA-5wmf-76f4-cg47",
-   "title": "mcp-remote OAuth authorization-server metadata allows blind SSRF"
-  },
-  {
-   "kind": "advisory",
-   "key": "GHSA-4gh6-j99c-x6g2",
-   "title": "mcp-remote: SSE bearer-token origin binding claim requires validity review"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 4,
+  "n_new": 0,
   "rolling_72h": 4,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-21T23:30:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50925564372"
+ "at_utc": "2026-12-22T06:23:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50989655818"
 }

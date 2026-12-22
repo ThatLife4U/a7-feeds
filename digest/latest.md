@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-22T00:47:01Z
+# a7-feeds digest 2026-12-22T06:23:01Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-21T20:26:13Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-21T20:26:09Z |
 | hn | 6h | ok | 24 | 23 | 12 | 2026-12-22T00:47:00Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-21T23:30:05Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-21T23:30:05Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-21T23:30:05Z |
-| hourly_security_watch | hourly | ok | 4 | 0 | 4 | 2026-12-21T23:30:05Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-22T06:23:01Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-22T06:23:01Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 12 | 2026-12-22T06:23:01Z |
+| hourly_security_watch | hourly | ok | 0 | 4 | 0 | 2026-12-22T06:23:01Z |
 | lab_blogs | 6h | ok | 75 | 75 | 3 | 2026-12-22T00:47:01Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-21T20:25:41Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-21T20:26:14Z |
@@ -69,16 +69,18 @@ Sources ok: 26/27
 - {"kind": "new", "key": "50992330", "points": 267, "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer"}
 - {"kind": "new", "key": "50995436", "points": 175, "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]"}
 - {"kind": "new", "key": "50993159", "points": 67, "title": "Japan favoured by AI models when tested on open-ended cultural questions"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.34262v1", "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training"}
+- {"kind": "new", "key": "2612.34257v1", "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence"}
+- {"kind": "new", "key": "2612.34255v1", "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers"}
+- {"kind": "new", "key": "2612.34254v1", "title": "GPDNet: Bidirectional Joint-Muscle Alignment via Discrete Global Priors and Prior-Guided Residualization"}
+- {"kind": "new", "key": "2612.34253v1", "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.29654", "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves"}
-- {"kind": "new", "key": "2612.29781", "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets"}
-- {"kind": "new", "key": "2612.08468", "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models"}
-- {"kind": "new", "key": "2612.31221", "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities"}
-### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-4cx6-qfwr-9vfq", "title": "Gradio run-history endpoints can use the operator's Hugging Face token through a forged Host header"}
-- {"kind": "advisory", "key": "GHSA-237m-2qxv-ww7c", "title": " LiteLLM: semantic cache can return cross-tenant responses"}
-- {"kind": "advisory", "key": "GHSA-5wmf-76f4-cg47", "title": "mcp-remote OAuth authorization-server metadata allows blind SSRF"}
-- {"kind": "advisory", "key": "GHSA-4gh6-j99c-x6g2", "title": "mcp-remote: SSE bearer-token origin binding claim requires validity review"}
+- {"kind": "new", "key": "2612.32326", "title": "MiaodaBench: Benchmarking End-to-End Application Construction"}
+- {"kind": "new", "key": "2612.32252", "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data"}
+- {"kind": "new", "key": "2612.31529", "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model"}
+- {"kind": "new", "key": "2612.33053", "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"}
+- {"kind": "new", "key": "2612.32684", "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators"}
 ### lab_blogs
 - {"kind": "new", "key": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2", "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters", "lab": "huggingface"}
 - {"kind": "new", "key": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck", "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano", "lab": "hu

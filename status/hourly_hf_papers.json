@@ -6,35 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 12,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.29654",
-   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves"
+   "key": "2612.32326",
+   "title": "MiaodaBench: Benchmarking End-to-End Application Construction"
   },
   {
    "kind": "new",
-   "key": "2612.29781",
-   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets"
+   "key": "2612.32252",
+   "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data"
   },
   {
    "kind": "new",
-   "key": "2612.08468",
-   "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models"
+   "key": "2612.31529",
+   "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model"
   },
   {
    "kind": "new",
-   "key": "2612.31221",
-   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities"
+   "key": "2612.33053",
+   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"
+  },
+  {
+   "kind": "new",
+   "key": "2612.32684",
+   "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19876",
+   "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.18102",
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery"
+  },
+  {
+   "kind": "new",
+   "key": "2612.26994",
+   "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning"
+  },
+  {
+   "kind": "new",
+   "key": "2612.19105",
+   "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.20310",
+   "title": "Waifu2D: We Animate Illustrations For You"
   }
  ],
  "extra": {
-  "n_new": 4,
-  "rolling_72h": 85
+  "n_new": 12,
+  "rolling_72h": 97
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-21T23:30:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50925564372"
+ "at_utc": "2026-12-22T06:23:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50989655818"
 }

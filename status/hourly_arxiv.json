@@ -6,14 +6,65 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 40,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.34262v1",
+   "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34257v1",
+   "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34255v1",
+   "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34254v1",
+   "title": "GPDNet: Bidirectional Joint-Muscle Alignment via Discrete Global Priors and Prior-Guided Residualization"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34253v1",
+   "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34252v1",
+   "title": "Global Convergence of EM for Univariate Gaussian Mixtures with Free Weights"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34248v1",
+   "title": "OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34246v1",
+   "title": "SoK: How Smart Pointers Go Wrong - Risks to Spatial Memory Safety in Rust"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34242v1",
+   "title": "From Which to When: Multiple Instance Learning for Temporal Localization in Time Series"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34239v1",
+   "title": "Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 80
+  "n_new": 40,
+  "rolling_72h": 120
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-21T23:30:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50925564372"
+ "at_utc": "2026-12-22T06:23:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50989655818"
 }

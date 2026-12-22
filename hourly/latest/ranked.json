@@ -3,91 +3,109 @@
   "top": {
     "arxiv": [
       {
-        "id": "2612.31191v1",
-        "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
-        "url": "http://arxiv.org/abs/2612.31191v1",
+        "id": "2612.34253v1",
+        "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+        "url": "http://arxiv.org/abs/2612.34253v1",
+        "score": 5.833,
+        "terms": [
+          "memory:agent memory|retrieval",
+          "time_horizon:long-horizon"
+        ],
+        "published": "2026-12-21T08:10:05Z"
+      },
+      {
+        "id": "2612.34210v1",
+        "title": "A Complexity-Aware and Multidimensional Benchmark for Evaluating Large Language Models in Clinical Decision-Making and Hospital Operations",
+        "url": "http://arxiv.org/abs/2612.34210v1",
+        "score": 3.0,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "published": "2026-12-21T07:36:13Z"
+      },
+      {
+        "id": "2612.34174v1",
+        "title": "Propose-and-Refine: Multi-Turn LLM Routing for Long-Horizon Tasks with Virtual-Rollout MCTS",
+        "url": "http://arxiv.org/abs/2612.34174v1",
         "score": 2.5,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "published": "2026-12-18T17:23:03Z"
+        "published": "2026-12-21T07:05:53Z"
       },
       {
-        "id": "2612.31292v1",
-        "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
-        "url": "http://arxiv.org/abs/2612.31292v1",
-        "score": 2.0,
+        "id": "2612.34262v1",
+        "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
+        "url": "http://arxiv.org/abs/2612.34262v1",
+        "score": 2.333,
         "terms": [
-          "agent_evals:benchmark"
+          "memory:retrieval",
+          "time_horizon:multi-step"
         ],
-        "published": "2026-12-18T18:30:14Z"
+        "published": "2026-12-21T08:13:36Z"
       },
       {
-        "id": "2612.31162v1",
-        "title": "State Lower Bounds for Population Protocols",
-        "url": "http://arxiv.org/abs/2612.31162v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-18T17:08:48Z"
+        "id": "2612.34169v1",
+        "title": "SOLM: Self-Organizing Lattice Memory for LLM Agents",
+        "url": "http://arxiv.org/abs/2612.34169v1",
+        "score": 0.667,
+        "terms": [
+          "memory:long-term memory"
+        ],
+        "published": "2026-12-21T07:02:18Z"
       },
       {
-        "id": "2612.31163v1",
-        "title": "ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland",
-        "url": "http://arxiv.org/abs/2612.31163v1",
+        "id": "2612.34132v1",
+        "title": "C-PCP: Correlation-Aware Proportional Critical Path Scheduling for Input-Sensitive Serverless Workflows",
+        "url": "http://arxiv.org/abs/2612.34132v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-18T17:09:15Z"
+        "published": "2026-12-21T06:37:41Z"
       },
       {
-        "id": "2612.31168v1",
-        "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
-        "url": "http://arxiv.org/abs/2612.31168v1",
+        "id": "2612.34134v1",
+        "title": "SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models",
+        "url": "http://arxiv.org/abs/2612.34134v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-18T17:11:48Z"
+        "published": "2026-12-21T06:40:19Z"
       },
       {
-        "id": "2612.31169v1",
-        "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
-        "url": "http://arxiv.org/abs/2612.31169v1",
+        "id": "2612.34146v1",
+        "title": "REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches",
+        "url": "http://arxiv.org/abs/2612.34146v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-18T17:12:45Z"
+        "published": "2026-12-21T06:46:12Z"
       },
       {
-        "id": "2612.31170v1",
-        "title": "Easy Scaling with Batched Transformers",
-        "url": "http://arxiv.org/abs/2612.31170v1",
+        "id": "2612.34149v1",
+        "title": "DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks",
+        "url": "http://arxiv.org/abs/2612.34149v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-18T17:12:45Z"
+        "published": "2026-12-21T06:49:00Z"
       },
       {
-        "id": "2612.31172v1",
-        "title": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
-        "url": "http://arxiv.org/abs/2612.31172v1",
+        "id": "2612.34150v1",
+        "title": "How Many Tags Does Flat NER Need? Minimum Alphabets, Capacity, and Redundancy",
+        "url": "http://arxiv.org/abs/2612.34150v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-18T17:13:42Z"
-      },
-      {
-        "id": "2612.31173v1",
-        "title": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
-        "url": "http://arxiv.org/abs/2612.31173v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-18T17:13:59Z"
-      },
-      {
-        "id": "2612.31188v1",
-        "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
-        "url": "http://arxiv.org/abs/2612.31188v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-18T17:22:49Z"
+        "published": "2026-12-21T06:49:14Z"
       }
     ],
     "hf_papers": [
+      {
+        "id": "2612.18102",
+        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+        "url": "https://huggingface.co/papers/2612.18102",
+        "score": 3.4,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "upvotes": 28
+      },
       {
         "id": "2612.29491",
         "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
@@ -96,27 +114,7 @@
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "upvotes": 35
-      },
-      {
-        "id": "2612.28290",
-        "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
-        "url": "https://huggingface.co/papers/2612.28290",
-        "score": 2.7,
-        "terms": [
-          "self_improvement:self-improv"
-        ],
-        "upvotes": 14
-      },
-      {
-        "id": "2612.28106",
-        "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-        "url": "https://huggingface.co/papers/2612.28106",
-        "score": 2.2,
-        "terms": [
-          "agent_evals:benchmark"
-        ],
-        "upvotes": 4
+        "upvotes": 36
       },
       {
         "id": "2612.29781",
@@ -139,6 +137,26 @@
         "upvotes": 2
       },
       {
+        "id": "2612.33053",
+        "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+        "url": "https://huggingface.co/papers/2612.33053",
+        "score": 2.05,
+        "terms": [
+          "self_improvement:self-evolv"
+        ],
+        "upvotes": 1
+      },
+      {
+        "id": "2612.30218",
+        "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+        "url": "https://huggingface.co/papers/2612.30218",
+        "score": 2.0,
+        "terms": [
+          "harness:harness"
+        ],
+        "upvotes": 0
+      },
+      {
         "id": "2612.04365",
         "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
         "url": "https://huggingface.co/papers/2612.04365",
@@ -152,7 +170,7 @@
         "url": "https://huggingface.co/papers/2612.08468",
         "score": 0.0,
         "terms": [],
-        "upvotes": 8
+        "upvotes": 11
       },
       {
         "id": "2612.10994",
@@ -160,7 +178,7 @@
         "url": "https://huggingface.co/papers/2612.10994",
         "score": 0.0,
         "terms": [],
-        "upvotes": 68
+        "upvotes": 75
       },
       {
         "id": "2612.11317",
@@ -169,14 +187,6 @@
         "score": 0.0,
         "terms": [],
         "upvotes": 13
-      },
-      {
-        "id": "2612.12272",
-        "title": "Demystifying Thinking With Images",
-        "url": "https://huggingface.co/papers/2612.12272",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 134
       }
     ],
     "github_trending": [
@@ -184,62 +194,62 @@
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.964,
+        "score": 3.968,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1632
+        "stars": 1688
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.934,
+        "score": 3.935,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1298
+        "stars": 1305
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.109,
+        "score": 3.111,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 4965
+        "stars": 5046
       },
       {
         "id": "Bndrwe/bob",
         "title": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 3.035,
+        "score": 3.038,
         "terms": [
           "agent_evals:benchmark",
           "mcp_security:mcp"
         ],
-        "stars": 2808
+        "stars": 2890
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.376,
+        "score": 2.377,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 38478
+        "stars": 38947
       },
       {
-        "id": "nexu-io/opentv",
-        "title": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. \ud83c\udf0d Ship 1M-view &",
-        "url": "https://github.com/nexu-io/opentv",
-        "score": 1.99,
+        "id": "xzx34/PaperDraw",
+        "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+        "url": "https://github.com/xzx34/PaperDraw",
+        "score": 1.908,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1995
+        "stars": 1063
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -247,7 +257,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1500
+        "stars": 1517
       },
       {
         "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -255,7 +265,15 @@
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "score": 0.0,
         "terms": [],
-        "stars": 2587
+        "stars": 2980
+      },
+      {
+        "id": "MURAD135/AgeBloom",
+        "title": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+        "url": "https://github.com/MURAD135/AgeBloom",
+        "score": 0.0,
+        "terms": [],
+        "stars": 952
       },
       {
         "id": "RitOnchain/opentick",
@@ -263,15 +281,7 @@
         "url": "https://github.com/RitOnchain/opentick",
         "score": 0.0,
         "terms": [],
-        "stars": 1259
-      },
-      {
-        "id": "SirilLM/siri-llm",
-        "title": "Siri \u5927\u6a21\u578b\uff1a\u628a Siri \u7684\u901a\u7528\u95ee\u7b54\u548c\u753b\u56fe\u6539\u6210\u4f60\u81ea\u5df1\u7684\u5927\u6a21\u578b",
-        "url": "https://github.com/SirilLM/siri-llm",
-        "score": 0.0,
-        "terms": [],
-        "stars": 2502
+        "stars": 1278
       }
     ]
   },
@@ -281,8 +291,8 @@
     "github_trending": 25
   },
   "n_nonzero": {
-    "arxiv": 2,
-    "hf_papers": 5,
+    "arxiv": 5,
+    "hf_papers": 6,
     "github_trending": 6
   }
 }
