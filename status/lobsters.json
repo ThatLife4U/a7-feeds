@@ -3,20 +3,14 @@
  "cadence": "6h",
  "status": "ok",
  "n": 51,
- "prev_n": 52,
+ "prev_n": 51,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "new",
-   "key": "svneem",
-   "score": 6
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-21T15:42:51Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50837083071"
+ "secs": 0.5,
+ "at_utc": "2026-12-22T00:47:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50938295948"
 }
