@@ -73,3 +73,5 @@
 {"id": "https://mistral.ai/news/mistral-large-4/", "lab": "mistral", "title": "Introducing Mistral Large 4", "published": "2026-10-06T12:00:27Z", "_at": "2026-12-22T00:47:01Z"}
 {"id": "https://mistral.ai/news/hallo-deutschland/", "lab": "mistral", "title": "Hallo, Deutschland!", "published": "2026-09-28T15:57:59Z", "_at": "2026-12-22T00:47:01Z"}
 {"id": "https://mistral.ai/news/mistral-x-mozilla/", "lab": "mistral", "title": "Mistral and Mozilla are bringing open, private and multilingual AI to your web browser", "published": "2026-09-16T12:00:00Z", "_at": "2026-12-22T00:47:01Z"}
+{"id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra", "lab": "openai", "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3", "published": "2026-12-21T00:00:00Z", "_at": "2026-12-22T14:18:23Z"}
+{"id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "lab": "deepmind", "title": "Bringing real-time security oversight to AI agents", "published": "2026-12-22T14:02:46Z", "_at": "2026-12-22T14:18:23Z"}

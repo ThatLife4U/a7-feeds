@@ -2,88 +2,94 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 24,
- "prev_n": 23,
+ "n": 25,
+ "prev_n": 24,
  "error": null,
  "first_run": false,
- "n_changes": 12,
+ "n_changes": 13,
  "changes": [
   {
    "kind": "new",
-   "key": "50994725",
-   "points": 394,
-   "title": "Claude sabotaged latest Strata release?"
+   "key": "51002442",
+   "points": 1109,
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”"
   },
   {
    "kind": "new",
-   "key": "50996047",
-   "points": 362,
-   "title": "Upload your agent logs to accelerate open-source LLM research"
+   "key": "51000839",
+   "points": 900,
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations"
   },
   {
    "kind": "new",
-   "key": "50992330",
-   "points": 267,
-   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
+   "key": "51002983",
+   "points": 772,
+   "title": "I'm canceling my Anthropic Max subscription"
   },
   {
    "kind": "new",
-   "key": "50995436",
-   "points": 175,
-   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]"
+   "key": "51004044",
+   "points": 707,
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?"
   },
   {
    "kind": "new",
-   "key": "50993159",
-   "points": 67,
-   "title": "Japan favoured by AI models when tested on open-ended cultural questions"
+   "key": "51002896",
+   "points": 696,
+   "title": "Ask HN: Where did you move to from Claude Code"
   },
   {
    "kind": "new",
-   "key": "50997945",
-   "points": 49,
-   "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open"
+   "key": "51000903",
+   "points": 640,
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree"
   },
   {
    "kind": "new",
-   "key": "50996897",
-   "points": 42,
-   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]"
+   "key": "50999634",
+   "points": 581,
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
   },
   {
    "kind": "new",
-   "key": "50998800",
-   "points": 33,
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research"
+   "key": "51001448",
+   "points": 264,
+   "title": "Sitting Congress members have ties to Anthropic"
   },
   {
    "kind": "new",
-   "key": "50993732",
-   "points": 25,
-   "title": "'An Insane Gamble': Google Researcher Quits, Citing Danger of A.I. Race"
+   "key": "51001491",
+   "points": 112,
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
   },
   {
    "kind": "new",
-   "key": "50994192",
-   "points": 23,
-   "title": "Updating Claude's Constitution"
+   "key": "51000342",
+   "points": 56,
+   "title": "With models later than Claude 5.5, structured outputs might never match schema"
   },
   {
    "kind": "new",
-   "key": "50984099",
-   "points": 19,
-   "title": "I though AI could build anything and I was happy to be wrong"
+   "key": "51005287",
+   "points": 40,
+   "title": "A Language Model Built by Hand"
   },
   {
    "kind": "new",
-   "key": "50997884",
+   "key": "51004292",
+   "points": 37,
+   "title": "Does Software Architecture Still Matter When AI Writes All the Code"
+  },
+  {
+   "kind": "new",
+   "key": "51001825",
    "points": 16,
-   "title": "If I could enlist in a war against AI, I would, in a heartbeat"
+   "title": "Real AI Pushback Might Begin"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.4,
- "at_utc": "2026-12-22T00:47:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50938295948"
+ "at_utc": "2026-12-22T14:18:22Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51080139831"
 }

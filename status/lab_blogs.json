@@ -6,29 +6,28 @@
  "prev_n": 75,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "lab": "huggingface"
+   "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "title": "Bringing real-time security oversight to AI agents",
+   "lab": "deepmind"
   },
   {
    "kind": "new",
-   "key": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-   "lab": "huggingface"
-  },
-  {
-   "kind": "new",
-   "key": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "key": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
    "lab": "openai"
   }
  ],
  "extra": {
   "latest": [
+   [
+    "deepmind",
+    "Bringing real-time security oversight to AI agents",
+    "2026-12-22T14:02:46Z"
+   ],
    [
     "huggingface",
     "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -53,17 +52,12 @@
     "openai",
     "The next generation of game development",
     "2026-12-21T05:44:00Z"
-   ],
-   [
-    "openai",
-    "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "2026-12-21T00:00:00Z"
    ]
   ],
   "errors": []
  },
  "regressed": false,
- "secs": 0.7,
- "at_utc": "2026-12-22T00:47:01Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50938295948"
+ "secs": 1.1,
+ "at_utc": "2026-12-22T14:18:23Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51080139831"
 }

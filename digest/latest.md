@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-22T06:23:01Z
+# a7-feeds digest 2026-12-22T14:18:23Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 35 | 2026-12-21T20:26:10Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-21T20:26:13Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-21T20:26:09Z |
-| hn | 6h | ok | 24 | 23 | 12 | 2026-12-22T00:47:00Z |
+| hn | 6h | ok | 25 | 24 | 13 | 2026-12-22T14:18:22Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-22T06:23:01Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-22T06:23:01Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 12 | 2026-12-22T06:23:01Z |
 | hourly_security_watch | hourly | ok | 0 | 4 | 0 | 2026-12-22T06:23:01Z |
-| lab_blogs | 6h | ok | 75 | 75 | 3 | 2026-12-22T00:47:01Z |
+| lab_blogs | 6h | ok | 75 | 75 | 2 | 2026-12-22T14:18:23Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-21T20:25:41Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-21T20:26:14Z |
-| lobsters | 6h | ok | 51 | 51 | 0 | 2026-12-22T00:47:00Z |
+| lobsters | 6h | ok | 52 | 51 | 2 | 2026-12-22T14:18:22Z |
 | npm | daily | ok | 14 | 14 | 2 | 2026-12-21T20:26:13Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 487 | 479 | 24 | 2026-12-21T20:25:40Z |
@@ -64,11 +64,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|bones-studio/seed", "pos": 52}
 - {"kind": "new", "key": "datasets|cais/hle", "pos": 54}
 ### hn
-- {"kind": "new", "key": "50994725", "points": 394, "title": "Claude sabotaged latest Strata release?"}
-- {"kind": "new", "key": "50996047", "points": 362, "title": "Upload your agent logs to accelerate open-source LLM research"}
-- {"kind": "new", "key": "50992330", "points": 267, "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer"}
-- {"kind": "new", "key": "50995436", "points": 175, "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]"}
-- {"kind": "new", "key": "50993159", "points": 67, "title": "Japan favoured by AI models when tested on open-ended cultural questions"}
+- {"kind": "new", "key": "51002442", "points": 1109, "title": "Claude won't finish an XSS audit on my own website without “Defense Access”"}
+- {"kind": "new", "key": "51000839", "points": 900, "title": "DeepSeek prices may be causing Anthropic to influence government regulations"}
+- {"kind": "new", "key": "51002983", "points": 772, "title": "I'm canceling my Anthropic Max subscription"}
+- {"kind": "new", "key": "51004044", "points": 707, "title": "Ask HN: Any way we could have an additional, non-AI frontpage?"}
+- {"kind": "new", "key": "51002896", "points": 696, "title": "Ask HN: Where did you move to from Claude Code"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.34262v1", "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training"}
 - {"kind": "new", "key": "2612.34257v1", "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence"}
@@ -82,9 +82,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "2612.33053", "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"}
 - {"kind": "new", "key": "2612.32684", "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators"}
 ### lab_blogs
-- {"kind": "new", "key": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2", "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters", "lab": "huggingface"}
-- {"kind": "new", "key": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck", "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano", "lab": "hu
-- {"kind": "new", "key": "https://openai.com/index/introducing-gpt-6-2-cyber", "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak", "lab": "openai"}
+- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
+- {"kind": "new", "key": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra", "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3", "lab": "openai"}
+### lobsters
+- {"kind": "new", "key": "efuanp", "score": 3}
+- {"kind": "new", "key": "azcrgi", "score": 14}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.353", "to": "2.1.354"}
 - {"kind": "moved", "key": "ai", "from": "7.1.15", "to": "7.1.17"}
