@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-22 06:53:50 PT",
-  "fetched_at_utc": "2026-12-22T14:53:50Z",
+  "fetched_at_pt": "2026-12-22 12:45:05 PT",
+  "fetched_at_utc": "2026-12-22T20:45:05Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -130,47 +130,37 @@
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 113
+        "upvotes": 156
       },
       {
         "id": "2612.33656",
         "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
         "url": "https://huggingface.co/papers/2612.33656",
-        "score": 2.783,
+        "score": 2.833,
         "terms": [
           "memory:retrieval"
         ],
-        "upvotes": 29
+        "upvotes": 38
       },
       {
         "id": "2612.33053",
         "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
         "url": "https://huggingface.co/papers/2612.33053",
-        "score": 2.25,
+        "score": 2.3,
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 5
+        "upvotes": 6
       },
       {
-        "id": "2612.29781",
-        "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-        "url": "https://huggingface.co/papers/2612.29781",
-        "score": 2.15,
+        "id": "2612.34617",
+        "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+        "url": "https://huggingface.co/papers/2612.34617",
+        "score": 2.0,
         "terms": [
-          "harness:orchestration"
+          "agent_evals:benchmark"
         ],
-        "upvotes": 3
-      },
-      {
-        "id": "2612.30218",
-        "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
-        "url": "https://huggingface.co/papers/2612.30218",
-        "score": 2.05,
-        "terms": [
-          "harness:harness"
-        ],
-        "upvotes": 1
+        "upvotes": 0
       },
       {
         "id": "2612.32148",
@@ -183,20 +173,12 @@
         "upvotes": 1
       },
       {
-        "id": "2612.04365",
-        "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
-        "url": "https://huggingface.co/papers/2612.04365",
+        "id": "2612.18871",
+        "title": "ITDRBench: An Agent in a China Shop",
+        "url": "https://huggingface.co/papers/2612.18871",
         "score": 0.0,
         "terms": [],
-        "upvotes": 3
-      },
-      {
-        "id": "2612.08468",
-        "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
-        "url": "https://huggingface.co/papers/2612.08468",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 14
+        "upvotes": 1
       },
       {
         "id": "2612.19105",
@@ -213,6 +195,22 @@
         "score": 0.0,
         "terms": [],
         "upvotes": 2
+      },
+      {
+        "id": "2612.20310",
+        "title": "Waifu2D: We Animate Illustrations For You",
+        "url": "https://huggingface.co/papers/2612.20310",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 9
+      },
+      {
+        "id": "2612.24815",
+        "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+        "url": "https://huggingface.co/papers/2612.24815",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
       }
     ],
     "github_trending": [
@@ -220,52 +218,51 @@
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.97,
+        "score": 3.971,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1716
+        "stars": 1729
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.939,
+        "score": 3.938,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1344
+        "stars": 1334
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.115,
+        "score": 3.119,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 5197
-      },
-      {
-        "id": "Bndrwe/bob",
-        "title": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
-        "url": "https://github.com/Bndrwe/bob",
-        "score": 3.041,
-        "terms": [
-          "agent_evals:benchmark",
-          "mcp_security:mcp"
-        ],
-        "stars": 2959
+        "stars": 5358
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.379,
+        "score": 2.381,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 39647
+        "stars": 40057
+      },
+      {
+        "id": "Bndrwe/bob",
+        "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+        "url": "https://github.com/Bndrwe/bob",
+        "score": 2.044,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 3023
       },
       {
         "id": "xzx34/PaperDraw",
@@ -275,7 +272,7 @@
         "terms": [
           "harness:harness"
         ],
-        "stars": 1087
+        "stars": 1091
       },
       {
         "id": "21ar/open-ui",
@@ -283,7 +280,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 1582
+        "stars": 2503
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -291,7 +288,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1529
+        "stars": 1537
       },
       {
         "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -299,7 +296,7 @@
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "score": 0.0,
         "terms": [],
-        "stars": 3211
+        "stars": 3272
       },
       {
         "id": "RitOnchain/opentick",
@@ -307,13 +304,30 @@
         "url": "https://github.com/RitOnchain/opentick",
         "score": 0.0,
         "terms": [],
-        "stars": 1321
+        "stars": 1348
       }
     ]
   },
   "security": {
-    "new_count": 0,
-    "items": [],
+    "new_count": 1,
+    "items": [
+      {
+        "source": "ghsa",
+        "kind": "keyword",
+        "id": "GHSA-56qh-7rgp-wfgr",
+        "cve": "CVE-2026-85735",
+        "severity": "high",
+        "keywords": [
+          "mcp"
+        ],
+        "packages": [
+          "mcp-shell-server"
+        ],
+        "summary": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+        "published_at": "2026-12-22T19:41:25Z",
+        "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
+      }
+    ],
     "cold_start": false,
     "all_checks_ok": true,
     "checks": {

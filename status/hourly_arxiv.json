@@ -6,65 +6,14 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.35528v1",
-   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35527v1",
-   "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35519v1",
-   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35509v1",
-   "title": "Signals and Limits of Black-Box Text Watermark Detection"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35501v1",
-   "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35488v1",
-   "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35479v1",
-   "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35477v1",
-   "title": "SyncStream: Implicit Two-View Video Streaming"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35476v1",
-   "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35475v1",
-   "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
+  "n_new": 0,
   "rolling_72h": 160
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-22T14:53:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51088054002"
+ "at_utc": "2026-12-22T20:45:12Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51165387967"
 }

@@ -6,65 +6,55 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 31,
+ "n_changes": 8,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.33998",
-   "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses"
+   "key": "2612.34617",
+   "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul"
   },
   {
    "kind": "new",
-   "key": "2612.29217",
-   "title": "Large language models tailor political information to users' stated and inferred beliefs"
+   "key": "2612.31735",
+   "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks"
   },
   {
    "kind": "new",
-   "key": "2612.30011",
-   "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering"
+   "key": "2612.31683",
+   "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representat"
   },
   {
    "kind": "new",
-   "key": "2612.33656",
-   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality"
+   "key": "2612.31846",
+   "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes"
   },
   {
    "kind": "new",
-   "key": "2612.31817",
-   "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift"
+   "key": "2612.18871",
+   "title": "ITDRBench: An Agent in a China Shop"
   },
   {
    "kind": "new",
-   "key": "2612.35160",
-   "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing"
+   "key": "2612.24815",
+   "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models"
   },
   {
    "kind": "new",
-   "key": "2612.32383",
-   "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework"
+   "key": "2612.35519",
+   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models"
   },
   {
    "kind": "new",
-   "key": "2612.35038",
-   "title": "Measuring progress in embodied AI for autonomous scientific experimentation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.31362",
-   "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges"
-  },
-  {
-   "kind": "new",
-   "key": "2612.34300",
-   "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders"
+   "key": "2612.35428",
+   "title": "Intellect-4"
   }
  ],
  "extra": {
-  "n_new": 31,
-  "rolling_72h": 128
+  "n_new": 8,
+  "rolling_72h": 136
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-22T14:53:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51088054002"
+ "at_utc": "2026-12-22T20:45:12Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51165387967"
 }

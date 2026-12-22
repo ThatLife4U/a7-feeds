@@ -6,20 +6,14 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "new",
-   "key": "21ar/open-ui",
-   "title": ""
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 46
+  "n_new": 0,
+  "rolling_72h": 45
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-22T14:53:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51088054002"
+ "at_utc": "2026-12-22T20:45:12Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51165387967"
 }

@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-22T19:36:58Z
+# a7-feeds digest 2026-12-22T20:45:12Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-22T18:14:49Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-22T18:14:43Z |
 | hn | 6h | ok | 25 | 24 | 13 | 2026-12-22T14:18:22Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-22T14:53:57Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-22T14:53:57Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 31 | 2026-12-22T14:53:57Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-22T14:53:57Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-22T20:45:12Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-22T20:45:12Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 8 | 2026-12-22T20:45:12Z |
+| hourly_security_watch | hourly | ok | 1 | 0 | 1 | 2026-12-22T20:45:12Z |
 | lab_blogs | 6h | ok | 75 | 75 | 2 | 2026-12-22T14:18:23Z |
 | lmarena | daily | ok | 424 | 423 | 259 | 2026-12-22T18:14:15Z |
 | lmarena_extra | daily | ok | 600 | 595 | 206 | 2026-12-22T18:14:50Z |
@@ -77,20 +77,14 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51002983", "points": 772, "title": "I'm canceling my Anthropic Max subscription"}
 - {"kind": "new", "key": "51004044", "points": 707, "title": "Ask HN: Any way we could have an additional, non-AI frontpage?"}
 - {"kind": "new", "key": "51002896", "points": 696, "title": "Ask HN: Where did you move to from Claude Code"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.35528v1", "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"}
-- {"kind": "new", "key": "2612.35527v1", "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache"}
-- {"kind": "new", "key": "2612.35519v1", "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models"}
-- {"kind": "new", "key": "2612.35509v1", "title": "Signals and Limits of Black-Box Text Watermark Detection"}
-- {"kind": "new", "key": "2612.35501v1", "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs"}
-### hourly_github_trending
-- {"kind": "new", "key": "21ar/open-ui", "title": ""}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.33998", "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses"}
-- {"kind": "new", "key": "2612.29217", "title": "Large language models tailor political information to users' stated and inferred beliefs"}
-- {"kind": "new", "key": "2612.30011", "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering"}
-- {"kind": "new", "key": "2612.33656", "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality"}
-- {"kind": "new", "key": "2612.31817", "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift"}
+- {"kind": "new", "key": "2612.34617", "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul"}
+- {"kind": "new", "key": "2612.31735", "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks"}
+- {"kind": "new", "key": "2612.31683", "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representat"}
+- {"kind": "new", "key": "2612.31846", "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes"}
+- {"kind": "new", "key": "2612.18871", "title": "ITDRBench: An Agent in a China Shop"}
+### hourly_security_watch
+- {"kind": "advisory", "key": "GHSA-56qh-7rgp-wfgr", "title": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
 - {"kind": "new", "key": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra", "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3", "lab": "openai"}
