@@ -2,94 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 25,
- "prev_n": 24,
+ "n": 34,
+ "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 13,
+ "n_changes": 21,
  "changes": [
   {
    "kind": "new",
-   "key": "51002442",
-   "points": 1109,
-   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”"
+   "key": "51008586",
+   "points": 1188,
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists"
   },
   {
    "kind": "new",
-   "key": "51000839",
-   "points": 900,
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations"
+   "key": "51009951",
+   "points": 604,
+   "title": "Claude Opus 5.6 requires data retention by default"
   },
   {
    "kind": "new",
-   "key": "51002983",
-   "points": 772,
-   "title": "I'm canceling my Anthropic Max subscription"
+   "key": "51010756",
+   "points": 462,
+   "title": "Ask HN: Are you going to stop using Claude at work?"
   },
   {
    "kind": "new",
-   "key": "51004044",
-   "points": 707,
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?"
+   "key": "51010557",
+   "points": 239,
+   "title": "Anthropic is speedrunning the \"trust\" problem"
   },
   {
    "kind": "new",
-   "key": "51002896",
-   "points": 696,
-   "title": "Ask HN: Where did you move to from Claude Code"
+   "key": "51010508",
+   "points": 230,
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?"
   },
   {
    "kind": "new",
-   "key": "51000903",
-   "points": 640,
-   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree"
+   "key": "51011848",
+   "points": 209,
+   "title": "I do not consent to be governed by AI corporations"
   },
   {
    "kind": "new",
-   "key": "50999634",
-   "points": 581,
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+   "key": "51013474",
+   "points": 177,
+   "title": "AI is worse for the climate than previously known"
   },
   {
    "kind": "new",
-   "key": "51001448",
-   "points": 264,
-   "title": "Sitting Congress members have ties to Anthropic"
+   "key": "51012173",
+   "points": 157,
+   "title": "Google got Gemini back to the frontier"
   },
   {
    "kind": "new",
-   "key": "51001491",
-   "points": 112,
-   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
+   "key": "51012335",
+   "points": 117,
+   "title": "Anthropic's Crypto-Notes"
   },
   {
    "kind": "new",
-   "key": "51000342",
-   "points": 56,
-   "title": "With models later than Claude 5.5, structured outputs might never match schema"
+   "key": "51008187",
+   "points": 80,
+   "title": "US hospitals are pushing AI. Nurses say it makes everything worse"
   },
   {
    "kind": "new",
-   "key": "51005287",
-   "points": 40,
-   "title": "A Language Model Built by Hand"
+   "key": "51006986",
+   "points": 73,
+   "title": "Please Stop Talking to Me with AI"
   },
   {
    "kind": "new",
-   "key": "51004292",
-   "points": 37,
-   "title": "Does Software Architecture Still Matter When AI Writes All the Code"
+   "key": "51007925",
+   "points": 54,
+   "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic"
   },
   {
    "kind": "new",
-   "key": "51001825",
-   "points": 16,
-   "title": "Real AI Pushback Might Begin"
+   "key": "51013961",
+   "points": 45,
+   "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein"
+  },
+  {
+   "kind": "new",
+   "key": "51013783",
+   "points": 38,
+   "title": "Making AI represent knowledge more accurately using less space"
+  },
+  {
+   "kind": "new",
+   "key": "51010164",
+   "points": 33,
+   "title": "Creepy AI in a Doctor's Visit"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-22T14:18:22Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51080139831"
+ "secs": 1.0,
+ "at_utc": "2026-12-22T23:16:02Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51195514784"
 }

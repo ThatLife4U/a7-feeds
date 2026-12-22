@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-22T20:45:12Z
+# a7-feeds digest 2026-12-22T23:16:03Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 47 | 2026-12-22T18:14:43Z |
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-22T18:14:49Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-22T18:14:43Z |
-| hn | 6h | ok | 25 | 24 | 13 | 2026-12-22T14:18:22Z |
+| hn | 6h | ok | 34 | 25 | 21 | 2026-12-22T23:16:02Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-22T20:45:12Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-22T20:45:12Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 8 | 2026-12-22T20:45:12Z |
 | hourly_security_watch | hourly | ok | 1 | 0 | 1 | 2026-12-22T20:45:12Z |
-| lab_blogs | 6h | ok | 75 | 75 | 2 | 2026-12-22T14:18:23Z |
+| lab_blogs | 6h | ok | 75 | 75 | 4 | 2026-12-22T23:16:03Z |
 | lmarena | daily | ok | 424 | 423 | 259 | 2026-12-22T18:14:15Z |
 | lmarena_extra | daily | ok | 600 | 595 | 206 | 2026-12-22T18:14:50Z |
-| lobsters | 6h | ok | 52 | 51 | 2 | 2026-12-22T14:18:22Z |
+| lobsters | 6h | ok | 51 | 52 | 3 | 2026-12-22T23:16:02Z |
 | npm | daily | ok | 14 | 14 | 5 | 2026-12-22T18:14:47Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 487 | 487 | 18 | 2026-12-22T18:14:14Z |
@@ -72,11 +72,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "models|Comfy-Org/Comfy-Tatami", "pos": 30}
 - {"kind": "new", "key": "datasets|maurienne-ai/annas_archive_index_2026-02-08_parquet", "pos": 31}
 ### hn
-- {"kind": "new", "key": "51002442", "points": 1109, "title": "Claude won't finish an XSS audit on my own website without “Defense Access”"}
-- {"kind": "new", "key": "51000839", "points": 900, "title": "DeepSeek prices may be causing Anthropic to influence government regulations"}
-- {"kind": "new", "key": "51002983", "points": 772, "title": "I'm canceling my Anthropic Max subscription"}
-- {"kind": "new", "key": "51004044", "points": 707, "title": "Ask HN: Any way we could have an additional, non-AI frontpage?"}
-- {"kind": "new", "key": "51002896", "points": 696, "title": "Ask HN: Where did you move to from Claude Code"}
+- {"kind": "new", "key": "51008586", "points": 1188, "title": "Mistral Discovery: Frontier AI in the hands of scientists"}
+- {"kind": "new", "key": "51009951", "points": 604, "title": "Claude Opus 5.6 requires data retention by default"}
+- {"kind": "new", "key": "51010756", "points": 462, "title": "Ask HN: Are you going to stop using Claude at work?"}
+- {"kind": "new", "key": "51010557", "points": 239, "title": "Anthropic is speedrunning the \"trust\" problem"}
+- {"kind": "new", "key": "51010508", "points": 230, "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?"}
 ### hourly_hf_papers
 - {"kind": "new", "key": "2612.34617", "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul"}
 - {"kind": "new", "key": "2612.31735", "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks"}
@@ -86,8 +86,10 @@ Sources ok: 26/27
 ### hourly_security_watch
 - {"kind": "advisory", "key": "GHSA-56qh-7rgp-wfgr", "title": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)"}
 ### lab_blogs
-- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
-- {"kind": "new", "key": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra", "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/index/chatgpt-financial-services-updates", "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra", "lab": "openai"}
+- {"kind": "new", "key": "https://mistral.ai/news/mistral-discovery/", "title": "Mistral Discovery: Frontier AI in the hands of scientists", "lab": "mistral"}
+- {"kind": "new", "key": "https://openai.com/index/openai-safety-cases-update", "title": "An update on OpenAI’s approach to safety cases", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/index/opening-an-openai-office-in-canada", "title": "Opening an OpenAI Office in Canada", "lab": "openai"}
 ### lmarena
 - {"kind": "moved", "key": "text|Claude Fable 5.1 (Max)", "from": 6.0, "to": 5.0}
 - {"kind": "moved", "key": "text|Claude Opus 5.5 (High)", "from": 5.0, "to": 6.0}
@@ -101,8 +103,9 @@ Sources ok: 26/27
 - {"kind": "moved", "key": "agent_capability|Claude Haiku 5.5 (High)", "from": 39, "to": 35}
 - {"kind": "moved", "key": "agent_capability|Muse Ember 1.0 (Max)", "from": 43, "to": 40}
 ### lobsters
-- {"kind": "new", "key": "efuanp", "score": 3}
-- {"kind": "new", "key": "azcrgi", "score": 14}
+- {"kind": "new", "key": "vvmqgf", "score": 1}
+- {"kind": "new", "key": "7ueqq7", "score": 2}
+- {"kind": "new", "key": "szohx4", "score": 2}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.354", "to": "2.1.355"}
 - {"kind": "moved", "key": "@langchain/core", "from": "1.5.6", "to": "1.5.7"}

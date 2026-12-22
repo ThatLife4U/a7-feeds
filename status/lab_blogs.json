@@ -6,58 +6,70 @@
  "prev_n": 75,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "title": "Bringing real-time security oversight to AI agents",
-   "lab": "deepmind"
+   "key": "https://openai.com/index/chatgpt-financial-services-updates",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "lab": "openai"
   },
   {
    "kind": "new",
-   "key": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "key": "https://mistral.ai/news/mistral-discovery/",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "lab": "mistral"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/openai-safety-cases-update",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "lab": "openai"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "title": "Opening an OpenAI Office in Canada",
    "lab": "openai"
   }
  ],
  "extra": {
   "latest": [
    [
+    "openai",
+    "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "2026-12-22T19:00:00Z"
+   ],
+   [
     "deepmind",
     "Bringing real-time security oversight to AI agents",
     "2026-12-22T14:02:46Z"
    ],
    [
+    "mistral",
+    "Mistral Discovery: Frontier AI in the hands of scientists",
+    "2026-12-22T12:00:42Z"
+   ],
+   [
+    "openai",
+    "An update on OpenAI’s approach to safety cases",
+    "2026-12-22T12:00:00Z"
+   ],
+   [
+    "openai",
+    "Opening an OpenAI Office in Canada",
+    "2026-12-22T00:00:00Z"
+   ],
+   [
     "huggingface",
     "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "2026-12-21T18:12:39Z"
-   ],
-   [
-    "huggingface",
-    "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "2026-12-21T17:08:49Z"
-   ],
-   [
-    "openai",
-    "Introducing OpenAI Voyager",
-    "2026-12-21T14:00:00Z"
-   ],
-   [
-    "openai",
-    "GPT-Ada helps physicists make progress on decades-old problems",
-    "2026-12-21T06:00:00Z"
-   ],
-   [
-    "openai",
-    "The next generation of game development",
-    "2026-12-21T05:44:00Z"
    ]
   ],
   "errors": []
  },
  "regressed": false,
- "secs": 1.1,
- "at_utc": "2026-12-22T14:18:23Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51080139831"
+ "secs": 0.8,
+ "at_utc": "2026-12-22T23:16:03Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51195514784"
 }
