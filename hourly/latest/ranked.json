@@ -3,96 +3,95 @@
   "top": {
     "arxiv": [
       {
-        "id": "2612.34253v1",
-        "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
-        "url": "http://arxiv.org/abs/2612.34253v1",
-        "score": 5.833,
+        "id": "2612.35415v1",
+        "title": "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization",
+        "url": "http://arxiv.org/abs/2612.35415v1",
+        "score": 2.667,
         "terms": [
-          "memory:agent memory|retrieval",
-          "time_horizon:long-horizon"
+          "agent_evals:benchmark",
+          "memory:retrieval"
         ],
-        "published": "2026-12-21T08:10:05Z"
+        "published": "2026-12-21T18:25:20Z"
       },
       {
-        "id": "2612.34210v1",
-        "title": "A Complexity-Aware and Multidimensional Benchmark for Evaluating Large Language Models in Clinical Decision-Making and Hospital Operations",
-        "url": "http://arxiv.org/abs/2612.34210v1",
-        "score": 3.0,
+        "id": "2612.35346v1",
+        "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+        "url": "http://arxiv.org/abs/2612.35346v1",
+        "score": 2.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-21T07:36:13Z"
+        "published": "2026-12-21T17:55:06Z"
       },
       {
-        "id": "2612.34174v1",
-        "title": "Propose-and-Refine: Multi-Turn LLM Routing for Long-Horizon Tasks with Virtual-Rollout MCTS",
-        "url": "http://arxiv.org/abs/2612.34174v1",
-        "score": 2.5,
+        "id": "2612.35479v1",
+        "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+        "url": "http://arxiv.org/abs/2612.35479v1",
+        "score": 2.0,
         "terms": [
-          "time_horizon:long-horizon"
+          "self_improvement:rsi"
         ],
-        "published": "2026-12-21T07:05:53Z"
+        "published": "2026-12-21T18:50:39Z"
       },
       {
-        "id": "2612.34262v1",
-        "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
-        "url": "http://arxiv.org/abs/2612.34262v1",
-        "score": 2.333,
+        "id": "2612.35473v1",
+        "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+        "url": "http://arxiv.org/abs/2612.35473v1",
+        "score": 1.667,
         "terms": [
-          "memory:retrieval",
-          "time_horizon:multi-step"
+          "multi_agent:multi-agent"
         ],
-        "published": "2026-12-21T08:13:36Z"
+        "published": "2026-12-21T18:49:04Z"
       },
       {
-        "id": "2612.34169v1",
-        "title": "SOLM: Self-Organizing Lattice Memory for LLM Agents",
-        "url": "http://arxiv.org/abs/2612.34169v1",
+        "id": "2612.35527v1",
+        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+        "url": "http://arxiv.org/abs/2612.35527v1",
         "score": 0.667,
         "terms": [
-          "memory:long-term memory"
+          "memory:retrieval"
         ],
-        "published": "2026-12-21T07:02:18Z"
+        "published": "2026-12-21T18:59:57Z"
       },
       {
-        "id": "2612.34132v1",
-        "title": "C-PCP: Correlation-Aware Proportional Critical Path Scheduling for Input-Sensitive Serverless Workflows",
-        "url": "http://arxiv.org/abs/2612.34132v1",
+        "id": "2612.35343v1",
+        "title": "ADP: Activation-Driven Neuron Pruning",
+        "url": "http://arxiv.org/abs/2612.35343v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-21T06:37:41Z"
+        "published": "2026-12-21T17:54:16Z"
       },
       {
-        "id": "2612.34134v1",
-        "title": "SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models",
-        "url": "http://arxiv.org/abs/2612.34134v1",
+        "id": "2612.35349v1",
+        "title": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
+        "url": "http://arxiv.org/abs/2612.35349v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-21T06:40:19Z"
+        "published": "2026-12-21T17:55:39Z"
       },
       {
-        "id": "2612.34146v1",
-        "title": "REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches",
-        "url": "http://arxiv.org/abs/2612.34146v1",
+        "id": "2612.35352v1",
+        "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+        "url": "http://arxiv.org/abs/2612.35352v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-21T06:46:12Z"
+        "published": "2026-12-21T17:58:04Z"
       },
       {
-        "id": "2612.34149v1",
-        "title": "DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks",
-        "url": "http://arxiv.org/abs/2612.34149v1",
+        "id": "2612.35355v1",
+        "title": "Pick Two: Soundness, Depth, and Contraction in Learned Hamilton-Jacobi Safety Values",
+        "url": "http://arxiv.org/abs/2612.35355v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-21T06:49:00Z"
+        "published": "2026-12-21T17:58:38Z"
       },
       {
-        "id": "2612.34150v1",
-        "title": "How Many Tags Does Flat NER Need? Minimum Alphabets, Capacity, and Redundancy",
-        "url": "http://arxiv.org/abs/2612.34150v1",
+        "id": "2612.35367v1",
+        "title": "Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction",
+        "url": "http://arxiv.org/abs/2612.35367v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-21T06:49:14Z"
+        "published": "2026-12-21T18:02:08Z"
       }
     ],
     "hf_papers": [
@@ -100,21 +99,31 @@
         "id": "2612.18102",
         "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
         "url": "https://huggingface.co/papers/2612.18102",
-        "score": 3.4,
+        "score": 3.5,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 28
+        "upvotes": 113
       },
       {
-        "id": "2612.29491",
-        "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-        "url": "https://huggingface.co/papers/2612.29491",
-        "score": 3.167,
+        "id": "2612.33656",
+        "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+        "url": "https://huggingface.co/papers/2612.33656",
+        "score": 2.783,
         "terms": [
-          "time_horizon:long-horizon"
+          "memory:retrieval"
         ],
-        "upvotes": 36
+        "upvotes": 29
+      },
+      {
+        "id": "2612.33053",
+        "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+        "url": "https://huggingface.co/papers/2612.33053",
+        "score": 2.25,
+        "terms": [
+          "self_improvement:self-evolv"
+        ],
+        "upvotes": 5
       },
       {
         "id": "2612.29781",
@@ -127,34 +136,24 @@
         "upvotes": 3
       },
       {
-        "id": "2612.23707",
-        "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-        "url": "https://huggingface.co/papers/2612.23707",
-        "score": 2.1,
-        "terms": [
-          "self_improvement:self-play"
-        ],
-        "upvotes": 2
-      },
-      {
-        "id": "2612.33053",
-        "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
-        "url": "https://huggingface.co/papers/2612.33053",
+        "id": "2612.30218",
+        "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+        "url": "https://huggingface.co/papers/2612.30218",
         "score": 2.05,
         "terms": [
-          "self_improvement:self-evolv"
+          "harness:harness"
         ],
         "upvotes": 1
       },
       {
-        "id": "2612.30218",
-        "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
-        "url": "https://huggingface.co/papers/2612.30218",
-        "score": 2.0,
+        "id": "2612.32148",
+        "title": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
+        "url": "https://huggingface.co/papers/2612.32148",
+        "score": 1.383,
         "terms": [
-          "harness:harness"
+          "memory:retrieval"
         ],
-        "upvotes": 0
+        "upvotes": 1
       },
       {
         "id": "2612.04365",
@@ -162,7 +161,7 @@
         "url": "https://huggingface.co/papers/2612.04365",
         "score": 0.0,
         "terms": [],
-        "upvotes": 1
+        "upvotes": 3
       },
       {
         "id": "2612.08468",
@@ -170,23 +169,23 @@
         "url": "https://huggingface.co/papers/2612.08468",
         "score": 0.0,
         "terms": [],
-        "upvotes": 11
+        "upvotes": 14
       },
       {
-        "id": "2612.10994",
-        "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-        "url": "https://huggingface.co/papers/2612.10994",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 75
-      },
-      {
-        "id": "2612.11317",
-        "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
-        "url": "https://huggingface.co/papers/2612.11317",
+        "id": "2612.19105",
+        "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+        "url": "https://huggingface.co/papers/2612.19105",
         "score": 0.0,
         "terms": [],
         "upvotes": 13
+      },
+      {
+        "id": "2612.19876",
+        "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+        "url": "https://huggingface.co/papers/2612.19876",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 2
       }
     ],
     "github_trending": [
@@ -194,62 +193,70 @@
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.968,
+        "score": 3.97,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1688
+        "stars": 1716
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.935,
+        "score": 3.939,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1305
+        "stars": 1344
       },
       {
         "id": "lymvista/DeskDive",
         "title": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.111,
+        "score": 3.115,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 5046
+        "stars": 5197
       },
       {
         "id": "Bndrwe/bob",
-        "title": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+        "title": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 3.038,
+        "score": 3.041,
         "terms": [
           "agent_evals:benchmark",
           "mcp_security:mcp"
         ],
-        "stars": 2890
+        "stars": 2959
       },
       {
         "id": "walidboulanouar/freefall",
         "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
         "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.377,
+        "score": 2.379,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 38947
+        "stars": 39647
       },
       {
         "id": "xzx34/PaperDraw",
         "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
         "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.908,
+        "score": 1.911,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1063
+        "stars": 1087
+      },
+      {
+        "id": "21ar/open-ui",
+        "title": "",
+        "url": "https://github.com/21ar/open-ui",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1582
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -257,7 +264,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1517
+        "stars": 1529
       },
       {
         "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -265,15 +272,7 @@
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "score": 0.0,
         "terms": [],
-        "stars": 2980
-      },
-      {
-        "id": "MURAD135/AgeBloom",
-        "title": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
-        "url": "https://github.com/MURAD135/AgeBloom",
-        "score": 0.0,
-        "terms": [],
-        "stars": 952
+        "stars": 3211
       },
       {
         "id": "RitOnchain/opentick",
@@ -281,7 +280,7 @@
         "url": "https://github.com/RitOnchain/opentick",
         "score": 0.0,
         "terms": [],
-        "stars": 1278
+        "stars": 1321
       }
     ]
   },

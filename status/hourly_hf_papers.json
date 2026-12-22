@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 12,
+ "n_changes": 31,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.32326",
-   "title": "MiaodaBench: Benchmarking End-to-End Application Construction"
+   "key": "2612.33998",
+   "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses"
   },
   {
    "kind": "new",
-   "key": "2612.32252",
-   "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data"
+   "key": "2612.29217",
+   "title": "Large language models tailor political information to users' stated and inferred beliefs"
   },
   {
    "kind": "new",
-   "key": "2612.31529",
-   "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model"
+   "key": "2612.30011",
+   "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering"
   },
   {
    "kind": "new",
-   "key": "2612.33053",
-   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"
+   "key": "2612.33656",
+   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality"
   },
   {
    "kind": "new",
-   "key": "2612.32684",
-   "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators"
+   "key": "2612.31817",
+   "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift"
   },
   {
    "kind": "new",
-   "key": "2612.19876",
-   "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation"
+   "key": "2612.35160",
+   "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing"
   },
   {
    "kind": "new",
-   "key": "2612.18102",
-   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery"
+   "key": "2612.32383",
+   "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework"
   },
   {
    "kind": "new",
-   "key": "2612.26994",
-   "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning"
+   "key": "2612.35038",
+   "title": "Measuring progress in embodied AI for autonomous scientific experimentation"
   },
   {
    "kind": "new",
-   "key": "2612.19105",
-   "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models"
+   "key": "2612.31362",
+   "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges"
   },
   {
    "kind": "new",
-   "key": "2612.20310",
-   "title": "Waifu2D: We Animate Illustrations For You"
+   "key": "2612.34300",
+   "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders"
   }
  ],
  "extra": {
-  "n_new": 12,
-  "rolling_72h": 97
+  "n_new": 31,
+  "rolling_72h": 128
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-22T06:23:01Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50989655818"
+ "at_utc": "2026-12-22T14:53:57Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51088054002"
 }

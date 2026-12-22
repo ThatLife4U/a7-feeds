@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-22T14:18:23Z
+# a7-feeds digest 2026-12-22T14:53:57Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-21T20:26:13Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-21T20:26:09Z |
 | hn | 6h | ok | 25 | 24 | 13 | 2026-12-22T14:18:22Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-22T06:23:01Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-22T06:23:01Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 12 | 2026-12-22T06:23:01Z |
-| hourly_security_watch | hourly | ok | 0 | 4 | 0 | 2026-12-22T06:23:01Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-22T14:53:57Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-22T14:53:57Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 31 | 2026-12-22T14:53:57Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-22T14:53:57Z |
 | lab_blogs | 6h | ok | 75 | 75 | 2 | 2026-12-22T14:18:23Z |
 | lmarena | daily | ok | 423 | 423 | 0 | 2026-12-21T20:25:41Z |
 | lmarena_extra | daily | ok | 595 | 595 | 0 | 2026-12-21T20:26:14Z |
@@ -70,17 +70,19 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51004044", "points": 707, "title": "Ask HN: Any way we could have an additional, non-AI frontpage?"}
 - {"kind": "new", "key": "51002896", "points": 696, "title": "Ask HN: Where did you move to from Claude Code"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.34262v1", "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training"}
-- {"kind": "new", "key": "2612.34257v1", "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence"}
-- {"kind": "new", "key": "2612.34255v1", "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers"}
-- {"kind": "new", "key": "2612.34254v1", "title": "GPDNet: Bidirectional Joint-Muscle Alignment via Discrete Global Priors and Prior-Guided Residualization"}
-- {"kind": "new", "key": "2612.34253v1", "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory"}
+- {"kind": "new", "key": "2612.35528v1", "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"}
+- {"kind": "new", "key": "2612.35527v1", "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache"}
+- {"kind": "new", "key": "2612.35519v1", "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models"}
+- {"kind": "new", "key": "2612.35509v1", "title": "Signals and Limits of Black-Box Text Watermark Detection"}
+- {"kind": "new", "key": "2612.35501v1", "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs"}
+### hourly_github_trending
+- {"kind": "new", "key": "21ar/open-ui", "title": ""}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.32326", "title": "MiaodaBench: Benchmarking End-to-End Application Construction"}
-- {"kind": "new", "key": "2612.32252", "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data"}
-- {"kind": "new", "key": "2612.31529", "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model"}
-- {"kind": "new", "key": "2612.33053", "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"}
-- {"kind": "new", "key": "2612.32684", "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators"}
+- {"kind": "new", "key": "2612.33998", "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses"}
+- {"kind": "new", "key": "2612.29217", "title": "Large language models tailor political information to users' stated and inferred beliefs"}
+- {"kind": "new", "key": "2612.30011", "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering"}
+- {"kind": "new", "key": "2612.33656", "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality"}
+- {"kind": "new", "key": "2612.31817", "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
 - {"kind": "new", "key": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra", "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3", "lab": "openai"}
