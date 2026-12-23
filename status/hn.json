@@ -2,70 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 40,
- "prev_n": 37,
+ "n": 36,
+ "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 22,
  "changes": [
   {
    "kind": "new",
-   "key": "51019938",
-   "points": 791,
-   "title": "Tell HN: Claude Is Stopping My Everything"
+   "key": "51026332",
+   "points": 291,
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models"
   },
   {
    "kind": "new",
-   "key": "51020354",
-   "points": 246,
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"
+   "key": "51022963",
+   "points": 290,
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
   },
   {
    "kind": "new",
-   "key": "51019266",
-   "points": 162,
-   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
+   "key": "51023153",
+   "points": 285,
+   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace"
   },
   {
    "kind": "new",
-   "key": "51021542",
-   "points": 59,
-   "title": "Ask HN: What is your experience with DeepSeek harness?"
+   "key": "51027707",
+   "points": 265,
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
   },
   {
    "kind": "new",
-   "key": "51018567",
-   "points": 40,
-   "title": "JP Morgan AI Tracker report [pdf]"
+   "key": "51025030",
+   "points": 233,
+   "title": "Tell HN: Anthropic doesn't need you forever"
   },
   {
    "kind": "new",
-   "key": "51021662",
-   "points": 35,
-   "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace"
+   "key": "51022760",
+   "points": 167,
+   "title": "The great AI freakout is coming"
   },
   {
    "kind": "new",
-   "key": "51019267",
-   "points": 30,
-   "title": "Update: Google took down the blog post on AI search and traffic declines"
+   "key": "51027369",
+   "points": 127,
+   "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked"
   },
   {
    "kind": "new",
-   "key": "51022703",
-   "points": 26,
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails"
+   "key": "51022452",
+   "points": 108,
+   "title": "Making sense of Anthropic's crypto dump"
   },
   {
    "kind": "new",
-   "key": "51019243",
-   "points": 23,
-   "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs"
+   "key": "51025904",
+   "points": 96,
+   "title": "Inference engineering for decision models"
+  },
+  {
+   "kind": "new",
+   "key": "51025085",
+   "points": 91,
+   "title": "OpenAI also becomes unusable – what next?"
+  },
+  {
+   "kind": "new",
+   "key": "51028083",
+   "points": 87,
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes"
+  },
+  {
+   "kind": "new",
+   "key": "51028795",
+   "points": 72,
+   "title": "Anthropic's \"shadow company\" of AI agents"
+  },
+  {
+   "kind": "new",
+   "key": "51026753",
+   "points": 62,
+   "title": "No human or AI has collected our security bounty yet"
+  },
+  {
+   "kind": "new",
+   "key": "51027798",
+   "points": 57,
+   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?"
+  },
+  {
+   "kind": "new",
+   "key": "51023360",
+   "points": 54,
+   "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.7,
- "at_utc": "2026-12-23T13:59:13Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51350029558"
+ "at_utc": "2026-12-23T23:11:59Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51460871242"
 }

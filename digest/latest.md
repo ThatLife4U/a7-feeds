@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-23T21:52:38Z
+# a7-feeds digest 2026-12-23T23:12:01Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 58 | 2026-12-23T18:11:40Z |
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-23T18:11:43Z |
 | hf_trending | daily | ok | 90 | 90 | 15 | 2026-12-23T18:11:40Z |
-| hn | 6h | ok | 40 | 37 | 9 | 2026-12-23T13:59:13Z |
+| hn | 6h | ok | 36 | 40 | 22 | 2026-12-23T23:11:59Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-23T21:52:38Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-23T21:52:38Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 3 | 2026-12-23T21:52:38Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-23T21:52:38Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-23T13:59:14Z |
+| lab_blogs | 6h | ok | 75 | 75 | 1 | 2026-12-23T23:12:01Z |
 | lmarena | daily | ok | 425 | 424 | 72 | 2026-12-23T18:11:06Z |
 | lmarena_extra | daily | ok | 604 | 600 | 263 | 2026-12-23T18:11:44Z |
-| lobsters | 6h | ok | 52 | 52 | 0 | 2026-12-23T13:59:13Z |
+| lobsters | 6h | ok | 51 | 52 | 0 | 2026-12-23T23:12:00Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-23T18:11:42Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 489 | 487 | 22 | 2026-12-23T18:11:05Z |
@@ -67,15 +67,17 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|uchicagobooth/SWE-Decision", "pos": 36}
 - {"kind": "new", "key": "datasets|lllab/LLScenes", "pos": 45}
 ### hn
-- {"kind": "new", "key": "51019938", "points": 791, "title": "Tell HN: Claude Is Stopping My Everything"}
-- {"kind": "new", "key": "51020354", "points": 246, "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"}
-- {"kind": "new", "key": "51019266", "points": 162, "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"}
-- {"kind": "new", "key": "51021542", "points": 59, "title": "Ask HN: What is your experience with DeepSeek harness?"}
-- {"kind": "new", "key": "51018567", "points": 40, "title": "JP Morgan AI Tracker report [pdf]"}
+- {"kind": "new", "key": "51026332", "points": 291, "title": "Show HN: Tracking HN sentiment on AI labs and their models"}
+- {"kind": "new", "key": "51022963", "points": 290, "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"}
+- {"kind": "new", "key": "51023153", "points": 285, "title": "Air Force shoots down probable drone suspected of violating Finnish airspace"}
+- {"kind": "new", "key": "51027707", "points": 265, "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"}
+- {"kind": "new", "key": "51025030", "points": 233, "title": "Tell HN: Anthropic doesn't need you forever"}
 ### hourly_hf_papers
 - {"kind": "new", "key": "2612.35528", "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"}
 - {"kind": "new", "key": "2612.23584", "title": "A Gated MLP Is a Mixture of Rank-1 Experts"}
 - {"kind": "new", "key": "2612.32866", "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused "}
+### lab_blogs
+- {"kind": "new", "key": "https://openai.com/index/animating-worlds", "title": "Animating worlds", "lab": "openai"}
 ### lmarena
 - {"kind": "new", "key": "agent|Claude Sonnet 5.6 (Max)", "rank": 4}
 - {"kind": "moved", "key": "agent|Gemini 4 Neon (xHigh)", "from": 4, "to": 5}
