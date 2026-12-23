@@ -2,106 +2,88 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 34,
- "prev_n": 25,
+ "n": 37,
+ "prev_n": 34,
  "error": null,
  "first_run": false,
- "n_changes": 21,
+ "n_changes": 12,
  "changes": [
   {
    "kind": "new",
-   "key": "51008586",
-   "points": 1188,
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists"
+   "key": "51016411",
+   "points": 343,
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
   },
   {
    "kind": "new",
-   "key": "51009951",
-   "points": 604,
-   "title": "Claude Opus 5.6 requires data retention by default"
+   "key": "51017485",
+   "points": 72,
+   "title": "Ask HN: AI Labs, are there adults in the room?"
   },
   {
    "kind": "new",
-   "key": "51010756",
-   "points": 462,
-   "title": "Ask HN: Are you going to stop using Claude at work?"
+   "key": "51015090",
+   "points": 69,
+   "title": "An update on OpenAI's approach to safety cases"
   },
   {
    "kind": "new",
-   "key": "51010557",
-   "points": 239,
-   "title": "Anthropic is speedrunning the \"trust\" problem"
+   "key": "51017772",
+   "points": 32,
+   "title": "\"Anthropic has officially started worshiping Claude\""
   },
   {
    "kind": "new",
-   "key": "51010508",
-   "points": 230,
-   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?"
+   "key": "51017524",
+   "points": 24,
+   "title": "Anthropic wants a two tier society"
   },
   {
    "kind": "new",
-   "key": "51011848",
-   "points": 209,
-   "title": "I do not consent to be governed by AI corporations"
+   "key": "51014633",
+   "points": 22,
+   "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3"
   },
   {
    "kind": "new",
-   "key": "51013474",
-   "points": 177,
-   "title": "AI is worse for the climate than previously known"
+   "key": "51012497",
+   "points": 21,
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis"
   },
   {
    "kind": "new",
-   "key": "51012173",
-   "points": 157,
-   "title": "Google got Gemini back to the frontier"
+   "key": "51016703",
+   "points": 20,
+   "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron"
   },
   {
    "kind": "new",
-   "key": "51012335",
-   "points": 117,
-   "title": "Anthropic's Crypto-Notes"
+   "key": "51015097",
+   "points": 19,
+   "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs"
   },
   {
    "kind": "new",
-   "key": "51008187",
-   "points": 80,
-   "title": "US hospitals are pushing AI. Nurses say it makes everything worse"
+   "key": "51007158",
+   "points": 19,
+   "title": "Show HN: A benchmark for Libc string/memory functions"
   },
   {
    "kind": "new",
-   "key": "51006986",
-   "points": 73,
-   "title": "Please Stop Talking to Me with AI"
+   "key": "51014469",
+   "points": 17,
+   "title": "Claude says this is the Ultimate Question (whose answer is 42)"
   },
   {
    "kind": "new",
-   "key": "51007925",
-   "points": 54,
-   "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic"
-  },
-  {
-   "kind": "new",
-   "key": "51013961",
-   "points": 45,
-   "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein"
-  },
-  {
-   "kind": "new",
-   "key": "51013783",
-   "points": 38,
-   "title": "Making AI represent knowledge more accurately using less space"
-  },
-  {
-   "kind": "new",
-   "key": "51010164",
-   "points": 33,
-   "title": "Creepy AI in a Doctor's Visit"
+   "key": "51014003",
+   "points": 17,
+   "title": "Hugging Face's Local LLM Leaderboard"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 1.0,
- "at_utc": "2026-12-22T23:16:02Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51195514784"
+ "secs": 0.6,
+ "at_utc": "2026-12-23T06:13:03Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51263541886"
 }

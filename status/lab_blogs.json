@@ -6,33 +6,8 @@
  "prev_n": 75,
  "error": null,
  "first_run": false,
- "n_changes": 4,
- "changes": [
-  {
-   "kind": "new",
-   "key": "https://openai.com/index/chatgpt-financial-services-updates",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "lab": "openai"
-  },
-  {
-   "kind": "new",
-   "key": "https://mistral.ai/news/mistral-discovery/",
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "lab": "mistral"
-  },
-  {
-   "kind": "new",
-   "key": "https://openai.com/index/openai-safety-cases-update",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "lab": "openai"
-  },
-  {
-   "kind": "new",
-   "key": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "title": "Opening an OpenAI Office in Canada",
-   "lab": "openai"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "latest": [
    [
@@ -69,7 +44,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 0.8,
- "at_utc": "2026-12-22T23:16:03Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51195514784"
+ "secs": 0.4,
+ "at_utc": "2026-12-23T06:13:03Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51263541886"
 }

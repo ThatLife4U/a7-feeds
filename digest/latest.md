@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-23T01:12:12Z
+# a7-feeds digest 2026-12-23T06:13:03Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 47 | 2026-12-22T18:14:43Z |
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-22T18:14:49Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-22T18:14:43Z |
-| hn | 6h | ok | 34 | 25 | 21 | 2026-12-22T23:16:02Z |
+| hn | 6h | ok | 37 | 34 | 12 | 2026-12-23T06:13:03Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-23T01:12:12Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2026-12-23T01:12:12Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-23T01:12:12Z |
 | hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-23T01:12:12Z |
-| lab_blogs | 6h | ok | 75 | 75 | 4 | 2026-12-22T23:16:03Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-23T06:13:03Z |
 | lmarena | daily | ok | 424 | 423 | 259 | 2026-12-22T18:14:15Z |
 | lmarena_extra | daily | ok | 600 | 595 | 206 | 2026-12-22T18:14:50Z |
-| lobsters | 6h | ok | 51 | 52 | 3 | 2026-12-22T23:16:02Z |
+| lobsters | 6h | ok | 52 | 51 | 1 | 2026-12-23T06:13:03Z |
 | npm | daily | ok | 14 | 14 | 5 | 2026-12-22T18:14:47Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 487 | 487 | 18 | 2026-12-22T18:14:14Z |
@@ -72,11 +72,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "models|Comfy-Org/Comfy-Tatami", "pos": 30}
 - {"kind": "new", "key": "datasets|maurienne-ai/annas_archive_index_2026-02-08_parquet", "pos": 31}
 ### hn
-- {"kind": "new", "key": "51008586", "points": 1188, "title": "Mistral Discovery: Frontier AI in the hands of scientists"}
-- {"kind": "new", "key": "51009951", "points": 604, "title": "Claude Opus 5.6 requires data retention by default"}
-- {"kind": "new", "key": "51010756", "points": 462, "title": "Ask HN: Are you going to stop using Claude at work?"}
-- {"kind": "new", "key": "51010557", "points": 239, "title": "Anthropic is speedrunning the \"trust\" problem"}
-- {"kind": "new", "key": "51010508", "points": 230, "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?"}
+- {"kind": "new", "key": "51016411", "points": 343, "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"}
+- {"kind": "new", "key": "51017485", "points": 72, "title": "Ask HN: AI Labs, are there adults in the room?"}
+- {"kind": "new", "key": "51015090", "points": 69, "title": "An update on OpenAI's approach to safety cases"}
+- {"kind": "new", "key": "51017772", "points": 32, "title": "\"Anthropic has officially started worshiping Claude\""}
+- {"kind": "new", "key": "51017524", "points": 24, "title": "Anthropic wants a two tier society"}
 ### hourly_github_trending
 - {"kind": "new", "key": "soci-art/3uFPSync-iOS", "title": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-ch"}
 - {"kind": "new", "key": "whstudio123/ChipCell", "title": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested o"}
@@ -87,11 +87,6 @@ Sources ok: 26/27
 - {"kind": "new", "key": "2612.34022", "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models"}
 - {"kind": "new", "key": "2612.32299", "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing"}
 - {"kind": "new", "key": "2612.35377", "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models"}
-### lab_blogs
-- {"kind": "new", "key": "https://openai.com/index/chatgpt-financial-services-updates", "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra", "lab": "openai"}
-- {"kind": "new", "key": "https://mistral.ai/news/mistral-discovery/", "title": "Mistral Discovery: Frontier AI in the hands of scientists", "lab": "mistral"}
-- {"kind": "new", "key": "https://openai.com/index/openai-safety-cases-update", "title": "An update on OpenAI’s approach to safety cases", "lab": "openai"}
-- {"kind": "new", "key": "https://openai.com/index/opening-an-openai-office-in-canada", "title": "Opening an OpenAI Office in Canada", "lab": "openai"}
 ### lmarena
 - {"kind": "moved", "key": "text|Claude Fable 5.1 (Max)", "from": 6.0, "to": 5.0}
 - {"kind": "moved", "key": "text|Claude Opus 5.5 (High)", "from": 5.0, "to": 6.0}
@@ -105,9 +100,7 @@ Sources ok: 26/27
 - {"kind": "moved", "key": "agent_capability|Claude Haiku 5.5 (High)", "from": 39, "to": 35}
 - {"kind": "moved", "key": "agent_capability|Muse Ember 1.0 (Max)", "from": 43, "to": 40}
 ### lobsters
-- {"kind": "new", "key": "vvmqgf", "score": 1}
-- {"kind": "new", "key": "7ueqq7", "score": 2}
-- {"kind": "new", "key": "szohx4", "score": 2}
+- {"kind": "new", "key": "lzueys", "score": 2}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.354", "to": "2.1.355"}
 - {"kind": "moved", "key": "@langchain/core", "from": "1.5.6", "to": "1.5.7"}
