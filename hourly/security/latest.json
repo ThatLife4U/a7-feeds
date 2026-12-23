@@ -1,27 +1,10 @@
 {
   "kind": "security-watch",
-  "as_of_utc": "2026-12-22T20:45:11Z",
+  "as_of_utc": "2026-12-23T01:12:11Z",
   "cold_start": false,
   "state_load_error": null,
-  "new_count": 1,
-  "items": [
-    {
-      "source": "ghsa",
-      "kind": "keyword",
-      "id": "GHSA-56qh-7rgp-wfgr",
-      "cve": "CVE-2026-85735",
-      "severity": "high",
-      "keywords": [
-        "mcp"
-      ],
-      "packages": [
-        "mcp-shell-server"
-      ],
-      "summary": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
-      "published_at": "2026-12-22T19:41:25Z",
-      "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
-    }
-  ],
+  "new_count": 0,
+  "items": [],
   "checks": {
     "ghsa_pip": {
       "status": 200,
@@ -52,7 +35,7 @@
     "kev": {
       "status": 200,
       "n_total": 1863,
-      "new_since_last_run_all_vendors": 2,
+      "new_since_last_run_all_vendors": 0,
       "error": null
     }
   },

@@ -6,14 +6,35 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 4,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "soci-art/3uFPSync-iOS",
+   "title": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-ch"
+  },
+  {
+   "kind": "new",
+   "key": "whstudio123/ChipCell",
+   "title": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested o"
+  },
+  {
+   "kind": "new",
+   "key": "LEXUGE/robotic",
+   "title": "Block known Anthropic source networks"
+  },
+  {
+   "kind": "new",
+   "key": "fundotinc/joyride",
+   "title": "Skydive foreground prototype for stock Android"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 45
+  "n_new": 4,
+  "rolling_72h": 43
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-22T20:45:12Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51165387967"
+ "at_utc": "2026-12-23T01:12:12Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51215914301"
 }

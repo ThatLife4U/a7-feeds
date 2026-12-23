@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-22T23:16:03Z
+# a7-feeds digest 2026-12-23T01:12:12Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-22T18:14:49Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-22T18:14:43Z |
 | hn | 6h | ok | 34 | 25 | 21 | 2026-12-22T23:16:02Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-22T20:45:12Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-22T20:45:12Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 8 | 2026-12-22T20:45:12Z |
-| hourly_security_watch | hourly | ok | 1 | 0 | 1 | 2026-12-22T20:45:12Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-23T01:12:12Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2026-12-23T01:12:12Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-23T01:12:12Z |
+| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-23T01:12:12Z |
 | lab_blogs | 6h | ok | 75 | 75 | 4 | 2026-12-22T23:16:03Z |
 | lmarena | daily | ok | 424 | 423 | 259 | 2026-12-22T18:14:15Z |
 | lmarena_extra | daily | ok | 600 | 595 | 206 | 2026-12-22T18:14:50Z |
@@ -77,14 +77,16 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51010756", "points": 462, "title": "Ask HN: Are you going to stop using Claude at work?"}
 - {"kind": "new", "key": "51010557", "points": 239, "title": "Anthropic is speedrunning the \"trust\" problem"}
 - {"kind": "new", "key": "51010508", "points": 230, "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?"}
+### hourly_github_trending
+- {"kind": "new", "key": "soci-art/3uFPSync-iOS", "title": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-ch"}
+- {"kind": "new", "key": "whstudio123/ChipCell", "title": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested o"}
+- {"kind": "new", "key": "LEXUGE/robotic", "title": "Block known Anthropic source networks"}
+- {"kind": "new", "key": "fundotinc/joyride", "title": "Skydive foreground prototype for stock Android"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.34617", "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul"}
-- {"kind": "new", "key": "2612.31735", "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks"}
-- {"kind": "new", "key": "2612.31683", "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representat"}
-- {"kind": "new", "key": "2612.31846", "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes"}
-- {"kind": "new", "key": "2612.18871", "title": "ITDRBench: An Agent in a China Shop"}
-### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-56qh-7rgp-wfgr", "title": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)"}
+- {"kind": "new", "key": "2612.29884", "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes"}
+- {"kind": "new", "key": "2612.34022", "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models"}
+- {"kind": "new", "key": "2612.32299", "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing"}
+- {"kind": "new", "key": "2612.35377", "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models"}
 ### lab_blogs
 - {"kind": "new", "key": "https://openai.com/index/chatgpt-financial-services-updates", "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra", "lab": "openai"}
 - {"kind": "new", "key": "https://mistral.ai/news/mistral-discovery/", "title": "Mistral Discovery: Frontier AI in the hands of scientists", "lab": "mistral"}

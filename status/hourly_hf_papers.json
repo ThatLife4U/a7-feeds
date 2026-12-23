@@ -6,55 +6,35 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 8,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.34617",
-   "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul"
+   "key": "2612.29884",
+   "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes"
   },
   {
    "kind": "new",
-   "key": "2612.31735",
-   "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks"
+   "key": "2612.34022",
+   "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models"
   },
   {
    "kind": "new",
-   "key": "2612.31683",
-   "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representat"
+   "key": "2612.32299",
+   "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing"
   },
   {
    "kind": "new",
-   "key": "2612.31846",
-   "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes"
-  },
-  {
-   "kind": "new",
-   "key": "2612.18871",
-   "title": "ITDRBench: An Agent in a China Shop"
-  },
-  {
-   "kind": "new",
-   "key": "2612.24815",
-   "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35519",
-   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35428",
-   "title": "Intellect-4"
+   "key": "2612.35377",
+   "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models"
   }
  ],
  "extra": {
-  "n_new": 8,
-  "rolling_72h": 136
+  "n_new": 4,
+  "rolling_72h": 140
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-22T20:45:12Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51165387967"
+ "at_utc": "2026-12-23T01:12:12Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51215914301"
 }

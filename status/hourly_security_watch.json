@@ -2,25 +2,19 @@
  "source": "hourly_security_watch",
  "cadence": "hourly",
  "status": "ok",
- "n": 1,
- "prev_n": 0,
+ "n": 0,
+ "prev_n": 1,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "advisory",
-   "key": "GHSA-56qh-7rgp-wfgr",
-   "title": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 1,
+  "n_new": 0,
   "rolling_72h": 5,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-22T20:45:12Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51165387967"
+ "at_utc": "2026-12-23T01:12:12Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51215914301"
 }

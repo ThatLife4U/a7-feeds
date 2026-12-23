@@ -1,11 +1,43 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-22 12:45:04 PT",
-  "fetched_at_utc": "2026-12-22T20:45:04Z",
+  "fetched_at_pt": "2026-12-22 17:12:06 PT",
+  "fetched_at_utc": "2026-12-23T01:12:06Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
+    {
+      "id": "2612.29884",
+      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "published_at": "2026-12-20T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "chaoyihuang",
+      "url": "https://huggingface.co/papers/2612.29884"
+    },
+    {
+      "id": "2612.34022",
+      "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+      "published_at": "2026-12-20T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "jesu9",
+      "url": "https://huggingface.co/papers/2612.34022"
+    },
+    {
+      "id": "2612.32299",
+      "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
+      "published_at": "2026-12-18T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "hryou1998",
+      "url": "https://huggingface.co/papers/2612.32299"
+    },
+    {
+      "id": "2612.35377",
+      "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+      "published_at": "2026-11-06T19:00:00.000Z",
+      "upvotes": 5,
+      "submitted_by": "arunasrivastava",
+      "url": "https://huggingface.co/papers/2612.35377"
+    },
     {
       "id": "2612.34617",
       "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
@@ -26,7 +58,7 @@
       "id": "2612.31683",
       "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
       "published_at": "2026-12-17T19:00:00.000Z",
-      "upvotes": 0,
+      "upvotes": 1,
       "submitted_by": "fatihkutlu",
       "url": "https://huggingface.co/papers/2612.31683"
     },
@@ -34,7 +66,7 @@
       "id": "2612.31846",
       "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "VanLinLin",
       "url": "https://huggingface.co/papers/2612.31846"
     },
@@ -50,7 +82,7 @@
       "id": "2612.24815",
       "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
       "published_at": "2026-12-14T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "sdi1100041",
       "url": "https://huggingface.co/papers/2612.24815"
     },
@@ -58,7 +90,7 @@
       "id": "2612.35519",
       "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 4,
       "submitted_by": "zhoujingbo",
       "url": "https://huggingface.co/papers/2612.35519"
     },
@@ -66,7 +98,7 @@
       "id": "2612.35428",
       "title": "Intellect-4",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 22,
+      "upvotes": 27,
       "submitted_by": "milkkarten",
       "url": "https://huggingface.co/papers/2612.35428"
     },
@@ -82,7 +114,7 @@
       "id": "2612.29217",
       "title": "Large language models tailor political information to users' stated and inferred beliefs",
       "published_at": "2026-12-16T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "MostafaMiandari",
       "url": "https://huggingface.co/papers/2612.29217"
     },
@@ -90,7 +122,7 @@
       "id": "2612.30011",
       "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
       "published_at": "2026-12-17T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "laputazz",
       "url": "https://huggingface.co/papers/2612.30011"
     },
@@ -98,7 +130,7 @@
       "id": "2612.33656",
       "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
       "published_at": "2026-12-19T19:00:00.000Z",
-      "upvotes": 38,
+      "upvotes": 75,
       "submitted_by": "dllllb",
       "url": "https://huggingface.co/papers/2612.33656"
     },
@@ -114,7 +146,7 @@
       "id": "2612.35160",
       "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 7,
       "submitted_by": "hihiczx",
       "url": "https://huggingface.co/papers/2612.35160"
     },
@@ -146,7 +178,7 @@
       "id": "2612.34300",
       "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "MingmingHa0705",
       "url": "https://huggingface.co/papers/2612.34300"
     },
@@ -178,7 +210,7 @@
       "id": "2612.35477",
       "title": "SyncStream: Implicit Two-View Video Streaming",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 12,
+      "upvotes": 14,
       "submitted_by": "ebartrum",
       "url": "https://huggingface.co/papers/2612.35477"
     },
@@ -202,7 +234,7 @@
       "id": "2612.31544",
       "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
       "published_at": "2026-11-22T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "yeyingjin",
       "url": "https://huggingface.co/papers/2612.31544"
     },
@@ -210,7 +242,7 @@
       "id": "2612.33947",
       "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 16,
+      "upvotes": 17,
       "submitted_by": "hongdy22",
       "url": "https://huggingface.co/papers/2612.33947"
     },
@@ -218,7 +250,7 @@
       "id": "2612.33907",
       "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "tding1",
       "url": "https://huggingface.co/papers/2612.33907"
     },
@@ -226,7 +258,7 @@
       "id": "2612.35146",
       "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 14,
+      "upvotes": 15,
       "submitted_by": "benni23",
       "url": "https://huggingface.co/papers/2612.35146"
     },
@@ -234,7 +266,7 @@
       "id": "2612.35234",
       "title": "Keep Moving, Robot",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 39,
+      "upvotes": 40,
       "submitted_by": "SuhZhang",
       "url": "https://huggingface.co/papers/2612.35234"
     },
@@ -266,7 +298,7 @@
       "id": "2612.34628",
       "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 173,
+      "upvotes": 176,
       "submitted_by": "hxtvic",
       "url": "https://huggingface.co/papers/2612.34628"
     },
@@ -274,7 +306,7 @@
       "id": "2612.34577",
       "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 37,
+      "upvotes": 42,
       "submitted_by": "ProfessorProton",
       "url": "https://huggingface.co/papers/2612.34577"
     },
@@ -298,7 +330,7 @@
       "id": "2612.34071",
       "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 36,
+      "upvotes": 37,
       "submitted_by": "cyw-3d",
       "url": "https://huggingface.co/papers/2612.34071"
     },
@@ -306,7 +338,7 @@
       "id": "2612.34550",
       "title": "Ichnia: From General to Medical Deep Research",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 44,
+      "upvotes": 45,
       "submitted_by": "xinyuanzhu",
       "url": "https://huggingface.co/papers/2612.34550"
     },
@@ -314,7 +346,7 @@
       "id": "2612.33569",
       "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
       "published_at": "2026-12-19T19:00:00.000Z",
-      "upvotes": 7,
+      "upvotes": 8,
       "submitted_by": "ysmikey",
       "url": "https://huggingface.co/papers/2612.33569"
     },
@@ -338,7 +370,7 @@
       "id": "2612.31529",
       "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
       "published_at": "2026-12-17T19:00:00.000Z",
-      "upvotes": 7,
+      "upvotes": 8,
       "submitted_by": "zjuJish",
       "url": "https://huggingface.co/papers/2612.31529"
     },
@@ -346,7 +378,7 @@
       "id": "2612.33053",
       "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
       "published_at": "2026-12-19T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 7,
       "submitted_by": "RuishanFang",
       "url": "https://huggingface.co/papers/2612.33053"
     },
@@ -354,7 +386,7 @@
       "id": "2612.32684",
       "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
       "published_at": "2026-12-19T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 7,
       "submitted_by": "quandao10",
       "url": "https://huggingface.co/papers/2612.32684"
     },
@@ -370,41 +402,9 @@
       "id": "2612.18102",
       "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
       "published_at": "2026-12-10T19:00:00.000Z",
-      "upvotes": 156,
+      "upvotes": 168,
       "submitted_by": "enchenyy",
       "url": "https://huggingface.co/papers/2612.18102"
-    },
-    {
-      "id": "2612.26994",
-      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
-      "published_at": "2026-12-16T12:18:49.000Z",
-      "upvotes": 4,
-      "submitted_by": "vanzl",
-      "url": "https://huggingface.co/papers/2612.26994"
-    },
-    {
-      "id": "2612.19105",
-      "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
-      "published_at": "2026-11-29T19:00:00.000Z",
-      "upvotes": 13,
-      "submitted_by": "Jaywilson",
-      "url": "https://huggingface.co/papers/2612.19105"
-    },
-    {
-      "id": "2612.20310",
-      "title": "Waifu2D: We Animate Illustrations For You",
-      "published_at": "2026-12-11T19:00:00.000Z",
-      "upvotes": 9,
-      "submitted_by": "KokeCacao",
-      "url": "https://huggingface.co/papers/2612.20310"
-    },
-    {
-      "id": "2612.25624",
-      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
-      "published_at": "2026-12-12T19:00:00.000Z",
-      "upvotes": 11,
-      "submitted_by": "unknowncloudw",
-      "url": "https://huggingface.co/papers/2612.25624"
     }
   ],
   "error": null,

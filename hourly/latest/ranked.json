@@ -103,7 +103,7 @@
         "terms": [
           "agent_evals:benchmark"
         ],
-        "upvotes": 156
+        "upvotes": 168
       },
       {
         "id": "2612.33656",
@@ -113,17 +113,17 @@
         "terms": [
           "memory:retrieval"
         ],
-        "upvotes": 38
+        "upvotes": 75
       },
       {
         "id": "2612.33053",
         "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
         "url": "https://huggingface.co/papers/2612.33053",
-        "score": 2.3,
+        "score": 2.35,
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 6
+        "upvotes": 7
       },
       {
         "id": "2612.34617",
@@ -154,14 +154,6 @@
         "upvotes": 1
       },
       {
-        "id": "2612.19105",
-        "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
-        "url": "https://huggingface.co/papers/2612.19105",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 13
-      },
-      {
         "id": "2612.19876",
         "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
         "url": "https://huggingface.co/papers/2612.19876",
@@ -170,20 +162,28 @@
         "upvotes": 2
       },
       {
-        "id": "2612.20310",
-        "title": "Waifu2D: We Animate Illustrations For You",
-        "url": "https://huggingface.co/papers/2612.20310",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 9
-      },
-      {
         "id": "2612.24815",
         "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
         "url": "https://huggingface.co/papers/2612.24815",
         "score": 0.0,
         "terms": [],
-        "upvotes": 1
+        "upvotes": 2
+      },
+      {
+        "id": "2612.29217",
+        "title": "Large language models tailor political information to users' stated and inferred beliefs",
+        "url": "https://huggingface.co/papers/2612.29217",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 6
+      },
+      {
+        "id": "2612.29342",
+        "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+        "url": "https://huggingface.co/papers/2612.29342",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 33
       }
     ],
     "github_trending": [
@@ -191,11 +191,11 @@
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.971,
+        "score": 3.972,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1729
+        "stars": 1733
       },
       {
         "id": "web-casa/divemakeup",
@@ -205,37 +205,17 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1334
-      },
-      {
-        "id": "lymvista/DeskDive",
-        "title": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-        "url": "https://github.com/lymvista/DeskDive",
-        "score": 3.119,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 5358
-      },
-      {
-        "id": "walidboulanouar/freefall",
-        "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "url": "https://github.com/walidboulanouar/freefall",
-        "score": 2.381,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 40057
+        "stars": 1342
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.044,
+        "score": 2.046,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3023
+        "stars": 3060
       },
       {
         "id": "xzx34/PaperDraw",
@@ -253,7 +233,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 2503
+        "stars": 2720
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -261,7 +241,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1537
+        "stars": 1538
       },
       {
         "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -269,7 +249,15 @@
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "score": 0.0,
         "terms": [],
-        "stars": 3272
+        "stars": 3301
+      },
+      {
+        "id": "LEXUGE/robotic",
+        "title": "Block known Anthropic source networks",
+        "url": "https://github.com/LEXUGE/robotic",
+        "score": 0.0,
+        "terms": [],
+        "stars": 861
       },
       {
         "id": "RitOnchain/opentick",
@@ -277,7 +265,15 @@
         "url": "https://github.com/RitOnchain/opentick",
         "score": 0.0,
         "terms": [],
-        "stars": 1348
+        "stars": 1354
+      },
+      {
+        "id": "SirilLM/siri-llm",
+        "title": "Siri \u5927\u6a21\u578b\uff1a\u628a Siri \u7684\u901a\u7528\u95ee\u7b54\u548c\u753b\u56fe\u6539\u6210\u4f60\u81ea\u5df1\u7684\u5927\u6a21\u578b",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "score": 0.0,
+        "terms": [],
+        "stars": 2629
       }
     ]
   },
@@ -289,6 +285,6 @@
   "n_nonzero": {
     "arxiv": 5,
     "hf_papers": 5,
-    "github_trending": 6
+    "github_trending": 4
   }
 }
