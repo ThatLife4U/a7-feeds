@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-23T19:16:31Z
+# a7-feeds digest 2026-12-23T21:52:38Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-23T18:11:43Z |
 | hf_trending | daily | ok | 90 | 90 | 15 | 2026-12-23T18:11:40Z |
 | hn | 6h | ok | 40 | 37 | 9 | 2026-12-23T13:59:13Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-23T16:27:40Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-23T16:27:40Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 14 | 2026-12-23T16:27:40Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-23T16:27:40Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-23T21:52:38Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-23T21:52:38Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 3 | 2026-12-23T21:52:38Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-23T21:52:38Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-23T13:59:14Z |
 | lmarena | daily | ok | 425 | 424 | 72 | 2026-12-23T18:11:06Z |
 | lmarena_extra | daily | ok | 604 | 600 | 263 | 2026-12-23T18:11:44Z |
@@ -72,15 +72,10 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51019266", "points": 162, "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"}
 - {"kind": "new", "key": "51021542", "points": 59, "title": "Ask HN: What is your experience with DeepSeek harness?"}
 - {"kind": "new", "key": "51018567", "points": 40, "title": "JP Morgan AI Tracker report [pdf]"}
-### hourly_github_trending
-- {"kind": "new", "key": "PycKamil/skyfall", "title": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending d"}
-- {"kind": "new", "key": "Taichu-AI/ZDTaichu5.1-4B", "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.37697", "title": "VoxWM: A Self-Evolving Voxel World Model"}
-- {"kind": "new", "key": "2612.29375", "title": "WAMology: What Matters in World Action Modeling"}
-- {"kind": "new", "key": "2612.18237", "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation"}
-- {"kind": "new", "key": "2612.25545", "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics"}
-- {"kind": "new", "key": "2612.36984", "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient"}
+- {"kind": "new", "key": "2612.35528", "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"}
+- {"kind": "new", "key": "2612.23584", "title": "A Gated MLP Is a Mixture of Rank-1 Experts"}
+- {"kind": "new", "key": "2612.32866", "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused "}
 ### lmarena
 - {"kind": "new", "key": "agent|Claude Sonnet 5.6 (Max)", "rank": 4}
 - {"kind": "moved", "key": "agent|Gemini 4 Neon (xHigh)", "from": 4, "to": 5}

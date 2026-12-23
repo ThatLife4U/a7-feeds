@@ -6,25 +6,14 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "new",
-   "key": "PycKamil/skyfall",
-   "title": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending d"
-  },
-  {
-   "kind": "new",
-   "key": "Taichu-AI/ZDTaichu5.1-4B",
-   "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 43
+  "n_new": 0,
+  "rolling_72h": 42
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-23T16:27:40Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51381665536"
+ "at_utc": "2026-12-23T21:52:38Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51446732587"
 }

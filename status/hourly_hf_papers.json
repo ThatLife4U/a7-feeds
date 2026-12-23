@@ -6,65 +6,30 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 14,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.37697",
-   "title": "VoxWM: A Self-Evolving Voxel World Model"
+   "key": "2612.35528",
+   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
   },
   {
    "kind": "new",
-   "key": "2612.29375",
-   "title": "WAMology: What Matters in World Action Modeling"
+   "key": "2612.23584",
+   "title": "A Gated MLP Is a Mixture of Rank-1 Experts"
   },
   {
    "kind": "new",
-   "key": "2612.18237",
-   "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.25545",
-   "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics"
-  },
-  {
-   "kind": "new",
-   "key": "2612.36984",
-   "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37522",
-   "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?"
-  },
-  {
-   "kind": "new",
-   "key": "2612.34680",
-   "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents"
-  },
-  {
-   "kind": "new",
-   "key": "2612.36623",
-   "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37736",
-   "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37715",
-   "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing"
+   "key": "2612.32866",
+   "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused "
   }
  ],
  "extra": {
-  "n_new": 14,
-  "rolling_72h": 189
+  "n_new": 3,
+  "rolling_72h": 192
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-23T16:27:40Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51381665536"
+ "at_utc": "2026-12-23T21:52:38Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51446732587"
 }

@@ -1,11 +1,35 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-23 08:27:34 PT",
-  "fetched_at_utc": "2026-12-23T16:27:34Z",
+  "fetched_at_pt": "2026-12-23 13:52:32 PT",
+  "fetched_at_utc": "2026-12-23T21:52:32Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
+    {
+      "id": "2612.35528",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "published_at": "2026-12-20T19:00:00.000Z",
+      "upvotes": 2,
+      "submitted_by": "alexpondaven",
+      "url": "https://huggingface.co/papers/2612.35528"
+    },
+    {
+      "id": "2612.23584",
+      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "published_at": "2026-12-19T19:00:00.000Z",
+      "upvotes": 4,
+      "submitted_by": "b4hsu",
+      "url": "https://huggingface.co/papers/2612.23584"
+    },
+    {
+      "id": "2612.32866",
+      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+      "published_at": "2026-12-19T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "lngel",
+      "url": "https://huggingface.co/papers/2612.32866"
+    },
     {
       "id": "2612.37697",
       "title": "VoxWM: A Self-Evolving Voxel World Model",
@@ -34,7 +58,7 @@
       "id": "2612.25545",
       "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 0,
+      "upvotes": 1,
       "submitted_by": "peterdsharpe",
       "url": "https://huggingface.co/papers/2612.25545"
     },
@@ -66,7 +90,7 @@
       "id": "2612.36623",
       "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 9,
       "submitted_by": "Kuzmanko",
       "url": "https://huggingface.co/papers/2612.36623"
     },
@@ -74,7 +98,7 @@
       "id": "2612.37736",
       "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "robin-courant",
       "url": "https://huggingface.co/papers/2612.37736"
     },
@@ -82,7 +106,7 @@
       "id": "2612.37715",
       "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "galfiebelman",
       "url": "https://huggingface.co/papers/2612.37715"
     },
@@ -98,7 +122,7 @@
       "id": "2612.37516",
       "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "XingwuZhang",
       "url": "https://huggingface.co/papers/2612.37516"
     },
@@ -130,7 +154,7 @@
       "id": "2612.34425",
       "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 4,
       "submitted_by": "Luo-Yihong",
       "url": "https://huggingface.co/papers/2612.34425"
     },
@@ -162,7 +186,7 @@
       "id": "2612.36757",
       "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 17,
+      "upvotes": 19,
       "submitted_by": "Yuheng02",
       "url": "https://huggingface.co/papers/2612.36757"
     },
@@ -178,7 +202,7 @@
       "id": "2612.36354",
       "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 5,
       "submitted_by": "singh96aman",
       "url": "https://huggingface.co/papers/2612.36354"
     },
@@ -186,7 +210,7 @@
       "id": "2612.35410",
       "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 33,
+      "upvotes": 35,
       "submitted_by": "Piggy12",
       "url": "https://huggingface.co/papers/2612.35410"
     },
@@ -194,7 +218,7 @@
       "id": "2612.31265",
       "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
       "published_at": "2026-12-17T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 14,
       "submitted_by": "syavuz",
       "url": "https://huggingface.co/papers/2612.31265"
     },
@@ -202,7 +226,7 @@
       "id": "2612.37744",
       "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 35,
+      "upvotes": 37,
       "submitted_by": "wchengad",
       "url": "https://huggingface.co/papers/2612.37744"
     },
@@ -210,7 +234,7 @@
       "id": "2612.36899",
       "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 92,
+      "upvotes": 94,
       "submitted_by": "seashell11",
       "url": "https://huggingface.co/papers/2612.36899"
     },
@@ -234,7 +258,7 @@
       "id": "2612.33016",
       "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
       "published_at": "2026-12-19T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "Datasearch",
       "url": "https://huggingface.co/papers/2612.33016"
     },
@@ -250,7 +274,7 @@
       "id": "2612.37602",
       "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 26,
+      "upvotes": 29,
       "submitted_by": "yilunzhao",
       "url": "https://huggingface.co/papers/2612.37602"
     },
@@ -258,7 +282,7 @@
       "id": "2612.16076",
       "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
       "published_at": "2026-12-09T19:00:00.000Z",
-      "upvotes": 14,
+      "upvotes": 15,
       "submitted_by": "HenryHZY",
       "url": "https://huggingface.co/papers/2612.16076"
     },
@@ -266,7 +290,7 @@
       "id": "2612.35151",
       "title": "Contrastive Self-Distillation from User Feedback",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 11,
+      "upvotes": 12,
       "submitted_by": "bebr2",
       "url": "https://huggingface.co/papers/2612.35151"
     },
@@ -298,7 +322,7 @@
       "id": "2612.36998",
       "title": "Looping Can Improve LLM Self-Assessment",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 35,
+      "upvotes": 36,
       "submitted_by": "Shiyunee",
       "url": "https://huggingface.co/papers/2612.36998"
     },
@@ -314,7 +338,7 @@
       "id": "2612.36522",
       "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 15,
       "submitted_by": "zhongzero",
       "url": "https://huggingface.co/papers/2612.36522"
     },
@@ -338,7 +362,7 @@
       "id": "2612.35523",
       "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 18,
+      "upvotes": 19,
       "submitted_by": "TianxingWu",
       "url": "https://huggingface.co/papers/2612.35523"
     },
@@ -354,7 +378,7 @@
       "id": "2612.35593",
       "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 80,
+      "upvotes": 84,
       "submitted_by": "BradyFU",
       "url": "https://huggingface.co/papers/2612.35593"
     },
@@ -362,7 +386,7 @@
       "id": "2612.35476",
       "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "xuyd16",
       "url": "https://huggingface.co/papers/2612.35476"
     },
@@ -370,7 +394,7 @@
       "id": "2612.35514",
       "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 74,
+      "upvotes": 76,
       "submitted_by": "RunpeiDong",
       "url": "https://huggingface.co/papers/2612.35514"
     },
@@ -378,33 +402,9 @@
       "id": "2612.30173",
       "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
       "published_at": "2026-12-17T19:00:00.000Z",
-      "upvotes": 53,
+      "upvotes": 55,
       "submitted_by": "Randyu24",
       "url": "https://huggingface.co/papers/2612.30173"
-    },
-    {
-      "id": "2612.35527",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 13,
-      "submitted_by": "xuebingchibubao",
-      "url": "https://huggingface.co/papers/2612.35527"
-    },
-    {
-      "id": "2612.34022",
-      "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
-      "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 1,
-      "submitted_by": "jesu9",
-      "url": "https://huggingface.co/papers/2612.34022"
-    },
-    {
-      "id": "2612.32299",
-      "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
-      "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 2,
-      "submitted_by": "hryou1998",
-      "url": "https://huggingface.co/papers/2612.32299"
     }
   ],
   "error": null,

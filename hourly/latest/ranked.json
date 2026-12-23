@@ -131,11 +131,11 @@
         "id": "2612.37516",
         "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
         "url": "https://huggingface.co/papers/2612.37516",
-        "score": 4.45,
+        "score": 4.5,
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 9
+        "upvotes": 10
       },
       {
         "id": "2612.35514",
@@ -145,7 +145,7 @@
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 74
+        "upvotes": 76
       },
       {
         "id": "2612.35593",
@@ -155,7 +155,7 @@
         "terms": [
           "tool_use:computer use"
         ],
-        "upvotes": 80
+        "upvotes": 84
       },
       {
         "id": "2612.37697",
@@ -171,11 +171,11 @@
         "id": "2612.37736",
         "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
         "url": "https://huggingface.co/papers/2612.37736",
-        "score": 1.767,
+        "score": 1.817,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "upvotes": 2
+        "upvotes": 3
       },
       {
         "id": "2612.10888",
@@ -191,7 +191,7 @@
         "url": "https://huggingface.co/papers/2612.16076",
         "score": 0.0,
         "terms": [],
-        "upvotes": 14
+        "upvotes": 15
       },
       {
         "id": "2612.18237",
@@ -211,57 +211,47 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1757
+        "stars": 1767
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.942,
+        "score": 3.943,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1384
+        "stars": 1388
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.059,
+        "score": 2.061,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3377
+        "stars": 3450
       },
       {
         "id": "xzx34/PaperDraw",
         "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
         "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.916,
+        "score": 1.917,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1127
+        "stars": 1137
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.893,
+        "score": 1.896,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 947
-      },
-      {
-        "id": "Taichu-AI/ZDTaichu5.1-4B",
-        "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-        "score": 1.718,
-        "terms": [
-          "time_horizon:long-horizon"
-        ],
-        "stars": 886
+        "stars": 971
       },
       {
         "id": "21ar/open-ui",
@@ -269,7 +259,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 3356
+        "stars": 3540
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -277,7 +267,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1557
+        "stars": 1558
       },
       {
         "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -285,7 +275,7 @@
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "score": 0.0,
         "terms": [],
-        "stars": 3506
+        "stars": 3518
       },
       {
         "id": "PycKamil/skyfall",
@@ -293,7 +283,15 @@
         "url": "https://github.com/PycKamil/skyfall",
         "score": 0.0,
         "terms": [],
-        "stars": 1288
+        "stars": 1736
+      },
+      {
+        "id": "RitOnchain/opentick",
+        "title": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+        "url": "https://github.com/RitOnchain/opentick",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1452
       }
     ]
   },
@@ -305,6 +303,6 @@
   "n_nonzero": {
     "arxiv": 12,
     "hf_papers": 7,
-    "github_trending": 6
+    "github_trending": 5
   }
 }
