@@ -6,65 +6,14 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.37744v1",
-   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37740v1",
-   "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37735v1",
-   "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37731v1",
-   "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37726v1",
-   "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37718v1",
-   "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37709v1",
-   "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37697v1",
-   "title": "VoxWM: A Self-Evolving Voxel World Model"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37681v1",
-   "title": "Learning Conditional and Joint Transmitter Placement from City Maps"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37678v1",
-   "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
+  "n_new": 0,
   "rolling_72h": 200
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-23T08:37:38Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51288417095"
+ "at_utc": "2026-12-23T16:27:40Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51381665536"
 }

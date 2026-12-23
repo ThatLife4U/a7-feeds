@@ -107,25 +107,35 @@
     ],
     "hf_papers": [
       {
+        "id": "2612.33075",
+        "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+        "url": "https://huggingface.co/papers/2612.33075",
+        "score": 4.7,
+        "terms": [
+          "self_improvement:self-improv|recursive self"
+        ],
+        "upvotes": 14
+      },
+      {
         "id": "2612.34253",
         "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
         "url": "https://huggingface.co/papers/2612.34253",
-        "score": 4.583,
+        "score": 4.683,
         "terms": [
           "memory:agent memory|retrieval",
           "time_horizon:long-horizon"
         ],
-        "upvotes": 5
+        "upvotes": 7
       },
       {
-        "id": "2612.33075",
-        "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
-        "url": "https://huggingface.co/papers/2612.33075",
-        "score": 4.55,
+        "id": "2612.37516",
+        "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+        "url": "https://huggingface.co/papers/2612.37516",
+        "score": 4.45,
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 11
+        "upvotes": 9
       },
       {
         "id": "2612.35514",
@@ -135,7 +145,7 @@
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 59
+        "upvotes": 74
       },
       {
         "id": "2612.35593",
@@ -145,17 +155,27 @@
         "terms": [
           "tool_use:computer use"
         ],
-        "upvotes": 63
+        "upvotes": 80
       },
       {
-        "id": "2612.34617",
-        "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
-        "url": "https://huggingface.co/papers/2612.34617",
-        "score": 2.0,
+        "id": "2612.37697",
+        "title": "VoxWM: A Self-Evolving Voxel World Model",
+        "url": "https://huggingface.co/papers/2612.37697",
+        "score": 2.2,
         "terms": [
-          "agent_evals:benchmark"
+          "self_improvement:self-evolv"
         ],
-        "upvotes": 0
+        "upvotes": 4
+      },
+      {
+        "id": "2612.37736",
+        "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+        "url": "https://huggingface.co/papers/2612.37736",
+        "score": 1.767,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "upvotes": 2
       },
       {
         "id": "2612.10888",
@@ -163,7 +183,7 @@
         "url": "https://huggingface.co/papers/2612.10888",
         "score": 0.0,
         "terms": [],
-        "upvotes": 13
+        "upvotes": 17
       },
       {
         "id": "2612.16076",
@@ -171,31 +191,15 @@
         "url": "https://huggingface.co/papers/2612.16076",
         "score": 0.0,
         "terms": [],
-        "upvotes": 11
+        "upvotes": 14
       },
       {
-        "id": "2612.18871",
-        "title": "ITDRBench: An Agent in a China Shop",
-        "url": "https://huggingface.co/papers/2612.18871",
+        "id": "2612.18237",
+        "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+        "url": "https://huggingface.co/papers/2612.18237",
         "score": 0.0,
         "terms": [],
         "upvotes": 1
-      },
-      {
-        "id": "2612.24815",
-        "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
-        "url": "https://huggingface.co/papers/2612.24815",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 3
-      },
-      {
-        "id": "2612.28209",
-        "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
-        "url": "https://huggingface.co/papers/2612.28209",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 3
       }
     ],
     "github_trending": [
@@ -203,51 +207,61 @@
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.972,
+        "score": 3.974,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1743
+        "stars": 1757
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.94,
+        "score": 3.942,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1363
+        "stars": 1384
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.054,
+        "score": 2.059,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3259
+        "stars": 3377
       },
       {
         "id": "xzx34/PaperDraw",
         "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
         "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.914,
+        "score": 1.916,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1112
+        "stars": 1127
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.884,
+        "score": 1.893,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 881
+        "stars": 947
+      },
+      {
+        "id": "Taichu-AI/ZDTaichu5.1-4B",
+        "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+        "score": 1.718,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "stars": 886
       },
       {
         "id": "21ar/open-ui",
@@ -255,7 +269,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 3014
+        "stars": 3356
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -263,7 +277,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1550
+        "stars": 1557
       },
       {
         "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -271,23 +285,15 @@
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "score": 0.0,
         "terms": [],
-        "stars": 3431
+        "stars": 3506
       },
       {
-        "id": "LEXUGE/robotic",
-        "title": "Block known Anthropic source networks",
-        "url": "https://github.com/LEXUGE/robotic",
+        "id": "PycKamil/skyfall",
+        "title": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+        "url": "https://github.com/PycKamil/skyfall",
         "score": 0.0,
         "terms": [],
-        "stars": 864
-      },
-      {
-        "id": "RitOnchain/opentick",
-        "title": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-        "url": "https://github.com/RitOnchain/opentick",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1397
+        "stars": 1288
       }
     ]
   },
@@ -298,7 +304,7 @@
   },
   "n_nonzero": {
     "arxiv": 12,
-    "hf_papers": 5,
-    "github_trending": 5
+    "hf_papers": 7,
+    "github_trending": 6
   }
 }

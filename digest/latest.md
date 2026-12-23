@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-23T13:59:14Z
+# a7-feeds digest 2026-12-23T16:27:40Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-22T18:14:49Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-22T18:14:43Z |
 | hn | 6h | ok | 40 | 37 | 9 | 2026-12-23T13:59:13Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-23T08:37:38Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-23T08:37:38Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 35 | 2026-12-23T08:37:38Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-23T08:37:38Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-23T16:27:40Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-23T16:27:40Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 14 | 2026-12-23T16:27:40Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-23T16:27:40Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-23T13:59:14Z |
 | lmarena | daily | ok | 424 | 423 | 259 | 2026-12-22T18:14:15Z |
 | lmarena_extra | daily | ok | 600 | 595 | 206 | 2026-12-22T18:14:50Z |
@@ -77,20 +77,15 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51019266", "points": 162, "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"}
 - {"kind": "new", "key": "51021542", "points": 59, "title": "Ask HN: What is your experience with DeepSeek harness?"}
 - {"kind": "new", "key": "51018567", "points": 40, "title": "JP Morgan AI Tracker report [pdf]"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.37744v1", "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE"}
-- {"kind": "new", "key": "2612.37740v1", "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory"}
-- {"kind": "new", "key": "2612.37735v1", "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies"}
-- {"kind": "new", "key": "2612.37731v1", "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"}
-- {"kind": "new", "key": "2612.37726v1", "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions"}
 ### hourly_github_trending
-- {"kind": "new", "key": "qybaihe/skyphone", "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W"}
+- {"kind": "new", "key": "PycKamil/skyfall", "title": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending d"}
+- {"kind": "new", "key": "Taichu-AI/ZDTaichu5.1-4B", "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.36271", "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss"}
-- {"kind": "new", "key": "2612.34425", "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment"}
-- {"kind": "new", "key": "2612.37754", "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations"}
-- {"kind": "new", "key": "2612.31345", "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"}
-- {"kind": "new", "key": "2612.37737", "title": "VOVR: Effective Vision-Only Video Restoration"}
+- {"kind": "new", "key": "2612.37697", "title": "VoxWM: A Self-Evolving Voxel World Model"}
+- {"kind": "new", "key": "2612.29375", "title": "WAMology: What Matters in World Action Modeling"}
+- {"kind": "new", "key": "2612.18237", "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation"}
+- {"kind": "new", "key": "2612.25545", "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics"}
+- {"kind": "new", "key": "2612.36984", "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient"}
 ### lmarena
 - {"kind": "moved", "key": "text|Claude Fable 5.1 (Max)", "from": 6.0, "to": 5.0}
 - {"kind": "moved", "key": "text|Claude Opus 5.5 (High)", "from": 5.0, "to": 6.0}
