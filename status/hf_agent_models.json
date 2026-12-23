@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 157,
+ "n": 160,
  "prev_n": 157,
  "error": null,
  "first_run": false,
- "n_changes": 20,
+ "n_changes": 42,
  "changes": [
   {
    "kind": "new",
-   "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step16-hf",
-   "created": "2026-12-22T18:07:01.000Z"
+   "key": "br1-pist/Nemotron-3.5-Bolt-74B-AgentCoder",
+   "created": "2026-12-23T17:46:11.000Z"
   },
   {
    "kind": "new",
-   "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA",
-   "created": "2026-12-22T17:59:49.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_4b-micro_v2_4b_reasoning-43ae286c77a0",
+   "created": "2026-12-23T17:42:21.000Z"
   },
   {
    "kind": "new",
-   "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step15-hf",
-   "created": "2026-12-22T17:42:34.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step975",
+   "created": "2026-12-23T16:11:15.000Z"
   },
   {
    "kind": "new",
-   "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step14-hf",
-   "created": "2026-12-22T17:16:51.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_4b-macro_grpo_4b_reasoning-dd717b8f0ef8",
+   "created": "2026-12-23T16:06:21.000Z"
   },
   {
    "kind": "new",
-   "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA-V3-masked",
-   "created": "2026-12-22T16:53:04.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_4b-macro_plus_micro_v2_4b_reasoning-0f4d4ac27917",
+   "created": "2026-12-23T15:51:47.000Z"
   },
   {
    "kind": "new",
-   "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA-V2",
-   "created": "2026-12-22T16:53:01.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step910",
+   "created": "2026-12-23T15:00:35.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_06b-macro_grpo_0_6b_reasoning-6e4e741bc5be",
-   "created": "2026-12-22T15:59:26.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step845",
+   "created": "2026-12-23T14:59:58.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-macro_plus_micro_v2_1_7b_reasoning-a6ada4fa9a8e",
-   "created": "2026-12-22T15:39:27.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step780",
+   "created": "2026-12-23T14:56:05.000Z"
   },
   {
    "kind": "new",
-   "key": "DanieleGammelli/g1-agentic-qwen35-9b-r0",
-   "created": "2026-12-22T15:01:25.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step715",
+   "created": "2026-12-23T14:55:10.000Z"
   },
   {
    "kind": "new",
-   "key": "davideiannelli/hf-agents-course-final",
-   "created": "2026-12-22T14:56:07.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step650",
+   "created": "2026-12-23T14:54:20.000Z"
   },
   {
    "kind": "new",
-   "key": "Dankpaws/NemoChonk-Nano-95B-A7B-Preview-DankAttn-Agent",
-   "created": "2026-12-22T14:27:42.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step585",
+   "created": "2026-12-23T14:53:30.000Z"
   },
   {
    "kind": "new",
-   "key": "RobotoDS/gemma-4-E4B-it-book-agent-5bit-mlx",
-   "created": "2026-12-22T14:24:02.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step520",
+   "created": "2026-12-23T14:52:38.000Z"
   },
   {
    "kind": "new",
-   "key": "Xylolabs/Apriel-Agent-26B-A4B-Preview-GGUF",
-   "created": "2026-12-22T12:50:45.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step455",
+   "created": "2026-12-23T14:51:38.000Z"
   },
   {
    "kind": "new",
-   "key": "RobotoDS/gemma-4-E4B-it-book-agent-6bit-mlx",
-   "created": "2026-12-22T12:41:07.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step390",
+   "created": "2026-12-23T14:50:40.000Z"
   },
   {
    "kind": "new",
-   "key": "vosldtgbj/Qwen4-35B-A3B-Orenda-Harbor-AgentRL-019-V3-BF16",
-   "created": "2026-12-22T11:55:08.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step325",
+   "created": "2026-12-23T14:49:49.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-22T18:14:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
+ "secs": 0.2,
+ "at_utc": "2026-12-23T18:11:40Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
 }

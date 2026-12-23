@@ -2,96 +2,97 @@
  "source": "lmarena_extra",
  "cadence": "daily",
  "status": "ok",
- "n": 600,
- "prev_n": 595,
+ "n": 604,
+ "prev_n": 600,
  "error": null,
  "first_run": false,
- "n_changes": 206,
+ "n_changes": 263,
  "changes": [
   {
    "kind": "new",
-   "key": "agent_task_outcome|Kimi K3.2 Flash (Max)",
-   "rank": 11
+   "key": "text_to_video|Dreamina Seedance 2.6 (720p)",
+   "rank": 2
   },
   {
    "kind": "new",
-   "key": "agent_capability|Kimi K3.2 Flash (Max)",
-   "rank": 14
+   "key": "agent_capability|Claude Sonnet 5.6 (Max)",
+   "rank": 4
+  },
+  {
+   "kind": "new",
+   "key": "agent_tool_efficiency|Claude Sonnet 5.6 (Max)",
+   "rank": 4
+  },
+  {
+   "kind": "new",
+   "key": "agent_task_outcome|Claude Sonnet 5.6 (Max)",
+   "rank": 6
   },
   {
    "kind": "moved",
-   "key": "agent_task_outcome|Mistral 5 Flash (max)",
-   "from": 28,
-   "to": 31
+   "key": "agent_tool_efficiency|Claude Opus 5 (Max)",
+   "from": 8,
+   "to": 11
   },
   {
    "kind": "moved",
-   "key": "agent_capability|Claude Haiku 5.5 (High)",
-   "from": 39,
-   "to": 35
-  },
-  {
-   "kind": "moved",
-   "key": "agent_capability|Muse Ember 1.0 (Max)",
-   "from": 43,
-   "to": 40
+   "key": "agent_task_outcome|Gemini 3.8 Flash (High)",
+   "from": 34,
+   "to": 37
   },
   {
    "kind": "moved",
    "key": "agent_capability|Claude Sonnet 5 (High)",
-   "from": 45,
-   "to": 41
-  },
-  {
-   "kind": "new",
-   "key": "document|Mistral 5 Flash (max)",
-   "rank": 42
+   "from": 41,
+   "to": 45
   },
   {
    "kind": "moved",
    "key": "agent_capability|Muse Ember 1.1 (Max)",
-   "from": 34,
-   "to": 44
+   "from": 44,
+   "to": 47
   },
   {
    "kind": "moved",
-   "key": "agent_capability|Kimi K3 (Max)",
-   "from": 42,
-   "to": 45
+   "key": "text_to_video|Gemini Omni 1.2 Flash",
+   "from": 2,
+   "to": 3
   },
   {
    "kind": "moved",
-   "key": "agent_task_outcome|Muse Ember 1.1 (Max)",
-   "from": 39,
-   "to": 45
-  },
-  {
-   "kind": "new",
-   "key": "document|Mistral 5 Nano (max)",
-   "rank": 50
+   "key": "text_to_video|Gemini Omni 1.1 Flash",
+   "from": 3,
+   "to": 4
   },
   {
    "kind": "moved",
-   "key": "agent_capability|GLM-5.2 (Max)",
-   "from": 49,
-   "to": 52
+   "key": "agent_capability|Gemini 4 Neon (xHigh)",
+   "from": 4,
+   "to": 5
   },
   {
    "kind": "moved",
-   "key": "agent_task_outcome|GLM-5.3-Flash",
-   "from": 48,
-   "to": 53
-  },
-  {
-   "kind": "new",
-   "key": "agent_tool_efficiency|Kimi K3.2 Flash (Max)",
-   "rank": 57
+   "key": "agent_tool_efficiency|Claude Opus 5.5 (High)",
+   "from": 4,
+   "to": 5
   },
   {
    "kind": "moved",
-   "key": "agent_capability|GPT-6 Luna (Medium)",
-   "from": 56,
-   "to": 59
+   "key": "text_to_video|Gemini Omni Flash",
+   "from": 4,
+   "to": 5
+  },
+  {
+   "kind": "moved",
+   "key": "agent_capability|Gemini 4 Carbon (High)",
+   "from": 5,
+   "to": 6
+  },
+  {
+   "kind": "moved",
+   "key": "agent_tool_efficiency|Claude Fable 5.1 (Max)",
+   "from": 5,
+   "to": 6
   }
  ],
  "extra": {
@@ -133,14 +134,14 @@
    ],
    "text_to_video": [
     "Muse Video 2",
-    "Gemini Omni 1.2 Flash",
-    "Gemini Omni 1.1 Flash"
+    "Dreamina Seedance 2.6 (720p)",
+    "Gemini Omni 1.2 Flash"
    ]
   },
   "errors": []
  },
  "regressed": false,
- "secs": 1.4,
- "at_utc": "2026-12-22T18:14:50Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
+ "secs": 0.9,
+ "at_utc": "2026-12-23T18:11:44Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
 }

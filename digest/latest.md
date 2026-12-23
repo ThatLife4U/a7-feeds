@@ -1,41 +1,38 @@
-# a7-feeds digest 2026-12-23T16:27:40Z
+# a7-feeds digest 2026-12-23T18:12:42Z
 
 Sources ok: 26/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
-| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-22T18:14:14Z |
-| cisa_kev | daily | ok | 94 | 93 | 2 | 2026-12-22T18:14:51Z |
+| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-23T18:11:05Z |
+| cisa_kev | daily | ok | 94 | 94 | 0 | 2026-12-23T18:11:44Z |
 | epoch_models | weekly | ok | 1119 | 1104 | 15 | 2026-12-21T21:27:53Z |
-| gh_repos | daily | ok | 45 | 45 | 52 | 2026-12-22T18:14:42Z |
-| hf_agent_models | daily | ok | 157 | 157 | 20 | 2026-12-22T18:14:43Z |
-| hf_daily_papers | daily | ok | 100 | 100 | 47 | 2026-12-22T18:14:43Z |
-| hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-22T18:14:49Z |
-| hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-22T18:14:43Z |
+| gh_repos | daily | ok | 45 | 45 | 51 | 2026-12-23T18:11:39Z |
+| hf_agent_models | daily | ok | 160 | 157 | 42 | 2026-12-23T18:11:40Z |
+| hf_daily_papers | daily | ok | 100 | 100 | 58 | 2026-12-23T18:11:40Z |
+| hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-23T18:11:43Z |
+| hf_trending | daily | ok | 90 | 90 | 15 | 2026-12-23T18:11:40Z |
 | hn | 6h | ok | 40 | 37 | 9 | 2026-12-23T13:59:13Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-23T16:27:40Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-23T16:27:40Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 14 | 2026-12-23T16:27:40Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-23T16:27:40Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-23T13:59:14Z |
-| lmarena | daily | ok | 424 | 423 | 259 | 2026-12-22T18:14:15Z |
-| lmarena_extra | daily | ok | 600 | 595 | 206 | 2026-12-22T18:14:50Z |
+| lmarena | daily | ok | 425 | 424 | 72 | 2026-12-23T18:11:06Z |
+| lmarena_extra | daily | ok | 604 | 600 | 263 | 2026-12-23T18:11:44Z |
 | lobsters | 6h | ok | 52 | 52 | 0 | 2026-12-23T13:59:13Z |
-| npm | daily | ok | 14 | 14 | 5 | 2026-12-22T18:14:47Z |
+| npm | daily | ok | 14 | 14 | 4 | 2026-12-23T18:11:42Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
-| openrouter | daily | ok | 487 | 487 | 18 | 2026-12-22T18:14:14Z |
-| pypi | daily | ok | 27 | 27 | 2 | 2026-12-22T18:14:45Z |
-| rsi_arxiv | daily | ok | 173 | 174 | 11 | 2026-12-22T18:15:38Z |
-| rsi_benchmarks | daily | ok | 65 | 65 | 0 | 2026-12-22T18:15:50Z |
-| rsi_repos | daily | ok | 15 | 15 | 6 | 2026-12-22T18:15:49Z |
+| openrouter | daily | ok | 489 | 487 | 22 | 2026-12-23T18:11:05Z |
+| pypi | daily | ok | 27 | 27 | 4 | 2026-12-23T18:11:40Z |
+| rsi_arxiv | daily | ok | 176 | 173 | 7 | 2026-12-23T18:12:32Z |
+| rsi_benchmarks | daily | ok | 65 | 65 | 0 | 2026-12-23T18:12:42Z |
+| rsi_repos | daily | ok | 15 | 15 | 2 | 2026-12-23T18:12:41Z |
 | s2_citations | weekly | error | NOT_FOUND | 54 | NOT_FOUND | 2026-12-21T21:27:52Z |
 | security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-22T19:36:58Z |
-| swebench | daily | ok | 323 | 323 | 0 | 2026-12-22T18:14:13Z |
+| swebench | daily | ok | 323 | 323 | 0 | 2026-12-23T18:11:05Z |
 
 ## Top changes
-### cisa_kev
-- {"kind": "kev_added", "key": "CVE-2026-138442", "vendor": "ServiceNow", "product": "ServiceNow AI Platform", "added": "2026-12-22"}
-- {"kind": "kev_added", "key": "CVE-2026-145459", "vendor": "Apple", "product": "iOS and iPadOS", "added": "2026-12-22"}
 ### epoch_models
 - {"kind": "new", "key": "Mistral 5 Nano Preview|Mistral AI,Nvidia", "train_flop": "8.44e+23"}
 - {"kind": "new", "key": "Mistral 5 Flash Preview|Mistral AI,Nvidia", "train_flop": "4.34e+24"}
@@ -43,34 +40,32 @@ Sources ok: 26/27
 - {"kind": "new", "key": "Qwen4-35B-A3B|Alibaba", "train_flop": ""}
 - {"kind": "new", "key": "Amazon Ergo|Amazon", "train_flop": ""}
 ### gh_repos
-- {"kind": "release", "key": "langchain-ai/langchain", "from": "langchain==1.7.1", "to": "langchain-anthropic==1.9.3"}
-- {"kind": "release", "key": "All-Hands-AI/OpenHands", "from": "v1.57.0", "to": "v1.58.0"}
-- {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13581", "to": "b13627"}
-- {"kind": "release", "key": "sgl-project/sglang", "from": "v1.0.0", "to": "v1.0.1"}
-- {"kind": "release", "key": "openai/openai-agents-python", "from": "v0.28.0", "to": "v0.29.0"}
+- {"kind": "release", "key": "langchain-ai/langgraph", "from": "1.3.5", "to": "1.3.6"}
+- {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13627", "to": "b13665"}
+- {"kind": "release", "key": "openai/codex", "from": "rust-v0.180.0-alpha.28", "to": "rust-v0.180.0"}
+- {"kind": "release", "key": "anthropics/claude-code", "from": "v2.1.355", "to": "v2.1.357"}
+- {"kind": "release", "key": "BerriAI/litellm", "from": "v1.114.2", "to": "v1.116.0-rc.1"}
 ### hf_agent_models
-- {"kind": "new", "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step16-hf", "created": "2026-12-22T18:07:01.000Z"}
-- {"kind": "new", "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA", "created": "2026-12-22T17:59:49.000Z"}
-- {"kind": "new", "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step15-hf", "created": "2026-12-22T17:42:34.000Z"}
-- {"kind": "new", "key": "emotionlessLiuMou/WebGen-RL-Qwen3.5-9B-webgen-agent-step-grpo-step14-hf", "created": "2026-12-22T17:16:51.000Z"}
-- {"kind": "new", "key": "Ding1k/Qwen4-35B-A3B-DSH-Agent-LoRA-V3-masked", "created": "2026-12-22T16:53:04.000Z"}
+- {"kind": "new", "key": "br1-pist/Nemotron-3.5-Bolt-74B-AgentCoder", "created": "2026-12-23T17:46:11.000Z"}
+- {"kind": "new", "key": "richrast/AML-verl_agent_webshop_qwen3_4b-micro_v2_4b_reasoning-43ae286c77a0", "created": "2026-12-23T17:42:21.000Z"}
+- {"kind": "new", "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step975", "created": "2026-12-23T16:11:15.000Z"}
+- {"kind": "new", "key": "richrast/AML-verl_agent_webshop_qwen3_4b-macro_grpo_4b_reasoning-dd717b8f0ef8", "created": "2026-12-23T16:06:21.000Z"}
+- {"kind": "new", "key": "richrast/AML-verl_agent_webshop_qwen3_4b-macro_plus_micro_v2_4b_reasoning-0f4d4ac27917", "created": "2026-12-23T15:51:47.000Z"}
 ### hf_daily_papers
-- {"kind": "new", "key": "2612.18871", "upvotes": 0}
-- {"kind": "new", "key": "2612.24815", "upvotes": 0}
-- {"kind": "new", "key": "2612.35519", "upvotes": 0}
-- {"kind": "new", "key": "2612.35428", "upvotes": 17}
-- {"kind": "new", "key": "2612.33998", "upvotes": 0}
+- {"kind": "new", "key": "2612.35528", "upvotes": 1}
+- {"kind": "new", "key": "2612.23584", "upvotes": 3}
+- {"kind": "new", "key": "2612.32866", "upvotes": 0}
+- {"kind": "new", "key": "2612.37697", "upvotes": 4}
+- {"kind": "new", "key": "2612.29375", "upvotes": 2}
 ### hf_lab_models
-- {"kind": "new", "key": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF", "created": "2026-12-22T16:14:25.000Z", "lab": "nvidia"}
-- {"kind": "new", "key": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4", "created": "2026-12-20T00:57:35.000Z", "lab": "nvidia"}
-- {"kind": "new", "key": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16", "created": "2026-12-20T00:56:37.000Z", "lab": "nvidia"}
-- {"kind": "new", "key": "nvidia/Qwen4-35B-A3B-FP4-Local", "created": "2026-12-16T03:50:17.000Z", "lab": "nvidia"}
+- {"kind": "new", "key": "zai-org/GLM-5.4-BF16", "created": "2026-12-01T12:45:26.000Z", "lab": "zai-org"}
+- {"kind": "new", "key": "zai-org/GLM-5.4", "created": "2026-12-01T12:44:53.000Z", "lab": "zai-org"}
 ### hf_trending
-- {"kind": "new", "key": "models|DataifyResearch/Minimax-h3_Singularity_V3", "pos": 25}
-- {"kind": "new", "key": "models|HuggingFaceSwarms/SmolSwarm-9B", "pos": 26}
-- {"kind": "new", "key": "models|ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF", "pos": 27}
-- {"kind": "new", "key": "models|Comfy-Org/Comfy-Tatami", "pos": 30}
-- {"kind": "new", "key": "datasets|maurienne-ai/annas_archive_index_2026-02-08_parquet", "pos": 31}
+- {"kind": "new", "key": "models|zai-org/GLM-5.4", "pos": 13}
+- {"kind": "new", "key": "models|meta-models/Muse-Glimmer-1.5-30B-NVFP4", "pos": 28}
+- {"kind": "new", "key": "models|facebook/sam-3d-body-dinov3", "pos": 30}
+- {"kind": "new", "key": "datasets|uchicagobooth/SWE-Decision", "pos": 36}
+- {"kind": "new", "key": "datasets|lllab/LLScenes", "pos": 45}
 ### hn
 - {"kind": "new", "key": "51019938", "points": 791, "title": "Tell HN: Claude Is Stopping My Everything"}
 - {"kind": "new", "key": "51020354", "points": 246, "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"}
@@ -87,23 +82,22 @@ Sources ok: 26/27
 - {"kind": "new", "key": "2612.25545", "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics"}
 - {"kind": "new", "key": "2612.36984", "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient"}
 ### lmarena
-- {"kind": "moved", "key": "text|Claude Fable 5.1 (Max)", "from": 6.0, "to": 5.0}
-- {"kind": "moved", "key": "text|Claude Opus 5.5 (High)", "from": 5.0, "to": 6.0}
-- {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 8.0, "to": 7.0}
-- {"kind": "moved", "key": "text|Claude Opus 5 (Max)", "from": 7.0, "to": 8.0}
-- {"kind": "moved", "key": "text|Gemini 3.1 Pro Preview", "from": 25.0, "to": 24.0}
+- {"kind": "new", "key": "agent|Claude Sonnet 5.6 (Max)", "rank": 4}
+- {"kind": "moved", "key": "agent|Gemini 4 Neon (xHigh)", "from": 4, "to": 5}
+- {"kind": "moved", "key": "agent|Gemini 4 Carbon (High)", "from": 5, "to": 6}
+- {"kind": "moved", "key": "agent|GPT-6.3 Astra (Medium)", "from": 6, "to": 7}
+- {"kind": "moved", "key": "agent|Claude Sonnet 5.5 (Max)", "from": 7, "to": 8}
 ### lmarena_extra
-- {"kind": "new", "key": "agent_task_outcome|Kimi K3.2 Flash (Max)", "rank": 11}
-- {"kind": "new", "key": "agent_capability|Kimi K3.2 Flash (Max)", "rank": 14}
-- {"kind": "moved", "key": "agent_task_outcome|Mistral 5 Flash (max)", "from": 28, "to": 31}
-- {"kind": "moved", "key": "agent_capability|Claude Haiku 5.5 (High)", "from": 39, "to": 35}
-- {"kind": "moved", "key": "agent_capability|Muse Ember 1.0 (Max)", "from": 43, "to": 40}
+- {"kind": "new", "key": "text_to_video|Dreamina Seedance 2.6 (720p)", "rank": 2}
+- {"kind": "new", "key": "agent_capability|Claude Sonnet 5.6 (Max)", "rank": 4}
+- {"kind": "new", "key": "agent_tool_efficiency|Claude Sonnet 5.6 (Max)", "rank": 4}
+- {"kind": "new", "key": "agent_task_outcome|Claude Sonnet 5.6 (Max)", "rank": 6}
+- {"kind": "moved", "key": "agent_tool_efficiency|Claude Opus 5 (Max)", "from": 8, "to": 11}
 ### npm
-- {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.354", "to": "2.1.355"}
-- {"kind": "moved", "key": "@langchain/core", "from": "1.5.6", "to": "1.5.7"}
-- {"kind": "moved", "key": "@langchain/langgraph", "from": "1.8.1", "to": "1.8.2"}
-- {"kind": "moved", "key": "ai", "from": "7.1.17", "to": "7.1.18"}
-- {"kind": "moved", "key": "@openai/agents", "from": "0.24.0", "to": "0.25.0"}
+- {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.355", "to": "2.1.357"}
+- {"kind": "moved", "key": "@openai/codex", "from": "0.179.0", "to": "0.180.0"}
+- {"kind": "moved", "key": "mcp-remote", "from": "0.19.0", "to": "0.19.1"}
+- {"kind": "moved", "key": "fastmcp", "from": "4.30.39", "to": "4.30.41"}
 ### openreview
 - {"kind": "new", "key": "GI7qocn6Ey", "cdate": 1788092952368}
 - {"kind": "new", "key": "PdDUEQQMrP", "cdate": 1788024637517}
@@ -111,26 +105,25 @@ Sources ok: 26/27
 - {"kind": "new", "key": "BQMIorxCPq", "cdate": 1787911553291}
 - {"kind": "new", "key": "dZb7Jj805Z", "cdate": 1788074784438}
 ### openrouter
-- {"kind": "new", "key": "openai/gpt-6.2-cyber", "price": "0.00004/0.0002"}
-- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.000000034/0.0000006", "to": "0.00000015/0.0000006"}
-- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214:batch", "from": "0.000000045/0.000000196", "to": "0.000000045/0.000000134"}
-- {"kind": "price_change", "key": "amazon/ergo-1.0:batch", "from": "0.0000005/0.0000015", "to": "0.000000467/0.000001412"}
-- {"kind": "new", "key": "particle-ai/particle-1:free", "price": "0/0"}
+- {"kind": "new", "key": "anthropic/claude-opus-5.6:batch", "price": "0.000002/0.00001"}
+- {"kind": "new", "key": "anthropic/claude-sonnet-5.6:batch", "price": "0.000001/0.000005"}
+- {"kind": "price_change", "key": "juice/juice-1", "from": "0.0000032/0.0000176", "to": "0.000004/0.000022"}
+- {"kind": "new", "key": "scaledown/toolcall-fast", "price": "0.00000004/0"}
+- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.00000015/0.0000006", "to": "0.00000002/0.0000001"}
 ### pypi
-- {"kind": "moved", "key": "fastmcp", "from": "4.2.10", "to": "4.2.11"}
-- {"kind": "moved", "key": "openai-agents", "from": "0.28.0", "to": "0.29.0"}
+- {"kind": "moved", "key": "langgraph", "from": "1.3.5", "to": "1.3.6"}
+- {"kind": "moved", "key": "mcp", "from": "2.4.0", "to": "2.4.1"}
+- {"kind": "moved", "key": "pydantic-ai", "from": "2.83.0", "to": "2.84.0"}
+- {"kind": "moved", "key": "litellm", "from": "1.114.2", "to": "1.115.0"}
 ### rsi_arxiv
-- {"kind": "new", "key": "2612.35488", "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch", "published": "2026-12-21", "terms": ["recursive self-improvement", "self-evolving", "self-improvement"]}
-- {"kind": "new", "key": "2612.35155", "title": "The Winner's Curse in Recursive Self-Improvement", "published": "2026-12-21", "terms": ["recursive self-improvement", "self-improvement", "self-improving"]}
-- {"kind": "new", "key": "2612.35479", "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver", "published": "2026-12-21", "terms": ["recursive self-improvement", "self-improvement"]
-- {"kind": "new", "key": "2612.35114", "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents", "published": "2026-12-21", "terms": ["self-improvement", "self-improving"]}
-- {"kind": "new", "key": "2612.35248", "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience", "published": "2026-12-21", "terms": ["self-improving"]}
+- {"kind": "new", "key": "2612.36417", "title": "EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents", "published": "2026-12-22", "terms": ["recursive self-improvement", "
+- {"kind": "new", "key": "2612.36177", "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents", "published": "2026-12-22", "terms": ["self-improving", "self-modifyin
+- {"kind": "new", "key": "2612.36225", "title": "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution", "published": "2026-12-22", "terms": ["self-evolving"]}
+- {"kind": "new", "key": "2612.36782", "title": "A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents", "published": "2026-12-22", "terms": ["evolutionary search"]}
+- {"kind": "new", "key": "2612.36303", "title": "When Does the Harness Matter for LLM-Driven Discovery?", "published": "2026-12-22", "terms": ["evolutionary search"]}
 ### rsi_repos
-- {"kind": "release", "key": "All-Hands-AI/OpenHands", "from": "v1.57.0", "to": "v1.58.0"}
-- {"kind": "pushed", "key": "codelion/openevolve", "at": "2026-12-22T17:57:20Z"}
-- {"kind": "pushed", "key": "SakanaAI/ShinkaEvolve", "at": "2026-12-22T14:26:13Z"}
-- {"kind": "pushed", "key": "All-Hands-AI/OpenHands", "at": "2026-12-22T17:42:03Z"}
-- {"kind": "pushed", "key": "SWE-agent/SWE-agent", "at": "2026-12-21T23:24:58Z"}
+- {"kind": "pushed", "key": "codelion/openevolve", "at": "2026-12-23T07:46:23Z"}
+- {"kind": "pushed", "key": "All-Hands-AI/OpenHands", "at": "2026-12-23T17:58:54Z"}
 
 ## Skipped
 - hf_open_llm_leaderboard: Open LLM Leaderboard is archived (static since 2025); 4,576 frozen rows, no new data

@@ -3,26 +3,11 @@
  "cadence": "daily",
  "status": "ok",
  "n": 94,
- "prev_n": 93,
+ "prev_n": 94,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-138442",
-   "vendor": "ServiceNow",
-   "product": "ServiceNow AI Platform",
-   "added": "2026-12-22"
-  },
-  {
-   "kind": "kev_added",
-   "key": "CVE-2026-145459",
-   "vendor": "Apple",
-   "product": "iOS and iPadOS",
-   "added": "2026-12-22"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "catalog_total": 1863,
   "catalog_version": "2026.12.22",
@@ -57,7 +42,7 @@
   ]
  },
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-22T18:14:51Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
+ "secs": 0.2,
+ "at_utc": "2026-12-23T18:11:44Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
 }

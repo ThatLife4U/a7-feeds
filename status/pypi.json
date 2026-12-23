@@ -6,26 +6,38 @@
  "prev_n": 27,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "moved",
-   "key": "fastmcp",
-   "from": "4.2.10",
-   "to": "4.2.11"
+   "key": "langgraph",
+   "from": "1.3.5",
+   "to": "1.3.6"
   },
   {
    "kind": "moved",
-   "key": "openai-agents",
-   "from": "0.28.0",
-   "to": "0.29.0"
+   "key": "mcp",
+   "from": "2.4.0",
+   "to": "2.4.1"
+  },
+  {
+   "kind": "moved",
+   "key": "pydantic-ai",
+   "from": "2.83.0",
+   "to": "2.84.0"
+  },
+  {
+   "kind": "moved",
+   "key": "litellm",
+   "from": "1.114.2",
+   "to": "1.115.0"
   }
  ],
  "extra": {
   "watched": 27
  },
  "regressed": false,
- "secs": 2.3,
- "at_utc": "2026-12-22T18:14:45Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
+ "secs": 0.5,
+ "at_utc": "2026-12-23T18:11:40Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
 }

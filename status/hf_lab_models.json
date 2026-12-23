@@ -6,31 +6,19 @@
  "prev_n": 122,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "created": "2026-12-22T16:14:25.000Z",
-   "lab": "nvidia"
+   "key": "zai-org/GLM-5.4-BF16",
+   "created": "2026-12-01T12:45:26.000Z",
+   "lab": "zai-org"
   },
   {
    "kind": "new",
-   "key": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-   "created": "2026-12-20T00:57:35.000Z",
-   "lab": "nvidia"
-  },
-  {
-   "kind": "new",
-   "key": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
-   "created": "2026-12-20T00:56:37.000Z",
-   "lab": "nvidia"
-  },
-  {
-   "kind": "new",
-   "key": "nvidia/Qwen4-35B-A3B-FP4-Local",
-   "created": "2026-12-16T03:50:17.000Z",
-   "lab": "nvidia"
+   "key": "zai-org/GLM-5.4",
+   "created": "2026-12-01T12:44:53.000Z",
+   "lab": "zai-org"
   }
  ],
  "extra": {
@@ -63,7 +51,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 1.2,
- "at_utc": "2026-12-22T18:14:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
+ "secs": 0.7,
+ "at_utc": "2026-12-23T18:11:43Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
 }

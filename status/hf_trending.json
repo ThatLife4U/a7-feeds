@@ -6,77 +6,87 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 13,
+ "n_changes": 15,
  "changes": [
   {
    "kind": "new",
-   "key": "models|DataifyResearch/Minimax-h3_Singularity_V3",
-   "pos": 25
+   "key": "models|zai-org/GLM-5.4",
+   "pos": 13
   },
   {
    "kind": "new",
-   "key": "models|HuggingFaceSwarms/SmolSwarm-9B",
-   "pos": 26
+   "key": "models|meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+   "pos": 28
   },
   {
    "kind": "new",
-   "key": "models|ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-   "pos": 27
-  },
-  {
-   "kind": "new",
-   "key": "models|Comfy-Org/Comfy-Tatami",
+   "key": "models|facebook/sam-3d-body-dinov3",
    "pos": 30
   },
   {
    "kind": "new",
-   "key": "datasets|maurienne-ai/annas_archive_index_2026-02-08_parquet",
-   "pos": 31
+   "key": "datasets|uchicagobooth/SWE-Decision",
+   "pos": 36
   },
   {
    "kind": "new",
-   "key": "datasets|commoncrawl/atlantic-cc-v1.0",
-   "pos": 52
+   "key": "datasets|lllab/LLScenes",
+   "pos": 45
   },
   {
    "kind": "new",
-   "key": "datasets|HuggingFaceFW/fineweb-2",
-   "pos": 56
+   "key": "datasets|ArnieRamesh/CounterStrike-Dataset",
+   "pos": 53
   },
   {
    "kind": "new",
-   "key": "datasets|maurienne-ai/annas_archive_index_2026-02-08_raw",
+   "key": "datasets|thinkingmachines/tinkerbench",
+   "pos": 57
+  },
+  {
+   "kind": "new",
+   "key": "datasets|handshake-ai-research/ATLAS-Mechanical-Engineering",
+   "pos": 58
+  },
+  {
+   "kind": "new",
+   "key": "datasets|Idavidrein/gpqa",
+   "pos": 59
+  },
+  {
+   "kind": "new",
+   "key": "datasets|amalia-llm/lusopol",
    "pos": 60
   },
   {
    "kind": "new",
-   "key": "spaces|unisper/Krea2-Studio",
-   "pos": 77
+   "key": "spaces|gabrielpor/pi-H3ROS",
+   "pos": 79
   },
   {
    "kind": "new",
-   "key": "spaces|shaka556/LTX-2.3-10Eros",
-   "pos": 81
+   "key": "spaces|iamspams/wan2-2-fp8da-aoti-preview-2c-finishing",
+   "pos": 82
   },
   {
    "kind": "new",
-   "key": "spaces|OpenEvals/local-llm-leaderboard",
+   "key": "spaces|Avinohera/qwen-image-2.2",
    "pos": 84
   },
   {
    "kind": "new",
-   "key": "spaces|Roh29/qwen-image-21-uncensored",
-   "pos": 87
+   "key": "spaces|Lynote/best-youtube-transcript",
+   "pos": 89
   },
   {
    "kind": "new",
-   "key": "spaces|AlexSinHF/MiniMax-H3-Turbo-Loras",
+   "key": "spaces|KSYJA/Ksyjawan-2.2-REF",
    "pos": 90
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-22T18:14:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
+ "secs": 0.2,
+ "at_utc": "2026-12-23T18:11:40Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
 }

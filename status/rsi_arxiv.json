@@ -2,39 +2,17 @@
  "source": "rsi_arxiv",
  "cadence": "daily",
  "status": "ok",
- "n": 173,
- "prev_n": 174,
+ "n": 176,
+ "prev_n": 173,
  "error": null,
  "first_run": false,
- "n_changes": 11,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.35488",
-   "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-   "published": "2026-12-21",
-   "terms": [
-    "recursive self-improvement",
-    "self-evolving",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.35155",
-   "title": "The Winner's Curse in Recursive Self-Improvement",
-   "published": "2026-12-21",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement",
-    "self-improving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.35479",
-   "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-   "published": "2026-12-21",
+   "key": "2612.36417",
+   "title": "EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents",
+   "published": "2026-12-22",
    "terms": [
     "recursive self-improvement",
     "self-improvement"
@@ -42,121 +20,98 @@
   },
   {
    "kind": "new",
-   "key": "2612.35114",
-   "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
-   "published": "2026-12-21",
+   "key": "2612.36177",
+   "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
+   "published": "2026-12-22",
    "terms": [
-    "self-improvement",
-    "self-improving"
+    "self-improving",
+    "self-modifying"
    ]
   },
   {
    "kind": "new",
-   "key": "2612.35248",
-   "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
-   "published": "2026-12-21",
-   "terms": [
-    "self-improving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.33053",
-   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
-   "published": "2026-12-20",
-   "terms": [
-    "recursive self-improvement",
-    "self-evolving",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.33075",
-   "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
-   "published": "2026-12-20",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.32888",
-   "title": "Code2Anything: Agent Harness and World Model Co-Evolution",
-   "published": "2026-12-20",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.32725",
-   "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
-   "published": "2026-12-20",
-   "terms": [
-    "self-improvement",
-    "self-improving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.31967",
-   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-   "published": "2026-12-19",
+   "key": "2612.36225",
+   "title": "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution",
+   "published": "2026-12-22",
    "terms": [
     "self-evolving"
    ]
   },
   {
    "kind": "new",
-   "key": "2612.31832",
-   "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
-   "published": "2026-12-19",
+   "key": "2612.36782",
+   "title": "A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents",
+   "published": "2026-12-22",
    "terms": [
     "evolutionary search"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.36303",
+   "title": "When Does the Harness Matter for LLM-Driven Discovery?",
+   "published": "2026-12-22",
+   "terms": [
+    "evolutionary search"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.35978",
+   "title": "Borrow Calculus: a Sound Type System for Fine-grained Borrow Checking",
+   "published": "2026-12-21",
+   "terms": [
+    "self-referential"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.35530",
+   "title": "Static Types, Fast Bytecode: Compile-Time Specialisation in a Reference-Counted Virtual Machine",
+   "published": "2026-12-19",
+   "terms": [
+    "self-modifying"
    ]
   }
  ],
  "extra": {
   "latest": [
    [
+    "2612.36417",
+    "2026-12-22",
+    "EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intellige"
+   ],
+   [
+    "2612.36177",
+    "2026-12-22",
+    "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self"
+   ],
+   [
+    "2612.36225",
+    "2026-12-22",
+    "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution"
+   ],
+   [
+    "2612.36782",
+    "2026-12-22",
+    "A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game A"
+   ],
+   [
+    "2612.36303",
+    "2026-12-22",
+    "When Does the Harness Matter for LLM-Driven Discovery?"
+   ],
+   [
     "2612.35488",
     "2026-12-21",
     "LLM Agents Can Beat Commercial EDA Tool from Scratch"
-   ],
-   [
-    "2612.35155",
-    "2026-12-21",
-    "The Winner's Curse in Recursive Self-Improvement"
-   ],
-   [
-    "2612.35479",
-    "2026-12-21",
-    "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Impr"
-   ],
-   [
-    "2612.35114",
-    "2026-12-21",
-    "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents"
-   ],
-   [
-    "2612.35248",
-    "2026-12-21",
-    "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable "
-   ],
-   [
-    "2612.33053",
-    "2026-12-20",
-    "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 47.6,
- "at_utc": "2026-12-22T18:15:38Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51133154059"
+ "secs": 48.3,
+ "at_utc": "2026-12-23T18:12:32Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
 }
