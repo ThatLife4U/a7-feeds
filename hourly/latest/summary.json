@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-22 17:12:07 PT",
-  "fetched_at_utc": "2026-12-23T01:12:07Z",
+  "fetched_at_pt": "2026-12-23 00:37:33 PT",
+  "fetched_at_utc": "2026-12-23T08:37:33Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -30,127 +30,149 @@
   "ranking": {
     "arxiv": [
       {
-        "id": "2612.35415v1",
-        "title": "SumReason: A Benchmark for Reasoning-Driven Query-Conditioned and Standard Video Summarization",
-        "url": "http://arxiv.org/abs/2612.35415v1",
-        "score": 2.667,
+        "id": "2612.37610v1",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "url": "http://arxiv.org/abs/2612.37610v1",
+        "score": 4.0,
         "terms": [
           "agent_evals:benchmark",
-          "memory:retrieval"
+          "harness:harness"
         ],
-        "published": "2026-12-21T18:25:20Z"
+        "published": "2026-12-22T18:05:51Z"
       },
       {
-        "id": "2612.35346v1",
-        "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
-        "url": "http://arxiv.org/abs/2612.35346v1",
-        "score": 2.0,
+        "id": "2612.37611v1",
+        "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
+        "url": "http://arxiv.org/abs/2612.37611v1",
+        "score": 3.5,
         "terms": [
-          "agent_evals:benchmark"
+          "agent_evals:benchmark",
+          "time_horizon:long-horizon"
         ],
-        "published": "2026-12-21T17:55:06Z"
+        "published": "2026-12-22T18:06:18Z"
       },
       {
-        "id": "2612.35479v1",
-        "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-        "url": "http://arxiv.org/abs/2612.35479v1",
-        "score": 2.0,
+        "id": "2612.37570v1",
+        "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+        "url": "http://arxiv.org/abs/2612.37570v1",
+        "score": 2.5,
         "terms": [
-          "self_improvement:rsi"
+          "time_horizon:long-horizon"
         ],
-        "published": "2026-12-21T18:50:39Z"
+        "published": "2026-12-22T17:42:52Z"
       },
       {
-        "id": "2612.35473v1",
-        "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
-        "url": "http://arxiv.org/abs/2612.35473v1",
-        "score": 1.667,
+        "id": "2612.37600v1",
+        "title": "Inference Privacy Norms for Multi-Agent Coordination",
+        "url": "http://arxiv.org/abs/2612.37600v1",
+        "score": 2.5,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "published": "2026-12-21T18:49:04Z"
+        "published": "2026-12-22T17:58:14Z"
       },
       {
-        "id": "2612.35527v1",
-        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-        "url": "http://arxiv.org/abs/2612.35527v1",
-        "score": 0.667,
+        "id": "2612.37607v1",
+        "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+        "url": "http://arxiv.org/abs/2612.37607v1",
+        "score": 2.5,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "published": "2026-12-22T18:01:23Z"
+      },
+      {
+        "id": "2612.37618v1",
+        "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+        "url": "http://arxiv.org/abs/2612.37618v1",
+        "score": 2.5,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "published": "2026-12-22T18:08:57Z"
+      },
+      {
+        "id": "2612.37547v1",
+        "title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
+        "url": "http://arxiv.org/abs/2612.37547v1",
+        "score": 2.0,
         "terms": [
           "memory:retrieval"
         ],
-        "published": "2026-12-21T18:59:57Z"
+        "published": "2026-12-22T17:32:51Z"
       },
       {
-        "id": "2612.35343v1",
-        "title": "ADP: Activation-Driven Neuron Pruning",
-        "url": "http://arxiv.org/abs/2612.35343v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-21T17:54:16Z"
+        "id": "2612.37697v1",
+        "title": "VoxWM: A Self-Evolving Voxel World Model",
+        "url": "http://arxiv.org/abs/2612.37697v1",
+        "score": 2.0,
+        "terms": [
+          "self_improvement:self-evolv"
+        ],
+        "published": "2026-12-22T18:44:22Z"
       },
       {
-        "id": "2612.35349v1",
-        "title": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
-        "url": "http://arxiv.org/abs/2612.35349v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-21T17:55:39Z"
+        "id": "2612.37544v1",
+        "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+        "url": "http://arxiv.org/abs/2612.37544v1",
+        "score": 1.667,
+        "terms": [
+          "time_horizon:long horizon"
+        ],
+        "published": "2026-12-22T17:32:13Z"
       },
       {
-        "id": "2612.35352v1",
-        "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-        "url": "http://arxiv.org/abs/2612.35352v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-21T17:58:04Z"
-      },
-      {
-        "id": "2612.35355v1",
-        "title": "Pick Two: Soundness, Depth, and Contraction in Learned Hamilton-Jacobi Safety Values",
-        "url": "http://arxiv.org/abs/2612.35355v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-21T17:58:38Z"
-      },
-      {
-        "id": "2612.35367v1",
-        "title": "Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction",
-        "url": "http://arxiv.org/abs/2612.35367v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-21T18:02:08Z"
+        "id": "2612.37646v1",
+        "title": "Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors",
+        "url": "http://arxiv.org/abs/2612.37646v1",
+        "score": 1.333,
+        "terms": [
+          "memory:retrieval"
+        ],
+        "published": "2026-12-22T18:19:52Z"
       }
     ],
     "hf_papers": [
       {
-        "id": "2612.18102",
-        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-        "url": "https://huggingface.co/papers/2612.18102",
+        "id": "2612.34253",
+        "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+        "url": "https://huggingface.co/papers/2612.34253",
+        "score": 4.583,
+        "terms": [
+          "memory:agent memory|retrieval",
+          "time_horizon:long-horizon"
+        ],
+        "upvotes": 5
+      },
+      {
+        "id": "2612.33075",
+        "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+        "url": "https://huggingface.co/papers/2612.33075",
+        "score": 4.55,
+        "terms": [
+          "self_improvement:self-improv|recursive self"
+        ],
+        "upvotes": 11
+      },
+      {
+        "id": "2612.35514",
+        "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+        "url": "https://huggingface.co/papers/2612.35514",
         "score": 3.5,
         "terms": [
-          "agent_evals:benchmark"
+          "self_improvement:self-improv"
         ],
-        "upvotes": 168
+        "upvotes": 59
       },
       {
-        "id": "2612.33656",
-        "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-        "url": "https://huggingface.co/papers/2612.33656",
-        "score": 2.833,
+        "id": "2612.35593",
+        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "url": "https://huggingface.co/papers/2612.35593",
+        "score": 3.167,
         "terms": [
-          "memory:retrieval"
+          "tool_use:computer use"
         ],
-        "upvotes": 75
-      },
-      {
-        "id": "2612.33053",
-        "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
-        "url": "https://huggingface.co/papers/2612.33053",
-        "score": 2.35,
-        "terms": [
-          "self_improvement:self-evolv"
-        ],
-        "upvotes": 7
+        "upvotes": 63
       },
       {
         "id": "2612.34617",
@@ -163,14 +185,20 @@
         "upvotes": 0
       },
       {
-        "id": "2612.32148",
-        "title": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
-        "url": "https://huggingface.co/papers/2612.32148",
-        "score": 1.383,
-        "terms": [
-          "memory:retrieval"
-        ],
-        "upvotes": 1
+        "id": "2612.10888",
+        "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+        "url": "https://huggingface.co/papers/2612.10888",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 13
+      },
+      {
+        "id": "2612.16076",
+        "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+        "url": "https://huggingface.co/papers/2612.16076",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 11
       },
       {
         "id": "2612.18871",
@@ -181,36 +209,20 @@
         "upvotes": 1
       },
       {
-        "id": "2612.19876",
-        "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
-        "url": "https://huggingface.co/papers/2612.19876",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 2
-      },
-      {
         "id": "2612.24815",
         "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
         "url": "https://huggingface.co/papers/2612.24815",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
+        "upvotes": 3
       },
       {
-        "id": "2612.29217",
-        "title": "Large language models tailor political information to users' stated and inferred beliefs",
-        "url": "https://huggingface.co/papers/2612.29217",
+        "id": "2612.28209",
+        "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+        "url": "https://huggingface.co/papers/2612.28209",
         "score": 0.0,
         "terms": [],
-        "upvotes": 6
-      },
-      {
-        "id": "2612.29342",
-        "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-        "url": "https://huggingface.co/papers/2612.29342",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 33
+        "upvotes": 3
       }
     ],
     "github_trending": [
@@ -222,45 +234,55 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1733
+        "stars": 1743
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.938,
+        "score": 3.94,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1342
+        "stars": 1363
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.046,
+        "score": 2.054,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3060
+        "stars": 3259
       },
       {
         "id": "xzx34/PaperDraw",
         "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
         "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.911,
+        "score": 1.914,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1091
+        "stars": 1112
+      },
+      {
+        "id": "qybaihe/skyphone",
+        "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+        "url": "https://github.com/qybaihe/skyphone",
+        "score": 1.884,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 881
       },
       {
         "id": "21ar/open-ui",
-        "title": "",
+        "title": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 2720
+        "stars": 3014
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -268,7 +290,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1538
+        "stars": 1550
       },
       {
         "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -276,7 +298,7 @@
         "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "score": 0.0,
         "terms": [],
-        "stars": 3301
+        "stars": 3431
       },
       {
         "id": "LEXUGE/robotic",
@@ -284,7 +306,7 @@
         "url": "https://github.com/LEXUGE/robotic",
         "score": 0.0,
         "terms": [],
-        "stars": 861
+        "stars": 864
       },
       {
         "id": "RitOnchain/opentick",
@@ -292,15 +314,7 @@
         "url": "https://github.com/RitOnchain/opentick",
         "score": 0.0,
         "terms": [],
-        "stars": 1354
-      },
-      {
-        "id": "SirilLM/siri-llm",
-        "title": "Siri \u5927\u6a21\u578b\uff1a\u628a Siri \u7684\u901a\u7528\u95ee\u7b54\u548c\u753b\u56fe\u6539\u6210\u4f60\u81ea\u5df1\u7684\u5927\u6a21\u578b",
-        "url": "https://github.com/SirilLM/siri-llm",
-        "score": 0.0,
-        "terms": [],
-        "stars": 2629
+        "stars": 1397
       }
     ]
   },

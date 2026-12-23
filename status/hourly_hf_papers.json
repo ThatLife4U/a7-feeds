@@ -6,35 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 35,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.29884",
-   "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes"
+   "key": "2612.36271",
+   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss"
   },
   {
    "kind": "new",
-   "key": "2612.34022",
-   "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models"
+   "key": "2612.34425",
+   "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment"
   },
   {
    "kind": "new",
-   "key": "2612.32299",
-   "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing"
+   "key": "2612.37754",
+   "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations"
   },
   {
    "kind": "new",
-   "key": "2612.35377",
-   "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models"
+   "key": "2612.31345",
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"
+  },
+  {
+   "kind": "new",
+   "key": "2612.37737",
+   "title": "VOVR: Effective Vision-Only Video Restoration"
+  },
+  {
+   "kind": "new",
+   "key": "2612.36757",
+   "title": "Scene-to-Scene Translation in 3D with Video Generative Priors"
+  },
+  {
+   "kind": "new",
+   "key": "2612.37373",
+   "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.36354",
+   "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels"
+  },
+  {
+   "kind": "new",
+   "key": "2612.35410",
+   "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout"
+  },
+  {
+   "kind": "new",
+   "key": "2612.31265",
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?"
   }
  ],
  "extra": {
-  "n_new": 4,
-  "rolling_72h": 140
+  "n_new": 35,
+  "rolling_72h": 175
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-23T01:12:12Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51215914301"
+ "at_utc": "2026-12-23T08:37:38Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51288417095"
 }

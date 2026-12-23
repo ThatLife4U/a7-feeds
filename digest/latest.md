@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-23T06:13:03Z
+# a7-feeds digest 2026-12-23T08:37:38Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-22T18:14:49Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-22T18:14:43Z |
 | hn | 6h | ok | 37 | 34 | 12 | 2026-12-23T06:13:03Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-23T01:12:12Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2026-12-23T01:12:12Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-23T01:12:12Z |
-| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-23T01:12:12Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-23T08:37:38Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-23T08:37:38Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 35 | 2026-12-23T08:37:38Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-23T08:37:38Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-23T06:13:03Z |
 | lmarena | daily | ok | 424 | 423 | 259 | 2026-12-22T18:14:15Z |
 | lmarena_extra | daily | ok | 600 | 595 | 206 | 2026-12-22T18:14:50Z |
@@ -77,16 +77,20 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51015090", "points": 69, "title": "An update on OpenAI's approach to safety cases"}
 - {"kind": "new", "key": "51017772", "points": 32, "title": "\"Anthropic has officially started worshiping Claude\""}
 - {"kind": "new", "key": "51017524", "points": 24, "title": "Anthropic wants a two tier society"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.37744v1", "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE"}
+- {"kind": "new", "key": "2612.37740v1", "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory"}
+- {"kind": "new", "key": "2612.37735v1", "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies"}
+- {"kind": "new", "key": "2612.37731v1", "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"}
+- {"kind": "new", "key": "2612.37726v1", "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions"}
 ### hourly_github_trending
-- {"kind": "new", "key": "soci-art/3uFPSync-iOS", "title": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-ch"}
-- {"kind": "new", "key": "whstudio123/ChipCell", "title": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested o"}
-- {"kind": "new", "key": "LEXUGE/robotic", "title": "Block known Anthropic source networks"}
-- {"kind": "new", "key": "fundotinc/joyride", "title": "Skydive foreground prototype for stock Android"}
+- {"kind": "new", "key": "qybaihe/skyphone", "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.29884", "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes"}
-- {"kind": "new", "key": "2612.34022", "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models"}
-- {"kind": "new", "key": "2612.32299", "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing"}
-- {"kind": "new", "key": "2612.35377", "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models"}
+- {"kind": "new", "key": "2612.36271", "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss"}
+- {"kind": "new", "key": "2612.34425", "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment"}
+- {"kind": "new", "key": "2612.37754", "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations"}
+- {"kind": "new", "key": "2612.31345", "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"}
+- {"kind": "new", "key": "2612.37737", "title": "VOVR: Effective Vision-Only Video Restoration"}
 ### lmarena
 - {"kind": "moved", "key": "text|Claude Fable 5.1 (Max)", "from": 6.0, "to": 5.0}
 - {"kind": "moved", "key": "text|Claude Opus 5.5 (High)", "from": 5.0, "to": 6.0}
