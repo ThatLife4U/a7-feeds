@@ -2,88 +2,70 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 37,
- "prev_n": 34,
+ "n": 40,
+ "prev_n": 37,
  "error": null,
  "first_run": false,
- "n_changes": 12,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "51016411",
-   "points": 343,
-   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+   "key": "51019938",
+   "points": 791,
+   "title": "Tell HN: Claude Is Stopping My Everything"
   },
   {
    "kind": "new",
-   "key": "51017485",
-   "points": 72,
-   "title": "Ask HN: AI Labs, are there adults in the room?"
+   "key": "51020354",
+   "points": 246,
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"
   },
   {
    "kind": "new",
-   "key": "51015090",
-   "points": 69,
-   "title": "An update on OpenAI's approach to safety cases"
+   "key": "51019266",
+   "points": 162,
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
   },
   {
    "kind": "new",
-   "key": "51017772",
-   "points": 32,
-   "title": "\"Anthropic has officially started worshiping Claude\""
+   "key": "51021542",
+   "points": 59,
+   "title": "Ask HN: What is your experience with DeepSeek harness?"
   },
   {
    "kind": "new",
-   "key": "51017524",
-   "points": 24,
-   "title": "Anthropic wants a two tier society"
+   "key": "51018567",
+   "points": 40,
+   "title": "JP Morgan AI Tracker report [pdf]"
   },
   {
    "kind": "new",
-   "key": "51014633",
-   "points": 22,
-   "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3"
+   "key": "51021662",
+   "points": 35,
+   "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace"
   },
   {
    "kind": "new",
-   "key": "51012497",
-   "points": 21,
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis"
+   "key": "51019267",
+   "points": 30,
+   "title": "Update: Google took down the blog post on AI search and traffic declines"
   },
   {
    "kind": "new",
-   "key": "51016703",
-   "points": 20,
-   "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron"
+   "key": "51022703",
+   "points": 26,
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails"
   },
   {
    "kind": "new",
-   "key": "51015097",
-   "points": 19,
-   "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs"
-  },
-  {
-   "kind": "new",
-   "key": "51007158",
-   "points": 19,
-   "title": "Show HN: A benchmark for Libc string/memory functions"
-  },
-  {
-   "kind": "new",
-   "key": "51014469",
-   "points": 17,
-   "title": "Claude says this is the Ultimate Question (whose answer is 42)"
-  },
-  {
-   "kind": "new",
-   "key": "51014003",
-   "points": 17,
-   "title": "Hugging Face's Local LLM Leaderboard"
+   "key": "51019243",
+   "points": 23,
+   "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.6,
- "at_utc": "2026-12-23T06:13:03Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51263541886"
+ "secs": 0.7,
+ "at_utc": "2026-12-23T13:59:13Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51350029558"
 }

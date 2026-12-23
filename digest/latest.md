@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-23T08:37:38Z
+# a7-feeds digest 2026-12-23T13:59:14Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 47 | 2026-12-22T18:14:43Z |
 | hf_lab_models | daily | ok | 122 | 122 | 4 | 2026-12-22T18:14:49Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-22T18:14:43Z |
-| hn | 6h | ok | 37 | 34 | 12 | 2026-12-23T06:13:03Z |
+| hn | 6h | ok | 40 | 37 | 9 | 2026-12-23T13:59:13Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-23T08:37:38Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-23T08:37:38Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 35 | 2026-12-23T08:37:38Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-23T08:37:38Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-23T06:13:03Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-23T13:59:14Z |
 | lmarena | daily | ok | 424 | 423 | 259 | 2026-12-22T18:14:15Z |
 | lmarena_extra | daily | ok | 600 | 595 | 206 | 2026-12-22T18:14:50Z |
-| lobsters | 6h | ok | 52 | 51 | 1 | 2026-12-23T06:13:03Z |
+| lobsters | 6h | ok | 52 | 52 | 0 | 2026-12-23T13:59:13Z |
 | npm | daily | ok | 14 | 14 | 5 | 2026-12-22T18:14:47Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 487 | 487 | 18 | 2026-12-22T18:14:14Z |
@@ -72,11 +72,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "models|Comfy-Org/Comfy-Tatami", "pos": 30}
 - {"kind": "new", "key": "datasets|maurienne-ai/annas_archive_index_2026-02-08_parquet", "pos": 31}
 ### hn
-- {"kind": "new", "key": "51016411", "points": 343, "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"}
-- {"kind": "new", "key": "51017485", "points": 72, "title": "Ask HN: AI Labs, are there adults in the room?"}
-- {"kind": "new", "key": "51015090", "points": 69, "title": "An update on OpenAI's approach to safety cases"}
-- {"kind": "new", "key": "51017772", "points": 32, "title": "\"Anthropic has officially started worshiping Claude\""}
-- {"kind": "new", "key": "51017524", "points": 24, "title": "Anthropic wants a two tier society"}
+- {"kind": "new", "key": "51019938", "points": 791, "title": "Tell HN: Claude Is Stopping My Everything"}
+- {"kind": "new", "key": "51020354", "points": 246, "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"}
+- {"kind": "new", "key": "51019266", "points": 162, "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"}
+- {"kind": "new", "key": "51021542", "points": 59, "title": "Ask HN: What is your experience with DeepSeek harness?"}
+- {"kind": "new", "key": "51018567", "points": 40, "title": "JP Morgan AI Tracker report [pdf]"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.37744v1", "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE"}
 - {"kind": "new", "key": "2612.37740v1", "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory"}
@@ -103,8 +103,6 @@ Sources ok: 26/27
 - {"kind": "moved", "key": "agent_task_outcome|Mistral 5 Flash (max)", "from": 28, "to": 31}
 - {"kind": "moved", "key": "agent_capability|Claude Haiku 5.5 (High)", "from": 39, "to": 35}
 - {"kind": "moved", "key": "agent_capability|Muse Ember 1.0 (Max)", "from": 43, "to": 40}
-### lobsters
-- {"kind": "new", "key": "lzueys", "score": 2}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.354", "to": "2.1.355"}
 - {"kind": "moved", "key": "@langchain/core", "from": "1.5.6", "to": "1.5.7"}
