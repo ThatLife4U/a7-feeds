@@ -6,65 +6,14 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.39769v1",
-   "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39768v1",
-   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39766v1",
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39758v1",
-   "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39754v1",
-   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39749v1",
-   "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39747v1",
-   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39744v1",
-   "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39741v1",
-   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39739v1",
-   "title": "The Harness: One Agent Harness for Anything that Acts"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
+  "n_new": 0,
   "rolling_72h": 240
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T10:02:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51561248096"
+ "at_utc": "2026-12-24T17:09:06Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51631403571"
 }

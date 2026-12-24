@@ -6,65 +6,55 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 30,
+ "n_changes": 8,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.33904",
-   "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian"
+   "key": "2612.37874",
+   "title": "Neural Cellular Automata for Combinatorial Optimization"
   },
   {
    "kind": "new",
-   "key": "2612.39690",
-   "title": "Session Master Kit: Running a Long-Lived Autonomous Loop"
+   "key": "2612.35372",
+   "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild"
   },
   {
    "kind": "new",
-   "key": "2612.39766",
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"
+   "key": "2612.28568",
+   "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026"
   },
   {
    "kind": "new",
-   "key": "2612.39322",
-   "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT"
+   "key": "2612.38888",
+   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training"
   },
   {
    "kind": "new",
-   "key": "2612.34004",
-   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works"
+   "key": "2612.36801",
+   "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems"
   },
   {
    "kind": "new",
-   "key": "2612.38632",
-   "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence"
+   "key": "2612.23287",
+   "title": "Meta-Learning Adaptations for Pretrained Language Models"
   },
   {
    "kind": "new",
-   "key": "2612.39604",
-   "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs"
+   "key": "2612.37769",
+   "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer"
   },
   {
    "kind": "new",
-   "key": "2612.39200",
-   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces"
-  },
-  {
-   "kind": "new",
-   "key": "2612.38446",
-   "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39286",
-   "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset"
+   "key": "2612.39004",
+   "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions"
   }
  ],
  "extra": {
-  "n_new": 30,
-  "rolling_72h": 197
+  "n_new": 8,
+  "rolling_72h": 201
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T10:02:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51561248096"
+ "at_utc": "2026-12-24T17:09:06Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51631403571"
 }

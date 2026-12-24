@@ -108,7 +108,7 @@
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 38
+        "upvotes": 62
       },
       {
         "id": "2612.37697",
@@ -129,16 +129,6 @@
           "mcp_security:jailbreak"
         ],
         "upvotes": 1
-      },
-      {
-        "id": "2612.37736",
-        "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-        "url": "https://huggingface.co/papers/2612.37736",
-        "score": 1.817,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "upvotes": 3
       },
       {
         "id": "2612.37124",
@@ -167,14 +157,6 @@
         "upvotes": 6
       },
       {
-        "id": "2612.18237",
-        "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
-        "url": "https://huggingface.co/papers/2612.18237",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 1
-      },
-      {
         "id": "2612.20083",
         "title": "Understanding Active Perception in MLLM-Based Robot Policies",
         "url": "https://huggingface.co/papers/2612.20083",
@@ -183,12 +165,28 @@
         "upvotes": 6
       },
       {
+        "id": "2612.23287",
+        "title": "Meta-Learning Adaptations for Pretrained Language Models",
+        "url": "https://huggingface.co/papers/2612.23287",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
+      },
+      {
         "id": "2612.23584",
         "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
         "url": "https://huggingface.co/papers/2612.23584",
         "score": 0.0,
         "terms": [],
         "upvotes": 4
+      },
+      {
+        "id": "2612.28568",
+        "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+        "url": "https://huggingface.co/papers/2612.28568",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 2
       }
     ],
     "github_trending": [
@@ -196,72 +194,61 @@
         "id": "vunokfertoas/codex-jailbreak",
         "title": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
         "url": "https://github.com/vunokfertoas/codex-jailbreak",
-        "score": 5.924,
+        "score": 5.957,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1200
-      },
-      {
-        "id": "binkljinokef/dsh-purge",
-        "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
-        "url": "https://github.com/binkljinokef/dsh-purge",
-        "score": 5.858,
-        "terms": [
-          "harness:harness",
-          "mcp_security:jailbreak"
-        ],
-        "stars": 724
+        "stars": 1547
       },
       {
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.975,
+        "score": 3.976,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1784
+        "stars": 1793
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.945,
+        "score": 3.946,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1407
+        "stars": 1427
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.068,
+        "score": 2.073,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3641
+        "stars": 3783
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.905,
+        "score": 1.91,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1036
+        "stars": 1079
       },
       {
         "id": "Taichu-AI/ZDTaichu5.1-4B",
         "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
         "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-        "score": 1.838,
+        "score": 1.854,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "stars": 2238
+        "stars": 2522
       },
       {
         "id": "21ar/open-ui",
@@ -269,7 +256,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 3908
+        "stars": 4092
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -277,7 +264,15 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1566
+        "stars": 1573
+      },
+      {
+        "id": "ABurakk/paywall-expert",
+        "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "url": "https://github.com/ABurakk/paywall-expert",
+        "score": 0.0,
+        "terms": [],
+        "stars": 762
       },
       {
         "id": "LEXUGE/robotic",
@@ -285,7 +280,7 @@
         "url": "https://github.com/LEXUGE/robotic",
         "score": 0.0,
         "terms": [],
-        "stars": 877
+        "stars": 878
       }
     ]
   },
@@ -296,7 +291,7 @@
   },
   "n_nonzero": {
     "arxiv": 8,
-    "hf_papers": 5,
-    "github_trending": 7
+    "hf_papers": 4,
+    "github_trending": 6
   }
 }

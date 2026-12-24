@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-24T14:05:23Z
+# a7-feeds digest 2026-12-24T17:09:06Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-23T18:11:43Z |
 | hf_trending | daily | ok | 90 | 90 | 15 | 2026-12-23T18:11:40Z |
 | hn | 6h | ok | 29 | 38 | 5 | 2026-12-24T14:05:21Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-24T10:02:00Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-24T10:02:00Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 30 | 2026-12-24T10:02:00Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T10:02:00Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-24T17:09:06Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-24T17:09:06Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 8 | 2026-12-24T17:09:06Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T17:09:06Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-24T14:05:23Z |
 | lmarena | daily | ok | 425 | 424 | 72 | 2026-12-23T18:11:06Z |
 | lmarena_extra | daily | ok | 604 | 600 | 263 | 2026-12-23T18:11:44Z |
@@ -72,24 +72,15 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51036911", "points": 53, "title": "OpenAI has banned composing music in Codex"}
 - {"kind": "new", "key": "51034514", "points": 32, "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures"}
 - {"kind": "new", "key": "51033881", "points": 22, "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.39769v1", "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work"}
-- {"kind": "new", "key": "2612.39768v1", "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"}
-- {"kind": "new", "key": "2612.39766v1", "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"}
-- {"kind": "new", "key": "2612.39758v1", "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference"}
-- {"kind": "new", "key": "2612.39754v1", "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict"}
 ### hourly_github_trending
-- {"kind": "new", "key": "vunokfertoas/codex-jailbreak", "title": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / g"}
-- {"kind": "new", "key": "khang99kl/ai-pentest", "title": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。"}
-- {"kind": "new", "key": "cvhris144/uncensored-ai-photo-video-generators", "title": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://ai
-- {"kind": "new", "key": "binkljinokef/hyperframes", "title": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline."}
-- {"kind": "new", "key": "binkljinokef/dsh-purge", "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_ta"}
+- {"kind": "new", "key": "Sujalx77/Rustyrar", "title": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2"}
+- {"kind": "new", "key": "ABurakk/paywall-expert", "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.33904", "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian"}
-- {"kind": "new", "key": "2612.39690", "title": "Session Master Kit: Running a Long-Lived Autonomous Loop"}
-- {"kind": "new", "key": "2612.39766", "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"}
-- {"kind": "new", "key": "2612.39322", "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT"}
-- {"kind": "new", "key": "2612.34004", "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works"}
+- {"kind": "new", "key": "2612.37874", "title": "Neural Cellular Automata for Combinatorial Optimization"}
+- {"kind": "new", "key": "2612.35372", "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild"}
+- {"kind": "new", "key": "2612.28568", "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026"}
+- {"kind": "new", "key": "2612.38888", "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training"}
+- {"kind": "new", "key": "2612.36801", "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee

@@ -1,7 +1,7 @@
 {
   "source": "arxiv",
-  "fetched_at_pt": "2026-12-24 02:01:55 PT",
-  "fetched_at_utc": "2026-12-24T10:01:55Z",
+  "fetched_at_pt": "2026-12-24 09:09:00 PT",
+  "fetched_at_utc": "2026-12-24T17:09:00Z",
   "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.MA+OR+cat%3Acs.CR+OR+cat%3Acs.SE+OR+cat%3Acs.DC+OR+cat%3Astat.ML&sortBy=submittedDate&sortOrder=descending&max_results=40",
   "http_status": 200,
   "n_items": 40,
