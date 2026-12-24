@@ -6,87 +6,77 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 15,
+ "n_changes": 13,
  "changes": [
   {
    "kind": "new",
-   "key": "models|zai-org/GLM-5.4",
-   "pos": 13
+   "key": "models|tencent/Hy4.1-flash",
+   "pos": 19
   },
   {
    "kind": "new",
-   "key": "models|meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+   "key": "models|FermionResearch/Neutrino-2",
+   "pos": 27
+  },
+  {
+   "kind": "new",
+   "key": "models|nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
    "pos": 28
   },
   {
    "kind": "new",
-   "key": "models|facebook/sam-3d-body-dinov3",
+   "key": "models|facebook/ActionMeshV2",
    "pos": 30
   },
   {
    "kind": "new",
-   "key": "datasets|uchicagobooth/SWE-Decision",
-   "pos": 36
+   "key": "datasets|aimar00/OpenFrontier-10K",
+   "pos": 31
   },
   {
    "kind": "new",
-   "key": "datasets|lllab/LLScenes",
-   "pos": 45
+   "key": "datasets|harness-hub/UltraCyber",
+   "pos": 51
   },
   {
    "kind": "new",
-   "key": "datasets|ArnieRamesh/CounterStrike-Dataset",
-   "pos": 53
+   "key": "datasets|openbmb/UltraData-SFT-Agent-2609",
+   "pos": 56
   },
   {
    "kind": "new",
-   "key": "datasets|thinkingmachines/tinkerbench",
-   "pos": 57
-  },
-  {
-   "kind": "new",
-   "key": "datasets|handshake-ai-research/ATLAS-Mechanical-Engineering",
+   "key": "datasets|fka/prompts.chat",
    "pos": 58
   },
   {
    "kind": "new",
-   "key": "datasets|Idavidrein/gpqa",
-   "pos": 59
-  },
-  {
-   "kind": "new",
-   "key": "datasets|amalia-llm/lusopol",
+   "key": "datasets|ibrahimhamamci/CT-RATE",
    "pos": 60
   },
   {
    "kind": "new",
-   "key": "spaces|gabrielpor/pi-H3ROS",
-   "pos": 79
+   "key": "spaces|neuphonic/neutts-mini-1",
+   "pos": 81
   },
   {
    "kind": "new",
-   "key": "spaces|iamspams/wan2-2-fp8da-aoti-preview-2c-finishing",
-   "pos": 82
-  },
-  {
-   "kind": "new",
-   "key": "spaces|Avinohera/qwen-image-2.2",
+   "key": "spaces|Zenx122/Krea2T-Revamped",
    "pos": 84
   },
   {
    "kind": "new",
-   "key": "spaces|Lynote/best-youtube-transcript",
-   "pos": 89
+   "key": "spaces|amisima1/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
+   "pos": 86
   },
   {
    "kind": "new",
-   "key": "spaces|KSYJA/Ksyjawan-2.2-REF",
-   "pos": 90
+   "key": "spaces|makes-sense/keyboard",
+   "pos": 88
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-23T18:11:40Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
+ "secs": 0.1,
+ "at_utc": "2026-12-24T17:55:28Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
 }

@@ -2,47 +2,76 @@
  "source": "cisa_kev",
  "cadence": "daily",
  "status": "ok",
- "n": 94,
+ "n": 98,
  "prev_n": 94,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 4,
+ "changes": [
+  {
+   "kind": "kev_added",
+   "key": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "added": "2026-12-23"
+  },
+  {
+   "kind": "kev_added",
+   "key": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "added": "2026-12-23"
+  },
+  {
+   "kind": "kev_added",
+   "key": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "added": "2026-12-23"
+  },
+  {
+   "kind": "kev_added",
+   "key": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "added": "2026-12-23"
+  }
+ ],
  "extra": {
-  "catalog_total": 1863,
-  "catalog_version": "2026.12.22",
-  "date_released": "2026-12-22T17:44:22.387Z",
+  "catalog_total": 1867,
+  "catalog_version": "2026.12.23",
+  "date_released": "2026-12-23T17:48:01.4745Z",
   "window_days": 45,
   "latest": [
+   [
+    "CVE-2026-156442",
+    "Quantum",
+    "2026-12-23"
+   ],
+   [
+    "CVE-2026-156441",
+    "Quantum",
+    "2026-12-23"
+   ],
+   [
+    "CVE-2026-125615",
+    "Six Apart",
+    "2026-12-23"
+   ],
+   [
+    "CVE-2026-144980",
+    "Six Apart",
+    "2026-12-23"
+   ],
    [
     "CVE-2026-138442",
     "ServiceNow",
     "2026-12-22"
-   ],
-   [
-    "CVE-2026-145459",
-    "Apple",
-    "2026-12-22"
-   ],
-   [
-    "CVE-2026-152070",
-    "Acronis",
-    "2026-12-18"
-   ],
-   [
-    "CVE-2026-152079",
-    "Acronis",
-    "2026-12-18"
-   ],
-   [
-    "CVE-2026-146888",
-    "Mitel",
-    "2026-12-18"
    ]
   ]
  },
  "regressed": false,
  "secs": 0.2,
- "at_utc": "2026-12-23T18:11:44Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
+ "at_utc": "2026-12-24T17:55:31Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
 }

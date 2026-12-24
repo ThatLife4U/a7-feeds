@@ -6,18 +6,24 @@
  "prev_n": 122,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "zai-org/GLM-5.4-BF16",
-   "created": "2026-12-01T12:45:26.000Z",
-   "lab": "zai-org"
+   "key": "tencent/Hy4.1-flash-INT4",
+   "created": "2026-12-22T12:28:13.000Z",
+   "lab": "tencent"
   },
   {
    "kind": "new",
-   "key": "zai-org/GLM-5.4",
-   "created": "2026-12-01T12:44:53.000Z",
+   "key": "tencent/Hy4.1-flash",
+   "created": "2026-12-22T12:27:47.000Z",
+   "lab": "tencent"
+  },
+  {
+   "kind": "new",
+   "key": "zai-org/GLM-5.4-FP8",
+   "created": "2026-12-01T12:44:34.000Z",
    "lab": "zai-org"
   }
  ],
@@ -26,6 +32,14 @@
    [
     "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
     "2026-12-22T16:14:25.000Z"
+   ],
+   [
+    "tencent/Hy4.1-flash-INT4",
+    "2026-12-22T12:28:13.000Z"
+   ],
+   [
+    "tencent/Hy4.1-flash",
+    "2026-12-22T12:27:47.000Z"
    ],
    [
     "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
@@ -38,20 +52,12 @@
    [
     "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "2026-12-18T05:31:50.000Z"
-   ],
-   [
-    "tencent/Qwen4-35B-A3B-DSpine2-b8",
-    "2026-12-17T11:44:28.000Z"
-   ],
-   [
-    "allenai/SamudrACE2-CM4",
-    "2026-12-16T19:37:04.000Z"
    ]
   ],
   "errors": []
  },
  "regressed": false,
- "secs": 0.7,
- "at_utc": "2026-12-23T18:11:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
+ "secs": 0.4,
+ "at_utc": "2026-12-24T17:55:30Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
 }

@@ -3,79 +3,38 @@
  "cadence": "daily",
  "status": "ok",
  "n": 176,
- "prev_n": 173,
+ "prev_n": 176,
  "error": null,
  "first_run": false,
- "n_changes": 7,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.36417",
-   "title": "EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents",
-   "published": "2026-12-22",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.36177",
-   "title": "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents",
-   "published": "2026-12-22",
-   "terms": [
-    "self-improving",
-    "self-modifying"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.36225",
-   "title": "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution",
-   "published": "2026-12-22",
+   "key": "2612.38463",
+   "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+   "published": "2026-12-23",
    "terms": [
     "self-evolving"
    ]
   },
   {
    "kind": "new",
-   "key": "2612.36782",
-   "title": "A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents",
-   "published": "2026-12-22",
+   "key": "2612.10785",
+   "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+   "published": "2026-12-07",
    "terms": [
-    "evolutionary search"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.36303",
-   "title": "When Does the Harness Matter for LLM-Driven Discovery?",
-   "published": "2026-12-22",
-   "terms": [
-    "evolutionary search"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.35978",
-   "title": "Borrow Calculus: a Sound Type System for Fine-grained Borrow Checking",
-   "published": "2026-12-21",
-   "terms": [
-    "self-referential"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.35530",
-   "title": "Static Types, Fast Bytecode: Compile-Time Specialisation in a Reference-Counted Virtual Machine",
-   "published": "2026-12-19",
-   "terms": [
-    "self-modifying"
+    "recursive self-improvement",
+    "self-improvement"
    ]
   }
  ],
  "extra": {
   "latest": [
+   [
+    "2612.38463",
+    "2026-12-23",
+    "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries"
+   ],
    [
     "2612.36417",
     "2026-12-22",
@@ -100,18 +59,13 @@
     "2612.36303",
     "2026-12-22",
     "When Does the Harness Matter for LLM-Driven Discovery?"
-   ],
-   [
-    "2612.35488",
-    "2026-12-21",
-    "LLM Agents Can Beat Commercial EDA Tool from Scratch"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 48.3,
- "at_utc": "2026-12-23T18:12:32Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
+ "secs": 45.7,
+ "at_utc": "2026-12-24T17:56:17Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
 }

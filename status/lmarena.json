@@ -2,100 +2,100 @@
  "source": "lmarena",
  "cadence": "daily",
  "status": "ok",
- "n": 425,
- "prev_n": 424,
+ "n": 426,
+ "prev_n": 425,
  "error": null,
  "first_run": false,
- "n_changes": 72,
+ "n_changes": 322,
  "changes": [
   {
+   "kind": "moved",
+   "key": "text|Gemini 3.6 Flash (High)",
+   "from": 28.0,
+   "to": 27.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Muse Spark 1.1",
+   "from": 27.0,
+   "to": 28.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Kimi K3 (Max)",
+   "from": 32.0,
+   "to": 31.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Muse Spark",
+   "from": 31.0,
+   "to": 32.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Qwen3.5-Max-Preview",
+   "from": 35.0,
+   "to": 34.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GPT-5.5 (High)",
+   "from": 34.0,
+   "to": 35.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GLM-5.3-Flash",
+   "from": 37.0,
+   "to": 36.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GLM-5.2 (Max)",
+   "from": 38.0,
+   "to": 37.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Claude Sonnet 5.5 (xHigh)",
+   "from": 36.0,
+   "to": 38.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Claude Sonnet 4.6",
+   "from": 48.0,
+   "to": 47.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Gemini 2.5 Pro",
+   "from": 49.0,
+   "to": 48.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GPT-5.6 Sol (xHigh)",
+   "from": 50.0,
+   "to": 49.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Kimi K3.1 Pro (Max)",
+   "from": 47.0,
+   "to": 50.0
+  },
+  {
    "kind": "new",
-   "key": "agent|Claude Sonnet 5.6 (Max)",
-   "rank": 4
+   "key": "text|Kimi K3.2 Flash (Max)",
+   "rank": 52.0
   },
   {
    "kind": "moved",
-   "key": "agent|Gemini 4 Neon (xHigh)",
-   "from": 4,
-   "to": 5
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Gemini 4 Carbon (High)",
-   "from": 5,
-   "to": 6
-  },
-  {
-   "kind": "moved",
-   "key": "agent|GPT-6.3 Astra (Medium)",
-   "from": 6,
-   "to": 7
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Claude Sonnet 5.5 (Max)",
-   "from": 7,
-   "to": 8
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Claude Opus 5.5 (High)",
-   "from": 8,
-   "to": 9
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Gemini Helium (xHigh)",
-   "from": 9,
-   "to": 10
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Gemini 4 Hydrogen (xHigh)",
-   "from": 10,
-   "to": 11
-  },
-  {
-   "kind": "moved",
-   "key": "agent|GPT-6 Astra (Max)",
-   "from": 11,
-   "to": 12
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Claude Fable 5.1 (Max)",
-   "from": 12,
-   "to": 13
-  },
-  {
-   "kind": "moved",
-   "key": "agent|GPT-6.2 Astra (Max)",
-   "from": 13,
-   "to": 14
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Kimi K3.2 Flash (Max)",
-   "from": 14,
-   "to": 16
-  },
-  {
-   "kind": "moved",
-   "key": "agent|GPT-6.1 Sol (Max)",
-   "from": 16,
-   "to": 17
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Claude Sonnet 5.5 (High)",
-   "from": 17,
-   "to": 18
-  },
-  {
-   "kind": "moved",
-   "key": "agent|Gemini 4 Argon (High)",
-   "from": 18,
-   "to": 19
+   "key": "text|Qwen3.7-Plus",
+   "from": 52.0,
+   "to": 53.0
   }
  ],
  "extra": {
@@ -107,13 +107,13 @@
    ],
    "webdev": [
     "GPT-6.3 Astra (Max)",
-    "Claude Opus 5.5 (Max)",
-    "Claude Fable 5.2 (xHigh)"
+    "Claude Opus 5.6 (High)",
+    "Claude Opus 5.5 (Max)"
    ],
    "vision": [
+    "GPT-6.3 Astra (Max)",
     "Claude Fable 5 (High)",
-    "Claude Fable 5.1 (Max)",
-    "Claude Opus 5.5 (High)"
+    "Claude Fable 5.1 (Max)"
    ],
    "search": [
     "Amazon-Web-Search-Agent",
@@ -128,7 +128,7 @@
   }
  },
  "regressed": false,
- "secs": 0.6,
- "at_utc": "2026-12-23T18:11:06Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
+ "secs": 0.5,
+ "at_utc": "2026-12-24T17:55:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
 }

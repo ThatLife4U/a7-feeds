@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 160,
- "prev_n": 157,
+ "n": 158,
+ "prev_n": 160,
  "error": null,
  "first_run": false,
  "n_changes": 42,
  "changes": [
   {
    "kind": "new",
-   "key": "br1-pist/Nemotron-3.5-Bolt-74B-AgentCoder",
-   "created": "2026-12-23T17:46:11.000Z"
+   "key": "mokou7891/Qwen4-35B-A3B-Agentic387-Heretic-PolyStrata-GGUF",
+   "created": "2026-12-24T15:47:46.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_4b-micro_v2_4b_reasoning-43ae286c77a0",
-   "created": "2026-12-23T17:42:21.000Z"
+   "key": "AquaLaboratoryCorp/ornith-9b-fm-cfg-agentic",
+   "created": "2026-12-24T15:44:51.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step975",
-   "created": "2026-12-23T16:11:15.000Z"
+   "key": "AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA",
+   "created": "2026-12-24T15:20:36.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_4b-macro_grpo_4b_reasoning-dd717b8f0ef8",
-   "created": "2026-12-23T16:06:21.000Z"
+   "key": "doctiling/doctiling-gemma-4-e4b-kb-agent-lora",
+   "created": "2026-12-24T14:54:26.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_4b-macro_plus_micro_v2_4b_reasoning-0f4d4ac27917",
-   "created": "2026-12-23T15:51:47.000Z"
+   "key": "alexanderyw/DFM-mimir-v1.8-agent-tools-v1",
+   "created": "2026-12-24T14:37:05.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step910",
-   "created": "2026-12-23T15:00:35.000Z"
+   "key": "Sulphate00/terminal-agent-v2-4b-gguf",
+   "created": "2026-12-24T14:03:50.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step845",
-   "created": "2026-12-23T14:59:58.000Z"
+   "key": "nilesh-2003/agents-course-final-assignment",
+   "created": "2026-12-24T13:38:40.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step780",
-   "created": "2026-12-23T14:56:05.000Z"
+   "key": "ggufvault/AgentCPM-Explore-i1-GGUF",
+   "created": "2026-12-24T13:17:50.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step715",
-   "created": "2026-12-23T14:55:10.000Z"
+   "key": "ggufvault/AgentCPM-Explore-GGUF",
+   "created": "2026-12-24T13:03:04.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step650",
-   "created": "2026-12-23T14:54:20.000Z"
+   "key": "webmp3/Sakura-Agent-Venus-125BA6B-GGUF",
+   "created": "2026-12-24T12:06:12.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step585",
-   "created": "2026-12-23T14:53:30.000Z"
+   "key": "mangaba-ai/Mangaba-Agente-Zero-595M",
+   "created": "2026-12-24T11:04:02.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step520",
-   "created": "2026-12-23T14:52:38.000Z"
+   "key": "AgentMaker/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "created": "2026-12-24T08:54:22.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step455",
-   "created": "2026-12-23T14:51:38.000Z"
+   "key": "hakkychooo/hermes-agent-abliterated",
+   "created": "2026-12-24T08:13:37.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step390",
-   "created": "2026-12-23T14:50:40.000Z"
+   "key": "g1c2/Qwen3-8B-Abliterated-Agent-GGUF",
+   "created": "2026-12-24T07:39:30.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeSpecV2-Argmax-lr1e-6-step325",
-   "created": "2026-12-23T14:49:49.000Z"
+   "key": "RXieT/Qwen4-35B-A3B-Agentic387-Spellbreak-NInfer",
+   "created": "2026-12-24T06:57:22.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-23T18:11:40Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
+ "secs": 0.1,
+ "at_utc": "2026-12-24T17:55:28Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
 }

@@ -3,109 +3,104 @@
  "cadence": "daily",
  "status": "ok",
  "n": 489,
- "prev_n": 487,
+ "prev_n": 489,
  "error": null,
  "first_run": false,
- "n_changes": 22,
+ "n_changes": 14,
  "changes": [
   {
    "kind": "new",
-   "key": "anthropic/claude-opus-5.6:batch",
-   "price": "0.000002/0.00001"
-  },
-  {
-   "kind": "new",
-   "key": "anthropic/claude-sonnet-5.6:batch",
-   "price": "0.000001/0.000005"
-  },
-  {
-   "kind": "price_change",
-   "key": "juice/juice-1",
-   "from": "0.0000032/0.0000176",
-   "to": "0.000004/0.000022"
-  },
-  {
-   "kind": "new",
-   "key": "scaledown/toolcall-fast",
-   "price": "0.00000004/0"
-  },
-  {
-   "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash-1214",
-   "from": "0.00000015/0.0000006",
-   "to": "0.00000002/0.0000001"
+   "key": "tencent/hy4.1-flash",
+   "price": "0.000000035/0.0000001405"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1214:batch",
-   "from": "0.000000045/0.000000134",
-   "to": "0.000000024/0.000000088"
-  },
-  {
-   "kind": "new",
-   "key": "google/gemini-nano-banana-3:batch",
-   "price": "0.00000075/0.00000375"
+   "from": "0.000000024/0.000000088",
+   "to": "0.000000025/0.00000015"
   },
   {
    "kind": "price_change",
-   "key": "amazon/ergo-1.0:batch",
-   "from": "0.000000467/0.000001412",
-   "to": "0.000000485/0.000001466"
-  },
-  {
-   "kind": "price_change",
-   "key": "~moonshotai/kimi-pro-latest",
-   "from": "0.0000002298/0.000008991",
-   "to": "0.0000003/0.000008"
+   "key": "deepseek/deepseek-v4.1-flash-1214:tee",
+   "from": "0.00000055/0.0000014",
+   "to": "0.00000021/0.0000011"
   },
   {
    "kind": "price_change",
    "key": "thinkingmachines/inkling-2-mini",
-   "from": "0.00000002475/0.000000099",
-   "to": "0.00000006/0.00000024"
+   "from": "0.00000006/0.00000024",
+   "to": "0.00000002475/0.000000099"
   },
   {
    "kind": "price_change",
-   "key": "moonshotai/kimi-k3.1-pro",
-   "from": "0.0000002298/0.000008991",
-   "to": "0.0000003/0.000008"
+   "key": "tencent/hy4-flash",
+   "from": "0.00000007/0.000000281",
+   "to": "0.000000035/0.0000001405"
   },
   {
    "kind": "price_change",
-   "key": "~deepseek/deepseek-flash-latest",
-   "from": "0.00000015/0.0000006",
-   "to": "0.00000002/0.0000001"
+   "key": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "from": "0.0000003/0.0000012",
+   "to": "0.00000021/0.0000011"
   },
   {
    "kind": "price_change",
-   "key": "~z-ai/glm-flash-latest",
-   "from": "0.00000011/0.0000006",
-   "to": "0.000000075/0.00000025"
+   "key": "~deepseek/deepseek-flash-latest:tee",
+   "from": "0.00000055/0.0000014",
+   "to": "0.00000021/0.0000011"
   },
   {
    "kind": "price_change",
-   "key": "z-ai/glm-5.3-flash",
-   "from": "0.00000011/0.0000006",
-   "to": "0.000000075/0.00000025"
+   "key": "moonshotai/kimi-k3:tee",
+   "from": "0.00000185/0.0000095",
+   "to": "0.0000023/0.000012"
   },
   {
    "kind": "price_change",
-   "key": "openai/gpt-5.6-sol",
-   "from": "0.000005/0.00003",
-   "to": "0.0000055/0.000033"
+   "key": "~moonshotai/kimi-latest:tee",
+   "from": "0.00000185/0.0000095",
+   "to": "0.0000023/0.000012"
+  },
+  {
+   "kind": "price_change",
+   "key": "deepseek/deepseek-v4-pro",
+   "from": "0.00000078599/0.0000015652",
+   "to": "0.00000087894/0.0000015146"
+  },
+  {
+   "kind": "price_change",
+   "key": "z-ai/glm-5.1",
+   "from": "0.00000125/0.000004",
+   "to": "0.000000966/0.000003036"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3.5-35b-a3b",
+   "from": "0.00000015/0.000001",
+   "to": "0.00000014/0.000001"
+  },
+  {
+   "kind": "price_change",
+   "key": "meta-llama/llama-3.1-8b-instruct",
+   "from": "0.00000005/0.00000008",
+   "to": "0.00000002/0.00000004"
+  },
+  {
+   "kind": "dropped",
+   "key": "thinkingmachines/inkling-small"
   }
  ],
  "extra": {
   "newest": [
+   "tencent/hy4.1-flash",
    "openai/gpt-6.2-cyber",
    "anthropic/claude-opus-5.6",
    "anthropic/claude-opus-5.6:batch",
-   "anthropic/claude-sonnet-5.6",
-   "anthropic/claude-sonnet-5.6:batch"
+   "anthropic/claude-sonnet-5.6"
   ]
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-23T18:11:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51403319806"
+ "at_utc": "2026-12-24T17:55:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
 }
