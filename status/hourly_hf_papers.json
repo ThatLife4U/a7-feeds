@@ -6,55 +6,20 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 8,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.37874",
-   "title": "Neural Cellular Automata for Combinatorial Optimization"
-  },
-  {
-   "kind": "new",
-   "key": "2612.35372",
-   "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild"
-  },
-  {
-   "kind": "new",
-   "key": "2612.28568",
-   "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026"
-  },
-  {
-   "kind": "new",
-   "key": "2612.38888",
-   "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training"
-  },
-  {
-   "kind": "new",
-   "key": "2612.36801",
-   "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems"
-  },
-  {
-   "kind": "new",
-   "key": "2612.23287",
-   "title": "Meta-Learning Adaptations for Pretrained Language Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37769",
-   "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39004",
-   "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions"
+   "key": "2612.39608",
+   "title": "Polyphase Looped Language Models"
   }
  ],
  "extra": {
-  "n_new": 8,
-  "rolling_72h": 201
+  "n_new": 1,
+  "rolling_72h": 202
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T17:09:06Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51631403571"
+ "at_utc": "2026-12-24T22:41:18Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51680089997"
 }

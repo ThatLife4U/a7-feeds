@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-24 09:09:01 PT",
-  "fetched_at_utc": "2026-12-24T17:09:01Z",
+  "fetched_at_pt": "2026-12-24 14:41:13 PT",
+  "fetched_at_utc": "2026-12-24T22:41:13Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -138,16 +138,6 @@
         "upvotes": 62
       },
       {
-        "id": "2612.37697",
-        "title": "VoxWM: A Self-Evolving Voxel World Model",
-        "url": "https://huggingface.co/papers/2612.37697",
-        "score": 2.25,
-        "terms": [
-          "self_improvement:self-evolv"
-        ],
-        "upvotes": 5
-      },
-      {
         "id": "2605.10764",
         "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
         "url": "https://huggingface.co/papers/2605.10764",
@@ -189,7 +179,7 @@
         "url": "https://huggingface.co/papers/2612.20083",
         "score": 0.0,
         "terms": [],
-        "upvotes": 6
+        "upvotes": 7
       },
       {
         "id": "2612.23287",
@@ -197,7 +187,7 @@
         "url": "https://huggingface.co/papers/2612.23287",
         "score": 0.0,
         "terms": [],
-        "upvotes": 1
+        "upvotes": 2
       },
       {
         "id": "2612.23584",
@@ -214,6 +204,14 @@
         "score": 0.0,
         "terms": [],
         "upvotes": 2
+      },
+      {
+        "id": "2612.29884",
+        "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+        "url": "https://huggingface.co/papers/2612.29884",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 3
       }
     ],
     "github_trending": [
@@ -221,11 +219,11 @@
         "id": "vunokfertoas/codex-jailbreak",
         "title": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
         "url": "https://github.com/vunokfertoas/codex-jailbreak",
-        "score": 5.957,
+        "score": 5.958,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1547
+        "stars": 1554
       },
       {
         "id": "Sudhendra/pretrain-index",
@@ -235,37 +233,37 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1793
+        "stars": 1795
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.946,
+        "score": 3.947,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1427
+        "stars": 1435
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.073,
+        "score": 2.075,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3783
+        "stars": 3818
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.91,
+        "score": 1.911,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1079
+        "stars": 1085
       },
       {
         "id": "Taichu-AI/ZDTaichu5.1-4B",
@@ -275,7 +273,7 @@
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "stars": 2522
+        "stars": 2518
       },
       {
         "id": "21ar/open-ui",
@@ -283,7 +281,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 4092
+        "stars": 4204
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -291,15 +289,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1573
-      },
-      {
-        "id": "ABurakk/paywall-expert",
-        "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-        "url": "https://github.com/ABurakk/paywall-expert",
-        "score": 0.0,
-        "terms": [],
-        "stars": 762
+        "stars": 1575
       },
       {
         "id": "LEXUGE/robotic",
@@ -307,7 +297,15 @@
         "url": "https://github.com/LEXUGE/robotic",
         "score": 0.0,
         "terms": [],
-        "stars": 878
+        "stars": 880
+      },
+      {
+        "id": "PycKamil/skyfall",
+        "title": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+        "url": "https://github.com/PycKamil/skyfall",
+        "score": 0.0,
+        "terms": [],
+        "stars": 2633
       }
     ]
   },

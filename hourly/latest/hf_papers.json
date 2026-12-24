@@ -1,11 +1,19 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-24 09:09:00 PT",
-  "fetched_at_utc": "2026-12-24T17:09:00Z",
+  "fetched_at_pt": "2026-12-24 14:41:12 PT",
+  "fetched_at_utc": "2026-12-24T22:41:12Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
+    {
+      "id": "2612.39608",
+      "title": "Polyphase Looped Language Models",
+      "published_at": "2026-12-22T19:00:00.000Z",
+      "upvotes": 6,
+      "submitted_by": "Zekun",
+      "url": "https://huggingface.co/papers/2612.39608"
+    },
     {
       "id": "2612.37874",
       "title": "Neural Cellular Automata for Combinatorial Optimization",
@@ -34,7 +42,7 @@
       "id": "2612.38888",
       "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 14,
+      "upvotes": 17,
       "submitted_by": "tdemin16",
       "url": "https://huggingface.co/papers/2612.38888"
     },
@@ -50,7 +58,7 @@
       "id": "2612.23287",
       "title": "Meta-Learning Adaptations for Pretrained Language Models",
       "published_at": "2026-12-13T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "maaz1n",
       "url": "https://huggingface.co/papers/2612.23287"
     },
@@ -58,7 +66,7 @@
       "id": "2612.37769",
       "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 0,
+      "upvotes": 1,
       "submitted_by": "andreyshelopugin",
       "url": "https://huggingface.co/papers/2612.37769"
     },
@@ -66,7 +74,7 @@
       "id": "2612.39004",
       "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 0,
+      "upvotes": 1,
       "submitted_by": "hichamelkaissi",
       "url": "https://huggingface.co/papers/2612.39004"
     },
@@ -90,7 +98,7 @@
       "id": "2612.39766",
       "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 134,
+      "upvotes": 192,
       "submitted_by": "AgPerry",
       "url": "https://huggingface.co/papers/2612.39766"
     },
@@ -114,7 +122,7 @@
       "id": "2612.34004",
       "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 34,
+      "upvotes": 35,
       "submitted_by": "Roy0702",
       "url": "https://huggingface.co/papers/2612.34004"
     },
@@ -162,7 +170,7 @@
       "id": "2612.38570",
       "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 12,
+      "upvotes": 13,
       "submitted_by": "shjj",
       "url": "https://huggingface.co/papers/2612.38570"
     },
@@ -170,7 +178,7 @@
       "id": "2612.37079",
       "title": "Parallelizing Flows for One-Pass Action Generation",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 91,
+      "upvotes": 92,
       "submitted_by": "Kerwin0001",
       "url": "https://huggingface.co/papers/2612.37079"
     },
@@ -186,7 +194,7 @@
       "id": "2612.39464",
       "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "yscript",
       "url": "https://huggingface.co/papers/2612.39464"
     },
@@ -194,7 +202,7 @@
       "id": "2612.38455",
       "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 19,
+      "upvotes": 20,
       "submitted_by": "lhmd",
       "url": "https://huggingface.co/papers/2612.38455"
     },
@@ -218,7 +226,7 @@
       "id": "2612.39625",
       "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 51,
+      "upvotes": 53,
       "submitted_by": "KID-22",
       "url": "https://huggingface.co/papers/2612.39625"
     },
@@ -242,7 +250,7 @@
       "id": "2612.36232",
       "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 23,
+      "upvotes": 25,
       "submitted_by": "nomadlx",
       "url": "https://huggingface.co/papers/2612.36232"
     },
@@ -250,7 +258,7 @@
       "id": "2612.38896",
       "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 7,
+      "upvotes": 9,
       "submitted_by": "Tim-Xu",
       "url": "https://huggingface.co/papers/2612.38896"
     },
@@ -282,7 +290,7 @@
       "id": "2612.37536",
       "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 120,
+      "upvotes": 171,
       "submitted_by": "ranhaoli",
       "url": "https://huggingface.co/papers/2612.37536"
     },
@@ -298,7 +306,7 @@
       "id": "2612.34691",
       "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 29,
+      "upvotes": 31,
       "submitted_by": "shuqi",
       "url": "https://huggingface.co/papers/2612.34691"
     },
@@ -306,7 +314,7 @@
       "id": "2612.38500",
       "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 16,
       "submitted_by": "Harland",
       "url": "https://huggingface.co/papers/2612.38500"
     },
@@ -314,7 +322,7 @@
       "id": "2612.20083",
       "title": "Understanding Active Perception in MLLM-Based Robot Policies",
       "published_at": "2026-12-11T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 7,
       "submitted_by": "sohyunan",
       "url": "https://huggingface.co/papers/2612.20083"
     },
@@ -322,7 +330,7 @@
       "id": "2612.32469",
       "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "smilani",
       "url": "https://huggingface.co/papers/2612.32469"
     },
@@ -354,7 +362,7 @@
       "id": "2612.30987",
       "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
       "published_at": "2026-12-17T19:00:00.000Z",
-      "upvotes": 19,
+      "upvotes": 20,
       "submitted_by": "ANUHW",
       "url": "https://huggingface.co/papers/2612.30987"
     },
@@ -397,14 +405,6 @@
       "upvotes": 0,
       "submitted_by": "lngel",
       "url": "https://huggingface.co/papers/2612.32866"
-    },
-    {
-      "id": "2612.37697",
-      "title": "VoxWM: A Self-Evolving Voxel World Model",
-      "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 5,
-      "submitted_by": "MengmaoReine",
-      "url": "https://huggingface.co/papers/2612.37697"
     }
   ],
   "error": null,

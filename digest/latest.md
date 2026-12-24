@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-24T19:12:16Z
+# a7-feeds digest 2026-12-24T22:41:18Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 3 | 2026-12-24T17:55:30Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-24T17:55:28Z |
 | hn | 6h | ok | 29 | 38 | 5 | 2026-12-24T14:05:21Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-24T17:09:06Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-24T17:09:06Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 8 | 2026-12-24T17:09:06Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T17:09:06Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-24T22:41:18Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-24T22:41:18Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 1 | 2026-12-24T22:41:18Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T22:41:18Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-24T14:05:23Z |
 | lmarena | daily | ok | 426 | 425 | 322 | 2026-12-24T17:55:00Z |
 | lmarena_extra | daily | ok | 609 | 604 | 300 | 2026-12-24T17:55:31Z |
@@ -79,14 +79,9 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51034514", "points": 32, "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures"}
 - {"kind": "new", "key": "51033881", "points": 22, "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race"}
 ### hourly_github_trending
-- {"kind": "new", "key": "Sujalx77/Rustyrar", "title": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2"}
-- {"kind": "new", "key": "ABurakk/paywall-expert", "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."}
+- {"kind": "new", "key": "adaptyteam/paywall-expert", "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.37874", "title": "Neural Cellular Automata for Combinatorial Optimization"}
-- {"kind": "new", "key": "2612.35372", "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild"}
-- {"kind": "new", "key": "2612.28568", "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026"}
-- {"kind": "new", "key": "2612.38888", "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training"}
-- {"kind": "new", "key": "2612.36801", "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems"}
+- {"kind": "new", "key": "2612.39608", "title": "Polyphase Looped Language Models"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee

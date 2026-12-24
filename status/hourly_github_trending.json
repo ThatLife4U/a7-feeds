@@ -6,25 +6,20 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "Sujalx77/Rustyrar",
-   "title": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2"
-  },
-  {
-   "kind": "new",
-   "key": "ABurakk/paywall-expert",
+   "key": "adaptyteam/paywall-expert",
    "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 49
+  "n_new": 1,
+  "rolling_72h": 50
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T17:09:06Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51631403571"
+ "at_utc": "2026-12-24T22:41:18Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51680089997"
 }
