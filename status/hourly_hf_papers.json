@@ -6,30 +6,45 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 6,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.35528",
-   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
+   "key": "2607.27465",
+   "title": "Efficient Ensemble Attack for Semantic Segmentation"
   },
   {
    "kind": "new",
-   "key": "2612.23584",
-   "title": "A Gated MLP Is a Mixture of Rank-1 Experts"
+   "key": "2612.35112",
+   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement"
   },
   {
    "kind": "new",
-   "key": "2612.32866",
-   "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused "
+   "key": "2605.10764",
+   "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"
+  },
+  {
+   "kind": "new",
+   "key": "2612.30987",
+   "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
+  },
+  {
+   "kind": "new",
+   "key": "2612.15424",
+   "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.37124",
+   "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 192
+  "n_new": 6,
+  "rolling_72h": 183
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-23T21:52:38Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51446732587"
+ "at_utc": "2026-12-24T02:21:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51490607033"
 }

@@ -3,106 +3,94 @@
   "top": {
     "arxiv": [
       {
-        "id": "2612.37610v1",
-        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-        "url": "http://arxiv.org/abs/2612.37610v1",
-        "score": 4.0,
-        "terms": [
-          "agent_evals:benchmark",
-          "harness:harness"
-        ],
-        "published": "2026-12-22T18:05:51Z"
-      },
-      {
-        "id": "2612.37611v1",
-        "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
-        "url": "http://arxiv.org/abs/2612.37611v1",
-        "score": 3.5,
-        "terms": [
-          "agent_evals:benchmark",
-          "time_horizon:long-horizon"
-        ],
-        "published": "2026-12-22T18:06:18Z"
-      },
-      {
-        "id": "2612.37570v1",
-        "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
-        "url": "http://arxiv.org/abs/2612.37570v1",
-        "score": 2.5,
-        "terms": [
-          "time_horizon:long-horizon"
-        ],
-        "published": "2026-12-22T17:42:52Z"
-      },
-      {
-        "id": "2612.37600v1",
-        "title": "Inference Privacy Norms for Multi-Agent Coordination",
-        "url": "http://arxiv.org/abs/2612.37600v1",
-        "score": 2.5,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "published": "2026-12-22T17:58:14Z"
-      },
-      {
-        "id": "2612.37607v1",
-        "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
-        "url": "http://arxiv.org/abs/2612.37607v1",
-        "score": 2.5,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "published": "2026-12-22T18:01:23Z"
-      },
-      {
-        "id": "2612.37618v1",
-        "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
-        "url": "http://arxiv.org/abs/2612.37618v1",
-        "score": 2.5,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "published": "2026-12-22T18:08:57Z"
-      },
-      {
-        "id": "2612.37547v1",
-        "title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
-        "url": "http://arxiv.org/abs/2612.37547v1",
+        "id": "2612.38195v1",
+        "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+        "url": "http://arxiv.org/abs/2612.38195v1",
         "score": 2.0,
         "terms": [
           "memory:retrieval"
         ],
-        "published": "2026-12-22T17:32:51Z"
+        "published": "2026-12-23T02:38:59Z"
       },
       {
-        "id": "2612.37697v1",
-        "title": "VoxWM: A Self-Evolving Voxel World Model",
-        "url": "http://arxiv.org/abs/2612.37697v1",
+        "id": "2612.38230v1",
+        "title": "Testing High-Dimensional Forecasts against Autoregressive Benchmarks",
+        "url": "http://arxiv.org/abs/2612.38230v1",
         "score": 2.0,
         "terms": [
-          "self_improvement:self-evolv"
+          "agent_evals:benchmark"
         ],
-        "published": "2026-12-22T18:44:22Z"
+        "published": "2026-12-23T03:17:59Z"
       },
       {
-        "id": "2612.37544v1",
-        "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
-        "url": "http://arxiv.org/abs/2612.37544v1",
-        "score": 1.667,
+        "id": "2612.38219v1",
+        "title": "Agentic Sandboxes in the Wild: Workloads, Resource Use, and Failures",
+        "url": "http://arxiv.org/abs/2612.38219v1",
+        "score": 1.0,
         "terms": [
-          "time_horizon:long horizon"
+          "harness:sandbox"
         ],
-        "published": "2026-12-22T17:32:13Z"
+        "published": "2026-12-23T03:06:32Z"
       },
       {
-        "id": "2612.37646v1",
-        "title": "Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors",
-        "url": "http://arxiv.org/abs/2612.37646v1",
-        "score": 1.333,
+        "id": "2612.38306v1",
+        "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+        "url": "http://arxiv.org/abs/2612.38306v1",
+        "score": 1.0,
+        "terms": [
+          "harness:coding agent"
+        ],
+        "published": "2026-12-23T04:36:09Z"
+      },
+      {
+        "id": "2612.38225v1",
+        "title": "Capabilities of Gemini 4 in Medicine",
+        "url": "http://arxiv.org/abs/2612.38225v1",
+        "score": 0.667,
         "terms": [
           "memory:retrieval"
         ],
-        "published": "2026-12-22T18:19:52Z"
+        "published": "2026-12-23T03:13:58Z"
+      },
+      {
+        "id": "2612.38168v1",
+        "title": "Diversity-Preserving RLVR via Information Projection",
+        "url": "http://arxiv.org/abs/2612.38168v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-23T02:08:22Z"
+      },
+      {
+        "id": "2612.38170v1",
+        "title": "GeoCLNO: Geometry-Conditioned Complex-Linear Neural Operator for Surface Current Prediction Toward RCS Analysis of 3-D PEC Targets",
+        "url": "http://arxiv.org/abs/2612.38170v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-23T02:12:33Z"
+      },
+      {
+        "id": "2612.38171v1",
+        "title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
+        "url": "http://arxiv.org/abs/2612.38171v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-23T02:14:54Z"
+      },
+      {
+        "id": "2612.38175v1",
+        "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference",
+        "url": "http://arxiv.org/abs/2612.38175v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-23T02:17:51Z"
+      },
+      {
+        "id": "2612.38178v1",
+        "title": "Stochastic Bandit Convex Optimization with Blocking Constraints",
+        "url": "http://arxiv.org/abs/2612.38178v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-23T02:23:50Z"
       }
     ],
     "hf_papers": [
@@ -138,24 +126,14 @@
         "upvotes": 10
       },
       {
-        "id": "2612.35514",
-        "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-        "url": "https://huggingface.co/papers/2612.35514",
-        "score": 3.5,
+        "id": "2612.35112",
+        "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+        "url": "https://huggingface.co/papers/2612.35112",
+        "score": 4.4,
         "terms": [
-          "self_improvement:self-improv"
+          "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 76
-      },
-      {
-        "id": "2612.35593",
-        "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-        "url": "https://huggingface.co/papers/2612.35593",
-        "score": 3.167,
-        "terms": [
-          "tool_use:computer use"
-        ],
-        "upvotes": 84
+        "upvotes": 8
       },
       {
         "id": "2612.37697",
@@ -168,6 +146,16 @@
         "upvotes": 4
       },
       {
+        "id": "2605.10764",
+        "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+        "url": "https://huggingface.co/papers/2605.10764",
+        "score": 2.05,
+        "terms": [
+          "mcp_security:jailbreak"
+        ],
+        "upvotes": 1
+      },
+      {
         "id": "2612.37736",
         "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
         "url": "https://huggingface.co/papers/2612.37736",
@@ -178,28 +166,30 @@
         "upvotes": 3
       },
       {
+        "id": "2612.37124",
+        "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+        "url": "https://huggingface.co/papers/2612.37124",
+        "score": 1.383,
+        "terms": [
+          "memory:retrieval"
+        ],
+        "upvotes": 1
+      },
+      {
+        "id": "2607.27465",
+        "title": "Efficient Ensemble Attack for Semantic Segmentation",
+        "url": "https://huggingface.co/papers/2607.27465",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 0
+      },
+      {
         "id": "2612.10888",
         "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
         "url": "https://huggingface.co/papers/2612.10888",
         "score": 0.0,
         "terms": [],
-        "upvotes": 17
-      },
-      {
-        "id": "2612.16076",
-        "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
-        "url": "https://huggingface.co/papers/2612.16076",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 15
-      },
-      {
-        "id": "2612.18237",
-        "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
-        "url": "https://huggingface.co/papers/2612.18237",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 1
+        "upvotes": 18
       }
     ],
     "github_trending": [
@@ -207,11 +197,11 @@
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.974,
+        "score": 3.975,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1767
+        "stars": 1774
       },
       {
         "id": "web-casa/divemakeup",
@@ -221,37 +211,47 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1388
+        "stars": 1394
+      },
+      {
+        "id": "JoasASantos/artex-arsenal-kit",
+        "title": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+        "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+        "score": 2.853,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 698
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.061,
+        "score": 2.064,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3450
-      },
-      {
-        "id": "xzx34/PaperDraw",
-        "title": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-        "url": "https://github.com/xzx34/PaperDraw",
-        "score": 1.917,
-        "terms": [
-          "harness:harness"
-        ],
-        "stars": 1137
+        "stars": 3525
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.896,
+        "score": 1.898,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 971
+        "stars": 987
+      },
+      {
+        "id": "Taichu-AI/ZDTaichu5.1-4B",
+        "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+        "score": 1.7,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "stars": 772
       },
       {
         "id": "21ar/open-ui",
@@ -259,7 +259,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 3540
+        "stars": 3661
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -267,15 +267,15 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1558
+        "stars": 1560
       },
       {
-        "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-        "title": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-        "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+        "id": "LEXUGE/robotic",
+        "title": "Block known Anthropic source networks",
+        "url": "https://github.com/LEXUGE/robotic",
         "score": 0.0,
         "terms": [],
-        "stars": 3518
+        "stars": 875
       },
       {
         "id": "PycKamil/skyfall",
@@ -283,15 +283,7 @@
         "url": "https://github.com/PycKamil/skyfall",
         "score": 0.0,
         "terms": [],
-        "stars": 1736
-      },
-      {
-        "id": "RitOnchain/opentick",
-        "title": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-        "url": "https://github.com/RitOnchain/opentick",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1452
+        "stars": 1983
       }
     ]
   },
@@ -301,8 +293,8 @@
     "github_trending": 25
   },
   "n_nonzero": {
-    "arxiv": 12,
-    "hf_papers": 7,
-    "github_trending": 5
+    "arxiv": 5,
+    "hf_papers": 8,
+    "github_trending": 6
   }
 }

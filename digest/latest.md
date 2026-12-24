@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-23T23:12:01Z
+# a7-feeds digest 2026-12-24T02:21:24Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-23T18:11:43Z |
 | hf_trending | daily | ok | 90 | 90 | 15 | 2026-12-23T18:11:40Z |
 | hn | 6h | ok | 36 | 40 | 22 | 2026-12-23T23:11:59Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-23T21:52:38Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-23T21:52:38Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 3 | 2026-12-23T21:52:38Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-23T21:52:38Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-24T02:21:24Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 6 | 2026-12-24T02:21:24Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 6 | 2026-12-24T02:21:24Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T02:21:24Z |
 | lab_blogs | 6h | ok | 75 | 75 | 1 | 2026-12-23T23:12:01Z |
 | lmarena | daily | ok | 425 | 424 | 72 | 2026-12-23T18:11:06Z |
 | lmarena_extra | daily | ok | 604 | 600 | 263 | 2026-12-23T18:11:44Z |
@@ -72,10 +72,24 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51023153", "points": 285, "title": "Air Force shoots down probable drone suspected of violating Finnish airspace"}
 - {"kind": "new", "key": "51027707", "points": 265, "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"}
 - {"kind": "new", "key": "51025030", "points": 233, "title": "Tell HN: Anthropic doesn't need you forever"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.38306v1", "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"}
+- {"kind": "new", "key": "2612.38297v1", "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization"}
+- {"kind": "new", "key": "2612.38295v1", "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings"}
+- {"kind": "new", "key": "2612.38293v1", "title": "Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids"}
+- {"kind": "new", "key": "2612.38286v1", "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers"}
+### hourly_github_trending
+- {"kind": "new", "key": "shellus/phonelink", "title": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC."}
+- {"kind": "new", "key": "southforemancrack/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
+- {"kind": "new", "key": "JoasASantos/artex-arsenal-kit", "title": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind"}
+- {"kind": "new", "key": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1", "title": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR"}
+- {"kind": "new", "key": "jd-opensource/AnyDive", "title": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robo"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.35528", "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"}
-- {"kind": "new", "key": "2612.23584", "title": "A Gated MLP Is a Mixture of Rank-1 Experts"}
-- {"kind": "new", "key": "2612.32866", "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused "}
+- {"kind": "new", "key": "2607.27465", "title": "Efficient Ensemble Attack for Semantic Segmentation"}
+- {"kind": "new", "key": "2612.35112", "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement"}
+- {"kind": "new", "key": "2605.10764", "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"}
+- {"kind": "new", "key": "2612.30987", "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"}
+- {"kind": "new", "key": "2612.15424", "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents"}
 ### lab_blogs
 - {"kind": "new", "key": "https://openai.com/index/animating-worlds", "title": "Animating worlds", "lab": "openai"}
 ### lmarena

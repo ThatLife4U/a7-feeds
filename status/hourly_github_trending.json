@@ -6,14 +6,45 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 6,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "shellus/phonelink",
+   "title": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC."
+  },
+  {
+   "kind": "new",
+   "key": "southforemancrack/Lossless-Scaling-Desktop",
+   "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
+  },
+  {
+   "kind": "new",
+   "key": "JoasASantos/artex-arsenal-kit",
+   "title": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind"
+  },
+  {
+   "kind": "new",
+   "key": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+   "title": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR"
+  },
+  {
+   "kind": "new",
+   "key": "jd-opensource/AnyDive",
+   "title": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robo"
+  },
+  {
+   "kind": "new",
+   "key": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "title": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 42
+  "n_new": 6,
+  "rolling_72h": 45
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-23T21:52:38Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51446732587"
+ "at_utc": "2026-12-24T02:21:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51490607033"
 }

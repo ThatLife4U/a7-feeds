@@ -6,14 +6,65 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 40,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.38306v1",
+   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38297v1",
+   "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38295v1",
+   "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38293v1",
+   "title": "Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38286v1",
+   "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38277v1",
+   "title": "LCRNet: Localized Covariance Representation Learning for EEG Decoding"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38273v1",
+   "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38272v1",
+   "title": "Where Should a Financial Language Model Spend Its Compute?"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38268v1",
+   "title": "Edit-Path Cache Repair for Long-Context Editing"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38261v1",
+   "title": "Mismatch Reveals Reliability: Robust Multi-View Learning against Test-Time View Noise"
+  }
+ ],
  "extra": {
-  "n_new": 0,
+  "n_new": 40,
   "rolling_72h": 200
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-23T21:52:38Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51446732587"
+ "at_utc": "2026-12-24T02:21:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51490607033"
 }
