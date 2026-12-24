@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-24T17:09:06Z
+# a7-feeds digest 2026-12-24T17:37:21Z
 
 Sources ok: 26/27
 
