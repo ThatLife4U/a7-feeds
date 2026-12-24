@@ -3,147 +3,122 @@
   "top": {
     "arxiv": [
       {
-        "id": "2612.38195v1",
-        "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
-        "url": "http://arxiv.org/abs/2612.38195v1",
-        "score": 2.0,
+        "id": "2612.39739v1",
+        "title": "The Harness: One Agent Harness for Anything that Acts",
+        "url": "http://arxiv.org/abs/2612.39739v1",
+        "score": 4.0,
+        "terms": [
+          "harness:harness"
+        ],
+        "published": "2026-12-23T18:52:51Z"
+      },
+      {
+        "id": "2612.39682v1",
+        "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+        "url": "http://arxiv.org/abs/2612.39682v1",
+        "score": 2.667,
         "terms": [
           "memory:retrieval"
         ],
-        "published": "2026-12-23T02:38:59Z"
+        "published": "2026-12-23T18:28:40Z"
       },
       {
-        "id": "2612.38230v1",
-        "title": "Testing High-Dimensional Forecasts against Autoregressive Benchmarks",
-        "url": "http://arxiv.org/abs/2612.38230v1",
+        "id": "2612.39727v1",
+        "title": "A harness for evaluating coding agents that build surrogate models",
+        "url": "http://arxiv.org/abs/2612.39727v1",
+        "score": 2.0,
+        "terms": [
+          "harness:harness"
+        ],
+        "published": "2026-12-23T18:47:43Z"
+      },
+      {
+        "id": "2612.39754v1",
+        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+        "url": "http://arxiv.org/abs/2612.39754v1",
         "score": 2.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-23T03:17:59Z"
+        "published": "2026-12-23T18:58:02Z"
       },
       {
-        "id": "2612.38219v1",
-        "title": "Agentic Sandboxes in the Wild: Workloads, Resource Use, and Failures",
-        "url": "http://arxiv.org/abs/2612.38219v1",
+        "id": "2612.39676v1",
+        "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+        "url": "http://arxiv.org/abs/2612.39676v1",
+        "score": 1.667,
+        "terms": [
+          "multi_agent:agent communication"
+        ],
+        "published": "2026-12-23T18:26:43Z"
+      },
+      {
+        "id": "2612.39766v1",
+        "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+        "url": "http://arxiv.org/abs/2612.39766v1",
         "score": 1.0,
         "terms": [
-          "harness:sandbox"
+          "agent_evals:benchmark"
         ],
-        "published": "2026-12-23T03:06:32Z"
+        "published": "2026-12-23T18:59:41Z"
       },
       {
-        "id": "2612.38306v1",
-        "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-        "url": "http://arxiv.org/abs/2612.38306v1",
-        "score": 1.0,
+        "id": "2612.39625v1",
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "url": "http://arxiv.org/abs/2612.39625v1",
+        "score": 0.833,
         "terms": [
-          "harness:coding agent"
+          "time_horizon:long-horizon"
         ],
-        "published": "2026-12-23T04:36:09Z"
+        "published": "2026-12-23T17:59:36Z"
       },
       {
-        "id": "2612.38225v1",
-        "title": "Capabilities of Gemini 4 in Medicine",
-        "url": "http://arxiv.org/abs/2612.38225v1",
+        "id": "2612.39690v1",
+        "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+        "url": "http://arxiv.org/abs/2612.39690v1",
         "score": 0.667,
         "terms": [
-          "memory:retrieval"
+          "memory:context window"
         ],
-        "published": "2026-12-23T03:13:58Z"
+        "published": "2026-12-23T18:30:34Z"
       },
       {
-        "id": "2612.38168v1",
-        "title": "Diversity-Preserving RLVR via Information Projection",
-        "url": "http://arxiv.org/abs/2612.38168v1",
+        "id": "2612.39595v1",
+        "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
+        "url": "http://arxiv.org/abs/2612.39595v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-23T02:08:22Z"
+        "published": "2026-12-23T17:41:36Z"
       },
       {
-        "id": "2612.38170v1",
-        "title": "GeoCLNO: Geometry-Conditioned Complex-Linear Neural Operator for Surface Current Prediction Toward RCS Analysis of 3-D PEC Targets",
-        "url": "http://arxiv.org/abs/2612.38170v1",
+        "id": "2612.39601v1",
+        "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+        "url": "http://arxiv.org/abs/2612.39601v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-23T02:12:33Z"
-      },
-      {
-        "id": "2612.38171v1",
-        "title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
-        "url": "http://arxiv.org/abs/2612.38171v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-23T02:14:54Z"
-      },
-      {
-        "id": "2612.38175v1",
-        "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference",
-        "url": "http://arxiv.org/abs/2612.38175v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-23T02:17:51Z"
-      },
-      {
-        "id": "2612.38178v1",
-        "title": "Stochastic Bandit Convex Optimization with Blocking Constraints",
-        "url": "http://arxiv.org/abs/2612.38178v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-23T02:23:50Z"
+        "published": "2026-12-23T17:45:10Z"
       }
     ],
     "hf_papers": [
       {
-        "id": "2612.33075",
-        "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
-        "url": "https://huggingface.co/papers/2612.33075",
-        "score": 4.7,
-        "terms": [
-          "self_improvement:self-improv|recursive self"
-        ],
-        "upvotes": 14
-      },
-      {
-        "id": "2612.34253",
-        "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
-        "url": "https://huggingface.co/papers/2612.34253",
-        "score": 4.683,
-        "terms": [
-          "memory:agent memory|retrieval",
-          "time_horizon:long-horizon"
-        ],
-        "upvotes": 7
-      },
-      {
-        "id": "2612.37516",
-        "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-        "url": "https://huggingface.co/papers/2612.37516",
-        "score": 4.5,
-        "terms": [
-          "self_improvement:self-improv|recursive self"
-        ],
-        "upvotes": 10
-      },
-      {
         "id": "2612.35112",
         "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
         "url": "https://huggingface.co/papers/2612.35112",
-        "score": 4.4,
+        "score": 5.5,
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 8
+        "upvotes": 38
       },
       {
         "id": "2612.37697",
         "title": "VoxWM: A Self-Evolving Voxel World Model",
         "url": "https://huggingface.co/papers/2612.37697",
-        "score": 2.2,
+        "score": 2.25,
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 4
+        "upvotes": 5
       },
       {
         "id": "2605.10764",
@@ -181,18 +156,63 @@
         "url": "https://huggingface.co/papers/2607.27465",
         "score": 0.0,
         "terms": [],
-        "upvotes": 0
+        "upvotes": 1
       },
       {
-        "id": "2612.10888",
-        "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
-        "url": "https://huggingface.co/papers/2612.10888",
+        "id": "2612.15424",
+        "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+        "url": "https://huggingface.co/papers/2612.15424",
         "score": 0.0,
         "terms": [],
-        "upvotes": 18
+        "upvotes": 6
+      },
+      {
+        "id": "2612.18237",
+        "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+        "url": "https://huggingface.co/papers/2612.18237",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
+      },
+      {
+        "id": "2612.20083",
+        "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+        "url": "https://huggingface.co/papers/2612.20083",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 6
+      },
+      {
+        "id": "2612.23584",
+        "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+        "url": "https://huggingface.co/papers/2612.23584",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 4
       }
     ],
     "github_trending": [
+      {
+        "id": "vunokfertoas/codex-jailbreak",
+        "title": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
+        "url": "https://github.com/vunokfertoas/codex-jailbreak",
+        "score": 5.924,
+        "terms": [
+          "mcp_security:jailbreak"
+        ],
+        "stars": 1200
+      },
+      {
+        "id": "binkljinokef/dsh-purge",
+        "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+        "url": "https://github.com/binkljinokef/dsh-purge",
+        "score": 5.858,
+        "terms": [
+          "harness:harness",
+          "mcp_security:jailbreak"
+        ],
+        "stars": 724
+      },
       {
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
@@ -201,57 +221,47 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1774
+        "stars": 1784
       },
       {
         "id": "web-casa/divemakeup",
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.943,
+        "score": 3.945,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1394
-      },
-      {
-        "id": "JoasASantos/artex-arsenal-kit",
-        "title": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-        "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-        "score": 2.853,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 698
+        "stars": 1407
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.064,
+        "score": 2.068,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3525
+        "stars": 3641
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.898,
+        "score": 1.905,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 987
+        "stars": 1036
       },
       {
         "id": "Taichu-AI/ZDTaichu5.1-4B",
         "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
         "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-        "score": 1.7,
+        "score": 1.838,
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "stars": 772
+        "stars": 2238
       },
       {
         "id": "21ar/open-ui",
@@ -259,7 +269,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 3661
+        "stars": 3908
       },
       {
         "id": "51bodila/101-percent-of-astra-6.3",
@@ -267,7 +277,7 @@
         "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
         "score": 0.0,
         "terms": [],
-        "stars": 1560
+        "stars": 1566
       },
       {
         "id": "LEXUGE/robotic",
@@ -275,15 +285,7 @@
         "url": "https://github.com/LEXUGE/robotic",
         "score": 0.0,
         "terms": [],
-        "stars": 875
-      },
-      {
-        "id": "PycKamil/skyfall",
-        "title": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-        "url": "https://github.com/PycKamil/skyfall",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1983
+        "stars": 877
       }
     ]
   },
@@ -293,8 +295,8 @@
     "github_trending": 25
   },
   "n_nonzero": {
-    "arxiv": 5,
-    "hf_papers": 8,
-    "github_trending": 6
+    "arxiv": 8,
+    "hf_papers": 5,
+    "github_trending": 7
   }
 }

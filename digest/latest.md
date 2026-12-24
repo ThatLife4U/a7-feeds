@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-24T06:20:06Z
+# a7-feeds digest 2026-12-24T10:02:00Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-23T18:11:43Z |
 | hf_trending | daily | ok | 90 | 90 | 15 | 2026-12-23T18:11:40Z |
 | hn | 6h | ok | 38 | 36 | 9 | 2026-12-24T06:20:05Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-24T02:21:24Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 6 | 2026-12-24T02:21:24Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 6 | 2026-12-24T02:21:24Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T02:21:24Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-24T10:02:00Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-24T10:02:00Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 30 | 2026-12-24T10:02:00Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T10:02:00Z |
 | lab_blogs | 6h | ok | 60 | 75 | 2 | 2026-12-24T06:20:06Z |
 | lmarena | daily | ok | 425 | 424 | 72 | 2026-12-23T18:11:06Z |
 | lmarena_extra | daily | ok | 604 | 600 | 263 | 2026-12-23T18:11:44Z |
@@ -73,23 +73,23 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51033607", "points": 35, "title": "OpenAI just banned Codex from composing music through code"}
 - {"kind": "new", "key": "51029902", "points": 28, "title": "AI flags more than 250,000 suspicious cancer research papers"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.38306v1", "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"}
-- {"kind": "new", "key": "2612.38297v1", "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization"}
-- {"kind": "new", "key": "2612.38295v1", "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings"}
-- {"kind": "new", "key": "2612.38293v1", "title": "Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids"}
-- {"kind": "new", "key": "2612.38286v1", "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers"}
+- {"kind": "new", "key": "2612.39769v1", "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work"}
+- {"kind": "new", "key": "2612.39768v1", "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"}
+- {"kind": "new", "key": "2612.39766v1", "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"}
+- {"kind": "new", "key": "2612.39758v1", "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference"}
+- {"kind": "new", "key": "2612.39754v1", "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict"}
 ### hourly_github_trending
-- {"kind": "new", "key": "shellus/phonelink", "title": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC."}
-- {"kind": "new", "key": "southforemancrack/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
-- {"kind": "new", "key": "JoasASantos/artex-arsenal-kit", "title": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind"}
-- {"kind": "new", "key": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1", "title": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR"}
-- {"kind": "new", "key": "jd-opensource/AnyDive", "title": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robo"}
+- {"kind": "new", "key": "vunokfertoas/codex-jailbreak", "title": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / g"}
+- {"kind": "new", "key": "khang99kl/ai-pentest", "title": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。"}
+- {"kind": "new", "key": "cvhris144/uncensored-ai-photo-video-generators", "title": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://ai
+- {"kind": "new", "key": "binkljinokef/hyperframes", "title": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline."}
+- {"kind": "new", "key": "binkljinokef/dsh-purge", "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_ta"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2607.27465", "title": "Efficient Ensemble Attack for Semantic Segmentation"}
-- {"kind": "new", "key": "2612.35112", "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement"}
-- {"kind": "new", "key": "2605.10764", "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"}
-- {"kind": "new", "key": "2612.30987", "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"}
-- {"kind": "new", "key": "2612.15424", "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents"}
+- {"kind": "new", "key": "2612.33904", "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian"}
+- {"kind": "new", "key": "2612.39690", "title": "Session Master Kit: Running a Long-Lived Autonomous Loop"}
+- {"kind": "new", "key": "2612.39766", "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"}
+- {"kind": "new", "key": "2612.39322", "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT"}
+- {"kind": "new", "key": "2612.34004", "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works"}
 ### lab_blogs
 - {"kind": "new", "key": "https://openai.com/index/surprising-agent-behavior-in-eim1", "title": "A Sonnet for Another Machine", "lab": "openai"}
 - {"kind": "new", "key": "https://openai.com/business/customer-stories/qodo", "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens", "lab": "openai"}

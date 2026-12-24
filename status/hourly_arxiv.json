@@ -10,61 +10,61 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.38306v1",
-   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"
+   "key": "2612.39769v1",
+   "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work"
   },
   {
    "kind": "new",
-   "key": "2612.38297v1",
-   "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization"
+   "key": "2612.39768v1",
+   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
   },
   {
    "kind": "new",
-   "key": "2612.38295v1",
-   "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings"
+   "key": "2612.39766v1",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"
   },
   {
    "kind": "new",
-   "key": "2612.38293v1",
-   "title": "Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids"
+   "key": "2612.39758v1",
+   "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference"
   },
   {
    "kind": "new",
-   "key": "2612.38286v1",
-   "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers"
+   "key": "2612.39754v1",
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict"
   },
   {
    "kind": "new",
-   "key": "2612.38277v1",
-   "title": "LCRNet: Localized Covariance Representation Learning for EEG Decoding"
+   "key": "2612.39749v1",
+   "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis"
   },
   {
    "kind": "new",
-   "key": "2612.38273v1",
-   "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access"
+   "key": "2612.39747v1",
+   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact"
   },
   {
    "kind": "new",
-   "key": "2612.38272v1",
-   "title": "Where Should a Financial Language Model Spend Its Compute?"
+   "key": "2612.39744v1",
+   "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses"
   },
   {
    "kind": "new",
-   "key": "2612.38268v1",
-   "title": "Edit-Path Cache Repair for Long-Context Editing"
+   "key": "2612.39741v1",
+   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"
   },
   {
    "kind": "new",
-   "key": "2612.38261v1",
-   "title": "Mismatch Reveals Reliability: Robust Multi-View Learning against Test-Time View Noise"
+   "key": "2612.39739v1",
+   "title": "The Harness: One Agent Harness for Anything that Acts"
   }
  ],
  "extra": {
   "n_new": 40,
-  "rolling_72h": 200
+  "rolling_72h": 240
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T02:21:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51490607033"
+ "at_utc": "2026-12-24T10:02:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51561248096"
 }

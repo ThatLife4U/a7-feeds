@@ -6,45 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 6,
+ "n_changes": 30,
  "changes": [
   {
    "kind": "new",
-   "key": "2607.27465",
-   "title": "Efficient Ensemble Attack for Semantic Segmentation"
+   "key": "2612.33904",
+   "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian"
   },
   {
    "kind": "new",
-   "key": "2612.35112",
-   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement"
+   "key": "2612.39690",
+   "title": "Session Master Kit: Running a Long-Lived Autonomous Loop"
   },
   {
    "kind": "new",
-   "key": "2605.10764",
-   "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"
+   "key": "2612.39766",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"
   },
   {
    "kind": "new",
-   "key": "2612.30987",
-   "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
+   "key": "2612.39322",
+   "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT"
   },
   {
    "kind": "new",
-   "key": "2612.15424",
-   "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents"
+   "key": "2612.34004",
+   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works"
   },
   {
    "kind": "new",
-   "key": "2612.37124",
-   "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters"
+   "key": "2612.38632",
+   "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence"
+  },
+  {
+   "kind": "new",
+   "key": "2612.39604",
+   "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs"
+  },
+  {
+   "kind": "new",
+   "key": "2612.39200",
+   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38446",
+   "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.39286",
+   "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset"
   }
  ],
  "extra": {
-  "n_new": 6,
-  "rolling_72h": 183
+  "n_new": 30,
+  "rolling_72h": 197
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T02:21:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51490607033"
+ "at_utc": "2026-12-24T10:02:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51561248096"
 }
