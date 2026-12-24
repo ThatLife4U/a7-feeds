@@ -2,16 +2,22 @@
  "source": "lab_blogs",
  "cadence": "6h",
  "status": "ok",
- "n": 75,
+ "n": 60,
  "prev_n": 75,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "https://openai.com/index/animating-worlds",
-   "title": "Animating worlds",
+   "key": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title": "A Sonnet for Another Machine",
+   "lab": "openai"
+  },
+  {
+   "kind": "new",
+   "key": "https://openai.com/business/customer-stories/qodo",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
    "lab": "openai"
   }
  ],
@@ -24,13 +30,13 @@
    ],
    [
     "openai",
-    "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "2026-12-22T19:00:00Z"
+    "A Sonnet for Another Machine",
+    "2026-12-23T00:00:00Z"
    ],
    [
-    "deepmind",
-    "Bringing real-time security oversight to AI agents",
-    "2026-12-22T14:02:46Z"
+    "openai",
+    "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "2026-12-22T19:00:00Z"
    ],
    [
     "mistral",
@@ -48,10 +54,12 @@
     "2026-12-22T00:00:00Z"
    ]
   ],
-  "errors": []
+  "errors": [
+   "deepmind: not well-formed (invalid token): line 1, column 0"
+  ]
  },
  "regressed": false,
- "secs": 0.9,
- "at_utc": "2026-12-23T23:12:01Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51460871242"
+ "secs": 0.6,
+ "at_utc": "2026-12-24T06:20:06Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51525544118"
 }

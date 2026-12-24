@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-24T02:21:24Z
+# a7-feeds digest 2026-12-24T06:20:06Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 58 | 2026-12-23T18:11:40Z |
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-23T18:11:43Z |
 | hf_trending | daily | ok | 90 | 90 | 15 | 2026-12-23T18:11:40Z |
-| hn | 6h | ok | 36 | 40 | 22 | 2026-12-23T23:11:59Z |
+| hn | 6h | ok | 38 | 36 | 9 | 2026-12-24T06:20:05Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-24T02:21:24Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 6 | 2026-12-24T02:21:24Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 6 | 2026-12-24T02:21:24Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T02:21:24Z |
-| lab_blogs | 6h | ok | 75 | 75 | 1 | 2026-12-23T23:12:01Z |
+| lab_blogs | 6h | ok | 60 | 75 | 2 | 2026-12-24T06:20:06Z |
 | lmarena | daily | ok | 425 | 424 | 72 | 2026-12-23T18:11:06Z |
 | lmarena_extra | daily | ok | 604 | 600 | 263 | 2026-12-23T18:11:44Z |
-| lobsters | 6h | ok | 51 | 52 | 0 | 2026-12-23T23:12:00Z |
+| lobsters | 6h | ok | 52 | 51 | 2 | 2026-12-24T06:20:05Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-23T18:11:42Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 489 | 487 | 22 | 2026-12-23T18:11:05Z |
@@ -67,11 +67,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|uchicagobooth/SWE-Decision", "pos": 36}
 - {"kind": "new", "key": "datasets|lllab/LLScenes", "pos": 45}
 ### hn
-- {"kind": "new", "key": "51026332", "points": 291, "title": "Show HN: Tracking HN sentiment on AI labs and their models"}
-- {"kind": "new", "key": "51022963", "points": 290, "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"}
-- {"kind": "new", "key": "51023153", "points": 285, "title": "Air Force shoots down probable drone suspected of violating Finnish airspace"}
-- {"kind": "new", "key": "51027707", "points": 265, "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak"}
-- {"kind": "new", "key": "51025030", "points": 233, "title": "Tell HN: Anthropic doesn't need you forever"}
+- {"kind": "new", "key": "51030851", "points": 229, "title": "Neon vs. Opus: we measured what benchmarks can't tell you"}
+- {"kind": "new", "key": "51031390", "points": 91, "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"}
+- {"kind": "new", "key": "51030392", "points": 53, "title": "Ono-Sendai Model 7"}
+- {"kind": "new", "key": "51033607", "points": 35, "title": "OpenAI just banned Codex from composing music through code"}
+- {"kind": "new", "key": "51029902", "points": 28, "title": "AI flags more than 250,000 suspicious cancer research papers"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.38306v1", "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"}
 - {"kind": "new", "key": "2612.38297v1", "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization"}
@@ -91,7 +91,8 @@ Sources ok: 26/27
 - {"kind": "new", "key": "2612.30987", "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"}
 - {"kind": "new", "key": "2612.15424", "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents"}
 ### lab_blogs
-- {"kind": "new", "key": "https://openai.com/index/animating-worlds", "title": "Animating worlds", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/index/surprising-agent-behavior-in-eim1", "title": "A Sonnet for Another Machine", "lab": "openai"}
+- {"kind": "new", "key": "https://openai.com/business/customer-stories/qodo", "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens", "lab": "openai"}
 ### lmarena
 - {"kind": "new", "key": "agent|Claude Sonnet 5.6 (Max)", "rank": 4}
 - {"kind": "moved", "key": "agent|Gemini 4 Neon (xHigh)", "from": 4, "to": 5}
@@ -104,6 +105,9 @@ Sources ok: 26/27
 - {"kind": "new", "key": "agent_tool_efficiency|Claude Sonnet 5.6 (Max)", "rank": 4}
 - {"kind": "new", "key": "agent_task_outcome|Claude Sonnet 5.6 (Max)", "rank": 6}
 - {"kind": "moved", "key": "agent_tool_efficiency|Claude Opus 5 (Max)", "from": 8, "to": 11}
+### lobsters
+- {"kind": "new", "key": "xertbr", "score": 4}
+- {"kind": "new", "key": "o2frhv", "score": 1}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.355", "to": "2.1.357"}
 - {"kind": "moved", "key": "@openai/codex", "from": "0.179.0", "to": "0.180.0"}
