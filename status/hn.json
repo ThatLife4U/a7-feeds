@@ -2,70 +2,46 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 38,
- "prev_n": 36,
+ "n": 29,
+ "prev_n": 38,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "new",
-   "key": "51030851",
-   "points": 229,
-   "title": "Neon vs. Opus: we measured what benchmarks can't tell you"
+   "key": "51033885",
+   "points": 491,
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB"
   },
   {
    "kind": "new",
-   "key": "51031390",
-   "points": 91,
-   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
+   "key": "51036170",
+   "points": 337,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company"
   },
   {
    "kind": "new",
-   "key": "51030392",
+   "key": "51036911",
    "points": 53,
-   "title": "Ono-Sendai Model 7"
+   "title": "OpenAI has banned composing music in Codex"
   },
   {
    "kind": "new",
-   "key": "51033607",
-   "points": 35,
-   "title": "OpenAI just banned Codex from composing music through code"
+   "key": "51034514",
+   "points": 32,
+   "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures"
   },
   {
    "kind": "new",
-   "key": "51029902",
-   "points": 28,
-   "title": "AI flags more than 250,000 suspicious cancer research papers"
-  },
-  {
-   "kind": "new",
-   "key": "51028508",
-   "points": 27,
-   "title": "UK Judiciary Shares AI Prompts for Litigants in Person"
-  },
-  {
-   "kind": "new",
-   "key": "51028616",
-   "points": 20,
-   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models"
-  },
-  {
-   "kind": "new",
-   "key": "51022204",
-   "points": 19,
-   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point"
-  },
-  {
-   "kind": "new",
-   "key": "51028609",
-   "points": 17,
-   "title": "Bill Gurley: life-science company paying Anthropic, this should be a \"red alert\""
+   "key": "51033881",
+   "points": 22,
+   "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 1.1,
- "at_utc": "2026-12-24T06:20:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51525544118"
+ "secs": 0.6,
+ "at_utc": "2026-12-24T14:05:21Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51600819979"
 }

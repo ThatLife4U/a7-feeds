@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-24T10:02:00Z
+# a7-feeds digest 2026-12-24T14:05:23Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 58 | 2026-12-23T18:11:40Z |
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-23T18:11:43Z |
 | hf_trending | daily | ok | 90 | 90 | 15 | 2026-12-23T18:11:40Z |
-| hn | 6h | ok | 38 | 36 | 9 | 2026-12-24T06:20:05Z |
+| hn | 6h | ok | 29 | 38 | 5 | 2026-12-24T14:05:21Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-24T10:02:00Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-24T10:02:00Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 30 | 2026-12-24T10:02:00Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T10:02:00Z |
-| lab_blogs | 6h | ok | 60 | 75 | 2 | 2026-12-24T06:20:06Z |
+| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-24T14:05:23Z |
 | lmarena | daily | ok | 425 | 424 | 72 | 2026-12-23T18:11:06Z |
 | lmarena_extra | daily | ok | 604 | 600 | 263 | 2026-12-23T18:11:44Z |
-| lobsters | 6h | ok | 52 | 51 | 2 | 2026-12-24T06:20:05Z |
+| lobsters | 6h | ok | 50 | 52 | 0 | 2026-12-24T14:05:22Z |
 | npm | daily | ok | 14 | 14 | 4 | 2026-12-23T18:11:42Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 489 | 487 | 22 | 2026-12-23T18:11:05Z |
@@ -67,11 +67,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|uchicagobooth/SWE-Decision", "pos": 36}
 - {"kind": "new", "key": "datasets|lllab/LLScenes", "pos": 45}
 ### hn
-- {"kind": "new", "key": "51030851", "points": 229, "title": "Neon vs. Opus: we measured what benchmarks can't tell you"}
-- {"kind": "new", "key": "51031390", "points": 91, "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"}
-- {"kind": "new", "key": "51030392", "points": 53, "title": "Ono-Sendai Model 7"}
-- {"kind": "new", "key": "51033607", "points": 35, "title": "OpenAI just banned Codex from composing music through code"}
-- {"kind": "new", "key": "51029902", "points": 28, "title": "AI flags more than 250,000 suspicious cancer research papers"}
+- {"kind": "new", "key": "51033885", "points": 491, "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB"}
+- {"kind": "new", "key": "51036170", "points": 337, "title": "Jensen Huang says Nvidia will now be a frontier AI model company"}
+- {"kind": "new", "key": "51036911", "points": 53, "title": "OpenAI has banned composing music in Codex"}
+- {"kind": "new", "key": "51034514", "points": 32, "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures"}
+- {"kind": "new", "key": "51033881", "points": 22, "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.39769v1", "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work"}
 - {"kind": "new", "key": "2612.39768v1", "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"}
@@ -91,8 +91,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "2612.39322", "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT"}
 - {"kind": "new", "key": "2612.34004", "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works"}
 ### lab_blogs
-- {"kind": "new", "key": "https://openai.com/index/surprising-agent-behavior-in-eim1", "title": "A Sonnet for Another Machine", "lab": "openai"}
-- {"kind": "new", "key": "https://openai.com/business/customer-stories/qodo", "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens", "lab": "openai"}
+- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
+- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
 ### lmarena
 - {"kind": "new", "key": "agent|Claude Sonnet 5.6 (Max)", "rank": 4}
 - {"kind": "moved", "key": "agent|Gemini 4 Neon (xHigh)", "from": 4, "to": 5}
@@ -105,9 +108,6 @@ Sources ok: 26/27
 - {"kind": "new", "key": "agent_tool_efficiency|Claude Sonnet 5.6 (Max)", "rank": 4}
 - {"kind": "new", "key": "agent_task_outcome|Claude Sonnet 5.6 (Max)", "rank": 6}
 - {"kind": "moved", "key": "agent_tool_efficiency|Claude Opus 5 (Max)", "from": 8, "to": 11}
-### lobsters
-- {"kind": "new", "key": "xertbr", "score": 4}
-- {"kind": "new", "key": "o2frhv", "score": 1}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.355", "to": "2.1.357"}
 - {"kind": "moved", "key": "@openai/codex", "from": "0.179.0", "to": "0.180.0"}
