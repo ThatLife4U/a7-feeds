@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-24T22:41:18Z
+# a7-feeds digest 2026-12-24T23:02:51Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 46 | 2026-12-24T17:55:28Z |
 | hf_lab_models | daily | ok | 122 | 122 | 3 | 2026-12-24T17:55:30Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-24T17:55:28Z |
-| hn | 6h | ok | 29 | 38 | 5 | 2026-12-24T14:05:21Z |
+| hn | 6h | ok | 19 | 29 | 10 | 2026-12-24T23:02:50Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-24T22:41:18Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-24T22:41:18Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 1 | 2026-12-24T22:41:18Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T22:41:18Z |
-| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-24T14:05:23Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-24T23:02:51Z |
 | lmarena | daily | ok | 426 | 425 | 322 | 2026-12-24T17:55:00Z |
 | lmarena_extra | daily | ok | 609 | 604 | 300 | 2026-12-24T17:55:31Z |
-| lobsters | 6h | ok | 50 | 52 | 0 | 2026-12-24T14:05:22Z |
+| lobsters | 6h | ok | 52 | 50 | 2 | 2026-12-24T23:02:50Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-24T17:55:30Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 489 | 489 | 14 | 2026-12-24T17:55:00Z |
@@ -73,21 +73,15 @@ Sources ok: 26/27
 - {"kind": "new", "key": "models|facebook/ActionMeshV2", "pos": 30}
 - {"kind": "new", "key": "datasets|aimar00/OpenFrontier-10K", "pos": 31}
 ### hn
-- {"kind": "new", "key": "51033885", "points": 491, "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB"}
-- {"kind": "new", "key": "51036170", "points": 337, "title": "Jensen Huang says Nvidia will now be a frontier AI model company"}
-- {"kind": "new", "key": "51036911", "points": 53, "title": "OpenAI has banned composing music in Codex"}
-- {"kind": "new", "key": "51034514", "points": 32, "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures"}
-- {"kind": "new", "key": "51033881", "points": 22, "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race"}
+- {"kind": "new", "key": "51042083", "points": 399, "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"}
+- {"kind": "new", "key": "51039008", "points": 369, "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"}
+- {"kind": "new", "key": "51039208", "points": 118, "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"}
+- {"kind": "new", "key": "51043481", "points": 87, "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]"}
+- {"kind": "new", "key": "51040212", "points": 52, "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell"}
 ### hourly_github_trending
 - {"kind": "new", "key": "adaptyteam/paywall-expert", "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."}
 ### hourly_hf_papers
 - {"kind": "new", "key": "2612.39608", "title": "Polyphase Looped Language Models"}
-### lab_blogs
-- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
-- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
 ### lmarena
 - {"kind": "moved", "key": "text|Gemini 3.6 Flash (High)", "from": 28.0, "to": 27.0}
 - {"kind": "moved", "key": "text|Muse Spark 1.1", "from": 27.0, "to": 28.0}
@@ -100,6 +94,9 @@ Sources ok: 26/27
 - {"kind": "new", "key": "agent_task_outcome|Claude Opus 5.6 (High)", "rank": 4}
 - {"kind": "new", "key": "agent_tool_efficiency|Claude Opus 5.6 (High)", "rank": 7}
 - {"kind": "moved", "key": "document|Gemini 3.8 Flash (High)", "from": 9, "to": 12}
+### lobsters
+- {"kind": "new", "key": "vzghrd", "score": 2}
+- {"kind": "new", "key": "5ndm0d", "score": 1}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.357", "to": "2.1.358"}
 - {"kind": "moved", "key": "ai", "from": "7.1.18", "to": "7.1.20"}

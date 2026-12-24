@@ -2,46 +2,76 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 29,
- "prev_n": 38,
+ "n": 19,
+ "prev_n": 29,
  "error": null,
  "first_run": false,
- "n_changes": 5,
+ "n_changes": 10,
  "changes": [
   {
    "kind": "new",
-   "key": "51033885",
-   "points": 491,
-   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB"
+   "key": "51042083",
+   "points": 399,
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
   },
   {
    "kind": "new",
-   "key": "51036170",
-   "points": 337,
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company"
+   "key": "51039008",
+   "points": 369,
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
   },
   {
    "kind": "new",
-   "key": "51036911",
-   "points": 53,
-   "title": "OpenAI has banned composing music in Codex"
+   "key": "51039208",
+   "points": 118,
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"
   },
   {
    "kind": "new",
-   "key": "51034514",
-   "points": 32,
-   "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures"
+   "key": "51043481",
+   "points": 87,
+   "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]"
   },
   {
    "kind": "new",
-   "key": "51033881",
+   "key": "51040212",
+   "points": 52,
+   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell"
+  },
+  {
+   "kind": "new",
+   "key": "51038697",
+   "points": 47,
+   "title": "I'm an AI Researcher. I Had AI Psychosis"
+  },
+  {
+   "kind": "new",
+   "key": "51041330",
+   "points": 38,
+   "title": "Silicon Valley Is Debating Whether AI Should Rule Us"
+  },
+  {
+   "kind": "new",
+   "key": "51043148",
    "points": 22,
-   "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race"
+   "title": "A full 0-click AirDrop chain from a TLS bug"
+  },
+  {
+   "kind": "new",
+   "key": "51036067",
+   "points": 19,
+   "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar"
+  },
+  {
+   "kind": "new",
+   "key": "51039867",
+   "points": 16,
+   "title": "Survey results: Would you go back to a pre-LLM world/industry?"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.6,
- "at_utc": "2026-12-24T14:05:21Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51600819979"
+ "secs": 0.8,
+ "at_utc": "2026-12-24T23:02:50Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51682951025"
 }
