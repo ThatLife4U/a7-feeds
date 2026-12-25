@@ -110,18 +110,18 @@
         "terms": [
           "self_improvement:self-improv|recursive self|rsi"
         ],
-        "upvotes": 45
+        "upvotes": 47
       },
       {
         "id": "2612.41368",
         "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
         "url": "https://huggingface.co/papers/2612.41368",
-        "score": 5.35,
+        "score": 5.5,
         "terms": [
           "harness:harness",
           "self_improvement:rsi"
         ],
-        "upvotes": 27
+        "upvotes": 30
       },
       {
         "id": "2612.31967",
@@ -131,17 +131,25 @@
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 61
+        "upvotes": 77
       },
       {
         "id": "2612.37946",
         "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
         "url": "https://huggingface.co/papers/2612.37946",
-        "score": 1.667,
+        "score": 1.917,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "upvotes": 0
+        "upvotes": 5
+      },
+      {
+        "id": "2507.14503",
+        "title": "Knowledge Distillation as Conditional Generation",
+        "url": "https://huggingface.co/papers/2507.14503",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
       },
       {
         "id": "2612.23287",
@@ -165,7 +173,7 @@
         "url": "https://huggingface.co/papers/2612.30876",
         "score": 0.0,
         "terms": [],
-        "upvotes": 4
+        "upvotes": 6
       },
       {
         "id": "2612.31909",
@@ -173,15 +181,7 @@
         "url": "https://huggingface.co/papers/2612.31909",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
-      },
-      {
-        "id": "2612.32044",
-        "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-        "url": "https://huggingface.co/papers/2612.32044",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 64
+        "upvotes": 6
       },
       {
         "id": "2612.32047",
@@ -201,19 +201,7 @@
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1567
-      },
-      {
-        "id": "xingrui7878-crypto/LokoSpace-AI-Desktop",
-        "title": "Multi-agent AI desktop & Agent Harness for enterprise FDE. Bring Claude Code, Codex and DeepSeek Harness into one group chat with SOP approvals, MCP and an AI plugin marketplace. On-premises deployment. \u4f01\u4e1a\u7ea7 FDE \u843d\u5730\u3001\u591a\u667a\u80fd\u4f53\u7fa4\u804a\u3001AI \u4e1a\u52a1\u63d2\u4ef6\u5f00\u53d1\u4e0e\u5546\u4e1a\u5316\u3001\u79c1\u6709\u5316\u90e8\u7f72",
-        "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-        "score": 5.782,
-        "terms": [
-          "harness:harness|orchestration",
-          "mcp_security:mcp",
-          "multi_agent:multi-agent"
-        ],
-        "stars": 1457
+        "stars": 1576
       },
       {
         "id": "Sudhendra/pretrain-index",
@@ -223,68 +211,58 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1802
-      },
-      {
-        "id": "JoasASantos/artex-arsenal-kit",
-        "title": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-        "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-        "score": 2.861,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 739
+        "stars": 1806
       },
       {
         "id": "thom-heinrich/piratecontextprotocol",
         "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
         "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-        "score": 2.707,
+        "score": 2.712,
         "terms": [
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 817
-      },
-      {
-        "id": "Bndrwe/bob",
-        "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-        "url": "https://github.com/Bndrwe/bob",
-        "score": 2.08,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 3970
+        "stars": 850
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.054,
+        "score": 2.097,
         "terms": [
           "harness:harness"
         ],
-        "stars": 3260
+        "stars": 4530
+      },
+      {
+        "id": "Bndrwe/bob",
+        "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+        "url": "https://github.com/Bndrwe/bob",
+        "score": 2.082,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 4039
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.916,
+        "score": 1.918,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1126
+        "stars": 1149
       },
       {
         "id": "BreadJS/elnino",
-        "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
+        "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
         "url": "https://github.com/BreadJS/elnino",
-        "score": 1.885,
+        "score": 1.901,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 887
+        "stars": 1010
       },
       {
         "id": "Taichu-AI/ZDTaichu5.1-4B",
@@ -294,7 +272,23 @@
         "terms": [
           "time_horizon:long-horizon"
         ],
-        "stars": 2528
+        "stars": 2532
+      },
+      {
+        "id": "21ar/open-ui",
+        "title": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "url": "https://github.com/21ar/open-ui",
+        "score": 0.0,
+        "terms": [],
+        "stars": 4530
+      },
+      {
+        "id": "LEXUGE/robotic",
+        "title": "Block known Anthropic source networks",
+        "url": "https://github.com/LEXUGE/robotic",
+        "score": 0.0,
+        "terms": [],
+        "stars": 888
       }
     ]
   },
@@ -306,6 +300,6 @@
   "n_nonzero": {
     "arxiv": 7,
     "hf_papers": 4,
-    "github_trending": 10
+    "github_trending": 8
   }
 }

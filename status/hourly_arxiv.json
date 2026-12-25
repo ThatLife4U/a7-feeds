@@ -6,65 +6,14 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.41455v1",
-   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41454v1",
-   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41450v1",
-   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41447v1",
-   "title": "Strongly Language-Centric Causal World Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41437v1",
-   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41435v1",
-   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41432v1",
-   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41429v1",
-   "title": "Auditing LLM-as-a-Judge Biases in Decision Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41428v1",
-   "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41423v1",
-   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
+  "n_new": 0,
   "rolling_72h": 240
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-25T10:08:55Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51768063166"
+ "at_utc": "2026-12-25T17:35:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51822781769"
 }

@@ -6,65 +6,50 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 31,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.37025",
-   "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners"
+   "key": "2507.14503",
+   "title": "Knowledge Distillation as Conditional Generation"
   },
   {
    "kind": "new",
-   "key": "2612.35130",
-   "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?"
+   "key": "2612.38130",
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate"
   },
   {
    "kind": "new",
-   "key": "2612.31909",
-   "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation"
+   "key": "2612.41450",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"
   },
   {
    "kind": "new",
-   "key": "2612.40749",
-   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast"
+   "key": "2612.34295",
+   "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices"
   },
   {
    "kind": "new",
-   "key": "2612.37946",
-   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems"
+   "key": "2612.34280",
+   "title": "Language Models as Observers of Their Own Bias"
   },
   {
    "kind": "new",
-   "key": "2612.39025",
-   "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work"
+   "key": "2612.41229",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites"
   },
   {
    "kind": "new",
-   "key": "2612.40954",
-   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37326",
-   "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring"
-  },
-  {
-   "kind": "new",
-   "key": "2612.40502",
-   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41432",
-   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
+   "key": "2612.41084",
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models"
   }
  ],
  "extra": {
-  "n_new": 31,
-  "rolling_72h": 194
+  "n_new": 7,
+  "rolling_72h": 193
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-25T10:08:55Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51768063166"
+ "at_utc": "2026-12-25T17:35:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51822781769"
 }

@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-25T14:06:06Z
+# a7-feeds digest 2026-12-25T17:35:24Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 3 | 2026-12-24T17:55:30Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-24T17:55:28Z |
 | hn | 6h | ok | 13 | 14 | 3 | 2026-12-25T14:06:05Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-25T10:08:55Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-25T10:08:55Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 31 | 2026-12-25T10:08:55Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T10:08:55Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-25T17:35:24Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-25T17:35:24Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2026-12-25T17:35:24Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T17:35:24Z |
 | lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-25T14:06:06Z |
 | lmarena | daily | ok | 426 | 425 | 322 | 2026-12-24T17:55:00Z |
 | lmarena_extra | daily | ok | 609 | 604 | 300 | 2026-12-24T17:55:31Z |
@@ -76,20 +76,15 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51047027", "points": 25, "title": "LLMs love explaining my own work to me"}
 - {"kind": "new", "key": "51042531", "points": 16, "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test"}
 - {"kind": "new", "key": "51038407", "points": 16, "title": "Meta employees knew AI answers might 'drive traffic away from publishers'"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.41455v1", "title": "WorldShop: Training-Free Scene Editing for Interactive World Models"}
-- {"kind": "new", "key": "2612.41454v1", "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison"}
-- {"kind": "new", "key": "2612.41450v1", "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"}
-- {"kind": "new", "key": "2612.41447v1", "title": "Strongly Language-Centric Causal World Models"}
-- {"kind": "new", "key": "2612.41437v1", "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"}
 ### hourly_github_trending
-- {"kind": "new", "key": "erfanzar/inferrax", "title": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM"}
+- {"kind": "new", "key": "fursonek/smooth", "title": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"}
+- {"kind": "new", "key": "Symbolia-Assurance/hybrid-cls-v2", "title": "Efficient KV-Cache & Fast-Weight Prefill for coding and language"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.37025", "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners"}
-- {"kind": "new", "key": "2612.35130", "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?"}
-- {"kind": "new", "key": "2612.31909", "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation"}
-- {"kind": "new", "key": "2612.40749", "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast"}
-- {"kind": "new", "key": "2612.37946", "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems"}
+- {"kind": "new", "key": "2507.14503", "title": "Knowledge Distillation as Conditional Generation"}
+- {"kind": "new", "key": "2612.38130", "title": "Adaptive Gradient Descent Breaks the Silver Rate"}
+- {"kind": "new", "key": "2612.41450", "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"}
+- {"kind": "new", "key": "2612.34295", "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices"}
+- {"kind": "new", "key": "2612.34280", "title": "Language Models as Observers of Their Own Bias"}
 ### lmarena
 - {"kind": "moved", "key": "text|Gemini 3.6 Flash (High)", "from": 28.0, "to": 27.0}
 - {"kind": "moved", "key": "text|Muse Spark 1.1", "from": 27.0, "to": 28.0}
