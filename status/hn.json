@@ -2,22 +2,34 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 14,
- "prev_n": 19,
+ "n": 13,
+ "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "51042829",
-   "points": 28,
-   "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5"
+   "key": "51047027",
+   "points": 25,
+   "title": "LLMs love explaining my own work to me"
+  },
+  {
+   "kind": "new",
+   "key": "51042531",
+   "points": 16,
+   "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test"
+  },
+  {
+   "kind": "new",
+   "key": "51038407",
+   "points": 16,
+   "title": "Meta employees knew AI answers might 'drive traffic away from publishers'"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 2.4,
- "at_utc": "2026-12-25T06:22:55Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51738951509"
+ "secs": 1.0,
+ "at_utc": "2026-12-25T14:06:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51796955739"
 }

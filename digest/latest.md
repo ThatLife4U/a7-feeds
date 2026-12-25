@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-25T10:08:55Z
+# a7-feeds digest 2026-12-25T14:06:06Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 46 | 2026-12-24T17:55:28Z |
 | hf_lab_models | daily | ok | 122 | 122 | 3 | 2026-12-24T17:55:30Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-24T17:55:28Z |
-| hn | 6h | ok | 14 | 19 | 1 | 2026-12-25T06:22:55Z |
+| hn | 6h | ok | 13 | 14 | 3 | 2026-12-25T14:06:05Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-25T10:08:55Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-25T10:08:55Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 31 | 2026-12-25T10:08:55Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T10:08:55Z |
-| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-25T06:22:56Z |
+| lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-25T14:06:06Z |
 | lmarena | daily | ok | 426 | 425 | 322 | 2026-12-24T17:55:00Z |
 | lmarena_extra | daily | ok | 609 | 604 | 300 | 2026-12-24T17:55:31Z |
-| lobsters | 6h | ok | 52 | 52 | 0 | 2026-12-25T06:22:55Z |
+| lobsters | 6h | ok | 51 | 52 | 0 | 2026-12-25T14:06:05Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-24T17:55:30Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 489 | 489 | 14 | 2026-12-24T17:55:00Z |
@@ -73,7 +73,9 @@ Sources ok: 26/27
 - {"kind": "new", "key": "models|facebook/ActionMeshV2", "pos": 30}
 - {"kind": "new", "key": "datasets|aimar00/OpenFrontier-10K", "pos": 31}
 ### hn
-- {"kind": "new", "key": "51042829", "points": 28, "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5"}
+- {"kind": "new", "key": "51047027", "points": 25, "title": "LLMs love explaining my own work to me"}
+- {"kind": "new", "key": "51042531", "points": 16, "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test"}
+- {"kind": "new", "key": "51038407", "points": 16, "title": "Meta employees knew AI answers might 'drive traffic away from publishers'"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.41455v1", "title": "WorldShop: Training-Free Scene Editing for Interactive World Models"}
 - {"kind": "new", "key": "2612.41454v1", "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison"}
