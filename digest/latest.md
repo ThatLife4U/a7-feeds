@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-25T18:58:00Z
+# a7-feeds digest 2026-12-25T22:41:52Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-25T17:56:10Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-25T17:56:05Z |
 | hn | 6h | ok | 13 | 14 | 3 | 2026-12-25T14:06:05Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-25T17:35:24Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-25T17:35:24Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2026-12-25T17:35:24Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T17:35:24Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-25T22:41:52Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-25T22:41:52Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-25T22:41:52Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T22:41:52Z |
 | lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-25T14:06:06Z |
 | lmarena | daily | ok | 426 | 426 | 71 | 2026-12-25T17:55:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 79 | 2026-12-25T17:56:12Z |
@@ -69,15 +69,6 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51047027", "points": 25, "title": "LLMs love explaining my own work to me"}
 - {"kind": "new", "key": "51042531", "points": 16, "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test"}
 - {"kind": "new", "key": "51038407", "points": 16, "title": "Meta employees knew AI answers might 'drive traffic away from publishers'"}
-### hourly_github_trending
-- {"kind": "new", "key": "fursonek/smooth", "title": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"}
-- {"kind": "new", "key": "Symbolia-Assurance/hybrid-cls-v2", "title": "Efficient KV-Cache & Fast-Weight Prefill for coding and language"}
-### hourly_hf_papers
-- {"kind": "new", "key": "2507.14503", "title": "Knowledge Distillation as Conditional Generation"}
-- {"kind": "new", "key": "2612.38130", "title": "Adaptive Gradient Descent Breaks the Silver Rate"}
-- {"kind": "new", "key": "2612.41450", "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"}
-- {"kind": "new", "key": "2612.34295", "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices"}
-- {"kind": "new", "key": "2612.34280", "title": "Language Models as Observers of Their Own Bias"}
 ### lmarena
 - {"kind": "moved", "key": "text|Muse Wonder (Max)", "from": 9.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}

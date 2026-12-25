@@ -6,25 +6,14 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "new",
-   "key": "fursonek/smooth",
-   "title": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
-  },
-  {
-   "kind": "new",
-   "key": "Symbolia-Assurance/hybrid-cls-v2",
-   "title": "Efficient KV-Cache & Fast-Weight Prefill for coding and language"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 55
+  "n_new": 0,
+  "rolling_72h": 50
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-25T17:35:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51822781769"
+ "at_utc": "2026-12-25T22:41:52Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51859004832"
 }

@@ -6,50 +6,14 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 7,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2507.14503",
-   "title": "Knowledge Distillation as Conditional Generation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.38130",
-   "title": "Adaptive Gradient Descent Breaks the Silver Rate"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41450",
-   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"
-  },
-  {
-   "kind": "new",
-   "key": "2612.34295",
-   "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices"
-  },
-  {
-   "kind": "new",
-   "key": "2612.34280",
-   "title": "Language Models as Observers of Their Own Bias"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41229",
-   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41084",
-   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 7,
-  "rolling_72h": 193
+  "n_new": 0,
+  "rolling_72h": 189
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-25T17:35:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51822781769"
+ "at_utc": "2026-12-25T22:41:52Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51859004832"
 }

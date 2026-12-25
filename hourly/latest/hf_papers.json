@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-25 09:35:19 PT",
-  "fetched_at_utc": "2026-12-25T17:35:19Z",
+  "fetched_at_pt": "2026-12-25 14:41:46 PT",
+  "fetched_at_utc": "2026-12-25T22:41:46Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -26,7 +26,7 @@
       "id": "2612.41450",
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 24,
+      "upvotes": 100,
       "submitted_by": "AgPerry",
       "url": "https://huggingface.co/papers/2612.41450"
     },
@@ -58,7 +58,7 @@
       "id": "2612.41084",
       "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "DrChiZhang",
       "url": "https://huggingface.co/papers/2612.41084"
     },
@@ -82,7 +82,7 @@
       "id": "2612.31909",
       "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 8,
       "submitted_by": "SeanDF",
       "url": "https://huggingface.co/papers/2612.31909"
     },
@@ -90,7 +90,7 @@
       "id": "2612.40749",
       "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 7,
       "submitted_by": "zzzzzzzzzzhao",
       "url": "https://huggingface.co/papers/2612.40749"
     },
@@ -114,7 +114,7 @@
       "id": "2612.40954",
       "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "Jasonetetet",
       "url": "https://huggingface.co/papers/2612.40954"
     },
@@ -130,7 +130,7 @@
       "id": "2612.40502",
       "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "lucianbicsi",
       "url": "https://huggingface.co/papers/2612.40502"
     },
@@ -138,7 +138,7 @@
       "id": "2612.41432",
       "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 7,
+      "upvotes": 8,
       "submitted_by": "ahmedheakl",
       "url": "https://huggingface.co/papers/2612.41432"
     },
@@ -146,7 +146,7 @@
       "id": "2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 91,
+      "upvotes": 96,
       "submitted_by": "xyh110sym",
       "url": "https://huggingface.co/papers/2612.41291"
     },
@@ -194,7 +194,7 @@
       "id": "2612.40097",
       "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "BanmaXM",
       "url": "https://huggingface.co/papers/2612.40097"
     },
@@ -202,7 +202,7 @@
       "id": "2612.41441",
       "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 11,
+      "upvotes": 14,
       "submitted_by": "vveicao",
       "url": "https://huggingface.co/papers/2612.41441"
     },
@@ -210,7 +210,7 @@
       "id": "2612.41454",
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 11,
+      "upvotes": 12,
       "submitted_by": "weq121",
       "url": "https://huggingface.co/papers/2612.41454"
     },
@@ -234,7 +234,7 @@
       "id": "2612.41057",
       "title": "Nesterov Policy Optimization",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "lingjie23",
       "url": "https://huggingface.co/papers/2612.41057"
     },
@@ -250,7 +250,7 @@
       "id": "2612.38977",
       "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 7,
       "submitted_by": "yujieouo",
       "url": "https://huggingface.co/papers/2612.38977"
     },
@@ -298,7 +298,7 @@
       "id": "2612.32186",
       "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 71,
+      "upvotes": 72,
       "submitted_by": "ooff123",
       "url": "https://huggingface.co/papers/2612.32186"
     },
@@ -322,7 +322,7 @@
       "id": "2612.39741",
       "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 7,
       "submitted_by": "z-hb",
       "url": "https://huggingface.co/papers/2612.39741"
     },
@@ -330,7 +330,7 @@
       "id": "2612.35524",
       "title": "Omni-Agent: Harnessing Agents for Any Modality",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 30,
+      "upvotes": 31,
       "submitted_by": "scofield7419",
       "url": "https://huggingface.co/papers/2612.35524"
     },
@@ -338,7 +338,7 @@
       "id": "2612.39594",
       "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "kazukifujii",
       "url": "https://huggingface.co/papers/2612.39594"
     },
@@ -346,7 +346,7 @@
       "id": "2612.39608",
       "title": "Polyphase Looped Language Models",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 12,
+      "upvotes": 13,
       "submitted_by": "Zekun",
       "url": "https://huggingface.co/papers/2612.39608"
     },

@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-25 09:35:20 PT",
-  "fetched_at_utc": "2026-12-25T17:35:20Z",
+  "fetched_at_pt": "2026-12-25 14:41:47 PT",
+  "fetched_at_utc": "2026-12-25T22:41:47Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -208,7 +208,7 @@
         "url": "https://huggingface.co/papers/2612.31909",
         "score": 0.0,
         "terms": [],
-        "upvotes": 6
+        "upvotes": 8
       },
       {
         "id": "2612.32047",
@@ -228,7 +228,18 @@
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1576
+        "stars": 1577
+      },
+      {
+        "id": "binkljinokef/dsh-purge",
+        "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+        "url": "https://github.com/binkljinokef/dsh-purge",
+        "score": 5.874,
+        "terms": [
+          "harness:harness",
+          "mcp_security:jailbreak"
+        ],
+        "stars": 819
       },
       {
         "id": "Sudhendra/pretrain-index",
@@ -238,58 +249,58 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1806
+        "stars": 1809
       },
       {
         "id": "thom-heinrich/piratecontextprotocol",
         "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
         "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-        "score": 2.712,
+        "score": 2.722,
         "terms": [
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 850
+        "stars": 918
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.097,
+        "score": 2.103,
         "terms": [
           "harness:harness"
         ],
-        "stars": 4530
+        "stars": 4761
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.082,
+        "score": 2.083,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 4039
+        "stars": 4067
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.918,
+        "score": 1.919,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1149
+        "stars": 1153
       },
       {
         "id": "BreadJS/elnino",
         "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
         "url": "https://github.com/BreadJS/elnino",
-        "score": 1.901,
+        "score": 1.908,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1010
+        "stars": 1059
       },
       {
         "id": "Taichu-AI/ZDTaichu5.1-4B",
@@ -307,15 +318,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 4530
-      },
-      {
-        "id": "LEXUGE/robotic",
-        "title": "Block known Anthropic source networks",
-        "url": "https://github.com/LEXUGE/robotic",
-        "score": 0.0,
-        "terms": [],
-        "stars": 888
+        "stars": 4589
       }
     ]
   },
