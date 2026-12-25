@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-25T22:41:52Z
+# a7-feeds digest 2026-12-25T23:02:13Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 43 | 2026-12-25T17:56:05Z |
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-25T17:56:10Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-25T17:56:05Z |
-| hn | 6h | ok | 13 | 14 | 3 | 2026-12-25T14:06:05Z |
+| hn | 6h | ok | 17 | 13 | 16 | 2026-12-25T23:02:12Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-25T22:41:52Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-25T22:41:52Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-25T22:41:52Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T22:41:52Z |
-| lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-25T14:06:06Z |
+| lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-25T23:02:13Z |
 | lmarena | daily | ok | 426 | 426 | 71 | 2026-12-25T17:55:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 79 | 2026-12-25T17:56:12Z |
-| lobsters | 6h | ok | 51 | 52 | 0 | 2026-12-25T14:06:05Z |
+| lobsters | 6h | ok | 52 | 51 | 2 | 2026-12-25T23:02:12Z |
 | npm | daily | ok | 14 | 14 | 1 | 2026-12-25T17:56:09Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 490 | 489 | 9 | 2026-12-25T17:55:32Z |
@@ -66,9 +66,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|atomscott/soccertrack-v2", "pos": 55}
 - {"kind": "new", "key": "datasets|Vinyeh/AutoOntologyBench", "pos": 58}
 ### hn
-- {"kind": "new", "key": "51047027", "points": 25, "title": "LLMs love explaining my own work to me"}
-- {"kind": "new", "key": "51042531", "points": 16, "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test"}
-- {"kind": "new", "key": "51038407", "points": 16, "title": "Meta employees knew AI answers might 'drive traffic away from publishers'"}
+- {"kind": "new", "key": "51050669", "points": 250, "title": "Inference Cooperative"}
+- {"kind": "new", "key": "51050528", "points": 228, "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"}
+- {"kind": "new", "key": "51053188", "points": 104, "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"}
+- {"kind": "new", "key": "51050198", "points": 68, "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)"}
+- {"kind": "new", "key": "51051890", "points": 54, "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"}
 ### lmarena
 - {"kind": "moved", "key": "text|Muse Wonder (Max)", "from": 9.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}
@@ -81,6 +83,9 @@ Sources ok: 26/27
 - {"kind": "new", "key": "text_factuality|Claude Sonnet 5.6 (Medium)", "rank": 42}
 - {"kind": "moved", "key": "text_factuality|GPT-5.6 Terra (xHigh)", "from": 40, "to": 43}
 - {"kind": "moved", "key": "text_factuality|Muse Spark", "from": 41, "to": 45}
+### lobsters
+- {"kind": "new", "key": "uxh33q", "score": 24}
+- {"kind": "new", "key": "5ndm0d", "score": 12}
 ### npm
 - {"kind": "moved", "key": "fastmcp", "from": "4.30.42", "to": "4.30.43"}
 ### openreview
