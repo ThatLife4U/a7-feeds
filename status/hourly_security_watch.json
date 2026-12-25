@@ -10,11 +10,11 @@
  "changes": [],
  "extra": {
   "n_new": 0,
-  "rolling_72h": 5,
+  "rolling_72h": 1,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T22:41:18Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51680089997"
+ "at_utc": "2026-12-25T02:57:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51713170018"
 }

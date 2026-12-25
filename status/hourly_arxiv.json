@@ -6,14 +6,65 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 40,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.40290v1",
+   "title": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40287v1",
+   "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40277v1",
+   "title": "Improving Attacks on Agents with Adversarial Decision Support"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40275v1",
+   "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40272v1",
+   "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40271v1",
+   "title": "Certified Robustness for Deep Reinforcement Learning: A Survey"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40269v1",
+   "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40264v1",
+   "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40263v1",
+   "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40257v1",
+   "title": "Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning"
+  }
+ ],
  "extra": {
-  "n_new": 0,
+  "n_new": 40,
   "rolling_72h": 240
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T22:41:18Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51680089997"
+ "at_utc": "2026-12-25T02:57:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51713170018"
 }

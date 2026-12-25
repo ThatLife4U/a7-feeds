@@ -6,20 +6,40 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "new",
-   "key": "adaptyteam/paywall-expert",
-   "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+   "key": "yetone/alma",
+   "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+  },
+  {
+   "kind": "new",
+   "key": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+   "title": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group "
+  },
+  {
+   "kind": "new",
+   "key": "taehnkim/webxtract",
+   "title": "99KB ML model for extracting fields from HTML"
+  },
+  {
+   "kind": "new",
+   "key": "BreadJS/elnino",
+   "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/"
+  },
+  {
+   "kind": "new",
+   "key": "thom-heinrich/piratecontextprotocol",
+   "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,"
   }
  ],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 50
+  "n_new": 5,
+  "rolling_72h": 53
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T22:41:18Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51680089997"
+ "at_utc": "2026-12-25T02:57:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51713170018"
 }

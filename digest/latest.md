@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-24T23:02:51Z
+# a7-feeds digest 2026-12-25T02:57:45Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 3 | 2026-12-24T17:55:30Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-24T17:55:28Z |
 | hn | 6h | ok | 19 | 29 | 10 | 2026-12-24T23:02:50Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-24T22:41:18Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-24T22:41:18Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 1 | 2026-12-24T22:41:18Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-24T22:41:18Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-25T02:57:45Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-25T02:57:45Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-25T02:57:45Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T02:57:45Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-24T23:02:51Z |
 | lmarena | daily | ok | 426 | 425 | 322 | 2026-12-24T17:55:00Z |
 | lmarena_extra | daily | ok | 609 | 604 | 300 | 2026-12-24T17:55:31Z |
@@ -78,10 +78,23 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51039208", "points": 118, "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"}
 - {"kind": "new", "key": "51043481", "points": 87, "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]"}
 - {"kind": "new", "key": "51040212", "points": 52, "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.40290v1", "title": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms"}
+- {"kind": "new", "key": "2612.40287v1", "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems"}
+- {"kind": "new", "key": "2612.40277v1", "title": "Improving Attacks on Agents with Adversarial Decision Support"}
+- {"kind": "new", "key": "2612.40275v1", "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization"}
+- {"kind": "new", "key": "2612.40272v1", "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits"}
 ### hourly_github_trending
-- {"kind": "new", "key": "adaptyteam/paywall-expert", "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."}
+- {"kind": "new", "key": "yetone/alma", "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"}
+- {"kind": "new", "key": "xingrui7878-crypto/LokoSpace-AI-Desktop", "title": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group "}
+- {"kind": "new", "key": "taehnkim/webxtract", "title": "99KB ML model for extracting fields from HTML"}
+- {"kind": "new", "key": "BreadJS/elnino", "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/"}
+- {"kind": "new", "key": "thom-heinrich/piratecontextprotocol", "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.39608", "title": "Polyphase Looped Language Models"}
+- {"kind": "new", "key": "2612.39578", "title": "WorldVerse: Any Views To Compose, One World To Traverse"}
+- {"kind": "new", "key": "2612.39741", "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"}
+- {"kind": "new", "key": "2612.35524", "title": "Omni-Agent: Harnessing Agents for Any Modality"}
+- {"kind": "new", "key": "2612.39594", "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness"}
 ### lmarena
 - {"kind": "moved", "key": "text|Gemini 3.6 Flash (High)", "from": 28.0, "to": 27.0}
 - {"kind": "moved", "key": "text|Muse Spark 1.1", "from": 27.0, "to": 28.0}

@@ -6,20 +6,35 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.39608",
-   "title": "Polyphase Looped Language Models"
+   "key": "2612.39578",
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse"
+  },
+  {
+   "kind": "new",
+   "key": "2612.39741",
+   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"
+  },
+  {
+   "kind": "new",
+   "key": "2612.35524",
+   "title": "Omni-Agent: Harnessing Agents for Any Modality"
+  },
+  {
+   "kind": "new",
+   "key": "2612.39594",
+   "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness"
   }
  ],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 202
+  "n_new": 4,
+  "rolling_72h": 194
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-24T22:41:18Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51680089997"
+ "at_utc": "2026-12-25T02:57:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51713170018"
 }

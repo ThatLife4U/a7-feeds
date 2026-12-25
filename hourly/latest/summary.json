@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-24 14:41:13 PT",
-  "fetched_at_utc": "2026-12-24T22:41:13Z",
+  "fetched_at_pt": "2026-12-24 18:57:40 PT",
+  "fetched_at_utc": "2026-12-25T02:57:40Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -30,100 +30,99 @@
   "ranking": {
     "arxiv": [
       {
-        "id": "2612.39739v1",
-        "title": "The Harness: One Agent Harness for Anything that Acts",
-        "url": "http://arxiv.org/abs/2612.39739v1",
-        "score": 4.0,
+        "id": "2612.40208v1",
+        "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
+        "url": "http://arxiv.org/abs/2612.40208v1",
+        "score": 3.167,
         "terms": [
-          "harness:harness"
+          "memory:retrieval",
+          "multi_agent:multi-agent"
         ],
-        "published": "2026-12-23T18:52:51Z"
+        "published": "2026-12-24T02:43:14Z"
       },
       {
-        "id": "2612.39682v1",
-        "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
-        "url": "http://arxiv.org/abs/2612.39682v1",
-        "score": 2.667,
+        "id": "2612.40227v1",
+        "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+        "url": "http://arxiv.org/abs/2612.40227v1",
+        "score": 3.0,
         "terms": [
-          "memory:retrieval"
+          "self_improvement:self-evolv"
         ],
-        "published": "2026-12-23T18:28:40Z"
+        "published": "2026-12-24T03:07:29Z"
       },
       {
-        "id": "2612.39727v1",
-        "title": "A harness for evaluating coding agents that build surrogate models",
-        "url": "http://arxiv.org/abs/2612.39727v1",
+        "id": "2612.40254v1",
+        "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+        "url": "http://arxiv.org/abs/2612.40254v1",
         "score": 2.0,
         "terms": [
-          "harness:harness"
+          "harness:runtime"
         ],
-        "published": "2026-12-23T18:47:43Z"
+        "published": "2026-12-24T03:45:17Z"
       },
       {
-        "id": "2612.39754v1",
-        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-        "url": "http://arxiv.org/abs/2612.39754v1",
-        "score": 2.0,
-        "terms": [
-          "agent_evals:benchmark"
-        ],
-        "published": "2026-12-23T18:58:02Z"
-      },
-      {
-        "id": "2612.39676v1",
-        "title": "Learning Efficient Linguistic Protocols for Agent Communication",
-        "url": "http://arxiv.org/abs/2612.39676v1",
+        "id": "2612.40148v1",
+        "title": "Adaptive Macro Learning",
+        "url": "http://arxiv.org/abs/2612.40148v1",
         "score": 1.667,
         "terms": [
-          "multi_agent:agent communication"
+          "time_horizon:long-horizon|long horizon"
         ],
-        "published": "2026-12-23T18:26:43Z"
+        "published": "2026-12-24T01:27:25Z"
       },
       {
-        "id": "2612.39766v1",
-        "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-        "url": "http://arxiv.org/abs/2612.39766v1",
+        "id": "2612.40230v1",
+        "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+        "url": "http://arxiv.org/abs/2612.40230v1",
+        "score": 1.667,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "published": "2026-12-24T03:11:46Z"
+      },
+      {
+        "id": "2612.40226v1",
+        "title": "Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction",
+        "url": "http://arxiv.org/abs/2612.40226v1",
         "score": 1.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-23T18:59:41Z"
+        "published": "2026-12-24T03:06:22Z"
       },
       {
-        "id": "2612.39625v1",
-        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-        "url": "http://arxiv.org/abs/2612.39625v1",
-        "score": 0.833,
+        "id": "2612.40277v1",
+        "title": "Improving Attacks on Agents with Adversarial Decision Support",
+        "url": "http://arxiv.org/abs/2612.40277v1",
+        "score": 1.0,
         "terms": [
-          "time_horizon:long-horizon"
+          "mcp_security:red team"
         ],
-        "published": "2026-12-23T17:59:36Z"
+        "published": "2026-12-24T04:10:04Z"
       },
       {
-        "id": "2612.39690v1",
-        "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
-        "url": "http://arxiv.org/abs/2612.39690v1",
-        "score": 0.667,
-        "terms": [
-          "memory:context window"
-        ],
-        "published": "2026-12-23T18:30:34Z"
-      },
-      {
-        "id": "2612.39595v1",
-        "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
-        "url": "http://arxiv.org/abs/2612.39595v1",
+        "id": "2612.40128v1",
+        "title": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
+        "url": "http://arxiv.org/abs/2612.40128v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-23T17:41:36Z"
+        "published": "2026-12-24T00:56:26Z"
       },
       {
-        "id": "2612.39601v1",
-        "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
-        "url": "http://arxiv.org/abs/2612.39601v1",
+        "id": "2612.40129v1",
+        "title": "Minimax Optimal Regret for Bandits with Multiple Optimal Arms",
+        "url": "http://arxiv.org/abs/2612.40129v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-23T17:45:10Z"
+        "published": "2026-12-24T00:58:16Z"
+      },
+      {
+        "id": "2612.40131v1",
+        "title": "Agentic AI in Project Management",
+        "url": "http://arxiv.org/abs/2612.40131v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-24T01:00:24Z"
       }
     ],
     "hf_papers": [
@@ -135,7 +134,7 @@
         "terms": [
           "self_improvement:self-improv|recursive self"
         ],
-        "upvotes": 62
+        "upvotes": 65
       },
       {
         "id": "2605.10764",
@@ -144,16 +143,6 @@
         "score": 2.05,
         "terms": [
           "mcp_security:jailbreak"
-        ],
-        "upvotes": 1
-      },
-      {
-        "id": "2612.37124",
-        "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
-        "url": "https://huggingface.co/papers/2612.37124",
-        "score": 1.383,
-        "terms": [
-          "memory:retrieval"
         ],
         "upvotes": 1
       },
@@ -190,14 +179,6 @@
         "upvotes": 2
       },
       {
-        "id": "2612.23584",
-        "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
-        "url": "https://huggingface.co/papers/2612.23584",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 4
-      },
-      {
         "id": "2612.28568",
         "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
         "url": "https://huggingface.co/papers/2612.28568",
@@ -212,6 +193,22 @@
         "score": 0.0,
         "terms": [],
         "upvotes": 3
+      },
+      {
+        "id": "2612.30987",
+        "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+        "url": "https://huggingface.co/papers/2612.30987",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 20
+      },
+      {
+        "id": "2612.32044",
+        "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+        "url": "https://huggingface.co/papers/2612.32044",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 63
       }
     ],
     "github_trending": [
@@ -223,89 +220,100 @@
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1554
+        "stars": 1557
+      },
+      {
+        "id": "binkljinokef/dsh-purge",
+        "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+        "url": "https://github.com/binkljinokef/dsh-purge",
+        "score": 5.858,
+        "terms": [
+          "harness:harness",
+          "mcp_security:jailbreak"
+        ],
+        "stars": 723
+      },
+      {
+        "id": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+        "title": "LokoSpace AI Desktop \u2014 Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. \u591a\u667a\u80fd\u4f53\u534f\u4f5c\u3001\u667a\u80fd\u4f53",
+        "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+        "score": 4.724,
+        "terms": [
+          "harness:harness|orchestration",
+          "multi_agent:multi-agent"
+        ],
+        "stars": 933
       },
       {
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.976,
+        "score": 3.977,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1795
+        "stars": 1798
       },
       {
-        "id": "web-casa/divemakeup",
-        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-        "url": "https://github.com/web-casa/divemakeup",
-        "score": 3.947,
+        "id": "JoasASantos/artex-arsenal-kit",
+        "title": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+        "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+        "score": 2.859,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1435
+        "stars": 729
+      },
+      {
+        "id": "thom-heinrich/piratecontextprotocol",
+        "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "score": 2.702,
+        "terms": [
+          "mcp_security:mcp",
+          "multi_agent:multi-agent"
+        ],
+        "stars": 788
       },
       {
         "id": "Bndrwe/bob",
-        "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+        "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.075,
+        "score": 2.076,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3818
+        "stars": 3870
+      },
+      {
+        "id": "yetone/alma",
+        "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "url": "https://github.com/yetone/alma",
+        "score": 1.975,
+        "terms": [
+          "harness:harness"
+        ],
+        "stars": 1780
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.911,
+        "score": 1.912,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1085
+        "stars": 1095
       },
       {
-        "id": "Taichu-AI/ZDTaichu5.1-4B",
-        "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-        "score": 1.854,
+        "id": "BreadJS/elnino",
+        "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
+        "url": "https://github.com/BreadJS/elnino",
+        "score": 1.871,
         "terms": [
-          "time_horizon:long-horizon"
+          "mcp_security:jailbreak"
         ],
-        "stars": 2518
-      },
-      {
-        "id": "21ar/open-ui",
-        "title": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-        "url": "https://github.com/21ar/open-ui",
-        "score": 0.0,
-        "terms": [],
-        "stars": 4204
-      },
-      {
-        "id": "51bodila/101-percent-of-astra-6.3",
-        "title": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-        "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1575
-      },
-      {
-        "id": "LEXUGE/robotic",
-        "title": "Block known Anthropic source networks",
-        "url": "https://github.com/LEXUGE/robotic",
-        "score": 0.0,
-        "terms": [],
-        "stars": 880
-      },
-      {
-        "id": "PycKamil/skyfall",
-        "title": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-        "url": "https://github.com/PycKamil/skyfall",
-        "score": 0.0,
-        "terms": [],
-        "stars": 2633
+        "stars": 800
       }
     ]
   },

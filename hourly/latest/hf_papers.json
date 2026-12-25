@@ -1,16 +1,48 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-24 14:41:12 PT",
-  "fetched_at_utc": "2026-12-24T22:41:12Z",
+  "fetched_at_pt": "2026-12-24 18:57:39 PT",
+  "fetched_at_utc": "2026-12-25T02:57:39Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
     {
+      "id": "2612.39578",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "published_at": "2026-12-22T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "Yuppie1204",
+      "url": "https://huggingface.co/papers/2612.39578"
+    },
+    {
+      "id": "2612.39741",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "published_at": "2026-12-22T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "z-hb",
+      "url": "https://huggingface.co/papers/2612.39741"
+    },
+    {
+      "id": "2612.35524",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "published_at": "2026-12-20T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "scofield7419",
+      "url": "https://huggingface.co/papers/2612.35524"
+    },
+    {
+      "id": "2612.39594",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "published_at": "2026-12-22T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "kazukifujii",
+      "url": "https://huggingface.co/papers/2612.39594"
+    },
+    {
       "id": "2612.39608",
       "title": "Polyphase Looped Language Models",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 12,
       "submitted_by": "Zekun",
       "url": "https://huggingface.co/papers/2612.39608"
     },
@@ -18,7 +50,7 @@
       "id": "2612.37874",
       "title": "Neural Cellular Automata for Combinatorial Optimization",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "Idriss-Malek",
       "url": "https://huggingface.co/papers/2612.37874"
     },
@@ -42,7 +74,7 @@
       "id": "2612.38888",
       "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 17,
+      "upvotes": 19,
       "submitted_by": "tdemin16",
       "url": "https://huggingface.co/papers/2612.38888"
     },
@@ -98,7 +130,7 @@
       "id": "2612.39766",
       "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 192,
+      "upvotes": 199,
       "submitted_by": "AgPerry",
       "url": "https://huggingface.co/papers/2612.39766"
     },
@@ -106,7 +138,7 @@
       "id": "2612.32044",
       "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 61,
+      "upvotes": 63,
       "submitted_by": "espen123",
       "url": "https://huggingface.co/papers/2612.32044"
     },
@@ -122,7 +154,7 @@
       "id": "2612.34004",
       "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 35,
+      "upvotes": 37,
       "submitted_by": "Roy0702",
       "url": "https://huggingface.co/papers/2612.34004"
     },
@@ -130,7 +162,7 @@
       "id": "2612.38632",
       "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "infinity1096",
       "url": "https://huggingface.co/papers/2612.38632"
     },
@@ -138,7 +170,7 @@
       "id": "2612.39604",
       "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 7,
+      "upvotes": 8,
       "submitted_by": "WeiZhengxuan",
       "url": "https://huggingface.co/papers/2612.39604"
     },
@@ -154,7 +186,7 @@
       "id": "2612.38446",
       "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "SteveZeyuZhang",
       "url": "https://huggingface.co/papers/2612.38446"
     },
@@ -170,7 +202,7 @@
       "id": "2612.38570",
       "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "shjj",
       "url": "https://huggingface.co/papers/2612.38570"
     },
@@ -194,7 +226,7 @@
       "id": "2612.39464",
       "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 7,
       "submitted_by": "yscript",
       "url": "https://huggingface.co/papers/2612.39464"
     },
@@ -202,7 +234,7 @@
       "id": "2612.38455",
       "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 20,
+      "upvotes": 21,
       "submitted_by": "lhmd",
       "url": "https://huggingface.co/papers/2612.38455"
     },
@@ -226,7 +258,7 @@
       "id": "2612.39625",
       "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 53,
+      "upvotes": 54,
       "submitted_by": "KID-22",
       "url": "https://huggingface.co/papers/2612.39625"
     },
@@ -234,7 +266,7 @@
       "id": "2612.38306",
       "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 30,
+      "upvotes": 31,
       "submitted_by": "Mulns",
       "url": "https://huggingface.co/papers/2612.38306"
     },
@@ -250,7 +282,7 @@
       "id": "2612.36232",
       "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 25,
+      "upvotes": 26,
       "submitted_by": "nomadlx",
       "url": "https://huggingface.co/papers/2612.36232"
     },
@@ -258,7 +290,7 @@
       "id": "2612.38896",
       "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "Tim-Xu",
       "url": "https://huggingface.co/papers/2612.38896"
     },
@@ -290,7 +322,7 @@
       "id": "2612.37536",
       "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 171,
+      "upvotes": 193,
       "submitted_by": "ranhaoli",
       "url": "https://huggingface.co/papers/2612.37536"
     },
@@ -314,7 +346,7 @@
       "id": "2612.38500",
       "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 16,
+      "upvotes": 18,
       "submitted_by": "Harland",
       "url": "https://huggingface.co/papers/2612.38500"
     },
@@ -346,7 +378,7 @@
       "id": "2612.35112",
       "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 62,
+      "upvotes": 65,
       "submitted_by": "ziyanhuang",
       "url": "https://huggingface.co/papers/2612.35112"
     },
@@ -373,38 +405,6 @@
       "upvotes": 6,
       "submitted_by": "banyh2000",
       "url": "https://huggingface.co/papers/2612.15424"
-    },
-    {
-      "id": "2612.37124",
-      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
-      "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 1,
-      "submitted_by": "WaylandYang",
-      "url": "https://huggingface.co/papers/2612.37124"
-    },
-    {
-      "id": "2612.35528",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 3,
-      "submitted_by": "alexpondaven",
-      "url": "https://huggingface.co/papers/2612.35528"
-    },
-    {
-      "id": "2612.23584",
-      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
-      "published_at": "2026-12-19T19:00:00.000Z",
-      "upvotes": 4,
-      "submitted_by": "b4hsu",
-      "url": "https://huggingface.co/papers/2612.23584"
-    },
-    {
-      "id": "2612.32866",
-      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
-      "published_at": "2026-12-19T19:00:00.000Z",
-      "upvotes": 0,
-      "submitted_by": "lngel",
-      "url": "https://huggingface.co/papers/2612.32866"
     }
   ],
   "error": null,
