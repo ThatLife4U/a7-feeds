@@ -1,6 +1,6 @@
 {
  "schema": "a7-scan-manifest-v1",
- "built_utc": "2026-12-24T19:11:31Z",
+ "built_utc": "2026-12-25T18:57:04Z",
  "source": "security/watch.json (package names) + latest registry versions at run time",
  "n_requested": 51,
  "n_resolved": 50,
@@ -26,8 +26,8 @@
   "pip:letta": "0.34.12",
   "pip:agno": "3.3.6",
   "pip:openhands-ai": "1.11.0",
-  "pip:litellm": "1.115.0",
-  "pip:vllm": "0.35.0",
+  "pip:litellm": "1.115.1",
+  "pip:vllm": "0.36.0",
   "pip:sglang": "1.0.1",
   "pip:llama-index": "0.14.26",
   "pip:autogen-agentchat": "0.7.5",
@@ -60,7 +60,7 @@
   "npm:ai": "7.1.20",
   "npm:@openai/agents": "0.25.0",
   "npm:mcp-remote": "0.19.1",
-  "go:github.com/ollama/ollama": "v0.40.25",
+  "go:github.com/ollama/ollama": "v0.40.26",
   "go:github.com/modelcontextprotocol/go-sdk": "v1.9.1"
  }
 }
