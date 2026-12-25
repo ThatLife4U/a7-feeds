@@ -2,7 +2,7 @@
  "source": "lab_blogs",
  "cadence": "6h",
  "status": "ok",
- "n": 75,
+ "n": 60,
  "prev_n": 75,
  "error": null,
  "first_run": false,
@@ -26,11 +26,6 @@
     "2026-12-22T19:00:00Z"
    ],
    [
-    "deepmind",
-    "Bringing real-time security oversight to AI agents",
-    "2026-12-22T14:02:46Z"
-   ],
-   [
     "mistral",
     "Mistral Discovery: Frontier AI in the hands of scientists",
     "2026-12-22T12:00:42Z"
@@ -39,12 +34,19 @@
     "openai",
     "An update on OpenAI’s approach to safety cases",
     "2026-12-22T12:00:00Z"
+   ],
+   [
+    "openai",
+    "Opening an OpenAI Office in Canada",
+    "2026-12-22T00:00:00Z"
    ]
   ],
-  "errors": []
+  "errors": [
+   "deepmind: not well-formed (invalid token): line 1, column 0"
+  ]
  },
  "regressed": false,
- "secs": 1.0,
- "at_utc": "2026-12-24T23:02:51Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51682951025"
+ "secs": 0.7,
+ "at_utc": "2026-12-25T06:22:56Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51738951509"
 }

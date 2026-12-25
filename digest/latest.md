@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-25T02:57:45Z
+# a7-feeds digest 2026-12-25T06:22:56Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 46 | 2026-12-24T17:55:28Z |
 | hf_lab_models | daily | ok | 122 | 122 | 3 | 2026-12-24T17:55:30Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-24T17:55:28Z |
-| hn | 6h | ok | 19 | 29 | 10 | 2026-12-24T23:02:50Z |
+| hn | 6h | ok | 14 | 19 | 1 | 2026-12-25T06:22:55Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-25T02:57:45Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-25T02:57:45Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-25T02:57:45Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T02:57:45Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-24T23:02:51Z |
+| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-25T06:22:56Z |
 | lmarena | daily | ok | 426 | 425 | 322 | 2026-12-24T17:55:00Z |
 | lmarena_extra | daily | ok | 609 | 604 | 300 | 2026-12-24T17:55:31Z |
-| lobsters | 6h | ok | 52 | 50 | 2 | 2026-12-24T23:02:50Z |
+| lobsters | 6h | ok | 52 | 52 | 0 | 2026-12-25T06:22:55Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-24T17:55:30Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 489 | 489 | 14 | 2026-12-24T17:55:00Z |
@@ -73,11 +73,7 @@ Sources ok: 26/27
 - {"kind": "new", "key": "models|facebook/ActionMeshV2", "pos": 30}
 - {"kind": "new", "key": "datasets|aimar00/OpenFrontier-10K", "pos": 31}
 ### hn
-- {"kind": "new", "key": "51042083", "points": 399, "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"}
-- {"kind": "new", "key": "51039008", "points": 369, "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"}
-- {"kind": "new", "key": "51039208", "points": 118, "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"}
-- {"kind": "new", "key": "51043481", "points": 87, "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]"}
-- {"kind": "new", "key": "51040212", "points": 52, "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell"}
+- {"kind": "new", "key": "51042829", "points": 28, "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.40290v1", "title": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms"}
 - {"kind": "new", "key": "2612.40287v1", "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems"}
@@ -107,9 +103,6 @@ Sources ok: 26/27
 - {"kind": "new", "key": "agent_task_outcome|Claude Opus 5.6 (High)", "rank": 4}
 - {"kind": "new", "key": "agent_tool_efficiency|Claude Opus 5.6 (High)", "rank": 7}
 - {"kind": "moved", "key": "document|Gemini 3.8 Flash (High)", "from": 9, "to": 12}
-### lobsters
-- {"kind": "new", "key": "vzghrd", "score": 2}
-- {"kind": "new", "key": "5ndm0d", "score": 1}
 ### npm
 - {"kind": "moved", "key": "@anthropic-ai/claude-code", "from": "2.1.357", "to": "2.1.358"}
 - {"kind": "moved", "key": "ai", "from": "7.1.18", "to": "7.1.20"}

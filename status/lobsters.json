@@ -3,25 +3,14 @@
  "cadence": "6h",
  "status": "ok",
  "n": 52,
- "prev_n": 50,
+ "prev_n": 52,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "new",
-   "key": "vzghrd",
-   "score": 2
-  },
-  {
-   "kind": "new",
-   "key": "5ndm0d",
-   "score": 1
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {},
  "regressed": false,
  "secs": 0.4,
- "at_utc": "2026-12-24T23:02:50Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51682951025"
+ "at_utc": "2026-12-25T06:22:55Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51738951509"
 }
