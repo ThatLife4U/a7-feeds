@@ -6,25 +6,13 @@
  "prev_n": 122,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "tencent/Hy4.1-flash-INT4",
-   "created": "2026-12-22T12:28:13.000Z",
+   "key": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+   "created": "2026-12-18T07:36:57.000Z",
    "lab": "tencent"
-  },
-  {
-   "kind": "new",
-   "key": "tencent/Hy4.1-flash",
-   "created": "2026-12-22T12:27:47.000Z",
-   "lab": "tencent"
-  },
-  {
-   "kind": "new",
-   "key": "zai-org/GLM-5.4-FP8",
-   "created": "2026-12-01T12:44:34.000Z",
-   "lab": "zai-org"
   }
  ],
  "extra": {
@@ -50,14 +38,14 @@
     "2026-12-20T00:56:37.000Z"
    ],
    [
-    "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "2026-12-18T05:31:50.000Z"
+    "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+    "2026-12-18T07:36:57.000Z"
    ]
   ],
   "errors": []
  },
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-24T17:55:30Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
+ "secs": 1.6,
+ "at_utc": "2026-12-25T17:56:10Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
 }

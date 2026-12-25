@@ -2,7 +2,7 @@
  "source": "rsi_arxiv",
  "cadence": "daily",
  "status": "ok",
- "n": 176,
+ "n": 174,
  "prev_n": 176,
  "error": null,
  "first_run": false,
@@ -10,26 +10,36 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.38463",
-   "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
-   "published": "2026-12-23",
+   "key": "2612.41292",
+   "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+   "published": "2026-12-24",
    "terms": [
-    "self-evolving"
+    "recursive self-improvement",
+    "self-improvement"
    ]
   },
   {
    "kind": "new",
-   "key": "2612.10785",
-   "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
-   "published": "2026-12-07",
+   "key": "2612.40227",
+   "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+   "published": "2026-12-24",
    "terms": [
-    "recursive self-improvement",
-    "self-improvement"
+    "self-evolving"
    ]
   }
  ],
  "extra": {
   "latest": [
+   [
+    "2612.41292",
+    "2026-12-24",
+    "Beyond target-score optimization: safety-gated recursive self-improvement of cli"
+   ],
+   [
+    "2612.40227",
+    "2026-12-24",
+    "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution"
+   ],
    [
     "2612.38463",
     "2026-12-23",
@@ -49,23 +59,13 @@
     "2612.36225",
     "2026-12-22",
     "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution"
-   ],
-   [
-    "2612.36782",
-    "2026-12-22",
-    "A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game A"
-   ],
-   [
-    "2612.36303",
-    "2026-12-22",
-    "When Does the Harness Matter for LLM-Driven Discovery?"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 45.7,
- "at_utc": "2026-12-24T17:56:17Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
+ "secs": 47.6,
+ "at_utc": "2026-12-25T17:56:59Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
 }

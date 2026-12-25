@@ -2,105 +2,77 @@
  "source": "openrouter",
  "cadence": "daily",
  "status": "ok",
- "n": 489,
+ "n": 490,
  "prev_n": 489,
  "error": null,
  "first_run": false,
- "n_changes": 14,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "tencent/hy4.1-flash",
-   "price": "0.000000035/0.0000001405"
+   "key": "moonshotai/kimi-k3.2-flash",
+   "price": "0.0000003/0.0000012"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1214:batch",
-   "from": "0.000000024/0.000000088",
-   "to": "0.000000025/0.00000015"
+   "from": "0.000000025/0.00000015",
+   "to": "0.000000027/0.000000159"
   },
   {
    "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash-1214:tee",
-   "from": "0.00000055/0.0000014",
-   "to": "0.00000021/0.0000011"
+   "key": "deepseek/deepseek-v4.1-flash-1017",
+   "from": "0.000000098/0.000000294",
+   "to": "0.000000045/0.00000025"
   },
   {
    "kind": "price_change",
-   "key": "thinkingmachines/inkling-2-mini",
-   "from": "0.00000006/0.00000024",
-   "to": "0.00000002475/0.000000099"
+   "key": "~deepseek/deepseek-pro-latest",
+   "from": "0.00000066/0.00000198",
+   "to": "0.00000132/0.00000396"
   },
   {
    "kind": "price_change",
-   "key": "tencent/hy4-flash",
-   "from": "0.00000007/0.000000281",
-   "to": "0.000000035/0.0000001405"
+   "key": "deepseek/deepseek-v4.1-flash",
+   "from": "0.00000013/0.00000059",
+   "to": "0.00000005/0.00000024"
   },
   {
    "kind": "price_change",
-   "key": "deepseek/deepseek-v4.1-flash-1017:tee",
-   "from": "0.0000003/0.0000012",
-   "to": "0.00000021/0.0000011"
+   "key": "z-ai/glm-5.3",
+   "from": "0.0000000774/0.000001554",
+   "to": "0.00000045/0.000002"
   },
   {
    "kind": "price_change",
-   "key": "~deepseek/deepseek-flash-latest:tee",
-   "from": "0.00000055/0.0000014",
-   "to": "0.00000021/0.0000011"
-  },
-  {
-   "kind": "price_change",
-   "key": "moonshotai/kimi-k3:tee",
-   "from": "0.00000185/0.0000095",
-   "to": "0.0000023/0.000012"
-  },
-  {
-   "kind": "price_change",
-   "key": "~moonshotai/kimi-latest:tee",
-   "from": "0.00000185/0.0000095",
-   "to": "0.0000023/0.000012"
+   "key": "deepseek/deepseek-v4-pro-0813",
+   "from": "0.00000066/0.00000198",
+   "to": "0.00000132/0.00000396"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4-pro",
-   "from": "0.00000078599/0.0000015652",
-   "to": "0.00000087894/0.0000015146"
+   "from": "0.00000087894/0.0000015146",
+   "to": "0.00000089/0.0000015069"
   },
   {
    "kind": "price_change",
-   "key": "z-ai/glm-5.1",
-   "from": "0.00000125/0.000004",
-   "to": "0.000000966/0.000003036"
-  },
-  {
-   "kind": "price_change",
-   "key": "qwen/qwen3.5-35b-a3b",
-   "from": "0.00000015/0.000001",
-   "to": "0.00000014/0.000001"
-  },
-  {
-   "kind": "price_change",
-   "key": "meta-llama/llama-3.1-8b-instruct",
-   "from": "0.00000005/0.00000008",
-   "to": "0.00000002/0.00000004"
-  },
-  {
-   "kind": "dropped",
-   "key": "thinkingmachines/inkling-small"
+   "key": "google/gemma-4-31b-it",
+   "from": "0.0000002/0.0000004",
+   "to": "0.000000069/0.000000115"
   }
  ],
  "extra": {
   "newest": [
+   "moonshotai/kimi-k3.2-flash",
    "tencent/hy4.1-flash",
    "openai/gpt-6.2-cyber",
    "anthropic/claude-opus-5.6",
-   "anthropic/claude-opus-5.6:batch",
-   "anthropic/claude-sonnet-5.6"
+   "anthropic/claude-opus-5.6:batch"
   ]
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-24T17:55:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
+ "at_utc": "2026-12-25T17:55:32Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
 }

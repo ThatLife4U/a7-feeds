@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 158,
- "prev_n": 160,
+ "n": 157,
+ "prev_n": 158,
  "error": null,
  "first_run": false,
- "n_changes": 42,
+ "n_changes": 40,
  "changes": [
   {
    "kind": "new",
-   "key": "mokou7891/Qwen4-35B-A3B-Agentic387-Heretic-PolyStrata-GGUF",
-   "created": "2026-12-24T15:47:46.000Z"
+   "key": "litert-community/SecOps-Agent-35B-A3B-GGUF",
+   "created": "2026-12-25T17:51:17.000Z"
   },
   {
    "kind": "new",
-   "key": "AquaLaboratoryCorp/ornith-9b-fm-cfg-agentic",
-   "created": "2026-12-24T15:44:51.000Z"
+   "key": "DanieleGammelli/g1-agentic-qwen35-9b-wave1",
+   "created": "2026-12-25T17:15:29.000Z"
   },
   {
    "kind": "new",
-   "key": "AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA",
-   "created": "2026-12-24T15:20:36.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen25_15b-gaussianTS_3arm_win_10_v2_100steps-7e5ecb284ab9",
+   "created": "2026-12-25T17:04:30.000Z"
   },
   {
    "kind": "new",
-   "key": "doctiling/doctiling-gemma-4-e4b-kb-agent-lora",
-   "created": "2026-12-24T14:54:26.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen25_15b-gp_convex_max025_win10_v2-e55bde6c8edd",
+   "created": "2026-12-25T16:51:24.000Z"
   },
   {
    "kind": "new",
-   "key": "alexanderyw/DFM-mimir-v1.8-agent-tools-v1",
-   "created": "2026-12-24T14:37:05.000Z"
+   "key": "Souronilpl/nexus-7-multimodal-agent",
+   "created": "2026-12-25T16:36:55.000Z"
   },
   {
    "kind": "new",
-   "key": "Sulphate00/terminal-agent-v2-4b-gguf",
-   "created": "2026-12-24T14:03:50.000Z"
+   "key": "vosldtgbj/Qwen4-35B-A3B-Orenda-Harbor-AgentRL-019-V5-BF16",
+   "created": "2026-12-25T15:57:45.000Z"
   },
   {
    "kind": "new",
-   "key": "nilesh-2003/agents-course-final-assignment",
-   "created": "2026-12-24T13:38:40.000Z"
+   "key": "yaseralabbasi1/smart-accounting-agent-model",
+   "created": "2026-12-25T15:36:27.000Z"
   },
   {
    "kind": "new",
-   "key": "ggufvault/AgentCPM-Explore-i1-GGUF",
-   "created": "2026-12-24T13:17:50.000Z"
+   "key": "simdad/Qwen3-4b-instruct-2507-insurance-agent",
+   "created": "2026-12-25T13:40:39.000Z"
   },
   {
    "kind": "new",
-   "key": "ggufvault/AgentCPM-Explore-GGUF",
-   "created": "2026-12-24T13:03:04.000Z"
+   "key": "Gowthami29/agents-course-final",
+   "created": "2026-12-25T12:56:39.000Z"
   },
   {
    "kind": "new",
-   "key": "webmp3/Sakura-Agent-Venus-125BA6B-GGUF",
-   "created": "2026-12-24T12:06:12.000Z"
+   "key": "ferdous/ghost-agent-e2b-GGUF",
+   "created": "2026-12-25T12:10:49.000Z"
   },
   {
    "kind": "new",
-   "key": "mangaba-ai/Mangaba-Agente-Zero-595M",
-   "created": "2026-12-24T11:04:02.000Z"
+   "key": "ferdous/ghost-agent-e2b-litertlm",
+   "created": "2026-12-25T12:10:49.000Z"
   },
   {
    "kind": "new",
-   "key": "AgentMaker/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-   "created": "2026-12-24T08:54:22.000Z"
+   "key": "bola23/AgentForge-LFM3-1.7B-Tool-Recovery-v1.0",
+   "created": "2026-12-25T11:01:51.000Z"
   },
   {
    "kind": "new",
-   "key": "hakkychooo/hermes-agent-abliterated",
-   "created": "2026-12-24T08:13:37.000Z"
+   "key": "Agent212/DeepSeek-R1-8B-AgentX-GGUF",
+   "created": "2026-12-25T09:16:24.000Z"
   },
   {
    "kind": "new",
-   "key": "g1c2/Qwen3-8B-Abliterated-Agent-GGUF",
-   "created": "2026-12-24T07:39:30.000Z"
+   "key": "wzy2786/Agent-Venus-125BA6B-NVFP4",
+   "created": "2026-12-25T08:35:41.000Z"
   },
   {
    "kind": "new",
-   "key": "RXieT/Qwen4-35B-A3B-Agentic387-Spellbreak-NInfer",
-   "created": "2026-12-24T06:57:22.000Z"
+   "key": "JilapiAi/Qwen4-35B-A3B-Local-Coding-Agent-GGUF-Skill",
+   "created": "2026-12-25T07:36:18.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.1,
- "at_utc": "2026-12-24T17:55:28Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
+ "secs": 0.4,
+ "at_utc": "2026-12-25T17:56:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
 }

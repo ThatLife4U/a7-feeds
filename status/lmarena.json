@@ -3,99 +3,99 @@
  "cadence": "daily",
  "status": "ok",
  "n": 426,
- "prev_n": 425,
+ "prev_n": 426,
  "error": null,
  "first_run": false,
- "n_changes": 322,
+ "n_changes": 71,
  "changes": [
   {
    "kind": "moved",
-   "key": "text|Gemini 3.6 Flash (High)",
-   "from": 28.0,
-   "to": 27.0
+   "key": "text|Muse Wonder (Max)",
+   "from": 9.0,
+   "to": 7.0
   },
   {
    "kind": "moved",
-   "key": "text|Muse Spark 1.1",
-   "from": 27.0,
-   "to": 28.0
+   "key": "text|Gemini 4 Hydrogen (xHigh)",
+   "from": 7.0,
+   "to": 8.0
   },
   {
    "kind": "moved",
-   "key": "text|Kimi K3 (Max)",
-   "from": 32.0,
-   "to": 31.0
+   "key": "text|Claude Opus 5 (Max)",
+   "from": 8.0,
+   "to": 9.0
   },
   {
    "kind": "moved",
-   "key": "text|Muse Spark",
-   "from": 31.0,
-   "to": 32.0
+   "key": "text|MiMo-V2.6-Pro",
+   "from": 16.0,
+   "to": 15.0
   },
   {
    "kind": "moved",
-   "key": "text|Qwen3.5-Max-Preview",
+   "key": "text|Muse Spark 1.3 (Max)",
+   "from": 15.0,
+   "to": 16.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GPT-5.5 (High)",
    "from": 35.0,
    "to": 34.0
   },
   {
    "kind": "moved",
-   "key": "text|GPT-5.5 (High)",
+   "key": "text|Qwen3.5-Max-Preview",
    "from": 34.0,
    "to": 35.0
   },
   {
    "kind": "moved",
-   "key": "text|GLM-5.3-Flash",
-   "from": 37.0,
-   "to": 36.0
-  },
-  {
-   "kind": "moved",
-   "key": "text|GLM-5.2 (Max)",
+   "key": "text|Claude Sonnet 5.5 (xHigh)",
    "from": 38.0,
    "to": 37.0
   },
   {
    "kind": "moved",
-   "key": "text|Claude Sonnet 5.5 (xHigh)",
-   "from": 36.0,
+   "key": "text|GLM-5.2 (Max)",
+   "from": 37.0,
    "to": 38.0
   },
   {
-   "kind": "moved",
-   "key": "text|Claude Sonnet 4.6",
-   "from": 48.0,
-   "to": 47.0
-  },
-  {
-   "kind": "moved",
-   "key": "text|Gemini 2.5 Pro",
-   "from": 49.0,
-   "to": 48.0
-  },
-  {
-   "kind": "moved",
-   "key": "text|GPT-5.6 Sol (xHigh)",
-   "from": 50.0,
-   "to": 49.0
-  },
-  {
-   "kind": "moved",
-   "key": "text|Kimi K3.1 Pro (Max)",
-   "from": 47.0,
-   "to": 50.0
-  },
-  {
    "kind": "new",
-   "key": "text|Kimi K3.2 Flash (Max)",
-   "rank": 52.0
+   "key": "text|Claude Opus 5.6 (Medium)",
+   "rank": 40.0
   },
   {
    "kind": "moved",
-   "key": "text|Qwen3.7-Plus",
-   "from": 52.0,
-   "to": 53.0
+   "key": "text|ERNIE 5.1",
+   "from": 40.0,
+   "to": 41.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|GPT-5.5",
+   "from": 41.0,
+   "to": 42.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Gemini 3 Flash",
+   "from": 42.0,
+   "to": 43.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|Muse Ember 1.0 (Max)",
+   "from": 43.0,
+   "to": 44.0
+  },
+  {
+   "kind": "moved",
+   "key": "text|MiMo-V2.5-Pro",
+   "from": 44.0,
+   "to": 45.0
   }
  ],
  "extra": {
@@ -128,7 +128,7 @@
   }
  },
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-24T17:55:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51638678410"
+ "secs": 0.7,
+ "at_utc": "2026-12-25T17:55:33Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
 }
