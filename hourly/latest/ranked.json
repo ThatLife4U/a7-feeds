@@ -3,145 +3,145 @@
   "top": {
     "arxiv": [
       {
-        "id": "2612.40208v1",
-        "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
-        "url": "http://arxiv.org/abs/2612.40208v1",
-        "score": 3.167,
+        "id": "2612.41368v1",
+        "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+        "url": "http://arxiv.org/abs/2612.41368v1",
+        "score": 9.667,
         "terms": [
-          "memory:retrieval",
-          "multi_agent:multi-agent"
+          "harness:harness|scaffold|context engineering",
+          "tool_use:tool-use",
+          "self_improvement:rsi",
+          "time_horizon:long-horizon"
         ],
-        "published": "2026-12-24T02:43:14Z"
+        "published": "2026-12-24T18:21:59Z"
       },
       {
-        "id": "2612.40227v1",
-        "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
-        "url": "http://arxiv.org/abs/2612.40227v1",
+        "id": "2612.41292v1",
+        "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+        "url": "http://arxiv.org/abs/2612.41292v1",
+        "score": 6.0,
+        "terms": [
+          "self_improvement:self-improv|recursive self"
+        ],
+        "published": "2026-12-24T17:27:04Z"
+      },
+      {
+        "id": "2612.41450v1",
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "url": "http://arxiv.org/abs/2612.41450v1",
         "score": 3.0,
         "terms": [
-          "self_improvement:self-evolv"
+          "self_improvement:self-improv|recursive self|rsi"
         ],
-        "published": "2026-12-24T03:07:29Z"
+        "published": "2026-12-24T18:59:37Z"
       },
       {
-        "id": "2612.40254v1",
-        "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
-        "url": "http://arxiv.org/abs/2612.40254v1",
+        "id": "2612.41397v1",
+        "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+        "url": "http://arxiv.org/abs/2612.41397v1",
         "score": 2.0,
         "terms": [
-          "harness:runtime"
+          "harness:harness",
+          "mcp_security:mcp"
         ],
-        "published": "2026-12-24T03:45:17Z"
+        "published": "2026-12-24T18:37:23Z"
       },
       {
-        "id": "2612.40148v1",
-        "title": "Adaptive Macro Learning",
-        "url": "http://arxiv.org/abs/2612.40148v1",
-        "score": 1.667,
-        "terms": [
-          "time_horizon:long-horizon|long horizon"
-        ],
-        "published": "2026-12-24T01:27:25Z"
-      },
-      {
-        "id": "2612.40230v1",
-        "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
-        "url": "http://arxiv.org/abs/2612.40230v1",
-        "score": 1.667,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "published": "2026-12-24T03:11:46Z"
-      },
-      {
-        "id": "2612.40226v1",
-        "title": "Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction",
-        "url": "http://arxiv.org/abs/2612.40226v1",
-        "score": 1.0,
+        "id": "2612.41423v1",
+        "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+        "url": "http://arxiv.org/abs/2612.41423v1",
+        "score": 2.0,
         "terms": [
           "agent_evals:benchmark"
         ],
-        "published": "2026-12-24T03:06:22Z"
+        "published": "2026-12-24T18:54:27Z"
       },
       {
-        "id": "2612.40277v1",
-        "title": "Improving Attacks on Agents with Adversarial Decision Support",
-        "url": "http://arxiv.org/abs/2612.40277v1",
-        "score": 1.0,
+        "id": "2612.41435v1",
+        "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+        "url": "http://arxiv.org/abs/2612.41435v1",
+        "score": 1.667,
         "terms": [
-          "mcp_security:red team"
+          "multi_agent:multi-agent"
         ],
-        "published": "2026-12-24T04:10:04Z"
+        "published": "2026-12-24T18:57:07Z"
       },
       {
-        "id": "2612.40128v1",
-        "title": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
-        "url": "http://arxiv.org/abs/2612.40128v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-24T00:56:26Z"
+        "id": "2612.41344v1",
+        "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+        "url": "http://arxiv.org/abs/2612.41344v1",
+        "score": 0.667,
+        "terms": [
+          "memory:retrieval"
+        ],
+        "published": "2026-12-24T18:00:43Z"
       },
       {
-        "id": "2612.40129v1",
-        "title": "Minimax Optimal Regret for Bandits with Multiple Optimal Arms",
-        "url": "http://arxiv.org/abs/2612.40129v1",
+        "id": "2612.41283v1",
+        "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+        "url": "http://arxiv.org/abs/2612.41283v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-24T00:58:16Z"
+        "published": "2026-12-24T17:16:04Z"
       },
       {
-        "id": "2612.40131v1",
-        "title": "Agentic AI in Project Management",
-        "url": "http://arxiv.org/abs/2612.40131v1",
+        "id": "2612.41291v1",
+        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+        "url": "http://arxiv.org/abs/2612.41291v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-24T01:00:24Z"
+        "published": "2026-12-24T17:24:14Z"
+      },
+      {
+        "id": "2612.41297v1",
+        "title": "A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints",
+        "url": "http://arxiv.org/abs/2612.41297v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-24T17:31:00Z"
       }
     ],
     "hf_papers": [
       {
-        "id": "2612.35112",
-        "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-        "url": "https://huggingface.co/papers/2612.35112",
+        "id": "2612.39353",
+        "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+        "url": "https://huggingface.co/papers/2612.39353",
         "score": 5.5,
         "terms": [
-          "self_improvement:self-improv|recursive self"
+          "self_improvement:self-improv|recursive self|rsi"
         ],
-        "upvotes": 65
+        "upvotes": 45
       },
       {
-        "id": "2605.10764",
-        "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
-        "url": "https://huggingface.co/papers/2605.10764",
-        "score": 2.05,
+        "id": "2612.41368",
+        "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+        "url": "https://huggingface.co/papers/2612.41368",
+        "score": 5.35,
         "terms": [
-          "mcp_security:jailbreak"
+          "harness:harness",
+          "self_improvement:rsi"
         ],
-        "upvotes": 1
+        "upvotes": 27
       },
       {
-        "id": "2607.27465",
-        "title": "Efficient Ensemble Attack for Semantic Segmentation",
-        "url": "https://huggingface.co/papers/2607.27465",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 1
+        "id": "2612.31967",
+        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+        "url": "https://huggingface.co/papers/2612.31967",
+        "score": 3.5,
+        "terms": [
+          "self_improvement:self-evolv"
+        ],
+        "upvotes": 61
       },
       {
-        "id": "2612.15424",
-        "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-        "url": "https://huggingface.co/papers/2612.15424",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 6
-      },
-      {
-        "id": "2612.20083",
-        "title": "Understanding Active Perception in MLLM-Based Robot Policies",
-        "url": "https://huggingface.co/papers/2612.20083",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 7
+        "id": "2612.37946",
+        "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+        "url": "https://huggingface.co/papers/2612.37946",
+        "score": 1.667,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "upvotes": 0
       },
       {
         "id": "2612.23287",
@@ -160,20 +160,20 @@
         "upvotes": 2
       },
       {
-        "id": "2612.29884",
-        "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
-        "url": "https://huggingface.co/papers/2612.29884",
+        "id": "2612.30876",
+        "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+        "url": "https://huggingface.co/papers/2612.30876",
         "score": 0.0,
         "terms": [],
-        "upvotes": 3
+        "upvotes": 4
       },
       {
-        "id": "2612.30987",
-        "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-        "url": "https://huggingface.co/papers/2612.30987",
+        "id": "2612.31909",
+        "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+        "url": "https://huggingface.co/papers/2612.31909",
         "score": 0.0,
         "terms": [],
-        "upvotes": 20
+        "upvotes": 2
       },
       {
         "id": "2612.32044",
@@ -181,7 +181,15 @@
         "url": "https://huggingface.co/papers/2612.32044",
         "score": 0.0,
         "terms": [],
-        "upvotes": 63
+        "upvotes": 64
+      },
+      {
+        "id": "2612.32047",
+        "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+        "url": "https://huggingface.co/papers/2612.32047",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 10
       }
     ],
     "github_trending": [
@@ -189,33 +197,23 @@
         "id": "vunokfertoas/codex-jailbreak",
         "title": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
         "url": "https://github.com/vunokfertoas/codex-jailbreak",
-        "score": 5.958,
+        "score": 5.959,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1557
-      },
-      {
-        "id": "binkljinokef/dsh-purge",
-        "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
-        "url": "https://github.com/binkljinokef/dsh-purge",
-        "score": 5.858,
-        "terms": [
-          "harness:harness",
-          "mcp_security:jailbreak"
-        ],
-        "stars": 723
+        "stars": 1567
       },
       {
         "id": "xingrui7878-crypto/LokoSpace-AI-Desktop",
-        "title": "LokoSpace AI Desktop \u2014 Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. \u591a\u667a\u80fd\u4f53\u534f\u4f5c\u3001\u667a\u80fd\u4f53",
+        "title": "Multi-agent AI desktop & Agent Harness for enterprise FDE. Bring Claude Code, Codex and DeepSeek Harness into one group chat with SOP approvals, MCP and an AI plugin marketplace. On-premises deployment. \u4f01\u4e1a\u7ea7 FDE \u843d\u5730\u3001\u591a\u667a\u80fd\u4f53\u7fa4\u804a\u3001AI \u4e1a\u52a1\u63d2\u4ef6\u5f00\u53d1\u4e0e\u5546\u4e1a\u5316\u3001\u79c1\u6709\u5316\u90e8\u7f72",
         "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-        "score": 4.724,
+        "score": 5.782,
         "terms": [
           "harness:harness|orchestration",
+          "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 933
+        "stars": 1457
       },
       {
         "id": "Sudhendra/pretrain-index",
@@ -225,68 +223,78 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1798
+        "stars": 1802
       },
       {
         "id": "JoasASantos/artex-arsenal-kit",
         "title": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
         "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-        "score": 2.859,
+        "score": 2.861,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 729
+        "stars": 739
       },
       {
         "id": "thom-heinrich/piratecontextprotocol",
         "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
         "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-        "score": 2.702,
+        "score": 2.707,
         "terms": [
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 788
+        "stars": 817
       },
       {
         "id": "Bndrwe/bob",
         "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
         "url": "https://github.com/Bndrwe/bob",
-        "score": 2.076,
+        "score": 2.08,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3870
+        "stars": 3970
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 1.975,
+        "score": 2.054,
         "terms": [
           "harness:harness"
         ],
-        "stars": 1780
+        "stars": 3260
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.912,
+        "score": 1.916,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1095
+        "stars": 1126
       },
       {
         "id": "BreadJS/elnino",
         "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
         "url": "https://github.com/BreadJS/elnino",
-        "score": 1.871,
+        "score": 1.885,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 800
+        "stars": 887
+      },
+      {
+        "id": "Taichu-AI/ZDTaichu5.1-4B",
+        "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+        "score": 1.854,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "stars": 2528
       }
     ]
   },
@@ -297,7 +305,7 @@
   },
   "n_nonzero": {
     "arxiv": 7,
-    "hf_papers": 2,
-    "github_trending": 11
+    "hf_papers": 4,
+    "github_trending": 10
   }
 }

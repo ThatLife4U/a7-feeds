@@ -10,53 +10,53 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.40290v1",
-   "title": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms"
+   "key": "2612.41455v1",
+   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models"
   },
   {
    "kind": "new",
-   "key": "2612.40287v1",
-   "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems"
+   "key": "2612.41454v1",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison"
   },
   {
    "kind": "new",
-   "key": "2612.40277v1",
-   "title": "Improving Attacks on Agents with Adversarial Decision Support"
+   "key": "2612.41450v1",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"
   },
   {
    "kind": "new",
-   "key": "2612.40275v1",
-   "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization"
+   "key": "2612.41447v1",
+   "title": "Strongly Language-Centric Causal World Models"
   },
   {
    "kind": "new",
-   "key": "2612.40272v1",
-   "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits"
+   "key": "2612.41437v1",
+   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"
   },
   {
    "kind": "new",
-   "key": "2612.40271v1",
-   "title": "Certified Robustness for Deep Reinforcement Learning: A Survey"
+   "key": "2612.41435v1",
+   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure"
   },
   {
    "kind": "new",
-   "key": "2612.40269v1",
-   "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments"
+   "key": "2612.41432v1",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
   },
   {
    "kind": "new",
-   "key": "2612.40264v1",
-   "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools"
+   "key": "2612.41429v1",
+   "title": "Auditing LLM-as-a-Judge Biases in Decision Models"
   },
   {
    "kind": "new",
-   "key": "2612.40263v1",
-   "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography"
+   "key": "2612.41428v1",
+   "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution"
   },
   {
    "kind": "new",
-   "key": "2612.40257v1",
-   "title": "Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning"
+   "key": "2612.41423v1",
+   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases"
   }
  ],
  "extra": {
@@ -65,6 +65,6 @@
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-25T02:57:45Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51713170018"
+ "at_utc": "2026-12-25T10:08:55Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51768063166"
 }

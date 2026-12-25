@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-25T06:22:56Z
+# a7-feeds digest 2026-12-25T10:08:55Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 3 | 2026-12-24T17:55:30Z |
 | hf_trending | daily | ok | 90 | 90 | 13 | 2026-12-24T17:55:28Z |
 | hn | 6h | ok | 14 | 19 | 1 | 2026-12-25T06:22:55Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-25T02:57:45Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 5 | 2026-12-25T02:57:45Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2026-12-25T02:57:45Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T02:57:45Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-25T10:08:55Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-25T10:08:55Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 31 | 2026-12-25T10:08:55Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T10:08:55Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-25T06:22:56Z |
 | lmarena | daily | ok | 426 | 425 | 322 | 2026-12-24T17:55:00Z |
 | lmarena_extra | daily | ok | 609 | 604 | 300 | 2026-12-24T17:55:31Z |
@@ -75,22 +75,19 @@ Sources ok: 26/27
 ### hn
 - {"kind": "new", "key": "51042829", "points": 28, "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.40290v1", "title": "Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms"}
-- {"kind": "new", "key": "2612.40287v1", "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems"}
-- {"kind": "new", "key": "2612.40277v1", "title": "Improving Attacks on Agents with Adversarial Decision Support"}
-- {"kind": "new", "key": "2612.40275v1", "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization"}
-- {"kind": "new", "key": "2612.40272v1", "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits"}
+- {"kind": "new", "key": "2612.41455v1", "title": "WorldShop: Training-Free Scene Editing for Interactive World Models"}
+- {"kind": "new", "key": "2612.41454v1", "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison"}
+- {"kind": "new", "key": "2612.41450v1", "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"}
+- {"kind": "new", "key": "2612.41447v1", "title": "Strongly Language-Centric Causal World Models"}
+- {"kind": "new", "key": "2612.41437v1", "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents"}
 ### hourly_github_trending
-- {"kind": "new", "key": "yetone/alma", "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"}
-- {"kind": "new", "key": "xingrui7878-crypto/LokoSpace-AI-Desktop", "title": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group "}
-- {"kind": "new", "key": "taehnkim/webxtract", "title": "99KB ML model for extracting fields from HTML"}
-- {"kind": "new", "key": "BreadJS/elnino", "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/"}
-- {"kind": "new", "key": "thom-heinrich/piratecontextprotocol", "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,"}
+- {"kind": "new", "key": "erfanzar/inferrax", "title": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.39578", "title": "WorldVerse: Any Views To Compose, One World To Traverse"}
-- {"kind": "new", "key": "2612.39741", "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"}
-- {"kind": "new", "key": "2612.35524", "title": "Omni-Agent: Harnessing Agents for Any Modality"}
-- {"kind": "new", "key": "2612.39594", "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness"}
+- {"kind": "new", "key": "2612.37025", "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners"}
+- {"kind": "new", "key": "2612.35130", "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?"}
+- {"kind": "new", "key": "2612.31909", "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation"}
+- {"kind": "new", "key": "2612.40749", "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast"}
+- {"kind": "new", "key": "2612.37946", "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems"}
 ### lmarena
 - {"kind": "moved", "key": "text|Gemini 3.6 Flash (High)", "from": 28.0, "to": 27.0}
 - {"kind": "moved", "key": "text|Muse Spark 1.1", "from": 27.0, "to": 28.0}

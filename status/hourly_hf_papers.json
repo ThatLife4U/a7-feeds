@@ -6,35 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 4,
+ "n_changes": 31,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.39578",
-   "title": "WorldVerse: Any Views To Compose, One World To Traverse"
+   "key": "2612.37025",
+   "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners"
   },
   {
    "kind": "new",
-   "key": "2612.39741",
-   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"
+   "key": "2612.35130",
+   "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?"
   },
   {
    "kind": "new",
-   "key": "2612.35524",
-   "title": "Omni-Agent: Harnessing Agents for Any Modality"
+   "key": "2612.31909",
+   "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation"
   },
   {
    "kind": "new",
-   "key": "2612.39594",
-   "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness"
+   "key": "2612.40749",
+   "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast"
+  },
+  {
+   "kind": "new",
+   "key": "2612.37946",
+   "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems"
+  },
+  {
+   "kind": "new",
+   "key": "2612.39025",
+   "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40954",
+   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf"
+  },
+  {
+   "kind": "new",
+   "key": "2612.37326",
+   "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40502",
+   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache"
+  },
+  {
+   "kind": "new",
+   "key": "2612.41432",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
   }
  ],
  "extra": {
-  "n_new": 4,
+  "n_new": 31,
   "rolling_72h": 194
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-25T02:57:45Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51713170018"
+ "at_utc": "2026-12-25T10:08:55Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51768063166"
 }
