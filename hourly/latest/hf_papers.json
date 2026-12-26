@@ -1,11 +1,19 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-25 14:41:46 PT",
-  "fetched_at_utc": "2026-12-25T22:41:46Z",
+  "fetched_at_pt": "2026-12-25 18:51:20 PT",
+  "fetched_at_utc": "2026-12-26T02:51:20Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
+    {
+      "id": "2612.41052",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "published_at": "2026-12-23T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "lngel",
+      "url": "https://huggingface.co/papers/2612.41052"
+    },
     {
       "id": "2507.14503",
       "title": "Knowledge Distillation as Conditional Generation",
@@ -26,7 +34,7 @@
       "id": "2612.41450",
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 100,
+      "upvotes": 101,
       "submitted_by": "AgPerry",
       "url": "https://huggingface.co/papers/2612.41450"
     },
@@ -34,7 +42,7 @@
       "id": "2612.34295",
       "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "emilioferrara",
       "url": "https://huggingface.co/papers/2612.34295"
     },
@@ -42,7 +50,7 @@
       "id": "2612.34280",
       "title": "Language Models as Observers of Their Own Bias",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "emilioferrara",
       "url": "https://huggingface.co/papers/2612.34280"
     },
@@ -130,7 +138,7 @@
       "id": "2612.40502",
       "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "lucianbicsi",
       "url": "https://huggingface.co/papers/2612.40502"
     },
@@ -146,7 +154,7 @@
       "id": "2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 96,
+      "upvotes": 119,
       "submitted_by": "xyh110sym",
       "url": "https://huggingface.co/papers/2612.41291"
     },
@@ -170,7 +178,7 @@
       "id": "2612.41368",
       "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 30,
+      "upvotes": 31,
       "submitted_by": "Kling-Keye-Official",
       "url": "https://huggingface.co/papers/2612.41368"
     },
@@ -202,7 +210,7 @@
       "id": "2612.41441",
       "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 14,
+      "upvotes": 15,
       "submitted_by": "vveicao",
       "url": "https://huggingface.co/papers/2612.41441"
     },
@@ -258,7 +266,7 @@
       "id": "2612.40964",
       "title": "MoRA-World: A World Robots Can Practice In",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 15,
+      "upvotes": 17,
       "submitted_by": "thewhole",
       "url": "https://huggingface.co/papers/2612.40964"
     },
@@ -282,7 +290,7 @@
       "id": "2612.31967",
       "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 77,
+      "upvotes": 79,
       "submitted_by": "Blue-Giant",
       "url": "https://huggingface.co/papers/2612.31967"
     },
@@ -306,7 +314,7 @@
       "id": "2612.38897",
       "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 29,
+      "upvotes": 31,
       "submitted_by": "yiyexy",
       "url": "https://huggingface.co/papers/2612.38897"
     },
@@ -346,7 +354,7 @@
       "id": "2612.39608",
       "title": "Polyphase Looped Language Models",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 15,
       "submitted_by": "Zekun",
       "url": "https://huggingface.co/papers/2612.39608"
     },
@@ -397,14 +405,6 @@
       "upvotes": 2,
       "submitted_by": "maaz1n",
       "url": "https://huggingface.co/papers/2612.23287"
-    },
-    {
-      "id": "2612.37769",
-      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
-      "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 1,
-      "submitted_by": "andreyshelopugin",
-      "url": "https://huggingface.co/papers/2612.37769"
     }
   ],
   "error": null,

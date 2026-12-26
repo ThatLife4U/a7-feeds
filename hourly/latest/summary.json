@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-25 14:41:47 PT",
-  "fetched_at_utc": "2026-12-25T22:41:47Z",
+  "fetched_at_pt": "2026-12-25 18:51:21 PT",
+  "fetched_at_utc": "2026-12-26T02:51:21Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -148,7 +148,7 @@
           "harness:harness",
           "self_improvement:rsi"
         ],
-        "upvotes": 30
+        "upvotes": 31
       },
       {
         "id": "2612.31967",
@@ -158,7 +158,7 @@
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 77
+        "upvotes": 79
       },
       {
         "id": "2612.37946",
@@ -224,11 +224,11 @@
         "id": "vunokfertoas/codex-jailbreak",
         "title": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
         "url": "https://github.com/vunokfertoas/codex-jailbreak",
-        "score": 5.959,
+        "score": 5.96,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1577
+        "stars": 1581
       },
       {
         "id": "binkljinokef/dsh-purge",
@@ -255,32 +255,22 @@
         "id": "thom-heinrich/piratecontextprotocol",
         "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
         "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-        "score": 2.722,
+        "score": 2.726,
         "terms": [
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 918
+        "stars": 947
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.103,
+        "score": 2.111,
         "terms": [
           "harness:harness"
         ],
-        "stars": 4761
-      },
-      {
-        "id": "Bndrwe/bob",
-        "title": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-        "url": "https://github.com/Bndrwe/bob",
-        "score": 2.083,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 4067
+        "stars": 5060
       },
       {
         "id": "qybaihe/skyphone",
@@ -290,27 +280,17 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1153
+        "stars": 1160
       },
       {
         "id": "BreadJS/elnino",
         "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
         "url": "https://github.com/BreadJS/elnino",
-        "score": 1.908,
+        "score": 1.914,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1059
-      },
-      {
-        "id": "Taichu-AI/ZDTaichu5.1-4B",
-        "title": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-        "score": 1.854,
-        "terms": [
-          "time_horizon:long-horizon"
-        ],
-        "stars": 2532
+        "stars": 1115
       },
       {
         "id": "21ar/open-ui",
@@ -318,7 +298,23 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 4589
+        "stars": 4682
+      },
+      {
+        "id": "ConnorAILaurent/PawMuse",
+        "title": "\ud83d\udc3e PawMuse (\u722a\u8bed) \u2014 3D/2D \u6d3b\u4f53\u952e\u9f20\u540c\u6b65 AI \u4f34\u5ba0\uff08Yamaha C5 \u56db\u624b\u8054\u5f39 \u00b7 AI \u6668\u665a\u62a5 \u00b7 4\u5e2d\u4e91\u7aef\u5408\u79df \u00b7 \u5b9e\u5ba0\u7167 0.1s \u53d8 3D\uff09| Live 3D Desktop AI Pet for macOS, Windows & Web",
+        "url": "https://github.com/ConnorAILaurent/PawMuse",
+        "score": 0.0,
+        "terms": [],
+        "stars": 771
+      },
+      {
+        "id": "LEXUGE/robotic",
+        "title": "Block known Anthropic source networks",
+        "url": "https://github.com/LEXUGE/robotic",
+        "score": 0.0,
+        "terms": [],
+        "stars": 888
       }
     ]
   },

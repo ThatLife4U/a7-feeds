@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-25T23:02:13Z
+# a7-feeds digest 2026-12-26T02:51:24Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-25T17:56:10Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-25T17:56:05Z |
 | hn | 6h | ok | 17 | 13 | 16 | 2026-12-25T23:02:12Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-25T22:41:52Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-25T22:41:52Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-25T22:41:52Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-25T22:41:52Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-26T02:51:24Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-26T02:51:24Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 1 | 2026-12-26T02:51:24Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-26T02:51:24Z |
 | lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-25T23:02:13Z |
 | lmarena | daily | ok | 426 | 426 | 71 | 2026-12-25T17:55:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 79 | 2026-12-25T17:56:12Z |
@@ -71,6 +71,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51053188", "points": 104, "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"}
 - {"kind": "new", "key": "51050198", "points": 68, "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)"}
 - {"kind": "new", "key": "51051890", "points": 54, "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"}
+### hourly_github_trending
+- {"kind": "new", "key": "ConnorAILaurent/PawMuse", "title": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web"}
+- {"kind": "new", "key": "pingdotgg/t3os", "title": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."}
+### hourly_hf_papers
+- {"kind": "new", "key": "2612.41052", "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models"}
 ### lmarena
 - {"kind": "moved", "key": "text|Muse Wonder (Max)", "from": 9.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}
