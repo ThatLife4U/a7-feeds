@@ -2,28 +2,70 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 24,
- "prev_n": 23,
+ "n": 16,
+ "prev_n": 24,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "51058031",
-   "points": 98,
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance"
+   "key": "51062875",
+   "points": 593,
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
   },
   {
    "kind": "new",
-   "key": "51057520",
-   "points": 20,
-   "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers"
+   "key": "51062008",
+   "points": 240,
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"
+  },
+  {
+   "kind": "new",
+   "key": "51062125",
+   "points": 203,
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
+  },
+  {
+   "kind": "new",
+   "key": "51063812",
+   "points": 142,
+   "title": "Ask HN: How are you hoping to build a business in the AI era?"
+  },
+  {
+   "kind": "new",
+   "key": "51060903",
+   "points": 51,
+   "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\""
+  },
+  {
+   "kind": "new",
+   "key": "51060978",
+   "points": 31,
+   "title": "German voice actors who fear being dubbed out of existence by AI"
+  },
+  {
+   "kind": "new",
+   "key": "51061116",
+   "points": 29,
+   "title": "If AI is so good, why is no one using it?"
+  },
+  {
+   "kind": "new",
+   "key": "51066798",
+   "points": 22,
+   "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B"
+  },
+  {
+   "kind": "new",
+   "key": "51062079",
+   "points": 17,
+   "title": "Attack yourself using DeepSeek API"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-26T13:23:44Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51953896199"
+ "secs": 7.2,
+ "at_utc": "2026-12-26T22:00:15Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52014847963"
 }

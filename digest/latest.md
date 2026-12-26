@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-26T20:43:47Z
+# a7-feeds digest 2026-12-26T22:00:17Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 1 | 2026-12-26T16:58:34Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-26T16:58:39Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-26T16:58:34Z |
-| hn | 6h | ok | 24 | 23 | 2 | 2026-12-26T13:23:44Z |
+| hn | 6h | ok | 16 | 24 | 9 | 2026-12-26T22:00:15Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-26T20:43:47Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-26T20:43:47Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-26T20:43:47Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-26T20:43:47Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-26T13:23:45Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-26T22:00:17Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-26T16:58:02Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-26T16:58:41Z |
-| lobsters | 6h | ok | 50 | 50 | 0 | 2026-12-26T13:23:45Z |
+| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-26T22:00:16Z |
 | npm | daily | ok | 14 | 14 | 1 | 2026-12-26T16:58:37Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 493 | 490 | 11 | 2026-12-26T16:58:01Z |
@@ -60,10 +60,15 @@ Sources ok: 26/27
 - {"kind": "new", "key": "models|Sauers/daughter-eim1", "pos": 30}
 - {"kind": "new", "key": "datasets|WhitzardAgent/CyberSecurity-100B", "pos": 54}
 ### hn
-- {"kind": "new", "key": "51058031", "points": 98, "title": "Abandonment of safe medical advice by LLMs under patient resistance"}
-- {"kind": "new", "key": "51057520", "points": 20, "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers"}
+- {"kind": "new", "key": "51062875", "points": 593, "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"}
+- {"kind": "new", "key": "51062008", "points": 240, "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"}
+- {"kind": "new", "key": "51062125", "points": 203, "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"}
+- {"kind": "new", "key": "51063812", "points": 142, "title": "Ask HN: How are you hoping to build a business in the AI era?"}
+- {"kind": "new", "key": "51060903", "points": 51, "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\""}
 ### hourly_github_trending
 - {"kind": "new", "key": "jualatikah/rob", "title": ""}
+### lobsters
+- {"kind": "new", "key": "mgqnsc", "score": 2}
 ### npm
 - {"kind": "moved", "key": "@modelcontextprotocol/inspector", "from": "2.20.0", "to": "2.21.0"}
 ### openreview
