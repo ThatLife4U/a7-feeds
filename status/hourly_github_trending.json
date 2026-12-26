@@ -6,25 +6,30 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "ConnorAILaurent/PawMuse",
-   "title": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web"
+   "key": "anomalyco/bloodshot",
+   "title": "A code-first film studio written in Blood"
   },
   {
    "kind": "new",
-   "key": "pingdotgg/t3os",
-   "title": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
+   "key": "context-dot-dev/blood-browser",
+   "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+  },
+  {
+   "kind": "new",
+   "key": "cihataykas/talktofit-3d-exercises",
+   "title": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android."
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 52
+  "n_new": 3,
+  "rolling_72h": 54
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-26T02:51:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51886466181"
+ "at_utc": "2026-12-26T09:39:50Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51929450778"
 }

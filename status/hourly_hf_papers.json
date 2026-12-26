@@ -6,20 +6,14 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 1,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.41052",
-   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 155
+  "n_new": 0,
+  "rolling_72h": 143
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-26T02:51:24Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51886466181"
+ "at_utc": "2026-12-26T09:39:50Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51929450778"
 }
