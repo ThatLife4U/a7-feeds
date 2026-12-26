@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-26T02:51:24Z
+# a7-feeds digest 2026-12-26T06:09:39Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 43 | 2026-12-25T17:56:05Z |
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-25T17:56:10Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-25T17:56:05Z |
-| hn | 6h | ok | 17 | 13 | 16 | 2026-12-25T23:02:12Z |
+| hn | 6h | ok | 23 | 17 | 6 | 2026-12-26T06:09:37Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-26T02:51:24Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-26T02:51:24Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 1 | 2026-12-26T02:51:24Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-26T02:51:24Z |
-| lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-25T23:02:13Z |
+| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-26T06:09:39Z |
 | lmarena | daily | ok | 426 | 426 | 71 | 2026-12-25T17:55:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 79 | 2026-12-25T17:56:12Z |
-| lobsters | 6h | ok | 52 | 51 | 2 | 2026-12-25T23:02:12Z |
+| lobsters | 6h | ok | 50 | 52 | 1 | 2026-12-26T06:09:37Z |
 | npm | daily | ok | 14 | 14 | 1 | 2026-12-25T17:56:09Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 490 | 489 | 9 | 2026-12-25T17:55:32Z |
@@ -66,16 +66,22 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|atomscott/soccertrack-v2", "pos": 55}
 - {"kind": "new", "key": "datasets|Vinyeh/AutoOntologyBench", "pos": 58}
 ### hn
-- {"kind": "new", "key": "51050669", "points": 250, "title": "Inference Cooperative"}
-- {"kind": "new", "key": "51050528", "points": 228, "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"}
-- {"kind": "new", "key": "51053188", "points": 104, "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"}
-- {"kind": "new", "key": "51050198", "points": 68, "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)"}
-- {"kind": "new", "key": "51051890", "points": 54, "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"}
+- {"kind": "new", "key": "51054983", "points": 157, "title": "Evil Attractor States in LLMs"}
+- {"kind": "new", "key": "51055600", "points": 93, "title": "Bash is the only tool a coding agent needs"}
+- {"kind": "new", "key": "51056347", "points": 78, "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"}
+- {"kind": "new", "key": "51055881", "points": 42, "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit"}
+- {"kind": "new", "key": "51053043", "points": 28, "title": "Ask HN: How to use left over tokens of LLM subscriptions"}
 ### hourly_github_trending
 - {"kind": "new", "key": "ConnorAILaurent/PawMuse", "title": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web"}
 - {"kind": "new", "key": "pingdotgg/t3os", "title": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."}
 ### hourly_hf_papers
 - {"kind": "new", "key": "2612.41052", "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models"}
+### lab_blogs
+- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
+- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
 ### lmarena
 - {"kind": "moved", "key": "text|Muse Wonder (Max)", "from": 9.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}
@@ -89,8 +95,7 @@ Sources ok: 26/27
 - {"kind": "moved", "key": "text_factuality|GPT-5.6 Terra (xHigh)", "from": 40, "to": 43}
 - {"kind": "moved", "key": "text_factuality|Muse Spark", "from": 41, "to": 45}
 ### lobsters
-- {"kind": "new", "key": "uxh33q", "score": 24}
-- {"kind": "new", "key": "5ndm0d", "score": 12}
+- {"kind": "new", "key": "rxkhqz", "score": 1}
 ### npm
 - {"kind": "moved", "key": "fastmcp", "from": "4.30.42", "to": "4.30.43"}
 ### openreview

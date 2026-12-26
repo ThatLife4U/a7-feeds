@@ -2,106 +2,52 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 17,
- "prev_n": 13,
+ "n": 23,
+ "prev_n": 17,
  "error": null,
  "first_run": false,
- "n_changes": 16,
+ "n_changes": 6,
  "changes": [
   {
    "kind": "new",
-   "key": "51050669",
-   "points": 250,
-   "title": "Inference Cooperative"
+   "key": "51054983",
+   "points": 157,
+   "title": "Evil Attractor States in LLMs"
   },
   {
    "kind": "new",
-   "key": "51050528",
-   "points": 228,
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+   "key": "51055600",
+   "points": 93,
+   "title": "Bash is the only tool a coding agent needs"
   },
   {
    "kind": "new",
-   "key": "51053188",
-   "points": 104,
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+   "key": "51056347",
+   "points": 78,
+   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"
   },
   {
    "kind": "new",
-   "key": "51050198",
-   "points": 68,
-   "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)"
+   "key": "51055881",
+   "points": 42,
+   "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit"
   },
   {
    "kind": "new",
-   "key": "51051890",
-   "points": 54,
-   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"
-  },
-  {
-   "kind": "new",
-   "key": "51050975",
-   "points": 51,
-   "title": "AI Is an Anti-Tool"
-  },
-  {
-   "kind": "new",
-   "key": "51051388",
-   "points": 45,
-   "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP"
-  },
-  {
-   "kind": "new",
-   "key": "51050546",
-   "points": 34,
-   "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores"
-  },
-  {
-   "kind": "new",
-   "key": "51051727",
-   "points": 32,
-   "title": "How Google builds a data center supply chain AI platform with ADK and MCP"
-  },
-  {
-   "kind": "new",
-   "key": "51049824",
-   "points": 32,
-   "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation"
-  },
-  {
-   "kind": "new",
-   "key": "51052341",
+   "key": "51053043",
    "points": 28,
-   "title": "Pope Leo's Christmas message: 'Wake-up call' needed on AI"
+   "title": "Ask HN: How to use left over tokens of LLM subscriptions"
   },
   {
    "kind": "new",
-   "key": "51050915",
-   "points": 23,
-   "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel"
-  },
-  {
-   "kind": "new",
-   "key": "51050900",
-   "points": 23,
-   "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE"
-  },
-  {
-   "kind": "new",
-   "key": "51049713",
-   "points": 22,
-   "title": "Ask HN: What's up with all the AI hate?"
-  },
-  {
-   "kind": "new",
-   "key": "51050905",
-   "points": 21,
-   "title": "The impact of Elon Musk's aid cuts is beginning to emerge"
+   "key": "51056597",
+   "points": 18,
+   "title": "Iran vows to destroy US AI infrastructure if war resumes"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 14.5,
- "at_utc": "2026-12-25T23:02:12Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51861259778"
+ "secs": 1.0,
+ "at_utc": "2026-12-26T06:09:37Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51907269100"
 }
