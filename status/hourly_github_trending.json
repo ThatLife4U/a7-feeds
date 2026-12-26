@@ -10,16 +10,16 @@
  "changes": [
   {
    "kind": "new",
-   "key": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-   "title": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicomp"
+   "key": "jualatikah/rob",
+   "title": ""
   }
  ],
  "extra": {
   "n_new": 1,
-  "rolling_72h": 55
+  "rolling_72h": 56
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-26T16:11:14Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51973265408"
+ "at_utc": "2026-12-26T20:43:47Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52006012658"
 }

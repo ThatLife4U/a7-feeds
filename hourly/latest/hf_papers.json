@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-26 08:11:09 PT",
-  "fetched_at_utc": "2026-12-26T16:11:09Z",
+  "fetched_at_pt": "2026-12-26 12:43:42 PT",
+  "fetched_at_utc": "2026-12-26T20:43:42Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -26,7 +26,7 @@
       "id": "2612.38130",
       "title": "Adaptive Gradient Descent Breaks the Silver Rate",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "sizzziy",
       "url": "https://huggingface.co/papers/2612.38130"
     },
@@ -34,7 +34,7 @@
       "id": "2612.41450",
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 177,
+      "upvotes": 180,
       "submitted_by": "AgPerry",
       "url": "https://huggingface.co/papers/2612.41450"
     },
@@ -58,7 +58,7 @@
       "id": "2612.41229",
       "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 4,
       "submitted_by": "yj12869741",
       "url": "https://huggingface.co/papers/2612.41229"
     },
@@ -98,7 +98,7 @@
       "id": "2612.40749",
       "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 7,
+      "upvotes": 8,
       "submitted_by": "zzzzzzzzzzhao",
       "url": "https://huggingface.co/papers/2612.40749"
     },
@@ -146,7 +146,7 @@
       "id": "2612.41432",
       "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 10,
       "submitted_by": "ahmedheakl",
       "url": "https://huggingface.co/papers/2612.41432"
     },
@@ -154,7 +154,7 @@
       "id": "2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 140,
+      "upvotes": 142,
       "submitted_by": "xyh110sym",
       "url": "https://huggingface.co/papers/2612.41291"
     },
@@ -162,7 +162,7 @@
       "id": "2612.40532",
       "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 4,
       "submitted_by": "Boqian-Li",
       "url": "https://huggingface.co/papers/2612.40532"
     },
@@ -178,7 +178,7 @@
       "id": "2612.41368",
       "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 32,
+      "upvotes": 34,
       "submitted_by": "Kling-Keye-Official",
       "url": "https://huggingface.co/papers/2612.41368"
     },
@@ -186,7 +186,7 @@
       "id": "2612.39173",
       "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "Watay",
       "url": "https://huggingface.co/papers/2612.39173"
     },
@@ -194,7 +194,7 @@
       "id": "2612.41332",
       "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "YuchiWang",
       "url": "https://huggingface.co/papers/2612.41332"
     },
@@ -218,7 +218,7 @@
       "id": "2612.41454",
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "weq121",
       "url": "https://huggingface.co/papers/2612.41454"
     },
@@ -234,7 +234,7 @@
       "id": "2612.41443",
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 29,
+      "upvotes": 32,
       "submitted_by": "Enderfga",
       "url": "https://huggingface.co/papers/2612.41443"
     },
@@ -250,7 +250,7 @@
       "id": "2612.39353",
       "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 47,
+      "upvotes": 48,
       "submitted_by": "quantumfr",
       "url": "https://huggingface.co/papers/2612.39353"
     },
@@ -266,7 +266,7 @@
       "id": "2612.40964",
       "title": "MoRA-World: A World Robots Can Practice In",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 19,
+      "upvotes": 20,
       "submitted_by": "thewhole",
       "url": "https://huggingface.co/papers/2612.40964"
     },
@@ -306,7 +306,7 @@
       "id": "2612.32186",
       "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 75,
+      "upvotes": 76,
       "submitted_by": "ooff123",
       "url": "https://huggingface.co/papers/2612.32186"
     },
@@ -322,7 +322,7 @@
       "id": "2612.39578",
       "title": "WorldVerse: Any Views To Compose, One World To Traverse",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 36,
+      "upvotes": 37,
       "submitted_by": "Yuppie1204",
       "url": "https://huggingface.co/papers/2612.39578"
     },
@@ -338,7 +338,7 @@
       "id": "2612.35524",
       "title": "Omni-Agent: Harnessing Agents for Any Modality",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 62,
+      "upvotes": 64,
       "submitted_by": "scofield7419",
       "url": "https://huggingface.co/papers/2612.35524"
     },

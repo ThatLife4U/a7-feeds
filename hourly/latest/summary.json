@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-26 08:11:09 PT",
-  "fetched_at_utc": "2026-12-26T16:11:09Z",
+  "fetched_at_pt": "2026-12-26 12:43:43 PT",
+  "fetched_at_utc": "2026-12-26T20:43:43Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -137,7 +137,7 @@
         "terms": [
           "self_improvement:self-improv|recursive self|rsi"
         ],
-        "upvotes": 47
+        "upvotes": 48
       },
       {
         "id": "2612.41368",
@@ -148,7 +148,7 @@
           "harness:harness",
           "self_improvement:rsi"
         ],
-        "upvotes": 32
+        "upvotes": 34
       },
       {
         "id": "2612.31967",
@@ -228,7 +228,7 @@
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1588
+        "stars": 1589
       },
       {
         "id": "Sudhendra/pretrain-index",
@@ -244,52 +244,52 @@
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 2.953,
+        "score": 2.982,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1497
+        "stars": 1879
       },
       {
         "id": "thom-heinrich/piratecontextprotocol",
         "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
         "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-        "score": 2.737,
+        "score": 2.742,
         "terms": [
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 1028
+        "stars": 1066
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.134,
+        "score": 2.136,
         "terms": [
           "harness:harness"
         ],
-        "stars": 6013
+        "stars": 6109
       },
       {
         "id": "BreadJS/elnino",
         "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
         "url": "https://github.com/BreadJS/elnino",
-        "score": 1.928,
+        "score": 1.932,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1234
+        "stars": 1278
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.925,
+        "score": 1.926,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1215
+        "stars": 1220
       },
       {
         "id": "21ar/open-ui",
@@ -297,15 +297,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 4881
-      },
-      {
-        "id": "LEXUGE/robotic",
-        "title": "Block known Anthropic source networks",
-        "url": "https://github.com/LEXUGE/robotic",
-        "score": 0.0,
-        "terms": [],
-        "stars": 891
+        "stars": 4941
       },
       {
         "id": "PycKamil/skyfall",
@@ -313,7 +305,15 @@
         "url": "https://github.com/PycKamil/skyfall",
         "score": 0.0,
         "terms": [],
-        "stars": 3035
+        "stars": 3061
+      },
+      {
+        "id": "RitOnchain/opentick",
+        "title": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+        "url": "https://github.com/RitOnchain/opentick",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1718
       }
     ]
   },

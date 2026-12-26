@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-26T17:50:01Z
+# a7-feeds digest 2026-12-26T20:43:47Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-26T16:58:39Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-26T16:58:34Z |
 | hn | 6h | ok | 24 | 23 | 2 | 2026-12-26T13:23:44Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-26T16:11:14Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-26T16:11:14Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-26T16:11:14Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-26T16:11:14Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-26T20:43:47Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-26T20:43:47Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-26T20:43:47Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-26T20:43:47Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-26T13:23:45Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-26T16:58:02Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-26T16:58:41Z |
@@ -63,7 +63,7 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51058031", "points": 98, "title": "Abandonment of safe medical advice by LLMs under patient resistance"}
 - {"kind": "new", "key": "51057520", "points": 20, "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers"}
 ### hourly_github_trending
-- {"kind": "new", "key": "arezoumarita2-spec/ai-image-video-generators-no-filter", "title": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at htt
+- {"kind": "new", "key": "jualatikah/rob", "title": ""}
 ### npm
 - {"kind": "moved", "key": "@modelcontextprotocol/inspector", "from": "2.20.0", "to": "2.21.0"}
 ### openreview
