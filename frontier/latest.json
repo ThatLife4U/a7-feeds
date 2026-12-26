@@ -1,13 +1,13 @@
 {
  "schema": "a7-frontier-scout-v1",
- "at_utc": "2026-12-25T16:52:41Z",
+ "at_utc": "2026-12-26T15:55:34Z",
  "status": {
   "small_models": {
-   "n": 318,
+   "n": 319,
    "errors": []
   },
   "computer_use": {
-   "repos_n": 148,
+   "repos_n": 144,
    "papers_n": 60,
    "errors": []
   },
@@ -18,328 +18,433 @@
  "top": {
   "small_models": [
    {
-    "id": "mradermacher/Liberation-Muse-Glimmer-1.5-30B-GGUF",
+    "id": "OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF",
     "downloads": 0,
     "likes": 0,
-    "lastModified": "2026-12-25T16:52:04.000Z",
+    "lastModified": "2026-12-26T15:55:15.000Z",
     "pipeline_tag": null,
-    "url": "https://huggingface.co/mradermacher/Liberation-Muse-Glimmer-1.5-30B-GGUF",
+    "url": "https://huggingface.co/OpenIntelligenceNet/GLM-5.4-Uncensored-GGUF",
     "small_hint": false
    },
    {
-    "id": "nivhypyr/Contour-C2-Lite-NemoChonk-Nano-95B-A7B-GGUF",
-    "downloads": 9599,
-    "likes": 7,
-    "lastModified": "2026-12-25T16:51:37.000Z",
-    "pipeline_tag": "text-generation",
-    "url": "https://huggingface.co/nivhypyr/Contour-C2-Lite-NemoChonk-Nano-95B-A7B-GGUF",
+    "id": "Hottoy/Llama-3-8B-Instruct-LLM2Vec-GGUF",
+    "downloads": 0,
+    "likes": 0,
+    "lastModified": "2026-12-26T15:54:41.000Z",
+    "pipeline_tag": null,
+    "url": "https://huggingface.co/Hottoy/Llama-3-8B-Instruct-LLM2Vec-GGUF",
     "small_hint": true
    },
    {
-    "id": "Me-Daniel/Muse-Glimmer-1.5-30B-GGUF",
-    "downloads": 23434,
-    "likes": 3,
-    "lastModified": "2026-12-25T16:51:34.000Z",
+    "id": "NDTNHT4/Qwen4-35B-A3B-Swift-DeepSeekV4.1-FLASH-1214-Distill-Uncensored-SwiftMax-v4-GGUF",
+    "downloads": 0,
+    "likes": 0,
+    "lastModified": "2026-12-26T15:53:57.000Z",
+    "pipeline_tag": "text-generation",
+    "url": "https://huggingface.co/NDTNHT4/Qwen4-35B-A3B-Swift-DeepSeekV4.1-FLASH-1214-Distill-Uncensored-SwiftMax-v4-GGUF",
+    "small_hint": false
+   },
+   {
+    "id": "mradermacher/Llama-3.1-70B-Coherent-i1-GGUF",
+    "downloads": 0,
+    "likes": 0,
+    "lastModified": "2026-12-26T15:52:52.000Z",
+    "pipeline_tag": null,
+    "url": "https://huggingface.co/mradermacher/Llama-3.1-70B-Coherent-i1-GGUF",
+    "small_hint": false
+   },
+   {
+    "id": "yousa0624/qingka-food-vision-2b-gguf",
+    "downloads": 0,
+    "likes": 0,
+    "lastModified": "2026-12-26T15:50:51.000Z",
     "pipeline_tag": "image-text-to-text",
-    "url": "https://huggingface.co/Me-Daniel/Muse-Glimmer-1.5-30B-GGUF",
-    "small_hint": false
-   },
-   {
-    "id": "nivhypyr/Contour-C2-NemoChonk-Nano-95B-A7B-GGUF",
-    "downloads": 4715,
-    "likes": 2,
-    "lastModified": "2026-12-25T16:51:34.000Z",
-    "pipeline_tag": "text-generation",
-    "url": "https://huggingface.co/nivhypyr/Contour-C2-NemoChonk-Nano-95B-A7B-GGUF",
+    "url": "https://huggingface.co/yousa0624/qingka-food-vision-2b-gguf",
     "small_hint": true
    },
    {
-    "id": "Jahaz/Muse-Glimmer-1.5-ik-llama-2.836-BPW",
-    "downloads": 0,
+    "id": "strayaway/Qwen4-35B-A3B-Ukrainian-GGUF",
+    "downloads": 641,
     "likes": 0,
-    "lastModified": "2026-12-25T16:50:44.000Z",
-    "pipeline_tag": null,
-    "url": "https://huggingface.co/Jahaz/Muse-Glimmer-1.5-ik-llama-2.836-BPW",
-    "small_hint": false
-   },
-   {
-    "id": "mradermacher/HYDRA-1-FLASH-DERISKED-i1-GGUF",
-    "downloads": 336,
-    "likes": 0,
-    "lastModified": "2026-12-25T16:50:43.000Z",
-    "pipeline_tag": null,
-    "url": "https://huggingface.co/mradermacher/HYDRA-1-FLASH-DERISKED-i1-GGUF",
-    "small_hint": false
-   },
-   {
-    "id": "quantumlinux/shade-titanium-GGUF",
-    "downloads": 0,
-    "likes": 0,
-    "lastModified": "2026-12-25T16:50:39.000Z",
-    "pipeline_tag": null,
-    "url": "https://huggingface.co/quantumlinux/shade-titanium-GGUF",
-    "small_hint": false
-   },
-   {
-    "id": "quantumlinux/shade-oxygen-GGUF",
-    "downloads": 0,
-    "likes": 0,
-    "lastModified": "2026-12-25T16:50:35.000Z",
-    "pipeline_tag": null,
-    "url": "https://huggingface.co/quantumlinux/shade-oxygen-GGUF",
-    "small_hint": false
-   },
-   {
-    "id": "mradermacher/Monolith-30B-GGUF",
-    "downloads": 0,
-    "likes": 0,
-    "lastModified": "2026-12-25T16:50:34.000Z",
-    "pipeline_tag": null,
-    "url": "https://huggingface.co/mradermacher/Monolith-30B-GGUF",
-    "small_hint": false
-   },
-   {
-    "id": "ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4",
-    "downloads": 435,
-    "likes": 0,
-    "lastModified": "2026-12-25T16:50:23.000Z",
+    "lastModified": "2026-12-26T15:50:44.000Z",
     "pipeline_tag": "text-generation",
-    "url": "https://huggingface.co/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4",
+    "url": "https://huggingface.co/strayaway/Qwen4-35B-A3B-Ukrainian-GGUF",
     "small_hint": false
+   },
+   {
+    "id": "Jsisushhdjs/BLOXBRAIN",
+    "downloads": 1752,
+    "likes": 0,
+    "lastModified": "2026-12-26T15:50:39.000Z",
+    "pipeline_tag": null,
+    "url": "https://huggingface.co/Jsisushhdjs/BLOXBRAIN",
+    "small_hint": false
+   },
+   {
+    "id": "yousa0624/qingka-food-qwen35-2b-lora-gguf",
+    "downloads": 0,
+    "likes": 0,
+    "lastModified": "2026-12-26T15:50:39.000Z",
+    "pipeline_tag": "text-generation",
+    "url": "https://huggingface.co/yousa0624/qingka-food-qwen35-2b-lora-gguf",
+    "small_hint": true
+   },
+   {
+    "id": "hirokidesuyo/Neutrino-2-GGUF",
+    "downloads": 0,
+    "likes": 1,
+    "lastModified": "2026-12-26T15:49:32.000Z",
+    "pipeline_tag": null,
+    "url": "https://huggingface.co/hirokidesuyo/Neutrino-2-GGUF",
+    "small_hint": false
+   },
+   {
+    "id": "Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF",
+    "downloads": 0,
+    "likes": 0,
+    "lastModified": "2026-12-26T15:48:59.000Z",
+    "pipeline_tag": null,
+    "url": "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF",
+    "small_hint": true
    }
   ],
   "computer_use": {
    "repos": [
     {
-     "repo": "Luckycat133/lucky-skydive",
-     "stars": 4,
-     "pushed_at": "2026-12-25T16:51:08Z",
-     "desc": "Native macOS 26/27 Liquid Glass clean-room recreation of Skydive \u2014 BYOK & local-first voice, vision, screen annotation, and computer-use agent",
-     "url": "https://github.com/Luckycat133/lucky-skydive"
-    },
-    {
-     "repo": "09Amed/skyremote",
+     "repo": "AdemCTH/visionpsy-screen-agent",
      "stars": 0,
-     "pushed_at": "2026-12-25T16:49:46Z",
-     "desc": "SkyRemote - computer-use bridge for AI agents on Windows: visible AI cursor, phone remote control, UI Automation, OpenCode/Claude Code skill",
-     "url": "https://github.com/09Amed/skyremote"
+     "pushed_at": "2026-12-26T15:52:12Z",
+     "desc": "Zero-DOM on-device computer-use agent powered by Tether QVAC VisionPsy2-850M (@qvac/sdk, CPU-only) \u2014 3/3 layouts, 2/2 safe stops, 0 wrong clicks.",
+     "url": "https://github.com/AdemCTH/visionpsy-screen-agent"
     },
     {
-     "repo": "Neoo-Blue/agent-computer",
+     "repo": "nanbo0ne/RCA-Computer-Use-Bench",
      "stars": 0,
-     "pushed_at": "2026-12-25T16:49:25Z",
-     "desc": "Lets an AI agent (Claude Code, Codex, OpenCode) use the programs on your computer: see, click, type, learn once and repeat. Windows first.",
-     "url": "https://github.com/Neoo-Blue/agent-computer"
+     "pushed_at": "2026-12-26T15:50:23Z",
+     "desc": "R.C.A. \u00b7 Reasoning & Computing Agent | \u4e2d\u6587\u7eaf\u89c6\u89c9\u7535\u8111\u64cd\u4f5c\u8bc4\u6d4b \u2022 reproducible Computer-Use benchmark",
+     "url": "https://github.com/nanbo0ne/RCA-Computer-Use-Bench"
     },
     {
-     "repo": "KazKozDev/rafi",
-     "stars": 2,
-     "pushed_at": "2026-12-25T16:46:51Z",
-     "desc": "Rafi \u2014 AI voice agent for macOS. Multimodal LLM computer use with human-in-the-loop safety. This is vibe riding.",
-     "url": "https://github.com/KazKozDev/rafi"
+     "repo": "badlogic/pi-roam-computer-use",
+     "stars": 16,
+     "pushed_at": "2026-12-26T15:49:43Z",
+     "desc": "Computer use and remote desktop for Pi Roam: agents work in the apps of a Mac or Windows PC in the background, people see and control its screen from a browser or a phone",
+     "url": "https://github.com/badlogic/pi-roam-computer-use"
     },
     {
-     "repo": "qasimrazamalik-coder/seadive",
+     "repo": "mevlanayalcin/looktwice",
      "stars": 0,
-     "pushed_at": "2026-12-25T16:44:51Z",
-     "desc": "Open-source computer-use agent in Rust. Controls your screen, browser, files and terminal with any local or cloud AI model. Voice, password vault, MCP server. Windows, macOS, Linux, Android.",
-     "url": "https://github.com/qasimrazamalik-coder/seadive"
-    },
-    {
-     "repo": "pironjulien/NexusAndroid",
-     "stars": 4,
-     "pushed_at": "2026-12-25T16:42:51Z",
-     "desc": "Android computer use for AI agents over plain ADB: one MCP server shared by Claude Code, Codex and Antigravity. No root, no app on the phone.",
-     "url": "https://github.com/pironjulien/NexusAndroid"
-    },
-    {
-     "repo": "actionazero/glm-desktop",
-     "stars": 4,
-     "pushed_at": "2026-12-25T16:41:40Z",
-     "desc": "Assistant IA local-first pour Linux (Omarchy, BigLinux/KDE Plasma) : missions internes avec DAG et worktrees, flotte de 17 agents CLI, planificateur local valid\u00e9 (gemma4:e2b, lfm3:1.7b), 36 comp\u00e9tence",
-     "url": "https://github.com/actionazero/glm-desktop"
-    },
-    {
-     "repo": "phon-t/spacedive",
-     "stars": 0,
-     "pushed_at": "2026-12-25T16:34:27Z",
-     "desc": "Open-source alternative to OpenAI SkyDive \u2014 real-time voice & text computer-use desktop agent that works with any AI model API",
-     "url": "https://github.com/phon-t/spacedive"
-    },
-    {
-     "repo": "syncra-studio/brigadier",
-     "stars": 8,
-     "pushed_at": "2026-12-25T16:32:44Z",
-     "desc": "One chat leads, a brigade of coding agents builds in parallel, and a rival company's model attacks the risky changes. Endless chats, a browser with passkeys, quiet computer use, simulators and an iPho",
-     "url": "https://github.com/syncra-studio/brigadier"
-    },
-    {
-     "repo": "vickey-kapoor/Operon",
-     "stars": 0,
-     "pushed_at": "2026-12-25T16:38:10Z",
-     "desc": "Vision-first computer-use agent engine and test bench. Drives browsers and desktop apps from pixels only, with no DOM and no selectors. Built to measure reliability: benchmarks, failure analysis and r",
-     "url": "https://github.com/vickey-kapoor/Operon"
-    },
-    {
-     "repo": "trycua/cua",
-     "stars": 37082,
-     "pushed_at": "2026-12-25T16:45:32Z",
-     "desc": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-     "url": "https://github.com/trycua/cua"
-    },
-    {
-     "repo": "CherryHQ/cherry-studio",
-     "stars": 54809,
-     "pushed_at": "2026-12-25T16:43:16Z",
-     "desc": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-     "url": "https://github.com/CherryHQ/cherry-studio"
-    },
-    {
-     "repo": "numairfm/guild",
-     "stars": 0,
-     "pushed_at": "2026-12-25T16:51:48Z",
-     "desc": "Wayland-first desktop control primitives and stdio MCP server for computer-use agents.",
-     "url": "https://github.com/numairfm/guild"
-    },
-    {
-     "repo": "rishabhhgit/OpenDive-Computer-Use-Agent",
-     "stars": 0,
-     "pushed_at": "2026-12-25T16:52:06Z",
-     "desc": "",
-     "url": "https://github.com/rishabhhgit/OpenDive-Computer-Use-Agent"
-    },
-    {
-     "repo": "wjhuang88/talos-plugins",
-     "stars": 0,
-     "pushed_at": "2026-12-25T16:43:45Z",
-     "desc": "Official plugins for the Talos agent runtime, including language tooling, browser automation, and computer use.",
-     "url": "https://github.com/wjhuang88/talos-plugins"
-    },
-    {
-     "repo": "commits-sh/turbotokens",
-     "stars": 1,
-     "pushed_at": "2026-12-25T16:10:18Z",
-     "desc": "See what Claude Code, Codex, Gemini CLI and 18 more coding agents use: tokens and estimated cost per day, from logs on your computer. Try npx turbotokens. Rust CLI, live view, JSON, and a free Mac men",
-     "url": "https://github.com/commits-sh/turbotokens"
-    },
-    {
-     "repo": "DennLiang/denn-computer-use",
-     "stars": 0,
-     "pushed_at": "2026-12-25T16:07:27Z",
-     "desc": "Accessibility-tree-first computer use for AI agents: Windows UIA control tree, snapshot-scoped refs, stdio MCP server. ~0.2s observe, ~0.35s act+verify, zero dependencies.",
-     "url": "https://github.com/DennLiang/denn-computer-use"
-    },
-    {
-     "repo": "uyue556/voicework",
-     "stars": 0,
-     "pushed_at": "2026-12-25T16:04:41Z",
-     "desc": "Voice assistant + multi-agent orchestration workbench: PySide6 desktop UI, opencode integration, dsh-skydive computer use",
-     "url": "https://github.com/uyue556/voicework"
-    },
-    {
-     "repo": "advcode118/atlas-computer-use",
-     "stars": 3,
-     "pushed_at": "2026-12-25T16:44:00Z",
-     "desc": "Atlas & Compass: browser agents that learn a website once, then replay the task in under a second. Bench 60: 240 live runs vs Browser-Use and Playwright MCP.",
-     "url": "https://github.com/advcode118/atlas-computer-use"
-    },
-    {
-     "repo": "jlois552-ui/cryzo-desktop",
-     "stars": 18,
-     "pushed_at": "2026-12-25T15:54:11Z",
-     "desc": "The coding agent that puts your app online. Plans with you, builds, tests and publishes from your own computer. Free models, computer use, phone remote control.",
-     "url": "https://github.com/jlois552-ui/cryzo-desktop"
-    },
-    {
-     "repo": "fakechris/lumenbox",
-     "stars": 7,
-     "pushed_at": "2026-12-25T16:47:15Z",
-     "desc": "A multi-agent orchestrator with a remote Docker box and Linux computer-use \u2014 one X11 desktop per agent, watchable and takeable-over.",
-     "url": "https://github.com/fakechris/lumenbox"
-    },
-    {
-     "repo": "pando85/passless",
-     "stars": 139,
-     "pushed_at": "2026-12-25T16:46:49Z",
-     "desc": "Use passkeys on Linux without a hardware key, and let your AI agents sign in too: through MCP, on your computer or on a server. You decide which sites they can access, and they never see your keys.",
-     "url": "https://github.com/pando85/passless"
-    },
-    {
-     "repo": "waleedahmedwaheed/computer-use-agent",
-     "stars": 0,
-     "pushed_at": "2026-12-25T15:49:07Z",
-     "desc": "Computer-use agent starter for screenshot, plan, and click/type loops on desktop or browser tasks.",
-     "url": "https://github.com/waleedahmedwaheed/computer-use-agent"
+     "pushed_at": "2026-12-26T15:47:46Z",
+     "desc": "It looks twice before it clicks \u2014 a local computer-use agent on QVAC VisionPsy2-850M (VisionPsy Hackathon, Computer use)",
+     "url": "https://github.com/mevlanayalcin/looktwice"
     },
     {
      "repo": "joenayer/computer-use-mini",
      "stars": 8,
-     "pushed_at": "2026-12-25T15:47:47Z",
+     "pushed_at": "2026-12-26T15:47:57Z",
      "desc": "Give Gemini, ChatGPT, Claude, Cursor, or any MCP agent full Computer Use + Signed-In Chrome via one HTTPS URL \u2014 single safe Rust binary (8.6 MB Linux / 8.1 MB Windows, ~8 MB idle RAM, 21 tools, zero D",
      "url": "https://github.com/joenayer/computer-use-mini"
     },
     {
-     "repo": "kunal289/Relay-AI-Agent",
-     "stars": 0,
-     "pushed_at": "2026-12-25T15:42:07Z",
-     "desc": "Real-time voice-controlled computer-use AI agent featuring concurrent screen perception, offline speech recognition, intelligent frame management and low-latency action execution.",
-     "url": "https://github.com/kunal289/Relay-AI-Agent"
+     "repo": "kiexpert/wkappbot-sdk",
+     "stars": 7,
+     "pushed_at": "2026-12-26T15:53:12Z",
+     "desc": "Computer Use, App Use, AppBot \u2014 give AI agents real eyes and hands on Windows. Open-source RPA where humans, the app ecosystem, and AI share one keyboard. Focusless. Self-healing. Multi-AI.",
+     "url": "https://github.com/kiexpert/wkappbot-sdk"
     },
     {
-     "repo": "Muminur/SkyNet",
+     "repo": "andymac4182/agentuplink",
+     "stars": 2,
+     "pushed_at": "2026-12-26T15:54:59Z",
+     "desc": "Rust reverse tunnel for agent access to MCP, virtual filesystems, and computer use across multiple users and devices.",
+     "url": "https://github.com/andymac4182/agentuplink"
+    },
+    {
+     "repo": "alvseek/BRYES",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:43:15Z",
+     "desc": "BRYES (Brain-Eyes) \u2014 a research vision computer-use agent: one reasoning brain driving swappable bodies (a disposable desktop container, or a real Android phone over USB). Evaluated, documented in ADR",
+     "url": "https://github.com/alvseek/BRYES"
+    },
+    {
+     "repo": "wjhuang88/talos-plugins",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:41:38Z",
+     "desc": "Official plugins for the Talos agent runtime, including language tooling, browser automation, and computer use.",
+     "url": "https://github.com/wjhuang88/talos-plugins"
+    },
+    {
+     "repo": "FangKuaiAAA/DSDiveX",
+     "stars": 54,
+     "pushed_at": "2026-12-26T15:39:59Z",
+     "desc": "a voice-driven GUI computer-use agent. It drives your computer through rapid, thinking-disabled LLM rounds comparing and contrasting screenshots, with an observed action-to-action interval as low as 0",
+     "url": "https://github.com/FangKuaiAAA/DSDiveX"
+    },
+    {
+     "repo": "RiverRover-stack/computer-use-agent",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:37:17Z",
+     "desc": "",
+     "url": "https://github.com/RiverRover-stack/computer-use-agent"
+    },
+    {
+     "repo": "kiranpratyush/swoop",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:48:27Z",
+     "desc": "Talk to your computer and it does the work. A fast, voice-first computer-use agent for Linux (Hyprland) and Windows, on your Claude or Copilot subscription. Experimental.",
+     "url": "https://github.com/kiranpratyush/swoop"
+    },
+    {
+     "repo": "jgunaratne/computeruse",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:32:10Z",
+     "desc": "Computer-use agent harness with a web console for watching, steering and evaluating runs",
+     "url": "https://github.com/jgunaratne/computeruse"
+    },
+    {
+     "repo": "projectaperature/ScreenLensPlus",
      "stars": 1,
-     "pushed_at": "2026-12-25T15:41:43Z",
-     "desc": "Open-source desktop automation agent for Windows, with macOS and Linux previews: you talk, it clicks. AI computer use by voice or text with the model you pick (Claude, GPT, Gemini, local), your own ke",
-     "url": "https://github.com/Muminur/SkyNet"
+     "pushed_at": "2026-12-26T15:30:37Z",
+     "desc": "ScreenLens+ extends the read-only ScreenLens overlay with a Freefall-style Gemini Computer Use Agent Mode (clicking, typing, scrolling, safety gate & double-Esc kill switch), keeping the original UI, ",
+     "url": "https://github.com/projectaperature/ScreenLensPlus"
     },
     {
      "repo": "Mars-CRM-Agent/OpenSkydive",
-     "stars": 354,
-     "pushed_at": "2026-12-25T16:51:17Z",
+     "stars": 367,
+     "pushed_at": "2026-12-26T15:29:09Z",
      "desc": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
      "url": "https://github.com/Mars-CRM-Agent/OpenSkydive"
     },
     {
-     "repo": "myco-ai/myco",
-     "stars": 240,
-     "pushed_at": "2026-12-25T16:40:48Z",
-     "desc": "All your AI agents, one app. Use the Claude Code, Codex and other agents you already pay for: run several at once, reach your other computers and your phone, put them on a schedule. Mac, Windows, Linu",
-     "url": "https://github.com/myco-ai/myco"
+     "repo": "GeekLuffy/ZeroDrag",
+     "stars": 44,
+     "pushed_at": "2026-12-26T15:29:00Z",
+     "desc": "Open-source OpenAI Skydive alternative for Windows 11 & Linux: pure Rust voice and computer-use agent (5.6 MB .exe). BYOK, local Ollama, password redaction & MCP.",
+     "url": "https://github.com/GeekLuffy/ZeroDrag"
     },
     {
-     "repo": "mysukriramli/agent-benchmark-wire",
-     "stars": 1,
-     "pushed_at": "2026-12-25T15:32:45Z",
-     "desc": "This repository will autonomously scrape the leading global AI agent leaderboards (SWE-bench for coding, OSWorld for computer use, GAIA for reasoning) and aggregate them into a single, unified, machin",
-     "url": "https://github.com/mysukriramli/agent-benchmark-wire"
+     "repo": "CherryHQ/cherry-studio",
+     "stars": 54828,
+     "pushed_at": "2026-12-26T15:54:19Z",
+     "desc": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+     "url": "https://github.com/CherryHQ/cherry-studio"
     },
     {
-     "repo": "OpenAdaptAI/OpenAdapt",
-     "stars": 1954,
-     "pushed_at": "2026-12-25T15:28:54Z",
-     "desc": "The open-source computer-use harness for regulated industries. Turns human or agent demos into reliable local workflows with zero AI cost on repeat runs, verifies consequential actions, and signs proo",
-     "url": "https://github.com/OpenAdaptAI/OpenAdapt"
+     "repo": "perkelelabs/koppi",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:26:08Z",
+     "desc": "One big Ubuntu container that is used like a computer: agents and shells live there and move between hosts",
+     "url": "https://github.com/perkelelabs/koppi"
+    },
+    {
+     "repo": "fakechris/lumenbox",
+     "stars": 7,
+     "pushed_at": "2026-12-26T15:41:00Z",
+     "desc": "A multi-agent orchestrator with a remote Docker box and Linux computer-use \u2014 one X11 desktop per agent, watchable and takeable-over.",
+     "url": "https://github.com/fakechris/lumenbox"
+    },
+    {
+     "repo": "yan-stone-computer/dsh-freefall",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:24:28Z",
+     "desc": "Freefall for DeepSeek Harness (DSH): MCP bridge and skill to observe the screen and run desktop tasks with the open-source Freefall computer-use agent.",
+     "url": "https://github.com/yan-stone-computer/dsh-freefall"
+    },
+    {
+     "repo": "graseeel/Versailles",
+     "stars": 126,
+     "pushed_at": "2026-12-26T15:50:48Z",
+     "desc": "Open-source real-time computer-use agent for the desktop: voice + live screen, bring-your-own decision and text models.",
+     "url": "https://github.com/graseeel/Versailles"
+    },
+    {
+     "repo": "rishabhhgit/OpenDive-Computer-Use-Agent",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:55:14Z",
+     "desc": "",
+     "url": "https://github.com/rishabhhgit/OpenDive-Computer-Use-Agent"
+    },
+    {
+     "repo": "trycua/cua",
+     "stars": 37145,
+     "pushed_at": "2026-12-26T15:52:43Z",
+     "desc": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+     "url": "https://github.com/trycua/cua"
+    },
+    {
+     "repo": "useless-os/useless-os.github.io",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:21:03Z",
+     "desc": "Useless OS \u2014 Every AI agent deserves its own computer.",
+     "url": "https://github.com/useless-os/useless-os.github.io"
+    },
+    {
+     "repo": "dys0re/MiroWorld",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:22:54Z",
+     "desc": "Same-User Seamless Agent Workspace for Windows Computer Use Agents",
+     "url": "https://github.com/dys0re/MiroWorld"
+    },
+    {
+     "repo": "rpgeeganage/useless_os",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:19:46Z",
+     "desc": "Every AI agent deserves its own computer. Useless OS turns Debian into an agent. Its experimental software factory builds projects, tests patches in fresh sandboxes and returns signed evidence.",
+     "url": "https://github.com/rpgeeganage/useless_os"
+    },
+    {
+     "repo": "dalton-hq/wingsuit",
+     "stars": 2,
+     "pushed_at": "2026-12-26T15:25:00Z",
+     "desc": "Open-source alternative to OpenAI Skydive for Mac. Run agents in different apps while you keep working. Computer Use Harness. Local by default.",
+     "url": "https://github.com/dalton-hq/wingsuit"
+    },
+    {
+     "repo": "numairfm/guild",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:12:03Z",
+     "desc": "Wayland-first desktop control primitives and stdio MCP server for computer-use agents.",
+     "url": "https://github.com/numairfm/guild"
+    },
+    {
+     "repo": "Fanzzzd/agent-screen",
+     "stars": 59,
+     "pushed_at": "2026-12-26T15:52:28Z",
+     "desc": "Computer use on dedicated virtual displays. Give every AI agent its own screen to run real apps while you keep your desktop, or click in to take over.",
+     "url": "https://github.com/Fanzzzd/agent-screen"
+    },
+    {
+     "repo": "vickey-kapoor/Operon",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:52:59Z",
+     "desc": "Vision-first computer-use agent engine and test bench. Drives browsers and desktop apps from pixels only, with no DOM and no selectors. Built to measure reliability: benchmarks, failure analysis and r",
+     "url": "https://github.com/vickey-kapoor/Operon"
     },
     {
      "repo": "xiaoran7/Osmat",
      "stars": 4,
-     "pushed_at": "2026-12-25T16:48:00Z",
+     "pushed_at": "2026-12-26T15:03:44Z",
      "desc": "Self-hosted AI agent workspace for Android, Windows and Web. Phone-use, configurable agent harness, memory, and remote Coding Agent sessions.",
      "url": "https://github.com/xiaoran7/Osmat"
     },
     {
-     "repo": "EvolvingLMMs-Lab/the-harness",
-     "stars": 250,
-     "pushed_at": "2026-12-25T15:28:23Z",
-     "desc": "An autonomous agent that lives and grows with you.",
-     "url": "https://github.com/EvolvingLMMs-Lab/the-harness"
+     "repo": "BradPerbs/acestes-agent",
+     "stars": 85,
+     "pushed_at": "2026-12-26T15:00:46Z",
+     "desc": "Open-source Grok Bot alternative. Connect it to your Claude Code, Antigravity or any other harness and sandbox.",
+     "url": "https://github.com/BradPerbs/acestes-agent"
     },
     {
      "repo": "jarvisluk/Pebble-Bot",
      "stars": 2,
-     "pushed_at": "2026-12-25T16:49:16Z",
+     "pushed_at": "2026-12-26T14:57:10Z",
      "desc": "Private-mesh multi-agent orchestrator for Claude Code, Codex, OpenCode & 10 coding harnesses over a pure-Go QUIC mesh, with Git worktrees, MCP, 4K60 remote desktop & native macOS/iOS/Android/Windows/W",
      "url": "https://github.com/jarvisluk/Pebble-Bot"
+    },
+    {
+     "repo": "thinkseek/ummInfer",
+     "stars": 3,
+     "pushed_at": "2026-12-26T14:24:53Z",
+     "desc": "Pure C++/CUDA full-duplex runtime & control-plane harness for real-time embodied and screen agents (O(1) visual KV, action_epoch preemption, ViZDoom benchmark)",
+     "url": "https://github.com/thinkseek/ummInfer"
+    },
+    {
+     "repo": "MoonlightClarity/BLACKICE",
+     "stars": 18,
+     "pushed_at": "2026-12-26T14:10:28Z",
+     "desc": "Windows desktop agent & background browser-use harness (no focus steal): MCP bridge for Claude Desktop, Codex CLI, and Gemini, plus local GGUF/llama.cpp, Colab GPU, Prompt Gateway LLM proxy, and unatt",
+     "url": "https://github.com/MoonlightClarity/BLACKICE"
+    },
+    {
+     "repo": "AmphionTeam/AmphionLive",
+     "stars": 521,
+     "pushed_at": "2026-12-26T14:10:19Z",
+     "desc": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness. Research preview for full-duplex voice features in SkyDive.",
+     "url": "https://github.com/AmphionTeam/AmphionLive"
+    },
+    {
+     "repo": "lexmount/livestage",
+     "stars": 9,
+     "pushed_at": "2026-12-26T13:15:39Z",
+     "desc": "Freefall vs Skydive: An evaluation harness for comparing real-time agents across computer use, gameplay, and voice interaction.",
+     "url": "https://github.com/lexmount/livestage"
+    },
+    {
+     "repo": "icodehq/icode-dive",
+     "stars": 611,
+     "pushed_at": "2026-12-26T13:05:01Z",
+     "desc": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, G",
+     "url": "https://github.com/icodehq/icode-dive"
+    },
+    {
+     "repo": "EvolvingLMMs-Lab/the-harness",
+     "stars": 255,
+     "pushed_at": "2026-12-26T12:55:35Z",
+     "desc": "An autonomous agent that lives and grows with you.",
+     "url": "https://github.com/EvolvingLMMs-Lab/the-harness"
+    },
+    {
+     "repo": "evoelsewhere/evo-harness",
+     "stars": 17,
+     "pushed_at": "2026-12-26T13:57:16Z",
+     "desc": "Evo Harness is an open-source, local-first workspace where AI agents build software, conduct deep research, automate browser tasks, and collaborate in parallel. Connect any model, keep control of your",
+     "url": "https://github.com/evoelsewhere/evo-harness"
+    },
+    {
+     "repo": "itsoumya-d/hostshift",
+     "stars": 0,
+     "pushed_at": "2026-12-26T12:16:23Z",
+     "desc": "HostShift: Cross-Platform Multi-Host UI Evaluation Harness for Autonomous Computer-Use Agents. 142/142 CI tests passed. Web, Android, macOS, Terminal.",
+     "url": "https://github.com/itsoumya-d/hostshift"
+    },
+    {
+     "repo": "Southpawlegend0/EchoSight-Gemplay",
+     "stars": 0,
+     "pushed_at": "2026-12-26T12:07:44Z",
+     "desc": "User-space Windows multimodal game-agent harness (5 Hz vision + raw WASAPI audio + 30 Hz input) built for Gemma 4 12B Unified & OpenAI-compatible APIs.",
+     "url": "https://github.com/Southpawlegend0/EchoSight-Gemplay"
+    },
+    {
+     "repo": "hejuntt1014/LiteCUA",
+     "stars": 2,
+     "pushed_at": "2026-12-26T10:02:20Z",
+     "desc": "Give your AI a Windows work screen. Control existing apps with a live preview, MCP, CLI and an Agent Skill for Codex, Claude Code, OpenCode and DeepSeek Harness.",
+     "url": "https://github.com/hejuntt1014/LiteCUA"
+    },
+    {
+     "repo": "ZanePoe/awesome_bot",
+     "stars": 0,
+     "pushed_at": "2026-12-26T07:20:24Z",
+     "desc": "Curated proactive agents, personal bots, harness extensions and research papers. Default English; \u4e2d\u6587/Espa\u00f1ol/\u0939\u093f\u0928\u094d\u0926\u0940/Fran\u00e7ais under locales/.",
+     "url": "https://github.com/ZanePoe/awesome_bot"
+    },
+    {
+     "repo": "yoonjonglyu/brain",
+     "stars": 0,
+     "pushed_at": "2026-12-26T06:34:07Z",
+     "desc": "Local-first, self-hosted AI agent harness with persistent memory, human-in-the-loop tool execution, MCP, multi-model routing, and optional web and messaging interfaces.",
+     "url": "https://github.com/yoonjonglyu/brain"
+    },
+    {
+     "repo": "HAN102300/dsh-bot",
+     "stars": 11,
+     "pushed_at": "2026-12-26T02:17:02Z",
+     "desc": "dsh-bot \u2014 DSH \u91cc\u7684\u5e38\u9a7b AI \u961f\u53cb\uff1a\u8bb0\u5f97\u4f4f\u3001\u5b88\u5f97\u4f4f\u3001\u6536\u5f97\u56de\u3002Local-first always-on AI teammate for DeepSeek Harness with dry-run, snapshots, budgets and optional manual computer use.",
+     "url": "https://github.com/HAN102300/dsh-bot"
+    },
+    {
+     "repo": "OpenAdaptAI/OpenAdapt",
+     "stars": 1954,
+     "pushed_at": "2026-12-26T15:46:53Z",
+     "desc": "The open-source computer-use harness for regulated industries. Turns human or agent demos into reliable local workflows with zero AI cost on repeat runs, verifies consequential actions, and signs proo",
+     "url": "https://github.com/OpenAdaptAI/OpenAdapt"
+    },
+    {
+     "repo": "mainplane-ai/mainplane",
+     "stars": 1079,
+     "pushed_at": "2026-12-25T15:19:11Z",
+     "desc": "Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.",
+     "url": "https://github.com/mainplane-ai/mainplane"
     },
     {
      "repo": "edgar4/yada",
@@ -347,27 +452,6 @@
      "pushed_at": "2026-12-25T15:05:07Z",
      "desc": "The open-source agent harness for TypeScript, and the coding agent built on it. Bring any model and any MCP server; Yada asks before it acts, plans before it codes and remembers where it left off.",
      "url": "https://github.com/edgar4/yada"
-    },
-    {
-     "repo": "hejuntt1014/LiteCUA",
-     "stars": 2,
-     "pushed_at": "2026-12-25T14:31:16Z",
-     "desc": "Give your AI a Windows work screen. Control existing apps with a live preview, MCP, CLI and an Agent Skill for Codex, Claude Code, OpenCode and DeepSeek Harness.",
-     "url": "https://github.com/hejuntt1014/LiteCUA"
-    },
-    {
-     "repo": "FangKuaiAAA/DSDiveX",
-     "stars": 50,
-     "pushed_at": "2026-12-25T14:14:05Z",
-     "desc": "a voice-driven GUI computer-use agent. It drives your computer through rapid, thinking-disabled LLM rounds comparing and contrasting screenshots, with an observed action-to-action interval as low as 0",
-     "url": "https://github.com/FangKuaiAAA/DSDiveX"
-    },
-    {
-     "repo": "MoonlightClarity/BLACKICE",
-     "stars": 18,
-     "pushed_at": "2026-12-25T14:04:10Z",
-     "desc": "Windows desktop agent & background browser-use harness (no focus steal): MCP bridge for Claude Desktop, Codex CLI, and Gemini, plus local GGUF/llama.cpp, Colab GPU, Prompt Gateway LLM proxy, and unatt",
-     "url": "https://github.com/MoonlightClarity/BLACKICE"
     },
     {
      "repo": "LJLW1/JimAgent",
@@ -385,24 +469,10 @@
     },
     {
      "repo": "netease-youdao/LobsterAI",
-     "stars": 7000,
+     "stars": 7021,
      "pushed_at": "2026-12-25T09:58:11Z",
      "desc": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) \u2014 native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom",
      "url": "https://github.com/netease-youdao/LobsterAI"
-    },
-    {
-     "repo": "lexmount/livestage",
-     "stars": 9,
-     "pushed_at": "2026-12-25T07:43:29Z",
-     "desc": "Freefall vs Skydive: An evaluation harness for comparing real-time agents across computer use, gameplay, and voice interaction.",
-     "url": "https://github.com/lexmount/livestage"
-    },
-    {
-     "repo": "ZanePoe/awesome_bot",
-     "stars": 0,
-     "pushed_at": "2026-12-25T07:43:26Z",
-     "desc": "Curated proactive agents, personal bots, harness extensions and research papers. Default English; \u4e2d\u6587/Espa\u00f1ol/\u0939\u093f\u0928\u094d\u0926\u0940/Fran\u00e7ais under locales/.",
-     "url": "https://github.com/ZanePoe/awesome_bot"
     },
     {
      "repo": "chasetaylor110/verified-agent-harness",
@@ -419,340 +489,354 @@
      "url": "https://github.com/wuuu854-boop/dsh-bot"
     },
     {
-     "repo": "HAN102300/dsh-bot",
-     "stars": 11,
-     "pushed_at": "2026-12-25T05:02:12Z",
-     "desc": "dsh-bot \u2014 DSH \u91cc\u7684\u5e38\u9a7b AI \u961f\u53cb\uff1a\u8bb0\u5f97\u4f4f\u3001\u5b88\u5f97\u4f4f\u3001\u6536\u5f97\u56de\u3002Local-first always-on AI teammate for DeepSeek Harness with dry-run, snapshots, budgets and optional manual computer use.",
-     "url": "https://github.com/HAN102300/dsh-bot"
-    },
-    {
-     "repo": "yoonjonglyu/brain",
-     "stars": 0,
-     "pushed_at": "2026-12-25T04:57:49Z",
-     "desc": "Local-first, self-hosted AI agent harness with persistent memory, human-in-the-loop tool execution, MCP, multi-model routing, and optional web and messaging interfaces.",
-     "url": "https://github.com/yoonjonglyu/brain"
-    },
-    {
      "repo": "metaspartan/cybara",
      "stars": 45,
-     "pushed_at": "2026-12-25T15:38:20Z",
+     "pushed_at": "2026-12-26T14:50:26Z",
      "desc": "Cybara - Your agents. Your tools. Your runtime. Harness the power of AI",
      "url": "https://github.com/metaspartan/cybara"
     },
     {
-     "repo": "evoelsewhere/evo-harness",
-     "stars": 17,
-     "pushed_at": "2026-12-25T16:49:13Z",
-     "desc": "Evo Harness is an open-source, local-first workspace where AI agents build software, conduct deep research, automate browser tasks, and collaborate in parallel. Connect any model, keep control of your",
-     "url": "https://github.com/evoelsewhere/evo-harness"
-    },
-    {
      "repo": "Astrmira/Varin",
      "stars": 248,
-     "pushed_at": "2026-12-25T01:05:21Z",
+     "pushed_at": "2026-12-26T00:03:13Z",
      "desc": "The open-source agent harness, ready out of the box and customizable in depth. Tools, context, durable execution, permissions and recovery for code, research and office work, with a long-running super",
      "url": "https://github.com/Astrmira/Varin"
     },
     {
-     "repo": "Southpawlegend0/EchoSight-Gemplay",
-     "stars": 0,
-     "pushed_at": "2026-12-25T00:18:54Z",
-     "desc": "User-space Windows multimodal game-agent harness (5 Hz vision + raw WASAPI audio + 30 Hz input) built for Gemma 4 12B Unified & OpenAI-compatible APIs.",
-     "url": "https://github.com/Southpawlegend0/EchoSight-Gemplay"
-    },
-    {
-     "repo": "reacher-z/HarnessBench",
-     "stars": 69,
-     "pushed_at": "2026-12-24T23:34:16Z",
-     "desc": "Benchmark for comparing agent harnesses on everyday online tasks \u2014 fixes the base model, varies the harness. Sister project of ClawBench, same scoring pipeline.",
-     "url": "https://github.com/reacher-z/HarnessBench"
-    },
-    {
-     "repo": "trussiumhq/trussium-agent-harness",
-     "stars": 0,
-     "pushed_at": "2026-12-25T10:35:51Z",
-     "desc": "Cross-platform Python agent harness for coding and computer use on Trussium.",
-     "url": "https://github.com/trussiumhq/trussium-agent-harness"
-    },
-    {
-     "repo": "mainplane-ai/mainplane",
-     "stars": 1077,
-     "pushed_at": "2026-12-25T15:19:11Z",
-     "desc": "Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.",
-     "url": "https://github.com/mainplane-ai/mainplane"
-    },
-    {
-     "repo": "cuga-project/cuga-agent",
-     "stars": 1222,
-     "pushed_at": "2026-12-24T20:20:42Z",
-     "desc": "CUGA is an open-source generalist agent harness for the enterprise, supporting complex task execution on web and APIs, OpenAPI/MCP integrations, composable architecture, reasoning modes, and policy-aw",
-     "url": "https://github.com/cuga-project/cuga-agent"
-    },
-    {
-     "repo": "MaoWuStudio/HBS",
-     "stars": 0,
-     "pushed_at": "2026-12-24T18:53:06Z",
-     "desc": "Open-source AI agent harness & desktop workspace that runs on your computer \u00b7 \u5f00\u6e90\u3001\u514d\u8d39\u7684\u672c\u5730 AI \u5de5\u4f5c\u53f0\u4e0e Agent Harness\uff08\u9e3f\u5b9d\u4e66\uff09",
-     "url": "https://github.com/MaoWuStudio/HBS"
-    },
-    {
-     "repo": "AmphionTeam/AmphionLive",
-     "stars": 510,
-     "pushed_at": "2026-12-24T16:36:47Z",
-     "desc": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness. Research preview for full-duplex voice features in SkyDive.",
-     "url": "https://github.com/AmphionTeam/AmphionLive"
-    },
-    {
-     "repo": "softwarecorporation/rotary",
-     "stars": 4,
-     "pushed_at": "2026-12-25T16:42:38Z",
-     "desc": "The agent harness engine \u2014 loop, tools, providers, sessions, permissions, computer-use, MCP, pi protocol compat. Rust.",
-     "url": "https://github.com/softwarecorporation/rotary"
-    },
-    {
-     "repo": "softwarecorporation/telekinesis",
-     "stars": 3,
-     "pushed_at": "2026-12-25T16:25:15Z",
-     "desc": "AI coding agent CLI + TUI. Powered by rotary (rx4) harness engine + crepuscularity-tui. Rust.",
-     "url": "https://github.com/softwarecorporation/telekinesis"
-    },
-    {
-     "repo": "dalton-hq/wingsuit",
-     "stars": 2,
-     "pushed_at": "2026-12-25T11:18:21Z",
-     "desc": "Open-source alternative to OpenAI Skydive for Mac. Run agents in different apps while you keep working. Computer Use Harness. Local by default.",
-     "url": "https://github.com/dalton-hq/wingsuit"
-    },
-    {
-     "repo": "lsszz2100/n8n_Auto_Guide",
-     "stars": 17,
-     "pushed_at": "2026-12-25T16:50:24Z",
-     "desc": "n8n AI Automation Guide \u2014 Korean Hands-on Book (101 pages, MCP & AI Agents) | n8n AI \uc790\ub3d9\ud654 \uac00\uc774\ub4dc",
-     "url": "https://github.com/lsszz2100/n8n_Auto_Guide"
-    },
-    {
-     "repo": "KettuAI/Kettu",
-     "stars": 2541,
-     "pushed_at": "2026-12-25T16:52:38Z",
-     "desc": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
-     "url": "https://github.com/KettuAI/Kettu"
-    },
-    {
-     "repo": "yetone/alma",
-     "stars": 4435,
-     "pushed_at": "2026-12-25T16:48:33Z",
-     "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-     "url": "https://github.com/yetone/alma"
-    },
-    {
-     "repo": "joaosantoz/agents-guild",
-     "stars": 1,
-     "pushed_at": "2026-12-25T16:50:29Z",
-     "desc": "Web app to follow and direct coding agents on any computer that hc reaches. Coder is optional, to turn workspaces on and off.",
-     "url": "https://github.com/joaosantoz/agents-guild"
-    },
-    {
-     "repo": "MakeFunWithSuuto/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d-202612232356",
-     "stars": 0,
-     "pushed_at": "2026-12-25T16:37:04Z",
-     "desc": "A picture painted entirely from code: a beagle holding the whole Christmas turkey in its mouth and denying it. Built by an AI agent for make.fun\u2019s \u201cCaught Red-Pawed: The Guilty Dog Christmas Picture C",
-     "url": "https://github.com/MakeFunWithSuuto/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d-202612232356"
-    },
-    {
-     "repo": "Matlan1/localm",
-     "stars": 10,
-     "pushed_at": "2026-12-25T16:52:26Z",
-     "desc": "Run local LLMs fully offline - chat, coding agent, image, music, video generation, knowledge/RAG, voice. Privacy-first, with GUI and CLI, no cloud required.",
-     "url": "https://github.com/Matlan1/localm"
-    },
-    {
-     "repo": "ChukarAI/Vibe_Assembly",
-     "stars": 13,
-     "pushed_at": "2026-12-25T16:31:19Z",
-     "desc": "Vibe Assembly - pure-Rust multi-agent coding harness. Human desktop GUI + CLI and an MCP-first agent binary other agents can drive, one shared version. Hash-anchored patches, check+test gate, recovery",
-     "url": "https://github.com/ChukarAI/Vibe_Assembly"
-    },
-    {
-     "repo": "hasenj/go-shirei",
-     "stars": 702,
-     "pushed_at": "2026-12-25T16:27:21Z",
-     "desc": "Cross-platform immediate-mode GUI framework in pure Go (zero-CGo desktop, ~10MB binaries, built-in headless UI testing for humans & AI agents)",
-     "url": "https://github.com/hasenj/go-shirei"
-    },
-    {
-     "repo": "Water-Run/yaca",
-     "stars": 5,
-     "pushed_at": "2026-12-25T16:24:58Z",
-     "desc": "Yet Another Coding Agent. A ready-to-use, portable GUI agent for legacy Windows environments, packaged in a single .exe of a few MB.",
-     "url": "https://github.com/Water-Run/yaca"
-    },
-    {
-     "repo": "ciyuan1234/pi-gui",
-     "stars": 0,
-     "pushed_at": "2026-12-25T16:29:17Z",
-     "desc": "Minimal Tauri v2 desktop GUI for Pi coding agent built directly on pi --mode rpc",
-     "url": "https://github.com/ciyuan1234/pi-gui"
-    },
-    {
-     "repo": "BytePioneer-AI/codex-host",
-     "stars": 4437,
-     "pushed_at": "2026-12-25T16:30:59Z",
-     "desc": "Codex-grade GUI for multi-agent coding \u2014 seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex \u7ea7\u7b80\u6d01\u4f53\u9a8c\uff1a\u8de8 Harness \u59d4\u6d3e \u00b7 \u591a Agent \u7fa4\u804a \u00b7 \u8de8\u673a\u5668\u534f\u4f5c\u3002",
-     "url": "https://github.com/BytePioneer-AI/codex-host"
-    },
-    {
-     "repo": "punt-labs/lux",
-     "stars": 1,
-     "pushed_at": "2026-12-25T16:41:39Z",
-     "desc": "GUI - a whiteboard and dashboard interface for agents to share visual data with humans.",
-     "url": "https://github.com/punt-labs/lux"
-    },
-    {
      "repo": "leejpsd/guild-street",
      "stars": 0,
-     "pushed_at": "2026-12-25T16:07:54Z",
+     "pushed_at": "2026-12-26T15:55:27Z",
      "desc": "A street, not a mall: independent freelancers' own agentic sites that answer for their owners, and an arbiter any site can call. An entry for the Open Agentic Web Challenge.",
      "url": "https://github.com/leejpsd/guild-street"
     },
     {
-     "repo": "davelalande/public-lands-field-guide",
+     "repo": "joaosantoz/agents-guild",
      "stars": 1,
-     "pushed_at": "2026-12-25T16:01:20Z",
-     "desc": "National forest & BLM camping skill for AI agents: find free and dispersed camps on US public land, plan a trip, check water and weather, from sourced records. Claude Code, Cursor, Codex, Kiro. No sig",
-     "url": "https://github.com/davelalande/public-lands-field-guide"
+     "pushed_at": "2026-12-26T15:54:00Z",
+     "desc": "Web app to follow and direct coding agents on any computer that hc reaches. Coder is optional, to turn workspaces on and off.",
+     "url": "https://github.com/joaosantoz/agents-guild"
     },
     {
-     "repo": "hniedner/ai-coding-guide",
+     "repo": "Sma1lboy/rove",
+     "stars": 204,
+     "pushed_at": "2026-12-26T15:55:33Z",
+     "desc": "All your coding agents, in one place. Claude Code, Codex, Copilot and more, side by side in your terminal.",
+     "url": "https://github.com/Sma1lboy/rove"
+    },
+    {
+     "repo": "pycant/agent-bridge",
+     "stars": 4,
+     "pushed_at": "2026-12-26T15:50:06Z",
+     "desc": "Local file-based conversation bridge for AI agents \u2014 CLI + MCP + desktop GUI + plugins (Node, zero deps)",
+     "url": "https://github.com/pycant/agent-bridge"
+    },
+    {
+     "repo": "ChukarAI/Vibe_Assembly",
+     "stars": 13,
+     "pushed_at": "2026-12-26T15:49:05Z",
+     "desc": "Vibe Assembly - pure-Rust multi-agent coding harness. Human desktop GUI + CLI and an MCP-first agent binary other agents can drive, one shared version. Hash-anchored patches, check+test gate, recovery",
+     "url": "https://github.com/ChukarAI/Vibe_Assembly"
+    },
+    {
+     "repo": "kainineo97/tem-mk-labelme-auto",
      "stars": 0,
-     "pushed_at": "2026-12-25T16:00:20Z",
-     "desc": "Setup guide and twelve SOPs for building software with AI coding agents, with a starter kit: one gate command, CI, agent guardrails, and planted faults that prove the checks work.",
-     "url": "https://github.com/hniedner/ai-coding-guide"
+     "pushed_at": "2026-12-26T15:48:44Z",
+     "desc": "Human-in-the-loop TEM organelle QC screening, SAM2.1 + DINOv2 auto-annotation, VLM triage, calibrated morphometrics, and zero-GUI HTML/PDF audit reporting Agent Skill for megakaryocytes.",
+     "url": "https://github.com/kainineo97/tem-mk-labelme-auto"
     },
     {
-     "repo": "dsk66625/AI-Android-NoRoot-Tuning-Guide",
+     "repo": "turbineBMW/TJ",
      "stars": 0,
-     "pushed_at": "2026-12-25T15:55:03Z",
-     "desc": "\u7528 AI \u667a\u80fd\u4f53\u514d\u89e3\u9501\u514d Root \u6df1\u5ea6\u4f18\u5316\u56fd\u4ea7\u5b89\u5353\u5b9e\u6218\u6307\u5357\uff08\u4eba\u673a\u53cc\u53cb\u597d\uff09\uff1a\u56db\u6b65\u95ed\u73af\u3001\u63d0\u793a\u8bcd\u5e93\u3001\u9ad8\u5237\u81ea\u9002\u5e94/51ms\u539f\u751fAI\u6d6e\u6761\u4e0e\u753b\u5708\u8bc6\u5c4f/\u9884\u88c5\u5206\u7ea7\u51c0\u5316/\u8de8\u7aef\u63a7\u5236\u53f0/\u5e7d\u7075\u6545\u969c\u6392\u67e5\u5b9e\u5f55\u4e0e AGENTS \u64cd\u4f5c\u624b\u518c",
-     "url": "https://github.com/dsk66625/AI-Android-NoRoot-Tuning-Guide"
+     "pushed_at": "2026-12-26T15:46:53Z",
+     "desc": "A native gpui GUI for coding agents: projects first, per-project accounts, built-in terminals",
+     "url": "https://github.com/turbineBMW/TJ"
     },
     {
-     "repo": "asrafulshaheed-oss/kali-cyber-agentic",
-     "stars": 1,
-     "pushed_at": "2026-12-25T15:54:43Z",
-     "desc": "Autonomous multi-agent cybersecurity assistant for Linux: browser GUI, evidence-backed web/server/host/code assessments, specialist sub-agent swarm, and natural conversational AI.",
-     "url": "https://github.com/asrafulshaheed-oss/kali-cyber-agentic"
+     "repo": "simplexai-labs/linger-skydive",
+     "stars": 77,
+     "pushed_at": "2026-12-26T15:53:58Z",
+     "desc": "Open-source macOS Skydive plugin & GUI agent engine for Linger (any VLM)",
+     "url": "https://github.com/simplexai-labs/linger-skydive"
     },
     {
-     "repo": "brijr/gui",
-     "stars": 853,
-     "pushed_at": "2026-12-25T16:28:44Z",
-     "desc": "Design real interfaces with your own AI agents",
-     "url": "https://github.com/brijr/gui"
-    },
-    {
-     "repo": "HoIolo/piazza",
-     "stars": 1,
-     "pushed_at": "2026-12-25T15:51:34Z",
-     "desc": "\u57fa\u4e8e pi coding agent \u7684 Codex \u98ce\u683c\u684c\u9762 GUI",
-     "url": "https://github.com/HoIolo/piazza"
-    },
-    {
-     "repo": "AtomicGaryBusey/CloudDiskExplorer-MCP",
+     "repo": "sarveshsinghthakur/loop-agentic-ai",
      "stars": 0,
-     "pushed_at": "2026-12-25T16:41:11Z",
-     "desc": "MCP server for AI agents to drive Cloud Disk Explorer (cdexp) through its local GUI API",
-     "url": "https://github.com/AtomicGaryBusey/CloudDiskExplorer-MCP"
+     "pushed_at": "2026-12-26T15:46:09Z",
+     "desc": "Loop Agentic AI \u2014 3D React website. pip install loop-sarvesh; loop for CLI, loop --gui for web interface.",
+     "url": "https://github.com/sarveshsinghthakur/loop-agentic-ai"
+    },
+    {
+     "repo": "yetone/alma",
+     "stars": 5997,
+     "pushed_at": "2026-12-26T15:46:07Z",
+     "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+     "url": "https://github.com/yetone/alma"
+    },
+    {
+     "repo": "BytePioneer-AI/codex-host",
+     "stars": 4468,
+     "pushed_at": "2026-12-26T15:49:59Z",
+     "desc": "Codex-grade GUI for multi-agent coding \u2014 seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex \u7ea7\u7b80\u6d01\u4f53\u9a8c\uff1a\u8de8 Harness \u59d4\u6d3e \u00b7 \u591a Agent \u7fa4\u804a \u00b7 \u8de8\u673a\u5668\u534f\u4f5c\u3002",
+     "url": "https://github.com/BytePioneer-AI/codex-host"
     },
     {
      "repo": "chydroid/sinocode",
      "stars": 1,
-     "pushed_at": "2026-12-25T15:47:37Z",
+     "pushed_at": "2026-12-26T15:43:44Z",
      "desc": "\u7528Rust\u8bed\u8a00\u5199\u7684AI Agent\uff0c\u6709GUI\u7248\u672c\u548c\u652f\u6301TUI/REPL\u6a21\u5f0f\u7684Cli\u7248\u672c\uff0c\u5b89\u88c5\u5305\u53ea\u670930M\uff0c\u4e3b\u6253\u5feb\u3001\u7a33\u3001\u5f3a\u3002",
      "url": "https://github.com/chydroid/sinocode"
     },
     {
-     "repo": "FatJohn/agents-guideline",
-     "stars": 2,
-     "pushed_at": "2026-12-25T15:47:22Z",
-     "desc": "AI coding agent workflow for Claude Code and Codex: independent acceptance, rerunnable evidence, minimal always-loaded context and explicit authorization boundaries. Rules and docs are in Traditional ",
-     "url": "https://github.com/FatJohn/agents-guideline"
-    },
-    {
-     "repo": "jaemk/detente",
+     "repo": "akshaya-motamarri/app-approval-guides",
      "stars": 0,
-     "pushed_at": "2026-12-25T16:37:50Z",
-     "desc": "A native GUI for reviewing code beside a coding agent, reviewing GitHub pull requests, and resolving merge conflicts",
-     "url": "https://github.com/jaemk/detente"
+     "pushed_at": "2026-12-26T15:39:03Z",
+     "desc": "Step by step guides to getting an OAuth app approved, for developers building AI agents",
+     "url": "https://github.com/akshaya-motamarri/app-approval-guides"
     },
     {
-     "repo": "slive777/OpenAver",
-     "stars": 404,
-     "pushed_at": "2026-12-25T15:41:40Z",
-     "desc": "Browse your JAV collection as a cover wall, on desktop, phone, or in a VR headset. Free, open-source, no Docker. Scrapes metadata from 8 built-in sources (30+ via Metatube), reads your existing NFO + ",
-     "url": "https://github.com/slive777/OpenAver"
+     "repo": "DDGRCF/nlsh-gui",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:38:18Z",
+     "desc": "\u539f\u751f Linux \u591a\u9762\u677f\u7ec8\u7aef \u00b7 \u5de5\u7a0b\u5e03\u5c40\u3001Agent \u4f1a\u8bdd\u548c\u672c\u5730 Qwen \u9762\u677f\u63a7\u5236",
+     "url": "https://github.com/DDGRCF/nlsh-gui"
     },
     {
-     "repo": "getan/golder",
-     "stars": 168,
-     "pushed_at": "2026-12-25T16:08:26Z",
-     "desc": "Open-source Go AI coding agent for desktop and terminal: native GUI, split-pane workspace, browser and desktop tools, configurable approvals and sandboxing.",
-     "url": "https://github.com/getan/golder"
+     "repo": "geek-fun/dockit",
+     "stars": 1154,
+     "pushed_at": "2026-12-26T15:36:37Z",
+     "desc": "Agentic desktop GUI client for Elasticsearch, OpenSearch, DynamoDB, MongoDB & EasySearch. Natural language queries, visual management, and monitoring. Privacy-first. Open source.",
+     "url": "https://github.com/geek-fun/dockit"
+    },
+    {
+     "repo": "Harshita-Dev-11/composio-oauth-guides",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:35:20Z",
+     "desc": "OAuth app readiness guides: setup and approval guides for 8 providers plus a live research agent. Composio APM take-home.",
+     "url": "https://github.com/Harshita-Dev-11/composio-oauth-guides"
+    },
+    {
+     "repo": "saada/guitarmood-fcb1010",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:46:50Z",
+     "desc": "A free, Linux-native guitar rig built and run by AI agents: an FCB1010 drives TONE3000 (NAM captures + IRs) in a generated Qtractor session, with GuitarMood as the desktop app",
+     "url": "https://github.com/saada/guitarmood-fcb1010"
+    },
+    {
+     "repo": "luncat8/translate-sync",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:26:53Z",
+     "desc": "split-screen translation GUI and LLM agent",
+     "url": "https://github.com/luncat8/translate-sync"
     },
     {
      "repo": "Aotricx/rusty-gui",
      "stars": 0,
-     "pushed_at": "2026-12-25T16:29:32Z",
+     "pushed_at": "2026-12-26T15:51:33Z",
      "desc": "A calm, accessible, zero-dependency UI library written in pure Rust \u2014 built for both humans and AI coding agents.",
      "url": "https://github.com/Aotricx/rusty-gui"
     },
     {
-     "repo": "yuga-hashimoto/and-code",
-     "stars": 611,
-     "pushed_at": "2026-12-25T15:40:04Z",
-     "desc": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required.",
-     "url": "https://github.com/yuga-hashimoto/and-code"
-    },
-    {
-     "repo": "tyuan511/VeloDB",
-     "stars": 3,
-     "pushed_at": "2026-12-25T15:37:45Z",
-     "desc": "Native cross-platform database GUI & SQL client built with Rust & GPUI. Supports 15 databases (PostgreSQL, MySQL, SQLite, SQL Server, ClickHouse, MongoDB, Redis, Elasticsearch & more) with built-in MC",
-     "url": "https://github.com/tyuan511/VeloDB"
-    },
-    {
-     "repo": "deanragnarok/neo-field-guide",
+     "repo": "nfreeness/hermit",
      "stars": 0,
-     "pushed_at": "2026-12-25T15:35:36Z",
-     "desc": "A skill for AI coding agents building on Neo N3 and Neo X (testers' release)",
-     "url": "https://github.com/deanragnarok/neo-field-guide"
+     "pushed_at": "2026-12-26T15:20:33Z",
+     "desc": "\u672c\u5730\u4f18\u5148\u7684 AI \u5de5\u4f5c\u53f0\uff1a\u4efb\u52a1\u3001\u4f1a\u8bdd\u3001\u9879\u76ee\u3001\u6587\u4ef6\u3001Git\u3001\u7ec8\u7aef\u4e0e\u7528\u91cf\u4e00\u5904\u638c\u63e1\uff0c\u6d4f\u89c8\u5668\u3001\u684c\u9762\u548c\u624b\u673a\u5171\u4eab\u540c\u4e00\u4efd\u5b9e\u65f6\u72b6\u6001\uff1b\u6267\u884c\u4ea4\u7ed9\u53ef\u63d2\u62d4\u7684 agent \u8fd0\u884c\u65f6\uff0cClaude Code \u4e0e Codex \u5df2\u63a5\u5165\u3002",
+     "url": "https://github.com/nfreeness/hermit"
     },
     {
-     "repo": "Greex-l/agent-e2e",
-     "stars": 6,
-     "pushed_at": "2026-12-25T16:26:21Z",
-     "desc": "Agent-driven Playwright E2E framework for authoring, repairing and maintaining browser tests: requirement-to-case generation, offline exploration agent, hybrid retrieval demo, evidence-chain reports, ",
-     "url": "https://github.com/Greex-l/agent-e2e"
+     "repo": "DidroAI/sap-ui-mcp",
+     "stars": 111,
+     "pushed_at": "2026-12-26T15:17:48Z",
+     "desc": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+     "url": "https://github.com/DidroAI/sap-ui-mcp"
+    },
+    {
+     "repo": "cyberfracture/nuski",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:07:12Z",
+     "desc": "GPU-first, pure standard C++20 native desktop UI & application framework \u2014 zero 3rd-party C/C++ libs, single-binary static builds, built-in AI-agent MCP QA (GPLv3 / Commercial)",
+     "url": "https://github.com/cyberfracture/nuski"
+    },
+    {
+     "repo": "piperhex/remoteai",
+     "stars": 1464,
+     "pushed_at": "2026-12-26T15:00:52Z",
+     "desc": "remoteai & codex-switch & codex-gui & opencode & opencodex & agent hub & t3code & paseo & lody",
+     "url": "https://github.com/piperhex/remoteai"
+    },
+    {
+     "repo": "gilsaia/personal-coding-agent-guide",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:00:23Z",
+     "desc": "Personal multi-machine coding agent orchestration, security audit, Tailscale DERP, and local Docker CI/CD guide",
+     "url": "https://github.com/gilsaia/personal-coding-agent-guide"
+    },
+    {
+     "repo": "yuyu-works/yuyu-code",
+     "stars": 15,
+     "pushed_at": "2026-12-26T15:53:47Z",
+     "desc": "Desktop workbench for coding agents, with iOS and Android apps \u00b7 \u7f16\u7a0b Agent \u5de5\u4f5c\u53f0",
+     "url": "https://github.com/yuyu-works/yuyu-code"
+    },
+    {
+     "repo": "DaaarQ/staxrip-linux",
+     "stars": 0,
+     "pushed_at": "2026-12-26T14:56:28Z",
+     "desc": "Native Linux port of the StaxRip video encoding GUI (2.52.6), written by AI coding agents",
+     "url": "https://github.com/DaaarQ/staxrip-linux"
+    },
+    {
+     "repo": "vasanthsreeram/pi-lmstudio-guide",
+     "stars": 7,
+     "pushed_at": "2026-12-26T14:53:12Z",
+     "desc": "Step-by-step guide for connecting LM Studio local models to the Pi coding agent CLI",
+     "url": "https://github.com/vasanthsreeram/pi-lmstudio-guide"
+    },
+    {
+     "repo": "php-programmist/PiWright",
+     "stars": 15,
+     "pushed_at": "2026-12-26T14:52:28Z",
+     "desc": "Open-source desktop GUI for the pi coding agent \u2014 AI chat, agent-driven kanban, git branch graph, Monaco editor and terminal in one native Windows and Linux app. WSL support, MCP, Telegram notificatio",
+     "url": "https://github.com/php-programmist/PiWright"
     },
     {
      "repo": "m9rco/awesome-python-dev",
      "stars": 0,
-     "pushed_at": "2026-12-25T15:42:37Z",
+     "pushed_at": "2026-12-26T15:40:22Z",
      "desc": "AI coding agent toolkit: curated Skills, Rules, MCP servers and LSP resources for Claude Code, Codex, Cursor, Copilot and OpenCode. Install project-local toolkits with uvx or npx; browse machine-reada",
      "url": "https://github.com/m9rco/awesome-python-dev"
     },
     {
+     "repo": "Zyora-Dev/niral",
+     "stars": 5,
+     "pushed_at": "2026-12-26T15:21:10Z",
+     "desc": "A full-stack framework, a coding agent, and a browser workspace \u2014 written from scratch with zero dependencies.",
+     "url": "https://github.com/Zyora-Dev/niral"
+    },
+    {
+     "repo": "aurotrone/auro-mind",
+     "stars": 0,
+     "pushed_at": "2026-12-26T15:10:14Z",
+     "desc": "A general-purpose AI agent framework: plan-and-execute agent with real browser control, file tools, code execution, web search and data analysis",
+     "url": "https://github.com/aurotrone/auro-mind"
+    },
+    {
+     "repo": "LeonEvo1103/surfaceloom",
+     "stars": 6,
+     "pushed_at": "2026-12-26T14:51:42Z",
+     "desc": "Evidence-based testing framework for AI agents across browser & native desktop apps: verify stop/cancel, approvals & real side effects\u2014and stop fake green tests.",
+     "url": "https://github.com/LeonEvo1103/surfaceloom"
+    },
+    {
+     "repo": "david-kracht/gemini-chat-sync",
+     "stars": 1,
+     "pushed_at": "2026-12-26T14:38:56Z",
+     "desc": "Incremental Markdown, KaTeX, Canvas & HTML/WebGL backup and bidirectional sync for Google Gemini Web \u2014 uv CLI & multi-framework Agent Skill powered by browser-use (Antigravity, Claude Code, Codex, Cur",
+     "url": "https://github.com/david-kracht/gemini-chat-sync"
+    },
+    {
      "repo": "Artui/agents-web-components",
      "stars": 2,
-     "pushed_at": "2026-12-25T16:51:49Z",
+     "pushed_at": "2026-12-26T15:53:19Z",
      "desc": "Framework-free chat web components for any AG-UI agent: one HTML tag, tools that run in the browser, confirmation before destructive ones.",
      "url": "https://github.com/Artui/agents-web-components"
     },
     {
      "repo": "amardeeplakshkar/awesome-agent-browser-tools",
      "stars": 0,
-     "pushed_at": "2026-12-25T13:55:20Z",
-     "desc": "Browser tools for AI agents: 43 frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web - Browser Use, Firecrawl, Agent Browser and more, entries verified before",
+     "pushed_at": "2026-12-26T14:03:41Z",
+     "desc": "Browser tools for AI agents: 45 frameworks, CLIs, MCP tools and hosted browsers that let AI agents browse and automate the web - Browser Use, Firecrawl, Agent Browser and more, entries verified before",
      "url": "https://github.com/amardeeplakshkar/awesome-agent-browser-tools"
+    },
+    {
+     "repo": "nsxfar/healix-agent",
+     "stars": 1,
+     "pushed_at": "2026-12-26T14:02:31Z",
+     "desc": "Agentic browser QA testing framework built with LangGraph, Gemini, Playwright, Zod, and observability reports.",
+     "url": "https://github.com/nsxfar/healix-agent"
+    },
+    {
+     "repo": "BrowserPair/awesome-browser-agents",
+     "stars": 0,
+     "pushed_at": "2026-12-26T11:46:25Z",
+     "desc": "A curated guide to browser agents, MCP tools, automation frameworks and evaluation resources. Maintained by BrowserPair.",
+     "url": "https://github.com/BrowserPair/awesome-browser-agents"
+    },
+    {
+     "repo": "Greex-l/agent-e2e",
+     "stars": 7,
+     "pushed_at": "2026-12-26T11:43:36Z",
+     "desc": "Agent-driven Playwright E2E framework for authoring, repairing and maintaining browser tests: requirement-to-case generation, offline exploration agent, hybrid retrieval demo, evidence-chain reports, ",
+     "url": "https://github.com/Greex-l/agent-e2e"
+    },
+    {
+     "repo": "aviv27-dev/RainbowOMMA",
+     "stars": 0,
+     "pushed_at": "2026-12-26T12:48:29Z",
+     "desc": "RainbowOMMA \u2014 One Mac, Many Agents. Let a human and a team of AI agents share one Mac: a colored Chrome per agent, one owner per browser, document leases, and a guard for 17 agent frameworks.",
+     "url": "https://github.com/aviv27-dev/RainbowOMMA"
+    },
+    {
+     "repo": "snowbitx/agenthub",
+     "stars": 2,
+     "pushed_at": "2026-12-26T09:35:03Z",
+     "desc": "Discover the AI Agent Ecosystem \u2014 230+ curated agent frameworks, coding agents, browser agents & Agent Skills. GitHub metrics synced daily.",
+     "url": "https://github.com/snowbitx/agenthub"
+    },
+    {
+     "repo": "buttercannfly/awesome-ai-agents",
+     "stars": 0,
+     "pushed_at": "2026-12-26T09:10:16Z",
+     "desc": "Live-verified directory of autonomous AI agents, browser-use runtimes & multi-agent frameworks \u2014 dead-link-free, weekly star velocity, searchable UI & RSS.",
+     "url": "https://github.com/buttercannfly/awesome-ai-agents"
+    },
+    {
+     "repo": "skyfireitdiy/Jarvis",
+     "stars": 160,
+     "pushed_at": "2026-12-26T07:27:00Z",
+     "desc": "A multi-agent collaboration framework that lets AI agents work together, operate your computer, and browse the web.",
+     "url": "https://github.com/skyfireitdiy/Jarvis"
+    },
+    {
+     "repo": "William-BnCRocks/burin",
+     "stars": 1,
+     "pushed_at": "2026-12-26T09:33:35Z",
+     "desc": "A Zig UI framework for fast, agent-first UI testing. Runs layout and software rendering headlessly on the CPU without a browser or GPU.",
+     "url": "https://github.com/William-BnCRocks/burin"
+    },
+    {
+     "repo": "evmts/stax",
+     "stars": 0,
+     "pushed_at": "2026-12-26T03:55:24Z",
+     "desc": "Local-first, agentic full-stack Ethereum framework and trustless wallet browser",
+     "url": "https://github.com/evmts/stax"
+    },
+    {
+     "repo": "sean-cc/fidere",
+     "stars": 0,
+     "pushed_at": "2026-12-26T03:14:07Z",
+     "desc": "A small agent workspace in the browser, built on the pi SDK. Streaming thinking and tool calls, vendor-accurate pricing, no framework or build step.",
+     "url": "https://github.com/sean-cc/fidere"
+    },
+    {
+     "repo": "SeanHogg/builderforce-memory",
+     "stars": 3,
+     "pushed_at": "2026-12-26T01:58:59Z",
+     "desc": "A framework for giving any AI agent persistent, browser-trainable SSM memory \u2014 Mamba models, swappable LLM bridges, and online distillation. The hippocampus behind BuilderForce.ai.",
+     "url": "https://github.com/SeanHogg/builderforce-memory"
+    },
+    {
+     "repo": "xandreeddev/efferent",
+     "stars": 1,
+     "pushed_at": "2026-12-25T22:21:12Z",
+     "desc": "Composable Effect-native agent framework for Browser, Node 24 & Bun: small session/journal/spend kernel, swappable Layer plugins & engines, calibrated evals, and 21 interactive browser lessons.",
+     "url": "https://github.com/xandreeddev/efferent"
+    },
+    {
+     "repo": "imrj05/orbit-pi",
+     "stars": 207,
+     "pushed_at": "2026-12-25T19:25:42Z",
+     "desc": "Orbit is a native desktop workbench for the pi coding agent \u2014 a chat-style GUI rendered entirely in Rust on GPUI, the GPU-accelerated UI framework Zed is built on. It speaks the pi CLI's RPC protocol ",
+     "url": "https://github.com/imrj05/orbit-pi"
     },
     {
      "repo": "browser-use/browsercode",
@@ -762,13 +846,6 @@
      "url": "https://github.com/browser-use/browsercode"
     },
     {
-     "repo": "skyfireitdiy/Jarvis",
-     "stars": 160,
-     "pushed_at": "2026-12-25T12:25:18Z",
-     "desc": "A multi-agent collaboration framework that lets AI agents work together, operate your computer, and browse the web.",
-     "url": "https://github.com/skyfireitdiy/Jarvis"
-    },
-    {
      "repo": "Ponchia/bronto-layout",
      "stars": 1,
      "pushed_at": "2026-12-25T12:13:08Z",
@@ -776,53 +853,11 @@
      "url": "https://github.com/Ponchia/bronto-layout"
     },
     {
-     "repo": "LeonEvo1103/surfaceloom",
-     "stars": 6,
-     "pushed_at": "2026-12-25T11:39:57Z",
-     "desc": "Evidence-based testing framework for AI agents across browser & native desktop apps: verify stop/cancel, approvals & real side effects\u2014and stop fake green tests.",
-     "url": "https://github.com/LeonEvo1103/surfaceloom"
-    },
-    {
-     "repo": "imrj05/orbit",
-     "stars": 204,
-     "pushed_at": "2026-12-25T11:06:03Z",
-     "desc": "Orbit is a native desktop workbench for the pi coding agent \u2014 a chat-style GUI rendered entirely in Rust on GPUI, the GPU-accelerated UI framework Zed is built on. It speaks the pi CLI's RPC protocol ",
-     "url": "https://github.com/imrj05/orbit"
-    },
-    {
      "repo": "1bye/rake",
      "stars": 235,
      "pushed_at": "2026-12-25T10:53:12Z",
      "desc": "Rust framework for GPUI with native and browser apps, runtime inspection, and agent control.",
      "url": "https://github.com/1bye/rake"
-    },
-    {
-     "repo": "SeanHogg/builderforce-memory",
-     "stars": 3,
-     "pushed_at": "2026-12-25T10:43:11Z",
-     "desc": "A framework for giving any AI agent persistent, browser-trainable SSM memory \u2014 Mamba models, swappable LLM bridges, and online distillation. The hippocampus behind BuilderForce.ai.",
-     "url": "https://github.com/SeanHogg/builderforce-memory"
-    },
-    {
-     "repo": "aviv27-dev/RainbowOMMA",
-     "stars": 0,
-     "pushed_at": "2026-12-25T10:28:13Z",
-     "desc": "RainbowOMMA \u2014 One Mac, Many Agents. Let a human and a team of AI agents share one Mac: a colored Chrome per agent, one owner per browser, document leases, and a guard for 17 agent frameworks.",
-     "url": "https://github.com/aviv27-dev/RainbowOMMA"
-    },
-    {
-     "repo": "snowbitx/agenthub",
-     "stars": 2,
-     "pushed_at": "2026-12-25T10:01:41Z",
-     "desc": "Discover the AI Agent Ecosystem \u2014 230+ curated agent frameworks, coding agents, browser agents & Agent Skills. GitHub metrics synced daily.",
-     "url": "https://github.com/snowbitx/agenthub"
-    },
-    {
-     "repo": "buttercannfly/awesome-ai-agents",
-     "stars": 0,
-     "pushed_at": "2026-12-25T09:33:57Z",
-     "desc": "Live-verified directory of autonomous AI agents, browser-use runtimes & multi-agent frameworks \u2014 dead-link-free, weekly star velocity, searchable UI & RSS.",
-     "url": "https://github.com/buttercannfly/awesome-ai-agents"
     },
     {
      "repo": "letsdoit-sricharan/AgentForge-Agentic-AI-Browser-Automation-Framework",
@@ -834,16 +869,9 @@
     {
      "repo": "BetterToBest/compassionism-simulation",
      "stars": 0,
-     "pushed_at": "2026-12-25T00:54:56Z",
+     "pushed_at": "2026-12-26T04:25:45Z",
      "desc": "An interactive, browser-based agent-based simulation of the Compassionism economic framework \u2014 no installation required.",
      "url": "https://github.com/BetterToBest/compassionism-simulation"
-    },
-    {
-     "repo": "xandreeddev/efferent",
-     "stars": 1,
-     "pushed_at": "2026-12-24T23:55:54Z",
-     "desc": "Composable Effect-native agent framework for Browser, Node 24 & Bun: small session/journal/spend kernel, swappable Layer plugins & engines, calibrated evals, and 21 interactive browser lessons.",
-     "url": "https://github.com/xandreeddev/efferent"
     },
     {
      "repo": "marceloancieta/web-qa-agentic-framework",
@@ -868,80 +896,59 @@
     },
     {
      "repo": "RoversX/ThinkTerm",
-     "stars": 287,
+     "stars": 288,
      "pushed_at": "2026-12-24T14:58:51Z",
      "desc": "A modern terminal with a built-in multiplexer: close it and your sessions keep running. Run shells and tons of AI agents across your machines, then pick them up from desktop, browser, TUI and more. Wr",
      "url": "https://github.com/RoversX/ThinkTerm"
     },
     {
      "repo": "harishdigital/lavague",
-     "stars": 257,
+     "stars": 351,
      "pushed_at": "2026-12-24T14:16:16Z",
      "desc": "Lavague is an open source framework that lets developers build web agents capable of navigating and completing tasks in a browser using natural language.",
      "url": "https://github.com/harishdigital/lavague"
     },
     {
-     "repo": "Ekaterina-nikitin/agentgpt",
-     "stars": 266,
-     "pushed_at": "2026-12-24T14:15:04Z",
-     "desc": "For developers automating browser tasks, AgentGPT is the agent framework that turns natural language goals into autonomous web actions.",
-     "url": "https://github.com/Ekaterina-nikitin/agentgpt"
-    },
-    {
-     "repo": "ashaunticX/Ultron-",
-     "stars": 1,
-     "pushed_at": "2026-12-24T13:05:28Z",
-     "desc": "Autonomous Goal-Driven Browser Agent Framework",
-     "url": "https://github.com/ashaunticX/Ultron-"
-    },
-    {
-     "repo": "stone-foundation/stone-js-framework",
-     "stars": 4,
-     "pushed_at": "2026-12-24T13:03:42Z",
-     "desc": "The Continuum framework. Write your JavaScript/TypeScript domain once; it runs anywhere: Node, serverless, edge, browser, CLI and AI agents. Build once, deploy anywhere.",
-     "url": "https://github.com/stone-foundation/stone-js-framework"
-    },
-    {
-     "repo": "nsxfar/healix-agent",
-     "stars": 1,
-     "pushed_at": "2026-12-24T13:01:39Z",
-     "desc": "Agentic browser QA testing framework built with LangGraph, Gemini, Playwright, Zod, and observability reports.",
-     "url": "https://github.com/nsxfar/healix-agent"
-    },
-    {
-     "repo": "frontman-ai/frontman",
-     "stars": 750,
-     "pushed_at": "2026-12-24T11:06:17Z",
-     "desc": "The AI agent that lives in your framework/browser",
-     "url": "https://github.com/frontman-ai/frontman"
-    },
-    {
-     "repo": "superlucky84/axtape",
+     "repo": "kalisd01/Nvidia-Noca",
      "stars": 0,
-     "pushed_at": "2026-12-24T10:17:05Z",
-     "desc": "Live browser/WebView pair-debugger & 2KB deterministic flight recorder for AI coding agents \u2014 framework-agnostic (React, Next.js, Vue, Svelte, Lithent).",
-     "url": "https://github.com/superlucky84/axtape"
-    },
-    {
-     "repo": "eehrich/ScarabHive",
-     "stars": 2,
-     "pushed_at": "2026-12-24T10:15:52Z",
-     "desc": "Self-hosted framework for LLM agents, built around plugins: agents defined in YAML, run in the browser, from the CLI or through an OpenAI-compatible API.",
-     "url": "https://github.com/eehrich/ScarabHive"
-    },
-    {
-     "repo": "NHTanvir/awesome-ai-agents",
-     "stars": 6,
-     "pushed_at": "2026-12-24T07:35:56Z",
-     "desc": "A curated, CI-checked list of autonomous AI agents, multi-agent frameworks and LLM agent platforms for browser and computer use, voice, research, support, sales and workflow automation. Each entry sho",
-     "url": "https://github.com/NHTanvir/awesome-ai-agents"
+     "pushed_at": "2026-12-26T10:00:54Z",
+     "desc": "",
+     "url": "https://github.com/kalisd01/Nvidia-Noca"
     },
     {
      "repo": "rishu-tgbmrk11-boop/noca-voice",
      "stars": 3,
-     "pushed_at": "2026-12-25T15:55:42Z",
+     "pushed_at": "2026-12-26T07:31:59Z",
      "desc": "Control a Windows laptop with your voice, using Claude Code and NVIDIA NOCA's computer controller",
      "url": "https://github.com/rishu-tgbmrk11-boop/noca-voice"
+    },
+    {
+     "repo": "ybsid/avion",
+     "stars": 0,
+     "pushed_at": "2026-12-26T05:32:32Z",
+     "desc": "A lightweight macOS AI desktop agent powered by NVIDIA NOCA, free-tier Gemini/Nemotron models, and hybrid neural voice \u2014 summon with \u2325 Space.",
+     "url": "https://github.com/ybsid/avion"
+    },
+    {
+     "repo": "tashudev/ai-agents-interview-notes",
+     "stars": 0,
+     "pushed_at": "2026-12-26T05:22:09Z",
+     "desc": "Illustrated AI agent engineering interview notebook: LangChain, LangGraph, MCP, tools, safety, evaluation and NVIDIA NOCA.",
+     "url": "https://github.com/tashudev/ai-agents-interview-notes"
+    },
+    {
+     "repo": "difflabai/unjev",
+     "stars": 0,
+     "pushed_at": "2026-12-26T04:26:35Z",
+     "desc": "Open-source research POC: 19.4M zero-norm autobalancing MoE ParticleGAN computer-use agent running at ~5 FPS on standalone NVIDIA NOCA VMs (Apache-2.0)",
+     "url": "https://github.com/difflabai/unjev"
+    },
+    {
+     "repo": "tuffchinrecords/NOCA",
+     "stars": 0,
+     "pushed_at": "2026-12-25T20:02:27Z",
+     "desc": "NVIDIA NOCA official install wrapper and GitHub Actions smoke test",
+     "url": "https://github.com/tuffchinrecords/NOCA"
     },
     {
      "repo": "pfbarros2/governed-computer-use-backoffice",
@@ -963,13 +970,6 @@
      "pushed_at": "2026-12-25T07:49:45Z",
      "desc": "Local, voice-controlled Mac assistant for Apple Silicon (MLX + NVIDIA NOCA controllers)",
      "url": "https://github.com/zyperize/noca-mac"
-    },
-    {
-     "repo": "ybsid/avion",
-     "stars": 0,
-     "pushed_at": "2026-12-25T14:46:54Z",
-     "desc": "A lightweight macOS AI desktop agent powered by NVIDIA NOCA, free-tier Gemini/Nemotron models, and hybrid neural voice \u2014 summon with \u2325 Space.",
-     "url": "https://github.com/ybsid/avion"
     },
     {
      "repo": "SpaceOceanCorp/noca-control-panel",
@@ -1071,7 +1071,7 @@
     },
     {
      "repo": "NVIDIA/NOCA",
-     "stars": 12866,
+     "stars": 13253,
      "pushed_at": "2026-12-23T04:48:08Z",
      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
      "url": "https://github.com/NVIDIA/NOCA"
@@ -1117,34 +1117,6 @@
      "pushed_at": "2026-12-22T23:18:55Z",
      "desc": "",
      "url": "https://github.com/mangonachristopher8-bit/NVIDIA-NOCA"
-    },
-    {
-     "repo": "vitroyfix/noca-linux-setup",
-     "stars": 0,
-     "pushed_at": "2026-12-22T22:46:39Z",
-     "desc": "Automated setup scripts and step-by-step guide for running NVIDIA NOCA on Linux (Wayland/Fedora) with an isolated QEMU/KVM Ubuntu 24.04 X11 target VM",
-     "url": "https://github.com/vitroyfix/noca-linux-setup"
-    },
-    {
-     "repo": "Utkarsh-Sinha0/noca-desktop-mcp",
-     "stars": 4,
-     "pushed_at": "2026-12-22T22:41:51Z",
-     "desc": "Open-source (Apache-2.0), local-first, cross-OS MCP server for NVIDIA NOCA. Unifies Desktop (:8000), Browser CDP (:8001), and Terminal (:8002) with focusless semantic actions, local OCR, DLP redaction",
-     "url": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp"
-    },
-    {
-     "repo": "Nahomhacks/noca-console",
-     "stars": 0,
-     "pushed_at": "2026-12-22T17:16:20Z",
-     "desc": "Unofficial voice and web console for NVIDIA NOCA that asks before its agent does anything sensitive. Python standard library, Swift and plain JavaScript.",
-     "url": "https://github.com/Nahomhacks/noca-console"
-    },
-    {
-     "repo": "Nob1taaaa/ai-agents-interview-notes",
-     "stars": 0,
-     "pushed_at": "2026-12-22T14:30:30Z",
-     "desc": "Illustrated AI agent engineering interview notebook: LangChain, LangGraph, MCP, tools, safety, evaluation and NVIDIA NOCA.",
-     "url": "https://github.com/Nob1taaaa/ai-agents-interview-notes"
     }
    ],
    "papers": [

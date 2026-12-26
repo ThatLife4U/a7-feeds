@@ -1,16 +1,16 @@
 {
  "pool": 2825,
- "pool_unchecked": 571,
- "existing_rows": 2127,
- "fetched": 571,
+ "pool_unchecked": 207,
+ "existing_rows": 2335,
+ "fetched": 207,
  "no_html": 170,
  "no_bib": 37,
- "pos_new": 16,
- "neg_new": 192,
- "uncertain": 156,
+ "pos_new": 0,
+ "neg_new": 0,
+ "uncertain": 0,
  "pos": 417,
  "neg": 1918,
  "rows_total": 2335,
- "elapsed_s": 1846,
- "finished_utc": "2026-12-25T17:23:38Z"
+ "elapsed_s": 734,
+ "finished_utc": "2026-12-26T16:08:01Z"
 }
