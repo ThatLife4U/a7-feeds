@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-26T09:39:50Z
+# a7-feeds digest 2026-12-26T13:23:45Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 43 | 2026-12-25T17:56:05Z |
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-25T17:56:10Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-25T17:56:05Z |
-| hn | 6h | ok | 23 | 17 | 6 | 2026-12-26T06:09:37Z |
+| hn | 6h | ok | 24 | 23 | 2 | 2026-12-26T13:23:44Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-26T09:39:50Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-26T09:39:50Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-26T09:39:50Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-26T09:39:50Z |
-| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-26T06:09:39Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-26T13:23:45Z |
 | lmarena | daily | ok | 426 | 426 | 71 | 2026-12-25T17:55:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 79 | 2026-12-25T17:56:12Z |
-| lobsters | 6h | ok | 50 | 52 | 1 | 2026-12-26T06:09:37Z |
+| lobsters | 6h | ok | 50 | 50 | 0 | 2026-12-26T13:23:45Z |
 | npm | daily | ok | 14 | 14 | 1 | 2026-12-25T17:56:09Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 490 | 489 | 9 | 2026-12-25T17:55:32Z |
@@ -66,21 +66,12 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|atomscott/soccertrack-v2", "pos": 55}
 - {"kind": "new", "key": "datasets|Vinyeh/AutoOntologyBench", "pos": 58}
 ### hn
-- {"kind": "new", "key": "51054983", "points": 157, "title": "Evil Attractor States in LLMs"}
-- {"kind": "new", "key": "51055600", "points": 93, "title": "Bash is the only tool a coding agent needs"}
-- {"kind": "new", "key": "51056347", "points": 78, "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"}
-- {"kind": "new", "key": "51055881", "points": 42, "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit"}
-- {"kind": "new", "key": "51053043", "points": 28, "title": "Ask HN: How to use left over tokens of LLM subscriptions"}
+- {"kind": "new", "key": "51058031", "points": 98, "title": "Abandonment of safe medical advice by LLMs under patient resistance"}
+- {"kind": "new", "key": "51057520", "points": 20, "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers"}
 ### hourly_github_trending
 - {"kind": "new", "key": "anomalyco/bloodshot", "title": "A code-first film studio written in Blood"}
 - {"kind": "new", "key": "context-dot-dev/blood-browser", "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"}
 - {"kind": "new", "key": "cihataykas/talktofit-3d-exercises", "title": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android."}
-### lab_blogs
-- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
-- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
 ### lmarena
 - {"kind": "moved", "key": "text|Muse Wonder (Max)", "from": 9.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}
@@ -93,8 +84,6 @@ Sources ok: 26/27
 - {"kind": "new", "key": "text_factuality|Claude Sonnet 5.6 (Medium)", "rank": 42}
 - {"kind": "moved", "key": "text_factuality|GPT-5.6 Terra (xHigh)", "from": 40, "to": 43}
 - {"kind": "moved", "key": "text_factuality|Muse Spark", "from": 41, "to": 45}
-### lobsters
-- {"kind": "new", "key": "rxkhqz", "score": 1}
 ### npm
 - {"kind": "moved", "key": "fastmcp", "from": "4.30.42", "to": "4.30.43"}
 ### openreview

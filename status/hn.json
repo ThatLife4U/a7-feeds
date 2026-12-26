@@ -2,52 +2,28 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 23,
- "prev_n": 17,
+ "n": 24,
+ "prev_n": 23,
  "error": null,
  "first_run": false,
- "n_changes": 6,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "51054983",
-   "points": 157,
-   "title": "Evil Attractor States in LLMs"
+   "key": "51058031",
+   "points": 98,
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance"
   },
   {
    "kind": "new",
-   "key": "51055600",
-   "points": 93,
-   "title": "Bash is the only tool a coding agent needs"
-  },
-  {
-   "kind": "new",
-   "key": "51056347",
-   "points": 78,
-   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"
-  },
-  {
-   "kind": "new",
-   "key": "51055881",
-   "points": 42,
-   "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit"
-  },
-  {
-   "kind": "new",
-   "key": "51053043",
-   "points": 28,
-   "title": "Ask HN: How to use left over tokens of LLM subscriptions"
-  },
-  {
-   "kind": "new",
-   "key": "51056597",
-   "points": 18,
-   "title": "Iran vows to destroy US AI infrastructure if war resumes"
+   "key": "51057520",
+   "points": 20,
+   "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 1.0,
- "at_utc": "2026-12-26T06:09:37Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51907269100"
+ "secs": 0.5,
+ "at_utc": "2026-12-26T13:23:44Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51953896199"
 }
