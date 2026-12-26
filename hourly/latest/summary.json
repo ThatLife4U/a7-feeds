@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-26 01:39:44 PT",
-  "fetched_at_utc": "2026-12-26T09:39:44Z",
+  "fetched_at_pt": "2026-12-26 08:11:09 PT",
+  "fetched_at_utc": "2026-12-26T16:11:09Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -148,7 +148,7 @@
           "harness:harness",
           "self_improvement:rsi"
         ],
-        "upvotes": 31
+        "upvotes": 32
       },
       {
         "id": "2612.31967",
@@ -158,7 +158,7 @@
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 79
+        "upvotes": 59
       },
       {
         "id": "2612.37946",
@@ -228,79 +228,68 @@
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1585
-      },
-      {
-        "id": "binkljinokef/dsh-purge",
-        "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
-        "url": "https://github.com/binkljinokef/dsh-purge",
-        "score": 5.874,
-        "terms": [
-          "harness:harness",
-          "mcp_security:jailbreak"
-        ],
-        "stars": 817
+        "stars": 1588
       },
       {
         "id": "Sudhendra/pretrain-index",
         "title": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
         "url": "https://github.com/Sudhendra/pretrain-index",
-        "score": 3.977,
+        "score": 3.978,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1810
+        "stars": 1817
       },
       {
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 2.887,
+        "score": 2.953,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 902
+        "stars": 1497
       },
       {
         "id": "thom-heinrich/piratecontextprotocol",
         "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
         "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-        "score": 2.731,
+        "score": 2.737,
         "terms": [
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 981
+        "stars": 1028
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.125,
+        "score": 2.134,
         "terms": [
           "harness:harness"
         ],
-        "stars": 5625
-      },
-      {
-        "id": "qybaihe/skyphone",
-        "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-        "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.922,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 1182
+        "stars": 6013
       },
       {
         "id": "BreadJS/elnino",
         "title": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
         "url": "https://github.com/BreadJS/elnino",
-        "score": 1.921,
+        "score": 1.928,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1172
+        "stars": 1234
+      },
+      {
+        "id": "qybaihe/skyphone",
+        "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+        "url": "https://github.com/qybaihe/skyphone",
+        "score": 1.925,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 1215
       },
       {
         "id": "21ar/open-ui",
@@ -308,7 +297,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 4785
+        "stars": 4881
       },
       {
         "id": "LEXUGE/robotic",
@@ -316,7 +305,15 @@
         "url": "https://github.com/LEXUGE/robotic",
         "score": 0.0,
         "terms": [],
-        "stars": 889
+        "stars": 891
+      },
+      {
+        "id": "PycKamil/skyfall",
+        "title": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+        "url": "https://github.com/PycKamil/skyfall",
+        "score": 0.0,
+        "terms": [],
+        "stars": 3035
       }
     ]
   },

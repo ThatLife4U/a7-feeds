@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-26T13:23:45Z
+# a7-feeds digest 2026-12-26T16:11:14Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-25T17:56:10Z |
 | hf_trending | daily | ok | 90 | 90 | 11 | 2026-12-25T17:56:05Z |
 | hn | 6h | ok | 24 | 23 | 2 | 2026-12-26T13:23:44Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-26T09:39:50Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-26T09:39:50Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-26T09:39:50Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-26T09:39:50Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-26T16:11:14Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-26T16:11:14Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-26T16:11:14Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-26T16:11:14Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-26T13:23:45Z |
 | lmarena | daily | ok | 426 | 426 | 71 | 2026-12-25T17:55:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 79 | 2026-12-25T17:56:12Z |
@@ -69,9 +69,7 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51058031", "points": 98, "title": "Abandonment of safe medical advice by LLMs under patient resistance"}
 - {"kind": "new", "key": "51057520", "points": 20, "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers"}
 ### hourly_github_trending
-- {"kind": "new", "key": "anomalyco/bloodshot", "title": "A code-first film studio written in Blood"}
-- {"kind": "new", "key": "context-dot-dev/blood-browser", "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"}
-- {"kind": "new", "key": "cihataykas/talktofit-3d-exercises", "title": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android."}
+- {"kind": "new", "key": "arezoumarita2-spec/ai-image-video-generators-no-filter", "title": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at htt
 ### lmarena
 - {"kind": "moved", "key": "text|Muse Wonder (Max)", "from": 9.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 7.0, "to": 8.0}

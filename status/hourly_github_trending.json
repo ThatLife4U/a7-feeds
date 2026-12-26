@@ -6,30 +6,20 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "anomalyco/bloodshot",
-   "title": "A code-first film studio written in Blood"
-  },
-  {
-   "kind": "new",
-   "key": "context-dot-dev/blood-browser",
-   "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
-  },
-  {
-   "kind": "new",
-   "key": "cihataykas/talktofit-3d-exercises",
-   "title": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android."
+   "key": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+   "title": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicomp"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 54
+  "n_new": 1,
+  "rolling_72h": 55
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-26T09:39:50Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51929450778"
+ "at_utc": "2026-12-26T16:11:14Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51973265408"
 }

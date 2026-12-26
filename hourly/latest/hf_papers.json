@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-26 01:39:43 PT",
-  "fetched_at_utc": "2026-12-26T09:39:43Z",
+  "fetched_at_pt": "2026-12-26 08:11:09 PT",
+  "fetched_at_utc": "2026-12-26T16:11:09Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -34,7 +34,7 @@
       "id": "2612.41450",
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 110,
+      "upvotes": 177,
       "submitted_by": "AgPerry",
       "url": "https://huggingface.co/papers/2612.41450"
     },
@@ -138,7 +138,7 @@
       "id": "2612.40502",
       "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 11,
+      "upvotes": 13,
       "submitted_by": "lucianbicsi",
       "url": "https://huggingface.co/papers/2612.40502"
     },
@@ -154,7 +154,7 @@
       "id": "2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 136,
+      "upvotes": 140,
       "submitted_by": "xyh110sym",
       "url": "https://huggingface.co/papers/2612.41291"
     },
@@ -178,7 +178,7 @@
       "id": "2612.41368",
       "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 31,
+      "upvotes": 32,
       "submitted_by": "Kling-Keye-Official",
       "url": "https://huggingface.co/papers/2612.41368"
     },
@@ -194,7 +194,7 @@
       "id": "2612.41332",
       "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "YuchiWang",
       "url": "https://huggingface.co/papers/2612.41332"
     },
@@ -234,7 +234,7 @@
       "id": "2612.41443",
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 24,
+      "upvotes": 29,
       "submitted_by": "Enderfga",
       "url": "https://huggingface.co/papers/2612.41443"
     },
@@ -242,7 +242,7 @@
       "id": "2612.41057",
       "title": "Nesterov Policy Optimization",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 12,
+      "upvotes": 13,
       "submitted_by": "lingjie23",
       "url": "https://huggingface.co/papers/2612.41057"
     },
@@ -266,7 +266,7 @@
       "id": "2612.40964",
       "title": "MoRA-World: A World Robots Can Practice In",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 17,
+      "upvotes": 19,
       "submitted_by": "thewhole",
       "url": "https://huggingface.co/papers/2612.40964"
     },
@@ -290,7 +290,7 @@
       "id": "2612.31967",
       "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 79,
+      "upvotes": 59,
       "submitted_by": "Blue-Giant",
       "url": "https://huggingface.co/papers/2612.31967"
     },
@@ -338,7 +338,7 @@
       "id": "2612.35524",
       "title": "Omni-Agent: Harnessing Agents for Any Modality",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 57,
+      "upvotes": 62,
       "submitted_by": "scofield7419",
       "url": "https://huggingface.co/papers/2612.35524"
     },
@@ -386,7 +386,7 @@
       "id": "2612.38888",
       "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 22,
+      "upvotes": 23,
       "submitted_by": "tdemin16",
       "url": "https://huggingface.co/papers/2612.38888"
     },
