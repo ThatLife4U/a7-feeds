@@ -6,26 +6,13 @@
  "prev_n": 27,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "moved",
-   "key": "litellm",
-   "from": "1.115.0",
-   "to": "1.115.1"
-  },
-  {
-   "kind": "moved",
-   "key": "vllm",
-   "from": "0.35.0",
-   "to": "0.36.0"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "watched": 27
  },
  "regressed": false,
- "secs": 2.1,
- "at_utc": "2026-12-25T17:56:08Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
+ "secs": 1.9,
+ "at_utc": "2026-12-26T16:58:36Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51978902106"
 }

@@ -3,31 +3,11 @@
  "cadence": "daily",
  "status": "ok",
  "n": 174,
- "prev_n": 176,
+ "prev_n": 174,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.41292",
-   "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
-   "published": "2026-12-24",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.40227",
-   "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
-   "published": "2026-12-24",
-   "terms": [
-    "self-evolving"
-   ]
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "latest": [
    [
@@ -65,7 +45,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 47.6,
- "at_utc": "2026-12-25T17:56:59Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
+ "secs": 56.2,
+ "at_utc": "2026-12-26T16:59:37Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51978902106"
 }

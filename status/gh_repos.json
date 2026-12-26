@@ -6,104 +6,104 @@
  "prev_n": 45,
  "error": null,
  "first_run": false,
- "n_changes": 49,
+ "n_changes": 47,
  "changes": [
   {
    "kind": "release",
+   "key": "modelcontextprotocol/servers",
+   "from": "v2.9.0",
+   "to": "v2.10.0"
+  },
+  {
+   "kind": "release",
    "key": "ggml-org/llama.cpp",
-   "from": "b13696",
-   "to": "b13712"
-  },
-  {
-   "kind": "release",
-   "key": "vllm-project/vllm",
-   "from": "v0.35.0",
-   "to": "v0.36.0"
-  },
-  {
-   "kind": "release",
-   "key": "ollama/ollama",
-   "from": "v0.40.26-rc1",
-   "to": "v0.40.26"
+   "from": "b13712",
+   "to": "b13721"
   },
   {
    "kind": "release",
    "key": "openai/codex",
-   "from": "rust-v0.181.0-alpha.17",
-   "to": "rust-v0.181.0-alpha.22"
+   "from": "rust-v0.181.0-alpha.22",
+   "to": "rust-v0.181.0-alpha.23"
   },
   {
    "kind": "release",
-   "key": "BerriAI/litellm",
-   "from": "v1.116.0-rc.1",
-   "to": "v1.115.1"
+   "key": "sst/opencode",
+   "from": "cli-rs-v0.1.0-preview.9",
+   "to": "cli-rs-v0.1.0-preview.10"
   },
   {
    "kind": "release",
    "key": "Significant-Gravitas/AutoGPT",
-   "from": "autogpt-platform-beta-v0.12.17",
-   "to": "autogpt-platform-beta-v0.12.22"
+   "from": "autogpt-platform-beta-v0.12.22",
+   "to": "autogpt-platform-beta-v0.12.24"
   },
   {
    "kind": "stars",
    "key": "sst/opencode",
-   "delta": 320,
-   "stars": 236266
+   "delta": 287,
+   "stars": 236553
   },
   {
    "kind": "stars",
    "key": "BerriAI/litellm",
-   "delta": 260,
-   "stars": 65996
+   "delta": 181,
+   "stars": 66177
   },
   {
    "kind": "stars",
    "key": "NVIDIA/garak",
-   "delta": 209,
-   "stars": 13193
-  },
-  {
-   "kind": "stars",
-   "key": "ggml-org/llama.cpp",
-   "delta": 158,
-   "stars": 140680
-  },
-  {
-   "kind": "stars",
-   "key": "openai/codex",
-   "delta": 133,
-   "stars": 140041
-  },
-  {
-   "kind": "stars",
-   "key": "anthropics/claude-code",
-   "delta": 107,
-   "stars": 160430
+   "delta": 125,
+   "stars": 13318
   },
   {
    "kind": "stars",
    "key": "ollama/ollama",
-   "delta": 94,
-   "stars": 191375
+   "delta": 120,
+   "stars": 191495
   },
   {
    "kind": "stars",
-   "key": "All-Hands-AI/OpenHands",
-   "delta": 85,
-   "stars": 96362
+   "key": "ggml-org/llama.cpp",
+   "delta": 117,
+   "stars": 140797
+  },
+  {
+   "kind": "stars",
+   "key": "anthropics/claude-code",
+   "delta": 105,
+   "stars": 160535
+  },
+  {
+   "kind": "stars",
+   "key": "openai/codex",
+   "delta": 92,
+   "stars": 140133
   },
   {
    "kind": "stars",
    "key": "browser-use/browser-use",
-   "delta": 63,
-   "stars": 124334
+   "delta": 80,
+   "stars": 124414
+  },
+  {
+   "kind": "stars",
+   "key": "All-Hands-AI/OpenHands",
+   "delta": 59,
+   "stars": 96421
+  },
+  {
+   "kind": "stars",
+   "key": "vllm-project/vllm",
+   "delta": 56,
+   "stars": 99637
   }
  ],
  "extra": {
   "errors": []
  },
  "regressed": false,
- "secs": 31.9,
- "at_utc": "2026-12-25T17:56:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
+ "secs": 31.8,
+ "at_utc": "2026-12-26T16:58:33Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51978902106"
 }

@@ -6,67 +6,62 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 11,
+ "n_changes": 10,
  "changes": [
   {
    "kind": "new",
-   "key": "models|neuphonic/neutts-mini-1",
-   "pos": 26
+   "key": "models|inclusionAI/Ling-3.3-flash",
+   "pos": 14
   },
   {
    "kind": "new",
-   "key": "models|ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+   "key": "models|ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+   "pos": 27
+  },
+  {
+   "kind": "new",
+   "key": "models|Zyphra/ZONOS3-Small",
    "pos": 28
   },
   {
    "kind": "new",
-   "key": "datasets|MUNightmare/MUEcontent",
-   "pos": 45
+   "key": "models|Sauers/daughter-eim1",
+   "pos": 30
   },
   {
    "kind": "new",
-   "key": "datasets|atomscott/soccertrack-v2",
+   "key": "datasets|WhitzardAgent/CyberSecurity-100B",
+   "pos": 54
+  },
+  {
+   "kind": "new",
+   "key": "datasets|nvidia/PhysicalAI-Autonomous-Vehicles",
    "pos": 55
   },
   {
    "kind": "new",
-   "key": "datasets|Vinyeh/AutoOntologyBench",
+   "key": "datasets|Idavidrein/gpqa",
    "pos": 58
   },
   {
    "kind": "new",
-   "key": "datasets|DeepPrinciple/reactnexus-rd11e",
+   "key": "datasets|cais/hle",
    "pos": 59
   },
   {
    "kind": "new",
-   "key": "datasets|openai/gsm8k",
+   "key": "datasets|jackluoluo/ArchCAD",
    "pos": 60
   },
   {
    "kind": "new",
-   "key": "spaces|DeepFakeShield/Deepfake-Detection-Image-Video-Face-Liveness",
-   "pos": 74
-  },
-  {
-   "kind": "new",
-   "key": "spaces|TelperionAI/capabilities-index",
-   "pos": 84
-  },
-  {
-   "kind": "new",
-   "key": "spaces|Tbill7787/wan2-2-i2v-v3jm",
-   "pos": 88
-  },
-  {
-   "kind": "new",
-   "key": "spaces|nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "key": "spaces|townbox/FLiTo",
    "pos": 90
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.3,
- "at_utc": "2026-12-25T17:56:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
+ "at_utc": "2026-12-26T16:58:34Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51978902106"
 }

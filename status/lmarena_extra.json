@@ -6,97 +6,8 @@
  "prev_n": 609,
  "error": null,
  "first_run": false,
- "n_changes": 79,
- "changes": [
-  {
-   "kind": "new",
-   "key": "text_factuality|Claude Opus 5.6 (Medium)",
-   "rank": 26
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Kimi K3.2 Flash (Max)",
-   "from": 46,
-   "to": 35
-  },
-  {
-   "kind": "new",
-   "key": "text_factuality|Claude Sonnet 5.6 (Medium)",
-   "rank": 42
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|GPT-5.6 Terra (xHigh)",
-   "from": 40,
-   "to": 43
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Muse Spark",
-   "from": 41,
-   "to": 45
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Gemini 3 Flash",
-   "from": 43,
-   "to": 46
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|GPT-6 Luna (Max)",
-   "from": 44,
-   "to": 47
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Gemini 3.5 Flash (Medium)",
-   "from": 45,
-   "to": 48
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|MiMo-V2.5-Pro",
-   "from": 49,
-   "to": 52
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|MiniMax-M4",
-   "from": 69,
-   "to": 72
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Grok 4.6 (High)",
-   "from": 81,
-   "to": 84
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Kimi K2.5 (Thinking)",
-   "from": 95,
-   "to": 98
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Gemini 4 Hydrogen (xHigh)",
-   "from": 9,
-   "to": 8
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Claude Opus 4.6 (High)",
-   "from": 8,
-   "to": 9
-  },
-  {
-   "kind": "moved",
-   "key": "text_factuality|Gemini 3.5 Flash (High)",
-   "from": 23,
-   "to": 22
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "top3": {
    "agent_capability": [
@@ -143,7 +54,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 1.2,
- "at_utc": "2026-12-25T17:56:12Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51825185385"
+ "secs": 1.4,
+ "at_utc": "2026-12-26T16:58:41Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51978902106"
 }
