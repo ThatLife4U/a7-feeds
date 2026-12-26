@@ -195,16 +195,16 @@
   {
    "type": "library",
    "name": "mcp-server-git",
-   "version": "2026.12.18",
-   "purl": "pkg:pypi/mcp-server-git@2026.12.18",
-   "bom-ref": "pkg:pypi/mcp-server-git@2026.12.18"
+   "version": "2026.12.25",
+   "purl": "pkg:pypi/mcp-server-git@2026.12.25",
+   "bom-ref": "pkg:pypi/mcp-server-git@2026.12.25"
   },
   {
    "type": "library",
    "name": "mcp-server-fetch",
-   "version": "2026.12.18",
-   "purl": "pkg:pypi/mcp-server-fetch@2026.12.18",
-   "bom-ref": "pkg:pypi/mcp-server-fetch@2026.12.18"
+   "version": "2026.12.25",
+   "purl": "pkg:pypi/mcp-server-fetch@2026.12.25",
+   "bom-ref": "pkg:pypi/mcp-server-fetch@2026.12.25"
   },
   {
    "type": "library",
@@ -230,16 +230,16 @@
   {
    "type": "library",
    "name": "@modelcontextprotocol/inspector",
-   "version": "2.20.0",
-   "purl": "pkg:npm/%40modelcontextprotocol/inspector@2.20.0",
-   "bom-ref": "pkg:npm/%40modelcontextprotocol/inspector@2.20.0"
+   "version": "2.21.0",
+   "purl": "pkg:npm/%40modelcontextprotocol/inspector@2.21.0",
+   "bom-ref": "pkg:npm/%40modelcontextprotocol/inspector@2.21.0"
   },
   {
    "type": "library",
    "name": "@modelcontextprotocol/server-filesystem",
-   "version": "2.5.0",
-   "purl": "pkg:npm/%40modelcontextprotocol/server-filesystem@2.5.0",
-   "bom-ref": "pkg:npm/%40modelcontextprotocol/server-filesystem@2.5.0"
+   "version": "2.6.0",
+   "purl": "pkg:npm/%40modelcontextprotocol/server-filesystem@2.6.0",
+   "bom-ref": "pkg:npm/%40modelcontextprotocol/server-filesystem@2.6.0"
   },
   {
    "type": "library",

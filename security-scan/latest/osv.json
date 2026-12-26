@@ -49,9 +49,9 @@
         {
           "package": {
             "name": "@modelcontextprotocol/inspector",
-            "version": "2.20.0",
+            "version": "2.21.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40modelcontextprotocol/inspector@2.20.0"
+            "purl": "pkg:npm/%40modelcontextprotocol/inspector@2.21.0"
           }
         },
         {
@@ -65,9 +65,9 @@
         {
           "package": {
             "name": "@modelcontextprotocol/server-filesystem",
-            "version": "2.5.0",
+            "version": "2.6.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/%40modelcontextprotocol/server-filesystem@2.5.0"
+            "purl": "pkg:npm/%40modelcontextprotocol/server-filesystem@2.6.0"
           }
         },
         {
@@ -883,17 +883,17 @@
         {
           "package": {
             "name": "mcp-server-fetch",
-            "version": "2026.12.18",
+            "version": "2026.12.25",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/mcp-server-fetch@2026.12.18"
+            "purl": "pkg:pypi/mcp-server-fetch@2026.12.25"
           }
         },
         {
           "package": {
             "name": "mcp-server-git",
-            "version": "2026.12.18",
+            "version": "2026.12.25",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/mcp-server-git@2026.12.18"
+            "purl": "pkg:pypi/mcp-server-git@2026.12.25"
           }
         },
         {
