@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-27T18:13:46Z
+# a7-feeds digest 2026-12-27T19:33:39Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-27T17:30:03Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-27T17:30:00Z |
 | hn | 6h | ok | 25 | 21 | 5 | 2026-12-27T13:34:33Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-27T14:22:01Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-27T14:22:01Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-27T14:22:01Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-27T14:22:01Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-27T19:33:39Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-27T19:33:39Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-27T19:33:39Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-27T19:33:39Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-27T13:34:33Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-27T17:29:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-27T17:30:04Z |
@@ -63,10 +63,6 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51069941", "points": 24, "title": "Hater's Guide to the AI Bubble"}
 - {"kind": "new", "key": "51071978", "points": 19, "title": "PlayStation's new policy allows AI training on player-data and no opt out [video"}
 - {"kind": "new", "key": "51071424", "points": 19, "title": "OpenAI proves the non-rank part of BSD as well"}
-### hourly_github_trending
-- {"kind": "new", "key": "ThornMinister31/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
-- {"kind": "new", "key": "superdesk-one/superdesk", "title": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts"}
-- {"kind": "new", "key": "everettjf/PocketNT", "title": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT."}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
 - {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
