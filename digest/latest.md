@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-26T22:00:17Z
+# a7-feeds digest 2026-12-27T00:31:16Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-26T16:58:39Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-26T16:58:34Z |
 | hn | 6h | ok | 16 | 24 | 9 | 2026-12-26T22:00:15Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-26T20:43:47Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-26T20:43:47Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-26T20:43:47Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-26T20:43:47Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-27T00:31:16Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-27T00:31:16Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-27T00:31:16Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-27T00:31:16Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-26T22:00:17Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-26T16:58:02Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-26T16:58:41Z |
@@ -66,7 +66,9 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51063812", "points": 142, "title": "Ask HN: How are you hoping to build a business in the AI era?"}
 - {"kind": "new", "key": "51060903", "points": 51, "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\""}
 ### hourly_github_trending
-- {"kind": "new", "key": "jualatikah/rob", "title": ""}
+- {"kind": "new", "key": "rysana-os/ftlc", "title": "FTLC is a C and C++ compiler"}
+- {"kind": "new", "key": "brocketdesign/cat-cursor", "title": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."}
+- {"kind": "new", "key": "imetn/homelab-os", "title": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"}
 ### lobsters
 - {"kind": "new", "key": "mgqnsc", "score": 2}
 ### npm

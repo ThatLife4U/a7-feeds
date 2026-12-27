@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-26 12:43:42 PT",
-  "fetched_at_utc": "2026-12-26T20:43:42Z",
+  "fetched_at_pt": "2026-12-26 16:31:11 PT",
+  "fetched_at_utc": "2026-12-27T00:31:11Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -18,7 +18,7 @@
       "id": "2507.14503",
       "title": "Knowledge Distillation as Conditional Generation",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "jiequan",
       "url": "https://huggingface.co/papers/2507.14503"
     },
@@ -34,7 +34,7 @@
       "id": "2612.41450",
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 180,
+      "upvotes": 181,
       "submitted_by": "AgPerry",
       "url": "https://huggingface.co/papers/2612.41450"
     },
@@ -306,7 +306,7 @@
       "id": "2612.32186",
       "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 76,
+      "upvotes": 77,
       "submitted_by": "ooff123",
       "url": "https://huggingface.co/papers/2612.32186"
     },
@@ -338,7 +338,7 @@
       "id": "2612.35524",
       "title": "Omni-Agent: Harnessing Agents for Any Modality",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 64,
+      "upvotes": 65,
       "submitted_by": "scofield7419",
       "url": "https://huggingface.co/papers/2612.35524"
     },
@@ -386,7 +386,7 @@
       "id": "2612.38888",
       "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 23,
+      "upvotes": 24,
       "submitted_by": "tdemin16",
       "url": "https://huggingface.co/papers/2612.38888"
     },

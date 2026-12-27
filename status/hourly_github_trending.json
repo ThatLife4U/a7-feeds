@@ -6,20 +6,30 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "jualatikah/rob",
-   "title": ""
+   "key": "rysana-os/ftlc",
+   "title": "FTLC is a C and C++ compiler"
+  },
+  {
+   "kind": "new",
+   "key": "brocketdesign/cat-cursor",
+   "title": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+  },
+  {
+   "kind": "new",
+   "key": "imetn/homelab-os",
+   "title": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
   }
  ],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 56
+  "n_new": 3,
+  "rolling_72h": 51
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-26T20:43:47Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52006012658"
+ "at_utc": "2026-12-27T00:31:16Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52031842793"
 }

@@ -1,20 +1,20 @@
 {
   "source": "github_trending",
-  "fetched_at_pt": "2026-12-26 12:43:43 PT",
-  "fetched_at_utc": "2026-12-26T20:43:43Z",
-  "url": "https://api.github.com/search/repositories?q=created%3A%3E%3D2026-12-19+stars%3A%3E10&sort=stars&order=desc&per_page=25",
+  "fetched_at_pt": "2026-12-26 16:31:12 PT",
+  "fetched_at_utc": "2026-12-27T00:31:12Z",
+  "url": "https://api.github.com/search/repositories?q=created%3A%3E%3D2026-12-20+stars%3A%3E10&sort=stars&order=desc&per_page=25",
   "http_status": 200,
   "n_items": 25,
   "items": [
     {
-      "full_name": "the-shop/mitnc",
-      "html_url": "https://github.com/the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "language": null,
-      "stargazers_count": 25141,
-      "forks_count": 716,
-      "created_at": "2026-12-19T13:24:49Z",
-      "pushed_at": "2026-12-24T14:35:25Z",
+      "full_name": "fursonek/smooth",
+      "html_url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "stargazers_count": 6238,
+      "forks_count": 622,
+      "created_at": "2026-12-24T22:29:12Z",
+      "pushed_at": "2026-12-26T19:38:29Z",
       "topics": []
     },
     {
@@ -22,21 +22,10 @@
       "html_url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stargazers_count": 6109,
-      "forks_count": 968,
+      "stargazers_count": 6141,
+      "forks_count": 974,
       "created_at": "2026-12-24T12:09:19Z",
-      "pushed_at": "2026-12-26T20:41:28Z",
-      "topics": []
-    },
-    {
-      "full_name": "fursonek/smooth",
-      "html_url": "https://github.com/fursonek/smooth",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "language": "Rust",
-      "stargazers_count": 5893,
-      "forks_count": 591,
-      "created_at": "2026-12-24T22:29:12Z",
-      "pushed_at": "2026-12-26T19:38:29Z",
+      "pushed_at": "2026-12-27T00:21:03Z",
       "topics": []
     },
     {
@@ -44,21 +33,10 @@
       "html_url": "https://github.com/21ar/open-ui",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "language": "Python",
-      "stargazers_count": 4941,
-      "forks_count": 498,
+      "stargazers_count": 4980,
+      "forks_count": 502,
       "created_at": "2026-12-21T06:15:06Z",
       "pushed_at": "2026-12-24T03:59:24Z",
-      "topics": []
-    },
-    {
-      "full_name": "PycKamil/skyfall",
-      "html_url": "https://github.com/PycKamil/skyfall",
-      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "language": "Swift",
-      "stargazers_count": 3061,
-      "forks_count": 227,
-      "created_at": "2026-12-19T22:45:06Z",
-      "pushed_at": "2026-12-26T11:07:19Z",
       "topics": []
     },
     {
@@ -66,21 +44,10 @@
       "html_url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stargazers_count": 2610,
-      "forks_count": 99,
+      "stargazers_count": 2923,
+      "forks_count": 114,
       "created_at": "2026-12-25T22:13:37Z",
-      "pushed_at": "2026-12-26T20:33:44Z",
-      "topics": []
-    },
-    {
-      "full_name": "khanhduytran0/3uFPSync",
-      "html_url": "https://github.com/khanhduytran0/3uFPSync",
-      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "language": "Python",
-      "stargazers_count": 2206,
-      "forks_count": 372,
-      "created_at": "2026-12-19T10:07:18Z",
-      "pushed_at": "2026-12-19T10:30:45Z",
+      "pushed_at": "2026-12-27T00:13:34Z",
       "topics": []
     },
     {
@@ -88,7 +55,7 @@
       "html_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
       "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
       "language": null,
-      "stargazers_count": 1941,
+      "stargazers_count": 2078,
       "forks_count": 4,
       "created_at": "2026-12-24T08:52:02Z",
       "pushed_at": "2026-12-24T09:02:45Z",
@@ -101,10 +68,10 @@
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stargazers_count": 1879,
-      "forks_count": 117,
+      "stargazers_count": 2073,
+      "forks_count": 130,
       "created_at": "2026-12-25T22:36:33Z",
-      "pushed_at": "2026-12-26T20:11:08Z",
+      "pushed_at": "2026-12-26T22:35:48Z",
       "topics": [
         "automation",
         "blood",
@@ -119,49 +86,11 @@
       ]
     },
     {
-      "full_name": "Sudhendra/pretrain-index",
-      "html_url": "https://github.com/Sudhendra/pretrain-index",
-      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-      "language": "TypeScript",
-      "stargazers_count": 1817,
-      "forks_count": 473,
-      "created_at": "2026-12-19T21:14:14Z",
-      "pushed_at": "2026-12-24T22:58:28Z",
-      "topics": [
-        "ai-agents",
-        "cloudflare-pages",
-        "foundation-models",
-        "knowledge-base",
-        "llm",
-        "machine-learning",
-        "mcp",
-        "mcp-server",
-        "multimodal",
-        "pretraining"
-      ]
-    },
-    {
-      "full_name": "RitOnchain/opentick",
-      "html_url": "https://github.com/RitOnchain/opentick",
-      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-      "language": "HTML",
-      "stargazers_count": 1718,
-      "forks_count": 237,
-      "created_at": "2026-12-19T18:23:00Z",
-      "pushed_at": "2026-12-20T10:27:21Z",
-      "topics": [
-        "anthropic",
-        "rattle",
-        "self-hosted",
-        "tradingview-alternative"
-      ]
-    },
-    {
       "full_name": "vunokfertoas/codex-jailbreak",
       "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
       "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
       "language": "Python",
-      "stargazers_count": 1589,
+      "stargazers_count": 1591,
       "forks_count": 23,
       "created_at": "2026-12-21T22:18:06Z",
       "pushed_at": "2026-12-25T19:49:12Z",
@@ -182,10 +111,10 @@
       "html_url": "https://github.com/pingdotgg/t3os",
       "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
       "language": "Python",
-      "stargazers_count": 1280,
-      "forks_count": 87,
+      "stargazers_count": 1333,
+      "forks_count": 92,
       "created_at": "2026-12-21T09:14:37Z",
-      "pushed_at": "2026-12-26T20:16:13Z",
+      "pushed_at": "2026-12-26T23:19:17Z",
       "topics": [
         "ai-agents",
         "autoinstall",
@@ -200,23 +129,12 @@
       ]
     },
     {
-      "full_name": "BreadJS/elnino",
-      "html_url": "https://github.com/BreadJS/elnino",
-      "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
-      "language": "JavaScript",
-      "stargazers_count": 1278,
-      "forks_count": 189,
-      "created_at": "2026-12-19T22:02:52Z",
-      "pushed_at": "2026-12-25T15:50:23Z",
-      "topics": []
-    },
-    {
       "full_name": "whstudio123/ChipCell",
       "html_url": "https://github.com/whstudio123/ChipCell",
       "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
       "language": "C",
-      "stargazers_count": 1233,
-      "forks_count": 248,
+      "stargazers_count": 1242,
+      "forks_count": 252,
       "created_at": "2026-12-21T10:00:52Z",
       "pushed_at": "2026-12-22T05:55:05Z",
       "topics": []
@@ -226,8 +144,8 @@
       "html_url": "https://github.com/qybaihe/skyphone",
       "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "language": "Rust",
-      "stargazers_count": 1220,
-      "forks_count": 183,
+      "stargazers_count": 1227,
+      "forks_count": 184,
       "created_at": "2026-12-20T16:38:28Z",
       "pushed_at": "2026-12-25T11:13:13Z",
       "topics": [
@@ -246,12 +164,25 @@
       ]
     },
     {
+      "full_name": "jualatikah/rob",
+      "html_url": "https://github.com/jualatikah/rob",
+      "description": "",
+      "language": "CSS",
+      "stargazers_count": 1220,
+      "forks_count": 0,
+      "created_at": "2026-12-23T14:07:35Z",
+      "pushed_at": "2026-12-23T14:11:49Z",
+      "topics": [
+        "rob-run-cheat-overlay"
+      ]
+    },
+    {
       "full_name": "adaptyteam/paywall-expert",
       "html_url": "https://github.com/adaptyteam/paywall-expert",
       "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
       "language": "Python",
-      "stargazers_count": 1216,
-      "forks_count": 73,
+      "stargazers_count": 1218,
+      "forks_count": 75,
       "created_at": "2026-12-24T01:17:11Z",
       "pushed_at": "2026-12-24T20:35:06Z",
       "topics": [
@@ -289,8 +220,8 @@
       "html_url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
       "language": "Python",
-      "stargazers_count": 1066,
-      "forks_count": 66,
+      "stargazers_count": 1092,
+      "forks_count": 72,
       "created_at": "2026-12-20T12:23:43Z",
       "pushed_at": "2026-12-24T15:41:25Z",
       "topics": [
@@ -313,21 +244,21 @@
       "html_url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
       "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
       "language": "Python",
-      "stargazers_count": 1029,
+      "stargazers_count": 1035,
       "forks_count": 101,
       "created_at": "2026-12-25T01:54:16Z",
-      "pushed_at": "2026-12-26T09:46:31Z",
+      "pushed_at": "2026-12-26T22:25:44Z",
       "topics": []
     },
     {
-      "full_name": "soci-art/3uFPSync-iOS",
-      "html_url": "https://github.com/soci-art/3uFPSync-iOS",
-      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
-      "language": "Swift",
-      "stargazers_count": 1021,
-      "forks_count": 122,
-      "created_at": "2026-12-19T19:41:53Z",
-      "pushed_at": "2026-12-25T15:05:45Z",
+      "full_name": "cihataykas/talktofit-3d-exercises",
+      "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "language": "Python",
+      "stargazers_count": 993,
+      "forks_count": 141,
+      "created_at": "2026-12-23T12:08:43Z",
+      "pushed_at": "2026-12-24T10:00:00Z",
       "topics": []
     },
     {
@@ -335,8 +266,8 @@
       "html_url": "https://github.com/Sujalx77/Rustyrar",
       "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
       "language": "Rust",
-      "stargazers_count": 982,
-      "forks_count": 69,
+      "stargazers_count": 992,
+      "forks_count": 70,
       "created_at": "2026-12-20T07:32:49Z",
       "pushed_at": "2026-12-26T17:11:49Z",
       "topics": [
@@ -350,42 +281,139 @@
       ]
     },
     {
-      "full_name": "cihataykas/talktofit-3d-exercises",
-      "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
-      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "language": "Python",
-      "stargazers_count": 960,
-      "forks_count": 136,
-      "created_at": "2026-12-23T12:08:43Z",
-      "pushed_at": "2026-12-24T10:00:00Z",
-      "topics": []
-    },
-    {
-      "full_name": "jualatikah/rob",
-      "html_url": "https://github.com/jualatikah/rob",
-      "description": "",
-      "language": "CSS",
-      "stargazers_count": 958,
-      "forks_count": 0,
-      "created_at": "2026-12-23T14:07:35Z",
-      "pushed_at": "2026-12-23T14:11:49Z",
-      "topics": [
-        "rob-run-cheat-overlay"
-      ]
-    },
-    {
       "full_name": "taehnkim/webxtract",
       "html_url": "https://github.com/taehnkim/webxtract",
       "description": "99KB ML model for extracting fields from HTML",
       "language": "JavaScript",
-      "stargazers_count": 957,
+      "stargazers_count": 958,
       "forks_count": 64,
       "created_at": "2026-12-21T00:55:36Z",
-      "pushed_at": "2026-12-24T22:39:18Z",
+      "pushed_at": "2026-12-27T00:28:18Z",
       "topics": [
         "html",
         "ml",
         "parser"
+      ]
+    },
+    {
+      "full_name": "LEXUGE/robotic",
+      "html_url": "https://github.com/LEXUGE/robotic",
+      "description": "Block known Anthropic source networks",
+      "language": null,
+      "stargazers_count": 891,
+      "forks_count": 299,
+      "created_at": "2026-12-20T11:23:33Z",
+      "pushed_at": "2026-12-20T19:27:11Z",
+      "topics": []
+    },
+    {
+      "full_name": "rysana-os/ftlc",
+      "html_url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "stargazers_count": 885,
+      "forks_count": 55,
+      "created_at": "2026-12-25T16:00:50Z",
+      "pushed_at": "2026-12-26T20:22:16Z",
+      "topics": []
+    },
+    {
+      "full_name": "erfanzar/inferrax",
+      "html_url": "https://github.com/erfanzar/inferrax",
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "language": "Rust",
+      "stargazers_count": 854,
+      "forks_count": 66,
+      "created_at": "2026-12-22T23:17:36Z",
+      "pushed_at": "2026-12-26T00:01:52Z",
+      "topics": [
+        "anthropic-api",
+        "apple-silicon",
+        "inference",
+        "llm",
+        "metal",
+        "mlx",
+        "moe",
+        "openai-api",
+        "rust",
+        "safetensors",
+        "speculative-decoding"
+      ]
+    },
+    {
+      "full_name": "brocketdesign/cat-cursor",
+      "html_url": "https://github.com/brocketdesign/cat-cursor",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "language": "Swift",
+      "stargazers_count": 817,
+      "forks_count": 147,
+      "created_at": "2026-12-25T02:53:11Z",
+      "pushed_at": "2026-12-26T07:49:31Z",
+      "topics": [
+        "cat",
+        "cursor",
+        "macos",
+        "menubar-app",
+        "swift"
+      ]
+    },
+    {
+      "full_name": "binkljinokef/dsh-purge",
+      "html_url": "https://github.com/binkljinokef/dsh-purge",
+      "description": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+      "language": "Python",
+      "stargazers_count": 817,
+      "forks_count": 12,
+      "created_at": "2026-12-21T22:17:21Z",
+      "pushed_at": "2026-12-25T19:49:33Z",
+      "topics": [
+        "ai-jailbreak",
+        "deepseek-harness",
+        "dsh",
+        "dsh-jailbreak",
+        "dsh-purge",
+        "jailbreak",
+        "llm-red-teaming",
+        "prompt-injection"
+      ]
+    },
+    {
+      "full_name": "imetn/homelab-os",
+      "html_url": "https://github.com/imetn/homelab-os",
+      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "language": "Go",
+      "stargazers_count": 809,
+      "forks_count": 80,
+      "created_at": "2026-12-23T07:48:23Z",
+      "pushed_at": "2026-12-24T06:25:40Z",
+      "topics": [
+        "homelab",
+        "mihomo",
+        "openwrt",
+        "router",
+        "self-hosted"
+      ]
+    },
+    {
+      "full_name": "ConnorAILaurent/PawMuse",
+      "html_url": "https://github.com/ConnorAILaurent/PawMuse",
+      "description": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "language": null,
+      "stargazers_count": 801,
+      "forks_count": 37,
+      "created_at": "2026-12-22T08:07:57Z",
+      "pushed_at": "2026-12-26T13:43:26Z",
+      "topics": [
+        "3d-pet",
+        "ai-agent",
+        "ai-desktop-pet",
+        "desktop-companion",
+        "indie-app",
+        "macos",
+        "productivity",
+        "tauri",
+        "threejs",
+        "windows"
       ]
     }
   ],
@@ -393,7 +421,7 @@
   "ok": true,
   "runner": "github-actions-stdlib",
   "model_calls": 0,
-  "query": "created:>=2026-12-19 stars:>10",
-  "since": "2026-12-19",
+  "query": "created:>=2026-12-20 stars:>10",
+  "since": "2026-12-20",
   "incomplete_results": false
 }
