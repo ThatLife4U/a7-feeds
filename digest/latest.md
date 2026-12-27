@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-27T22:26:17Z
+# a7-feeds digest 2026-12-27T23:38:49Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-27T17:30:03Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-27T17:30:00Z |
 | hn | 6h | ok | 20 | 25 | 9 | 2026-12-27T22:26:15Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-27T19:33:39Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-27T19:33:39Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-27T19:33:39Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-27T19:33:39Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-27T23:38:49Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-27T23:38:49Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-27T23:38:49Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-27T23:38:49Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-27T22:26:17Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-27T17:29:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-27T17:30:04Z |
@@ -63,6 +63,8 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51074534", "points": 161, "title": "Dedicated Cryptanalysis Safeguards for Gemini"}
 - {"kind": "new", "key": "51077249", "points": 104, "title": "AI debt insurance cost surges to record level"}
 - {"kind": "new", "key": "51077159", "points": 92, "title": "Things AI won't do in 2027"}
+### hourly_github_trending
+- {"kind": "new", "key": "canaone-ca/canada-one", "title": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."}
 ### lobsters
 - {"kind": "new", "key": "cpcpn4", "score": 1}
 - {"kind": "new", "key": "yeiued", "score": 5}
