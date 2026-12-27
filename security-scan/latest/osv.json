@@ -97,9 +97,9 @@
         {
           "package": {
             "name": "ai",
-            "version": "7.1.20",
+            "version": "7.1.21",
             "ecosystem": "npm",
-            "purl": "pkg:npm/ai@7.1.20"
+            "purl": "pkg:npm/ai@7.1.21"
           }
         },
         {
@@ -129,9 +129,9 @@
         {
           "package": {
             "name": "crewai",
-            "version": "1.15.54",
+            "version": "1.15.55",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/crewai@1.15.54"
+            "purl": "pkg:pypi/crewai@1.15.55"
           }
         },
         {
@@ -819,9 +819,9 @@
         {
           "package": {
             "name": "langchain-core",
-            "version": "1.9.6",
+            "version": "1.9.7",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/langchain-core@1.9.6"
+            "purl": "pkg:pypi/langchain-core@1.9.7"
           }
         },
         {
@@ -875,9 +875,9 @@
         {
           "package": {
             "name": "mcp-remote",
-            "version": "0.19.1",
+            "version": "0.20.0",
             "ecosystem": "npm",
-            "purl": "pkg:npm/mcp-remote@0.19.1"
+            "purl": "pkg:npm/mcp-remote@0.20.0"
           }
         },
         {
