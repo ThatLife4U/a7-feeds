@@ -2,46 +2,70 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 25,
- "prev_n": 21,
+ "n": 20,
+ "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 5,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "51072023",
-   "points": 207,
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+   "key": "51075712",
+   "points": 378,
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs"
   },
   {
    "kind": "new",
-   "key": "51070459",
-   "points": 76,
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models"
+   "key": "51073598",
+   "points": 309,
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
   },
   {
    "kind": "new",
-   "key": "51069941",
-   "points": 24,
-   "title": "Hater's Guide to the AI Bubble"
+   "key": "51074534",
+   "points": 161,
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini"
   },
   {
    "kind": "new",
-   "key": "51071978",
-   "points": 19,
-   "title": "PlayStation's new policy allows AI training on player-data and no opt out [video"
+   "key": "51077249",
+   "points": 104,
+   "title": "AI debt insurance cost surges to record level"
   },
   {
    "kind": "new",
-   "key": "51071424",
-   "points": 19,
-   "title": "OpenAI proves the non-rank part of BSD as well"
+   "key": "51077159",
+   "points": 92,
+   "title": "Things AI won't do in 2027"
+  },
+  {
+   "kind": "new",
+   "key": "51077529",
+   "points": 31,
+   "title": "You Had No Taste Before AI"
+  },
+  {
+   "kind": "new",
+   "key": "51074176",
+   "points": 27,
+   "title": "Rust's LLM policy doesn't work"
+  },
+  {
+   "kind": "new",
+   "key": "51076993",
+   "points": 26,
+   "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?"
+  },
+  {
+   "kind": "new",
+   "key": "51072974",
+   "points": 26,
+   "title": "OpenAI announces proof of full BSD conjecture"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-27T13:34:33Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52116353359"
+ "secs": 0.7,
+ "at_utc": "2026-12-27T22:26:15Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52180983913"
 }

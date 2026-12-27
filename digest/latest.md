@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-27T19:33:39Z
+# a7-feeds digest 2026-12-27T22:26:17Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-27T17:30:00Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-27T17:30:03Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-27T17:30:00Z |
-| hn | 6h | ok | 25 | 21 | 5 | 2026-12-27T13:34:33Z |
+| hn | 6h | ok | 20 | 25 | 9 | 2026-12-27T22:26:15Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-27T19:33:39Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-27T19:33:39Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-27T19:33:39Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-27T19:33:39Z |
-| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-27T13:34:33Z |
+| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-27T22:26:17Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-27T17:29:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-27T17:30:04Z |
-| lobsters | 6h | ok | 51 | 50 | 3 | 2026-12-27T13:34:33Z |
+| lobsters | 6h | ok | 52 | 51 | 3 | 2026-12-27T22:26:16Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-27T17:30:03Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 496 | 493 | 23 | 2026-12-27T17:29:33Z |
@@ -58,21 +58,15 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|stdlogits/bing-chat-sydney", "pos": 53}
 - {"kind": "new", "key": "datasets|openai/gsm8k", "pos": 54}
 ### hn
-- {"kind": "new", "key": "51072023", "points": 207, "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"}
-- {"kind": "new", "key": "51070459", "points": 76, "title": "Intel GPU D270: Software Ready for Evolving AI Models"}
-- {"kind": "new", "key": "51069941", "points": 24, "title": "Hater's Guide to the AI Bubble"}
-- {"kind": "new", "key": "51071978", "points": 19, "title": "PlayStation's new policy allows AI training on player-data and no opt out [video"}
-- {"kind": "new", "key": "51071424", "points": 19, "title": "OpenAI proves the non-rank part of BSD as well"}
-### lab_blogs
-- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
-- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
+- {"kind": "new", "key": "51075712", "points": 378, "title": "JSON Huang: an algorithm for parsing JSON on GPUs"}
+- {"kind": "new", "key": "51073598", "points": 309, "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"}
+- {"kind": "new", "key": "51074534", "points": 161, "title": "Dedicated Cryptanalysis Safeguards for Gemini"}
+- {"kind": "new", "key": "51077249", "points": 104, "title": "AI debt insurance cost surges to record level"}
+- {"kind": "new", "key": "51077159", "points": 92, "title": "Things AI won't do in 2027"}
 ### lobsters
-- {"kind": "new", "key": "l57z3d", "score": 1}
-- {"kind": "new", "key": "tf7snb", "score": 2}
-- {"kind": "new", "key": "e7py4w", "score": 14}
+- {"kind": "new", "key": "cpcpn4", "score": 1}
+- {"kind": "new", "key": "yeiued", "score": 5}
+- {"kind": "new", "key": "jrqr4r", "score": 12}
 ### npm
 - {"kind": "moved", "key": "ai", "from": "7.1.20", "to": "7.1.21"}
 - {"kind": "moved", "key": "mcp-remote", "from": "0.19.1", "to": "0.20.0"}
