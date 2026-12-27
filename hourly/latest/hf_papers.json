@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-26 22:58:39 PT",
-  "fetched_at_utc": "2026-12-27T06:58:39Z",
+  "fetched_at_pt": "2026-12-27 06:21:56 PT",
+  "fetched_at_utc": "2026-12-27T14:21:56Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -34,7 +34,7 @@
       "id": "2612.41450",
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 181,
+      "upvotes": 185,
       "submitted_by": "AgPerry",
       "url": "https://huggingface.co/papers/2612.41450"
     },
@@ -66,7 +66,7 @@
       "id": "2612.41084",
       "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "DrChiZhang",
       "url": "https://huggingface.co/papers/2612.41084"
     },
@@ -138,7 +138,7 @@
       "id": "2612.40502",
       "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "lucianbicsi",
       "url": "https://huggingface.co/papers/2612.40502"
     },
@@ -154,7 +154,7 @@
       "id": "2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 159,
+      "upvotes": 226,
       "submitted_by": "xyh110sym",
       "url": "https://huggingface.co/papers/2612.41291"
     },
@@ -202,7 +202,7 @@
       "id": "2612.40097",
       "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 10,
+      "upvotes": 12,
       "submitted_by": "BanmaXM",
       "url": "https://huggingface.co/papers/2612.40097"
     },
@@ -218,7 +218,7 @@
       "id": "2612.41454",
       "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 14,
+      "upvotes": 15,
       "submitted_by": "weq121",
       "url": "https://huggingface.co/papers/2612.41454"
     },
@@ -234,7 +234,7 @@
       "id": "2612.41443",
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 32,
+      "upvotes": 34,
       "submitted_by": "Enderfga",
       "url": "https://huggingface.co/papers/2612.41443"
     },
@@ -298,7 +298,7 @@
       "id": "2612.39800",
       "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 10,
+      "upvotes": 11,
       "submitted_by": "kaixuChen",
       "url": "https://huggingface.co/papers/2612.39800"
     },
@@ -306,7 +306,7 @@
       "id": "2612.32186",
       "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 77,
+      "upvotes": 78,
       "submitted_by": "ooff123",
       "url": "https://huggingface.co/papers/2612.32186"
     },
@@ -338,7 +338,7 @@
       "id": "2612.35524",
       "title": "Omni-Agent: Harnessing Agents for Any Modality",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 66,
+      "upvotes": 68,
       "submitted_by": "scofield7419",
       "url": "https://huggingface.co/papers/2612.35524"
     },

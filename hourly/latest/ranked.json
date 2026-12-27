@@ -197,52 +197,62 @@
         "id": "vunokfertoas/codex-jailbreak",
         "title": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
         "url": "https://github.com/vunokfertoas/codex-jailbreak",
-        "score": 5.961,
+        "score": 5.962,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1600
+        "stars": 1606
       },
       {
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 3.014,
+        "score": 3.034,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2395
+        "stars": 2801
       },
       {
         "id": "thom-heinrich/piratecontextprotocol",
         "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
         "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-        "score": 2.746,
+        "score": 2.75,
         "terms": [
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 1105
+        "stars": 1139
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.14,
+        "score": 2.146,
         "terms": [
           "harness:harness"
         ],
-        "stars": 6323
+        "stars": 6593
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
+        "score": 1.93,
+        "terms": [
+          "mcp_security:mcp"
+        ],
+        "stars": 1262
+      },
+      {
+        "id": "superdesk-one/superdesk",
+        "title": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+        "url": "https://github.com/superdesk-one/superdesk",
         "score": 1.929,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1244
+        "stars": 1246
       },
       {
         "id": "21ar/open-ui",
@@ -250,23 +260,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 5055
-      },
-      {
-        "id": "LEXUGE/robotic",
-        "title": "Block known Anthropic source networks",
-        "url": "https://github.com/LEXUGE/robotic",
-        "score": 0.0,
-        "terms": [],
-        "stars": 891
-      },
-      {
-        "id": "Revealer-team/Terminus",
-        "title": "",
-        "url": "https://github.com/Revealer-team/Terminus",
-        "score": 0.0,
-        "terms": [],
-        "stars": 828
+        "stars": 5226
       },
       {
         "id": "Sujalx77/Rustyrar",
@@ -274,7 +268,7 @@
         "url": "https://github.com/Sujalx77/Rustyrar",
         "score": 0.0,
         "terms": [],
-        "stars": 1008
+        "stars": 1028
       },
       {
         "id": "Symbolia-Assurance/hybrid-cls-v2",
@@ -282,7 +276,15 @@
         "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
         "score": 0.0,
         "terms": [],
-        "stars": 1050
+        "stars": 1061
+      },
+      {
+        "id": "ThornMinister31/Lossless-Scaling-Desktop",
+        "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1635
       }
     ]
   },
@@ -294,6 +296,6 @@
   "n_nonzero": {
     "arxiv": 7,
     "hf_papers": 4,
-    "github_trending": 5
+    "github_trending": 6
   }
 }

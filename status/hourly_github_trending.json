@@ -6,25 +6,30 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "User-fpj/-NSFW-AI-Image-Video-Generator",
-   "title": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output "
+   "key": "ThornMinister31/Lossless-Scaling-Desktop",
+   "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
   },
   {
    "kind": "new",
-   "key": "Revealer-team/Terminus",
-   "title": ""
+   "key": "superdesk-one/superdesk",
+   "title": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts"
+  },
+  {
+   "kind": "new",
+   "key": "everettjf/PocketNT",
+   "title": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT."
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 49
+  "n_new": 3,
+  "rolling_72h": 51
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-27T06:58:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52071998294"
+ "at_utc": "2026-12-27T14:22:01Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52122029390"
 }
