@@ -2,70 +2,82 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 16,
- "prev_n": 24,
+ "n": 21,
+ "prev_n": 16,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 11,
  "changes": [
   {
    "kind": "new",
-   "key": "51062875",
-   "points": 593,
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+   "key": "51068225",
+   "points": 118,
+   "title": "US bill would require identity checks to download certain AI models"
   },
   {
    "kind": "new",
-   "key": "51062008",
-   "points": 240,
-   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"
+   "key": "51069669",
+   "points": 52,
+   "title": "Ask HN: How Would AI Smell?"
   },
   {
    "kind": "new",
-   "key": "51062125",
-   "points": 203,
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
-  },
-  {
-   "kind": "new",
-   "key": "51063812",
-   "points": 142,
-   "title": "Ask HN: How are you hoping to build a business in the AI era?"
-  },
-  {
-   "kind": "new",
-   "key": "51060903",
-   "points": 51,
-   "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\""
-  },
-  {
-   "kind": "new",
-   "key": "51060978",
-   "points": 31,
-   "title": "German voice actors who fear being dubbed out of existence by AI"
-  },
-  {
-   "kind": "new",
-   "key": "51061116",
+   "key": "51066065",
    "points": 29,
-   "title": "If AI is so good, why is no one using it?"
+   "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?"
   },
   {
    "kind": "new",
-   "key": "51066798",
-   "points": 22,
-   "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B"
+   "key": "51067754",
+   "points": 27,
+   "title": "Can AI do your taxes? Not quite yet"
   },
   {
    "kind": "new",
-   "key": "51062079",
+   "key": "51069581",
+   "points": 23,
+   "title": "Nvidia GPUs and foundation models are obsolete"
+  },
+  {
+   "kind": "new",
+   "key": "51070257",
+   "points": 20,
+   "title": "OSAI Defense: AI You Control, Not AI That Controls You"
+  },
+  {
+   "kind": "new",
+   "key": "51068406",
+   "points": 19,
+   "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4/F2FS/Btrfs/XFS Benchmarks"
+  },
+  {
+   "kind": "new",
+   "key": "51066902",
+   "points": 18,
+   "title": "How Coding with AI Made Me a Dumber Software Engineer"
+  },
+  {
+   "kind": "new",
+   "key": "51066020",
+   "points": 18,
+   "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0"
+  },
+  {
+   "kind": "new",
+   "key": "51065739",
    "points": 17,
-   "title": "Attack yourself using DeepSeek API"
+   "title": "Why biology won't fall to AI the way math did"
+  },
+  {
+   "kind": "new",
+   "key": "51065582",
+   "points": 16,
+   "title": "Faith leaders warn AI personhood would harm society"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 7.2,
- "at_utc": "2026-12-26T22:00:15Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52014847963"
+ "secs": 0.3,
+ "at_utc": "2026-12-27T05:57:37Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52065751511"
 }

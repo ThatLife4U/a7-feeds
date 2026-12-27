@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-27T00:31:16Z
+# a7-feeds digest 2026-12-27T05:57:39Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 1 | 2026-12-26T16:58:34Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-26T16:58:39Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-26T16:58:34Z |
-| hn | 6h | ok | 16 | 24 | 9 | 2026-12-26T22:00:15Z |
+| hn | 6h | ok | 21 | 16 | 11 | 2026-12-27T05:57:37Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-27T00:31:16Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-27T00:31:16Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-27T00:31:16Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-27T00:31:16Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-26T22:00:17Z |
+| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-27T05:57:39Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-26T16:58:02Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-26T16:58:41Z |
-| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-26T22:00:16Z |
+| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-27T05:57:38Z |
 | npm | daily | ok | 14 | 14 | 1 | 2026-12-26T16:58:37Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 493 | 490 | 11 | 2026-12-26T16:58:01Z |
@@ -60,17 +60,17 @@ Sources ok: 26/27
 - {"kind": "new", "key": "models|Sauers/daughter-eim1", "pos": 30}
 - {"kind": "new", "key": "datasets|WhitzardAgent/CyberSecurity-100B", "pos": 54}
 ### hn
-- {"kind": "new", "key": "51062875", "points": 593, "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"}
-- {"kind": "new", "key": "51062008", "points": 240, "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"}
-- {"kind": "new", "key": "51062125", "points": 203, "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"}
-- {"kind": "new", "key": "51063812", "points": 142, "title": "Ask HN: How are you hoping to build a business in the AI era?"}
-- {"kind": "new", "key": "51060903", "points": 51, "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\""}
+- {"kind": "new", "key": "51068225", "points": 118, "title": "US bill would require identity checks to download certain AI models"}
+- {"kind": "new", "key": "51069669", "points": 52, "title": "Ask HN: How Would AI Smell?"}
+- {"kind": "new", "key": "51066065", "points": 29, "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?"}
+- {"kind": "new", "key": "51067754", "points": 27, "title": "Can AI do your taxes? Not quite yet"}
+- {"kind": "new", "key": "51069581", "points": 23, "title": "Nvidia GPUs and foundation models are obsolete"}
 ### hourly_github_trending
 - {"kind": "new", "key": "rysana-os/ftlc", "title": "FTLC is a C and C++ compiler"}
 - {"kind": "new", "key": "brocketdesign/cat-cursor", "title": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."}
 - {"kind": "new", "key": "imetn/homelab-os", "title": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"}
 ### lobsters
-- {"kind": "new", "key": "mgqnsc", "score": 2}
+- {"kind": "new", "key": "qinm2c", "score": 9}
 ### npm
 - {"kind": "moved", "key": "@modelcontextprotocol/inspector", "from": "2.20.0", "to": "2.21.0"}
 ### openreview
