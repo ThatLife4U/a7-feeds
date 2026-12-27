@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-26 16:31:11 PT",
-  "fetched_at_utc": "2026-12-27T00:31:11Z",
+  "fetched_at_pt": "2026-12-26 22:58:39 PT",
+  "fetched_at_utc": "2026-12-27T06:58:39Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -154,7 +154,7 @@
       "id": "2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 142,
+      "upvotes": 159,
       "submitted_by": "xyh110sym",
       "url": "https://huggingface.co/papers/2612.41291"
     },
@@ -242,7 +242,7 @@
       "id": "2612.41057",
       "title": "Nesterov Policy Optimization",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "lingjie23",
       "url": "https://huggingface.co/papers/2612.41057"
     },
@@ -274,7 +274,7 @@
       "id": "2612.32047",
       "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 10,
+      "upvotes": 11,
       "submitted_by": "roysun2006",
       "url": "https://huggingface.co/papers/2612.32047"
     },
@@ -298,7 +298,7 @@
       "id": "2612.39800",
       "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "kaixuChen",
       "url": "https://huggingface.co/papers/2612.39800"
     },
@@ -338,7 +338,7 @@
       "id": "2612.35524",
       "title": "Omni-Agent: Harnessing Agents for Any Modality",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 65,
+      "upvotes": 66,
       "submitted_by": "scofield7419",
       "url": "https://huggingface.co/papers/2612.35524"
     },

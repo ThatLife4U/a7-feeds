@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-26 16:31:12 PT",
-  "fetched_at_utc": "2026-12-27T00:31:12Z",
+  "fetched_at_pt": "2026-12-26 22:58:40 PT",
+  "fetched_at_utc": "2026-12-27T06:58:40Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -216,7 +216,7 @@
         "url": "https://huggingface.co/papers/2612.32047",
         "score": 0.0,
         "terms": [],
-        "upvotes": 10
+        "upvotes": 11
       }
     ],
     "github_trending": [
@@ -228,59 +228,48 @@
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1591
-      },
-      {
-        "id": "binkljinokef/dsh-purge",
-        "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
-        "url": "https://github.com/binkljinokef/dsh-purge",
-        "score": 5.874,
-        "terms": [
-          "harness:harness",
-          "mcp_security:jailbreak"
-        ],
-        "stars": 817
+        "stars": 1600
       },
       {
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 2.995,
+        "score": 3.014,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2073
+        "stars": 2395
       },
       {
         "id": "thom-heinrich/piratecontextprotocol",
         "title": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing",
         "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-        "score": 2.745,
+        "score": 2.746,
         "terms": [
           "mcp_security:mcp",
           "multi_agent:multi-agent"
         ],
-        "stars": 1092
+        "stars": 1105
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.136,
+        "score": 2.14,
         "terms": [
           "harness:harness"
         ],
-        "stars": 6141
+        "stars": 6323
       },
       {
         "id": "qybaihe/skyphone",
         "title": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
         "url": "https://github.com/qybaihe/skyphone",
-        "score": 1.927,
+        "score": 1.929,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1227
+        "stars": 1244
       },
       {
         "id": "21ar/open-ui",
@@ -288,15 +277,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 4980
-      },
-      {
-        "id": "ConnorAILaurent/PawMuse",
-        "title": "\ud83d\udc3e PawMuse (\u722a\u8bed) \u2014 3D/2D \u6d3b\u4f53\u952e\u9f20\u540c\u6b65 AI \u4f34\u5ba0\uff08Yamaha C5 \u56db\u624b\u8054\u5f39 \u00b7 AI \u6668\u665a\u62a5 \u00b7 4\u5e2d\u4e91\u7aef\u5408\u79df \u00b7 \u5b9e\u5ba0\u7167 0.1s \u53d8 3D\uff09| Live 3D Desktop AI Pet for macOS, Windows & Web",
-        "url": "https://github.com/ConnorAILaurent/PawMuse",
-        "score": 0.0,
-        "terms": [],
-        "stars": 801
+        "stars": 5055
       },
       {
         "id": "LEXUGE/robotic",
@@ -307,12 +288,28 @@
         "stars": 891
       },
       {
+        "id": "Revealer-team/Terminus",
+        "title": "",
+        "url": "https://github.com/Revealer-team/Terminus",
+        "score": 0.0,
+        "terms": [],
+        "stars": 828
+      },
+      {
         "id": "Sujalx77/Rustyrar",
         "title": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
         "url": "https://github.com/Sujalx77/Rustyrar",
         "score": 0.0,
         "terms": [],
-        "stars": 992
+        "stars": 1008
+      },
+      {
+        "id": "Symbolia-Assurance/hybrid-cls-v2",
+        "title": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1050
       }
     ]
   },

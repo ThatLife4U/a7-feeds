@@ -6,30 +6,25 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "rysana-os/ftlc",
-   "title": "FTLC is a C and C++ compiler"
+   "key": "User-fpj/-NSFW-AI-Image-Video-Generator",
+   "title": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output "
   },
   {
    "kind": "new",
-   "key": "brocketdesign/cat-cursor",
-   "title": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
-  },
-  {
-   "kind": "new",
-   "key": "imetn/homelab-os",
-   "title": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways"
+   "key": "Revealer-team/Terminus",
+   "title": ""
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 51
+  "n_new": 2,
+  "rolling_72h": 49
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-27T00:31:16Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52031842793"
+ "at_utc": "2026-12-27T06:58:46Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52071998294"
 }
