@@ -3,7 +3,7 @@
  "cadence": "daily",
  "status": "ok",
  "n": 88,
- "prev_n": 94,
+ "prev_n": 88,
  "error": null,
  "first_run": false,
  "n_changes": 0,
@@ -42,7 +42,7 @@
   ]
  },
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-26T16:58:41Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51978902106"
+ "secs": 0.1,
+ "at_utc": "2026-12-27T17:30:04Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52145237982"
 }

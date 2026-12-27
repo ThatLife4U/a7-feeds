@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 159,
- "prev_n": 157,
+ "n": 156,
+ "prev_n": 159,
  "error": null,
  "first_run": false,
- "n_changes": 30,
+ "n_changes": 41,
  "changes": [
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen25_15b-gaussianTS_win_10_v2_early_refresh_noise010-6f48e5371655",
-   "created": "2026-12-26T16:48:02.000Z"
+   "key": "mjo-at-huggingface/AgentCPM-Explore-IQ4_NL-GGUF",
+   "created": "2026-12-27T17:00:54.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen25_15b-gaussianTS_win_10_v2_early_refresh_ema02_noise010-670971f4524c",
-   "created": "2026-12-26T15:54:37.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen25_15b-gaussianUCB_per_arm_refresh_k1-ccba3415af9c",
+   "created": "2026-12-27T16:59:04.000Z"
   },
   {
    "kind": "new",
-   "key": "AgentAnon/qi2-1stuff",
-   "created": "2026-12-26T15:50:17.000Z"
+   "key": "DailyDarkWeb/agentic-defense-pack",
+   "created": "2026-12-27T16:41:49.000Z"
   },
   {
    "kind": "new",
-   "key": "waheeb711/smart-accounting-agent-model",
-   "created": "2026-12-26T14:49:14.000Z"
+   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-6bit",
+   "created": "2026-12-27T15:51:03.000Z"
   },
   {
    "kind": "new",
-   "key": "mangaba-ai/Mangaba-Agente-Zero-595M-v2",
-   "created": "2026-12-26T13:13:03.000Z"
+   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-2.5bit",
+   "created": "2026-12-27T15:46:04.000Z"
   },
   {
    "kind": "new",
-   "key": "StatsGary/qwen2.5-0.5b-instruct-gsm8k-calculator-agent",
-   "created": "2026-12-26T08:38:04.000Z"
+   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-3bit",
+   "created": "2026-12-27T15:38:14.000Z"
   },
   {
    "kind": "new",
-   "key": "ramachandrajoshi/Agent-Venus-35BA3B-NVFP4-Basalt",
-   "created": "2026-12-26T07:45:24.000Z"
+   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-4bit",
+   "created": "2026-12-27T15:28:37.000Z"
   },
   {
    "kind": "new",
-   "key": "ramachandrajoshi/Agent-Venus-35BA3B-FP8",
-   "created": "2026-12-26T07:37:51.000Z"
+   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-5bit",
+   "created": "2026-12-27T14:45:12.000Z"
   },
   {
    "kind": "new",
-   "key": "JIT-Agent/jit-27b-v0.2",
-   "created": "2026-12-26T06:04:39.000Z"
+   "key": "oreriano/agent-rsi-harnesses",
+   "created": "2026-12-27T14:44:25.000Z"
   },
   {
    "kind": "new",
-   "key": "AquaLaboratoryCorp/ornith-9b-fm-cfg-agentic-16t",
-   "created": "2026-12-26T05:53:15.000Z"
+   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-8bit",
+   "created": "2026-12-27T14:36:43.000Z"
   },
   {
    "kind": "new",
-   "key": "RWKV-Agent-Lab/RWKV7-G1n-7.2B-SearchReader-NoRA",
-   "created": "2026-12-26T04:41:02.000Z"
+   "key": "yaseralabbasi1/medical-assistant-agent-hub-model",
+   "created": "2026-12-27T13:47:01.000Z"
   },
   {
    "kind": "new",
-   "key": "mudler/Agent-Venus-125BA6B-APEX-GGUF",
-   "created": "2026-12-26T04:12:28.000Z"
+   "key": "yyrgzn/Agent-Venus-35BA3B-LiberShift-MXFP8-Basalt",
+   "created": "2026-12-27T13:36:47.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen25_15b-gaussianTS_win_10_v2_consecutive_noise010_all-9a1be58f1366",
-   "created": "2026-12-26T02:41:15.000Z"
+   "key": "moonSea/qwen3-4b-rar-agentic-contrast7-medicine",
+   "created": "2026-12-27T13:27:40.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen25_15b-gaussianTS_win_10_v2_consecutive_noise010_per_arm-f6298fb883b1",
-   "created": "2026-12-26T02:32:00.000Z"
+   "key": "moonSea/qwen3-4b-rar-agentic-contrast7-science",
+   "created": "2026-12-27T13:27:37.000Z"
   },
   {
    "kind": "new",
-   "key": "ScAGI/scagi-auto-agent",
-   "created": "2026-12-26T00:08:49.000Z"
+   "key": "netprojects/Agent-Venus-35BA3B-GGUF",
+   "created": "2026-12-27T12:33:13.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-26T16:58:34Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51978902106"
+ "secs": 0.1,
+ "at_utc": "2026-12-27T17:30:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52145237982"
 }

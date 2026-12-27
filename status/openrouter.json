@@ -2,74 +2,100 @@
  "source": "openrouter",
  "cadence": "daily",
  "status": "ok",
- "n": 493,
- "prev_n": 490,
+ "n": 496,
+ "prev_n": 493,
  "error": null,
  "first_run": false,
- "n_changes": 11,
+ "n_changes": 23,
  "changes": [
   {
-   "kind": "new",
+   "kind": "price_change",
    "key": "tencent/hy4.1-flash:tee",
-   "price": "0.00000015/0.0000006"
+   "from": "0.00000015/0.0000006",
+   "to": "0.0000006/0.0000024"
+  },
+  {
+   "kind": "price_change",
+   "key": "meta/muse-glimmer-1.5",
+   "from": "0.0000003/0.0000012",
+   "to": "0.00000029/0.0000012"
+  },
+  {
+   "kind": "new",
+   "key": "meta/muse-glimmer-1.5:tee",
+   "price": "0.0000003/0.0000012"
+  },
+  {
+   "kind": "price_change",
+   "key": "deepseek/deepseek-v4.1-flash-1214",
+   "from": "0.00000002/0.0000001",
+   "to": "0.00000015/0.0000006"
   },
   {
    "kind": "price_change",
    "key": "deepseek/deepseek-v4.1-flash-1214:batch",
-   "from": "0.000000027/0.000000159",
-   "to": "0.000000026/0.000000151"
+   "from": "0.000000026/0.000000151",
+   "to": "0.000000015/0.000000086"
   },
   {
    "kind": "price_change",
    "key": "amazon/ergo-1.0:batch",
-   "from": "0.000000485/0.000001466",
-   "to": "0.0000005/0.000001286"
+   "from": "0.0000005/0.000001286",
+   "to": "0.000000485/0.000001466"
+  },
+  {
+   "kind": "price_change",
+   "key": "amazon/ergo-1.0:tee",
+   "from": "0.00000085/0.00000265",
+   "to": "0.0000016/0.00000505"
   },
   {
    "kind": "price_change",
    "key": "~moonshotai/kimi-pro-latest:tee",
-   "from": "0.000004/0.00002",
-   "to": "0.000002/0.00001"
+   "from": "0.000002/0.00001",
+   "to": "0.0000027/0.0000135"
   },
   {
    "kind": "price_change",
    "key": "moonshotai/kimi-k3.1-pro:tee",
-   "from": "0.000004/0.00002",
-   "to": "0.000002/0.00001"
+   "from": "0.000002/0.00001",
+   "to": "0.0000027/0.0000135"
   },
   {
    "kind": "price_change",
-   "key": "google/gemma-4-26b-a4b-it",
-   "from": "0.000000075/0.000000225",
-   "to": "0.00000005625/0.00000016875"
+   "key": "deepseek/deepseek-v4.1-flash-1017",
+   "from": "0.000000045/0.00000025",
+   "to": "0.00000004/0.0000003"
   },
   {
    "kind": "price_change",
-   "key": "google/gemma-4-31b-it",
-   "from": "0.000000069/0.000000115",
-   "to": "0.000000069/0.000000116"
+   "key": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "from": "0.00000021/0.0000011",
+   "to": "0.0000003/0.0000012"
   },
   {
    "kind": "price_change",
-   "key": "qwen/qwen3.5-397b-a17b",
-   "from": "0.00000045/0.000003",
-   "to": "0.0000005/0.0000036"
-  },
-  {
-   "kind": "new",
-   "key": "qwen/qwen3-coder-next:tee",
-   "price": "0.00000011/0.0000008"
+   "key": "~deepseek/deepseek-flash-latest",
+   "from": "0.00000002/0.0000001",
+   "to": "0.00000015/0.0000006"
   },
   {
    "kind": "price_change",
-   "key": "qwen/qwen3-30b-a3b-instruct-2507",
-   "from": "0.0000001/0.0000003",
-   "to": "0.00000009/0.0000003"
+   "key": "qwen/qwen3.8-27b",
+   "from": "0.00000006/0.00000196",
+   "to": "0.00000004/0.0000023"
   },
   {
-   "kind": "new",
-   "key": "qwen/qwen3-30b-a3b-instruct-2507:tee",
-   "price": "0.0000001/0.00000032"
+   "kind": "price_change",
+   "key": "z-ai/glm-5.1",
+   "from": "0.000000966/0.000003036",
+   "to": "0.00000195/0.0000062"
+  },
+  {
+   "kind": "price_change",
+   "key": "z-ai/glm-5.1:tee",
+   "from": "0.00000125/0.000004",
+   "to": "0.00000195/0.0000062"
   }
  ],
  "extra": {
@@ -83,6 +109,6 @@
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-26T16:58:01Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51978902106"
+ "at_utc": "2026-12-27T17:29:33Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52145237982"
 }

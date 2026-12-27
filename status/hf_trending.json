@@ -6,62 +6,52 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 10,
+ "n_changes": 8,
  "changes": [
   {
    "kind": "new",
-   "key": "models|inclusionAI/Ling-3.3-flash",
+   "key": "models|TelegramMessenger/TinyASR",
    "pos": 14
   },
   {
    "kind": "new",
-   "key": "models|ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-   "pos": 27
+   "key": "models|nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "pos": 29
   },
   {
    "kind": "new",
-   "key": "models|Zyphra/ZONOS3-Small",
-   "pos": 28
+   "key": "datasets|codepawl/simready-glb",
+   "pos": 50
   },
   {
    "kind": "new",
-   "key": "models|Sauers/daughter-eim1",
-   "pos": 30
+   "key": "datasets|stdlogits/bing-chat-sydney",
+   "pos": 53
   },
   {
    "kind": "new",
-   "key": "datasets|WhitzardAgent/CyberSecurity-100B",
+   "key": "datasets|openai/gsm8k",
    "pos": 54
   },
   {
    "kind": "new",
-   "key": "datasets|nvidia/PhysicalAI-Autonomous-Vehicles",
+   "key": "datasets|nvidia/simready-central-library",
    "pos": 55
   },
   {
    "kind": "new",
-   "key": "datasets|Idavidrein/gpqa",
-   "pos": 58
+   "key": "datasets|WaltonFuture/Riemann-8K-SFT",
+   "pos": 56
   },
   {
    "kind": "new",
-   "key": "datasets|cais/hle",
-   "pos": 59
-  },
-  {
-   "kind": "new",
-   "key": "datasets|jackluoluo/ArchCAD",
-   "pos": 60
-  },
-  {
-   "kind": "new",
-   "key": "spaces|townbox/FLiTo",
+   "key": "spaces|makes-sense/keyboard",
    "pos": 90
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-26T16:58:34Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/51978902106"
+ "secs": 0.1,
+ "at_utc": "2026-12-27T17:30:00Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52145237982"
 }
