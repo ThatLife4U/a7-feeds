@@ -2,82 +2,46 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 21,
- "prev_n": 16,
+ "n": 25,
+ "prev_n": 21,
  "error": null,
  "first_run": false,
- "n_changes": 11,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "new",
-   "key": "51068225",
-   "points": 118,
-   "title": "US bill would require identity checks to download certain AI models"
+   "key": "51072023",
+   "points": 207,
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
   },
   {
    "kind": "new",
-   "key": "51069669",
-   "points": 52,
-   "title": "Ask HN: How Would AI Smell?"
+   "key": "51070459",
+   "points": 76,
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models"
   },
   {
    "kind": "new",
-   "key": "51066065",
-   "points": 29,
-   "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?"
+   "key": "51069941",
+   "points": 24,
+   "title": "Hater's Guide to the AI Bubble"
   },
   {
    "kind": "new",
-   "key": "51067754",
-   "points": 27,
-   "title": "Can AI do your taxes? Not quite yet"
-  },
-  {
-   "kind": "new",
-   "key": "51069581",
-   "points": 23,
-   "title": "Nvidia GPUs and foundation models are obsolete"
-  },
-  {
-   "kind": "new",
-   "key": "51070257",
-   "points": 20,
-   "title": "OSAI Defense: AI You Control, Not AI That Controls You"
-  },
-  {
-   "kind": "new",
-   "key": "51068406",
+   "key": "51071978",
    "points": 19,
-   "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4/F2FS/Btrfs/XFS Benchmarks"
+   "title": "PlayStation's new policy allows AI training on player-data and no opt out [video"
   },
   {
    "kind": "new",
-   "key": "51066902",
-   "points": 18,
-   "title": "How Coding with AI Made Me a Dumber Software Engineer"
-  },
-  {
-   "kind": "new",
-   "key": "51066020",
-   "points": 18,
-   "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0"
-  },
-  {
-   "kind": "new",
-   "key": "51065739",
-   "points": 17,
-   "title": "Why biology won't fall to AI the way math did"
-  },
-  {
-   "kind": "new",
-   "key": "51065582",
-   "points": 16,
-   "title": "Faith leaders warn AI personhood would harm society"
+   "key": "51071424",
+   "points": 19,
+   "title": "OpenAI proves the non-rank part of BSD as well"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-27T05:57:37Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52065751511"
+ "secs": 0.4,
+ "at_utc": "2026-12-27T13:34:33Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52116353359"
 }

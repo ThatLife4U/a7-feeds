@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-27T06:58:46Z
+# a7-feeds digest 2026-12-27T13:34:33Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 1 | 2026-12-26T16:58:34Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-26T16:58:39Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-26T16:58:34Z |
-| hn | 6h | ok | 21 | 16 | 11 | 2026-12-27T05:57:37Z |
+| hn | 6h | ok | 25 | 21 | 5 | 2026-12-27T13:34:33Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-27T06:58:46Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-27T06:58:46Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-27T06:58:46Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-27T06:58:46Z |
-| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-27T05:57:39Z |
+| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-27T13:34:33Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-26T16:58:02Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-26T16:58:41Z |
-| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-27T05:57:38Z |
+| lobsters | 6h | ok | 51 | 50 | 3 | 2026-12-27T13:34:33Z |
 | npm | daily | ok | 14 | 14 | 1 | 2026-12-26T16:58:37Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 493 | 490 | 11 | 2026-12-26T16:58:01Z |
@@ -60,16 +60,24 @@ Sources ok: 26/27
 - {"kind": "new", "key": "models|Sauers/daughter-eim1", "pos": 30}
 - {"kind": "new", "key": "datasets|WhitzardAgent/CyberSecurity-100B", "pos": 54}
 ### hn
-- {"kind": "new", "key": "51068225", "points": 118, "title": "US bill would require identity checks to download certain AI models"}
-- {"kind": "new", "key": "51069669", "points": 52, "title": "Ask HN: How Would AI Smell?"}
-- {"kind": "new", "key": "51066065", "points": 29, "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?"}
-- {"kind": "new", "key": "51067754", "points": 27, "title": "Can AI do your taxes? Not quite yet"}
-- {"kind": "new", "key": "51069581", "points": 23, "title": "Nvidia GPUs and foundation models are obsolete"}
+- {"kind": "new", "key": "51072023", "points": 207, "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"}
+- {"kind": "new", "key": "51070459", "points": 76, "title": "Intel GPU D270: Software Ready for Evolving AI Models"}
+- {"kind": "new", "key": "51069941", "points": 24, "title": "Hater's Guide to the AI Bubble"}
+- {"kind": "new", "key": "51071978", "points": 19, "title": "PlayStation's new policy allows AI training on player-data and no opt out [video"}
+- {"kind": "new", "key": "51071424", "points": 19, "title": "OpenAI proves the non-rank part of BSD as well"}
 ### hourly_github_trending
 - {"kind": "new", "key": "User-fpj/-NSFW-AI-Image-Video-Generator", "title": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output "}
 - {"kind": "new", "key": "Revealer-team/Terminus", "title": ""}
+### lab_blogs
+- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
+- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/", "title": "How Gemini 4 is helping scientists accelerate their research", "lab": "deepmind"}
 ### lobsters
-- {"kind": "new", "key": "qinm2c", "score": 9}
+- {"kind": "new", "key": "l57z3d", "score": 1}
+- {"kind": "new", "key": "tf7snb", "score": 2}
+- {"kind": "new", "key": "e7py4w", "score": 14}
 ### npm
 - {"kind": "moved", "key": "@modelcontextprotocol/inspector", "from": "2.20.0", "to": "2.21.0"}
 ### openreview
