@@ -6,14 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 11,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.41334",
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale"
+  },
+  {
+   "kind": "new",
+   "key": "2612.37753",
+   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40423",
+   "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40471",
+   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction"
+  },
+  {
+   "kind": "new",
+   "key": "2612.37610",
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent"
+  },
+  {
+   "kind": "new",
+   "key": "2612.41456",
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction"
+  },
+  {
+   "kind": "new",
+   "key": "2612.34357",
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule"
+  },
+  {
+   "kind": "new",
+   "key": "2612.35525",
+   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.39241",
+   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies"
+  },
+  {
+   "kind": "new",
+   "key": "2612.40783",
+   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 89
+  "n_new": 11,
+  "rolling_72h": 69
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-27T23:38:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52189322211"
+ "at_utc": "2026-12-28T05:51:11Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52234733787"
 }

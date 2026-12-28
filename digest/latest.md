@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-27T23:38:49Z
+# a7-feeds digest 2026-12-28T05:51:11Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-27T17:30:03Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-27T17:30:00Z |
 | hn | 6h | ok | 20 | 25 | 9 | 2026-12-27T22:26:15Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-27T23:38:49Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-27T23:38:49Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2026-12-27T23:38:49Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-27T23:38:49Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-28T05:51:11Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-28T05:51:11Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 11 | 2026-12-28T05:51:11Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-28T05:51:11Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-27T22:26:17Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-27T17:29:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-27T17:30:04Z |
@@ -64,7 +64,13 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51077249", "points": 104, "title": "AI debt insurance cost surges to record level"}
 - {"kind": "new", "key": "51077159", "points": 92, "title": "Things AI won't do in 2027"}
 ### hourly_github_trending
-- {"kind": "new", "key": "canaone-ca/canada-one", "title": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."}
+- {"kind": "new", "key": "LiteLoaderCC/LiteloaderCC", "title": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"}
+### hourly_hf_papers
+- {"kind": "new", "key": "2612.41334", "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale"}
+- {"kind": "new", "key": "2612.37753", "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation"}
+- {"kind": "new", "key": "2612.40423", "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts"}
+- {"kind": "new", "key": "2612.40471", "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction"}
+- {"kind": "new", "key": "2612.37610", "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent"}
 ### lobsters
 - {"kind": "new", "key": "cpcpn4", "score": 1}
 - {"kind": "new", "key": "yeiued", "score": 5}
