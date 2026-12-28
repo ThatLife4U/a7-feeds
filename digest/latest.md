@@ -1,12 +1,12 @@
-# a7-feeds digest 2026-12-28T22:55:48Z
+# a7-feeds digest 2026-12-28T23:00:56Z
 
-Sources ok: 26/27
+Sources ok: 27/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
 | aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-28T21:40:56Z |
 | cisa_kev | daily | ok | 91 | 88 | 3 | 2026-12-28T21:41:46Z |
-| epoch_models | weekly | ok | 1119 | 1104 | 15 | 2026-12-21T21:27:53Z |
+| epoch_models | weekly | ok | 1119 | 1119 | 4 | 2026-12-28T23:00:54Z |
 | gh_repos | daily | ok | 45 | 45 | 49 | 2026-12-28T21:41:39Z |
 | hf_agent_models | daily | ok | 160 | 156 | 41 | 2026-12-28T21:41:40Z |
 | hf_daily_papers | daily | ok | 100 | 100 | 21 | 2026-12-28T21:41:40Z |
@@ -22,13 +22,13 @@ Sources ok: 26/27
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-28T21:41:46Z |
 | lobsters | 6h | ok | 51 | 52 | 1 | 2026-12-28T22:38:48Z |
 | npm | daily | ok | 14 | 14 | 0 | 2026-12-28T21:41:43Z |
-| openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
+| openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
 | openrouter | daily | ok | 491 | 496 | 17 | 2026-12-28T21:40:56Z |
 | pypi | daily | ok | 27 | 27 | 2 | 2026-12-28T21:41:42Z |
 | rsi_arxiv | daily | ok | 174 | 174 | 0 | 2026-12-28T21:42:35Z |
 | rsi_benchmarks | daily | ok | 65 | 65 | 0 | 2026-12-28T21:42:50Z |
 | rsi_repos | daily | ok | 15 | 15 | 3 | 2026-12-28T21:42:50Z |
-| s2_citations | weekly | error | NOT_FOUND | 54 | NOT_FOUND | 2026-12-21T21:27:52Z |
+| s2_citations | weekly | ok | 61 | 54 | 18 | 2026-12-28T23:00:54Z |
 | security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-28T22:55:48Z |
 | swebench | daily | ok | 323 | 323 | 0 | 2026-12-28T21:40:56Z |
 
@@ -38,11 +38,10 @@ Sources ok: 26/27
 - {"kind": "kev_added", "key": "CVE-2026-139968", "vendor": "Six Apart", "product": "Movable Type", "added": "2026-12-28"}
 - {"kind": "kev_added", "key": "CVE-2026-155261", "vendor": "Rocket Software", "product": "Rocket Terminal Emulator", "added": "2026-12-28"}
 ### epoch_models
-- {"kind": "new", "key": "Mistral 5 Nano Preview|Mistral AI,Nvidia", "train_flop": "8.44e+23"}
-- {"kind": "new", "key": "Mistral 5 Flash Preview|Mistral AI,Nvidia", "train_flop": "4.34e+24"}
-- {"kind": "new", "key": "GPT-6.3 Astra|OpenAI", "train_flop": ""}
-- {"kind": "new", "key": "Qwen4-35B-A3B|Alibaba", "train_flop": ""}
-- {"kind": "new", "key": "Amazon Ergo|Amazon", "train_flop": ""}
+- {"kind": "moved", "key": "Inkling 2 Small|Thinking Machines", "from": "2.13418e+23", "to": "1.280508e+24"}
+- {"kind": "moved", "key": "Grok 4|xAI", "from": "5.0000000000001e+26", "to": "3.00001e+26"}
+- {"kind": "moved", "key": "GPT-4.5|OpenAI", "from": "3.8e+26", "to": "2.5e+26"}
+- {"kind": "moved", "key": "Grok 3|xAI", "from": "3.5e+26", "to": "2.3e+26"}
 ### gh_repos
 - {"kind": "release", "key": "crewAIInc/crewAI", "from": "1.15.55", "to": "1.15.56"}
 - {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13733", "to": "b13760"}
@@ -86,11 +85,9 @@ Sources ok: 26/27
 ### lobsters
 - {"kind": "new", "key": "yeiued", "score": 5}
 ### openreview
-- {"kind": "new", "key": "GI7qocn6Ey", "cdate": 1788092952368}
-- {"kind": "new", "key": "PdDUEQQMrP", "cdate": 1788024637517}
-- {"kind": "new", "key": "pQS1ZhF55I", "cdate": 1788082661405}
-- {"kind": "new", "key": "BQMIorxCPq", "cdate": 1787911553291}
-- {"kind": "new", "key": "dZb7Jj805Z", "cdate": 1788074784438}
+- {"kind": "new", "key": "JaRihIHbZm", "cdate": 1727480124961}
+- {"kind": "new", "key": "HK9OWSMgoq", "cdate": 1778306096417}
+- {"kind": "new", "key": "SzUgx5r3wy", "cdate": 1756761228118}
 ### openrouter
 - {"kind": "price_change", "key": "meta/muse-glimmer-1.5", "from": "0.00000029/0.0000012", "to": "0.0000003/0.0000012"}
 - {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.00000015/0.0000006", "to": "0.00000002/0.0000001"}
@@ -104,6 +101,12 @@ Sources ok: 26/27
 - {"kind": "pushed", "key": "codelion/openevolve", "at": "2026-12-28T00:17:56Z"}
 - {"kind": "pushed", "key": "SakanaAI/ShinkaEvolve", "at": "2026-12-28T10:52:29Z"}
 - {"kind": "pushed", "key": "All-Hands-AI/OpenHands", "at": "2026-12-28T12:03:31Z"}
+### s2_citations
+- {"kind": "citations", "key": "2303.11366", "delta": 474, "to": 7922}
+- {"kind": "citations", "key": "2310.06770", "delta": 359, "to": 5855}
+- {"kind": "citations", "key": "2302.04761", "delta": 331, "to": 7556}
+- {"kind": "citations", "key": "2405.15793", "delta": 257, "to": 3185}
+- {"kind": "citations", "key": "2310.08560", "delta": 184, "to": 2315}
 
 ## Skipped
 - hf_open_llm_leaderboard: Open LLM Leaderboard is archived (static since 2025); 4,576 frozen rows, no new data

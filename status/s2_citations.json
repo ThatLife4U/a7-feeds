@@ -1,16 +1,109 @@
 {
  "source": "s2_citations",
  "cadence": "weekly",
- "status": "error",
- "n": "NOT_FOUND",
+ "status": "ok",
+ "n": 61,
  "prev_n": 54,
- "error": "RuntimeError: semantic scholar: HTTP 429",
+ "error": null,
  "first_run": false,
- "n_changes": "NOT_FOUND",
- "changes": [],
- "extra": {},
- "regressed": true,
- "secs": 550.5,
- "at_utc": "2026-12-21T21:27:52Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50901442707"
+ "n_changes": 18,
+ "changes": [
+  {
+   "kind": "citations",
+   "key": "2303.11366",
+   "delta": 474,
+   "to": 7922
+  },
+  {
+   "kind": "citations",
+   "key": "2310.06770",
+   "delta": 359,
+   "to": 5855
+  },
+  {
+   "kind": "citations",
+   "key": "2302.04761",
+   "delta": 331,
+   "to": 7556
+  },
+  {
+   "kind": "citations",
+   "key": "2405.15793",
+   "delta": 257,
+   "to": 3185
+  },
+  {
+   "kind": "citations",
+   "key": "2310.08560",
+   "delta": 184,
+   "to": 2315
+  },
+  {
+   "kind": "citations",
+   "key": "2406.12045",
+   "delta": 176,
+   "to": 2235
+  },
+  {
+   "kind": "citations",
+   "key": "2305.16291",
+   "delta": 157,
+   "to": 3356
+  },
+  {
+   "kind": "citations",
+   "key": "2305.10601",
+   "delta": 136,
+   "to": 5750
+  },
+  {
+   "kind": "citations",
+   "key": "2307.13854",
+   "delta": 129,
+   "to": 2884
+  },
+  {
+   "kind": "citations",
+   "key": "2407.16741",
+   "delta": 127,
+   "to": 1655
+  },
+  {
+   "kind": "citations",
+   "key": "2308.08155",
+   "delta": 117,
+   "to": 3685
+  },
+  {
+   "kind": "citations",
+   "key": "2308.03688",
+   "delta": 110,
+   "to": 1928
+  },
+  {
+   "kind": "citations",
+   "key": "2404.07972",
+   "delta": 94,
+   "to": 1806
+  },
+  {
+   "kind": "citations",
+   "key": "2303.17760",
+   "delta": 87,
+   "to": 2417
+  },
+  {
+   "kind": "citations",
+   "key": "2311.12983",
+   "delta": 69,
+   "to": 1599
+  }
+ ],
+ "extra": {
+  "queried": 62
+ },
+ "regressed": false,
+ "secs": 0.2,
+ "at_utc": "2026-12-28T23:00:54Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52404229396"
 }

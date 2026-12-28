@@ -3,85 +3,34 @@
  "cadence": "weekly",
  "status": "ok",
  "n": 1119,
- "prev_n": 1104,
+ "prev_n": 1119,
  "error": null,
  "first_run": false,
- "n_changes": 15,
+ "n_changes": 4,
  "changes": [
   {
-   "kind": "new",
-   "key": "Mistral 5 Nano Preview|Mistral AI,Nvidia",
-   "train_flop": "8.44e+23"
+   "kind": "moved",
+   "key": "Inkling 2 Small|Thinking Machines",
+   "from": "2.13418e+23",
+   "to": "1.280508e+24"
   },
   {
-   "kind": "new",
-   "key": "Mistral 5 Flash Preview|Mistral AI,Nvidia",
-   "train_flop": "4.34e+24"
+   "kind": "moved",
+   "key": "Grok 4|xAI",
+   "from": "5.0000000000001e+26",
+   "to": "3.00001e+26"
   },
   {
-   "kind": "new",
-   "key": "GPT-6.3 Astra|OpenAI",
-   "train_flop": ""
+   "kind": "moved",
+   "key": "GPT-4.5|OpenAI",
+   "from": "3.8e+26",
+   "to": "2.5e+26"
   },
   {
-   "kind": "new",
-   "key": "Qwen4-35B-A3B|Alibaba",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "Amazon Ergo|Amazon",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "GLM-5.4|Z.ai (Zhipu AI)",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "Inkling 2 Mini|Thinking Machines",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "Gemini 4 Neon|Google DeepMind",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "GPT-6.2 Sol|OpenAI",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "GPT-6.2 Astra|OpenAI",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "Qwen4-Max|Alibaba",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "Gemini 4 Hydrogen|Google DeepMind",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "Muse Ember|Meta AI",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "Tencent Hy4|Tencent",
-   "train_flop": ""
-  },
-  {
-   "kind": "new",
-   "key": "Genie 4|Google DeepMind",
-   "train_flop": ""
+   "kind": "moved",
+   "key": "Grok 3|xAI",
+   "from": "3.5e+26",
+   "to": "2.3e+26"
   }
  ],
  "extra": {
@@ -109,7 +58,7 @@
   ]
  },
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-21T21:27:53Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/50901442707"
+ "secs": 0.2,
+ "at_utc": "2026-12-28T23:00:54Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52404229396"
 }
