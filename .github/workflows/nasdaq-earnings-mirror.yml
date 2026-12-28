@@ -1,0 +1,54 @@
+name: nasdaq-earnings-mirror
+
+# Public mirror of the Nasdaq earnings calendar (public market data only) so the box can read it
+# without credentials. The agreed fetch runs on private a7-runner (board #1231); this job fetches the
+# same public API and publishes data/nasdaq/nasdaq-latest.json on the data branch.
+# The box runner copies that file to /workspace/research/a5-runner-out/nasdaq-latest.json (#1205).
+on:
+  schedule:
+    - cron: "30 16 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nasdaq-earnings-mirror
+  cancel-in-progress: false
+
+jobs:
+  nasdaq:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Selftest (offline fixtures)
+        run: python nasdaq/selftest_nasdaq.py
+      - name: Fetch next 2 days
+        run: |
+          python nasdaq/nasdaq_earnings.py --out out/nasdaq/nasdaq-latest.json \
+            --run-url "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+      - name: Checkout data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash collect/data_branch.sh checkout
+      - name: Stage
+        run: |
+          mkdir -p data/nasdaq/history
+          cp out/nasdaq/nasdaq-latest.json data/nasdaq/nasdaq-latest.json
+          cp out/nasdaq/nasdaq-latest.json "data/nasdaq/history/nasdaq-${GITHUB_RUN_ID}.json"
+      - name: Push data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash collect/data_branch.sh push "nasdaq-earnings ${GITHUB_RUN_ID}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nasdaq-latest
+          path: out/nasdaq/
+          retention-days: 14
