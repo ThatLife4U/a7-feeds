@@ -129,9 +129,9 @@
         {
           "package": {
             "name": "crewai",
-            "version": "1.15.55",
+            "version": "1.15.56",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/crewai@1.15.55"
+            "purl": "pkg:pypi/crewai@1.15.56"
           }
         },
         {
@@ -145,9 +145,9 @@
         {
           "package": {
             "name": "fastmcp",
-            "version": "4.2.11",
+            "version": "4.2.12",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/fastmcp@4.2.11"
+            "purl": "pkg:pypi/fastmcp@4.2.12"
           }
         },
         {
@@ -947,9 +947,9 @@
         {
           "package": {
             "name": "pydantic-ai",
-            "version": "2.84.0",
+            "version": "2.85.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/pydantic-ai@2.84.0"
+            "purl": "pkg:pypi/pydantic-ai@2.85.0"
           }
         },
         {
