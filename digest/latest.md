@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-28T05:51:11Z
+# a7-feeds digest 2026-12-28T06:54:00Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 0 | 2026-12-27T17:30:00Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-27T17:30:03Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-27T17:30:00Z |
-| hn | 6h | ok | 20 | 25 | 9 | 2026-12-27T22:26:15Z |
+| hn | 6h | ok | 26 | 20 | 14 | 2026-12-28T06:53:59Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-28T05:51:11Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-28T05:51:11Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 11 | 2026-12-28T05:51:11Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-28T05:51:11Z |
-| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-27T22:26:17Z |
+| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-28T06:54:00Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-27T17:29:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-27T17:30:04Z |
-| lobsters | 6h | ok | 52 | 51 | 3 | 2026-12-27T22:26:16Z |
+| lobsters | 6h | ok | 52 | 52 | 1 | 2026-12-28T06:53:59Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-27T17:30:03Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 496 | 493 | 23 | 2026-12-27T17:29:33Z |
@@ -58,11 +58,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|stdlogits/bing-chat-sydney", "pos": 53}
 - {"kind": "new", "key": "datasets|openai/gsm8k", "pos": 54}
 ### hn
-- {"kind": "new", "key": "51075712", "points": 378, "title": "JSON Huang: an algorithm for parsing JSON on GPUs"}
-- {"kind": "new", "key": "51073598", "points": 309, "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"}
-- {"kind": "new", "key": "51074534", "points": 161, "title": "Dedicated Cryptanalysis Safeguards for Gemini"}
-- {"kind": "new", "key": "51077249", "points": 104, "title": "AI debt insurance cost surges to record level"}
-- {"kind": "new", "key": "51077159", "points": 92, "title": "Things AI won't do in 2027"}
+- {"kind": "new", "key": "51080837", "points": 907, "title": "Anthropic engineer confirms putting a trojan in Claude Desktop"}
+- {"kind": "new", "key": "51080871", "points": 290, "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"}
+- {"kind": "new", "key": "51079241", "points": 247, "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""}
+- {"kind": "new", "key": "51080089", "points": 152, "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'"}
+- {"kind": "new", "key": "51079731", "points": 151, "title": "Anthropic engineer argues Claude should have conditional lethal authority"}
 ### hourly_github_trending
 - {"kind": "new", "key": "LiteLoaderCC/LiteloaderCC", "title": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"}
 ### hourly_hf_papers
@@ -71,10 +71,14 @@ Sources ok: 26/27
 - {"kind": "new", "key": "2612.40423", "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts"}
 - {"kind": "new", "key": "2612.40471", "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction"}
 - {"kind": "new", "key": "2612.37610", "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent"}
+### lab_blogs
+- {"kind": "new", "key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title": "Dedicated cryptanalysis safeguards for Gemini", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
+- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
 ### lobsters
-- {"kind": "new", "key": "cpcpn4", "score": 1}
-- {"kind": "new", "key": "yeiued", "score": 5}
-- {"kind": "new", "key": "jrqr4r", "score": 12}
+- {"kind": "new", "key": "agmk58", "score": 0}
 ### npm
 - {"kind": "moved", "key": "ai", "from": "7.1.20", "to": "7.1.21"}
 - {"kind": "moved", "key": "mcp-remote", "from": "0.19.1", "to": "0.20.0"}
