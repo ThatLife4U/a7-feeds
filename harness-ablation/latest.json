@@ -1,129 +1,174 @@
 {
  "schema": "a7-harness-ablation-v1",
- "at_utc": "2026-12-28T19:16:26Z",
- "n": "24",
- "run_url": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52362289258",
+ "at_utc": "2026-12-28T19:37:15Z",
+ "n": "100",
+ "run_url": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52363659775",
  "arms": {
   "bolt-raw": {
-   "n_items": 72,
+   "n_items": 300,
    "gsm8k": {
-    "accuracy": 0.7917,
-    "n_scored": 24,
+    "accuracy": 0.93,
+    "n_scored": 100,
     "n_not_found": 0
    },
    "ifeval": {
-    "accuracy": 0.8333,
-    "n_scored": 24,
+    "accuracy": 0.9,
+    "n_scored": 100,
     "n_not_found": 0
    },
    "tool": {
     "accuracy": 1.0,
-    "n_scored": 24,
+    "n_scored": 100,
     "n_not_found": 0
    },
-   "composite": 0.875,
+   "composite": 0.9433,
    "composite_missing_benchmarks": [],
    "n_not_found": 0,
-   "seconds": 2243.67,
-   "output_tokens": 14229,
-   "tokens_per_s": 6.342,
+   "seconds": 5711.81,
+   "output_tokens": 51106,
+   "tokens_per_s": 8.947,
    "retries": 0,
    "verifier_triggers": 0,
-   "billed_minutes_est": 38,
-   "quality_per_runner_minute": 0.02303
+   "billed_minutes_est": 96,
+   "quality_per_runner_minute": 0.00983
   },
   "bolt-harness": {
-   "n_items": 72,
+   "n_items": 300,
    "gsm8k": {
-    "accuracy": 0.8333,
-    "n_scored": 24,
+    "accuracy": 0.94,
+    "n_scored": 100,
     "n_not_found": 0
    },
    "ifeval": {
-    "accuracy": 0.875,
-    "n_scored": 24,
+    "accuracy": 0.9,
+    "n_scored": 100,
     "n_not_found": 0
    },
    "tool": {
     "accuracy": 1.0,
-    "n_scored": 24,
+    "n_scored": 100,
     "n_not_found": 0
    },
-   "composite": 0.9028,
+   "composite": 0.9467,
    "composite_missing_benchmarks": [],
    "n_not_found": 0,
-   "seconds": 2382.68,
-   "output_tokens": 17171,
-   "tokens_per_s": 7.207,
-   "retries": 12,
-   "verifier_triggers": 23,
-   "billed_minutes_est": 40,
-   "quality_per_runner_minute": 0.02257
+   "seconds": 8324.1,
+   "output_tokens": 60649,
+   "tokens_per_s": 7.286,
+   "retries": 31,
+   "verifier_triggers": 60,
+   "billed_minutes_est": 139,
+   "quality_per_runner_minute": 0.00681
   },
   "qwen-raw": {
-   "n_items": 72,
+   "n_items": 300,
    "gsm8k": {
-    "accuracy": 0.5833,
-    "n_scored": 24,
+    "accuracy": 0.6,
+    "n_scored": 100,
     "n_not_found": 0
    },
    "ifeval": {
-    "accuracy": 0.2917,
-    "n_scored": 24,
+    "accuracy": 0.33,
+    "n_scored": 100,
     "n_not_found": 0
    },
    "tool": {
-    "accuracy": 1.0,
-    "n_scored": 24,
+    "accuracy": 0.94,
+    "n_scored": 100,
     "n_not_found": 0
    },
-   "composite": 0.625,
+   "composite": 0.6233,
    "composite_missing_benchmarks": [],
    "n_not_found": 0,
-   "seconds": 540.88,
-   "output_tokens": 14134,
-   "tokens_per_s": 26.131,
+   "seconds": 2455.33,
+   "output_tokens": 59541,
+   "tokens_per_s": 24.25,
    "retries": 0,
    "verifier_triggers": 0,
-   "billed_minutes_est": 9,
-   "quality_per_runner_minute": 0.06944
+   "billed_minutes_est": 41,
+   "quality_per_runner_minute": 0.0152
   }
  },
  "audits": {
   "bolt-harness": [
    {
     "valid": true,
-    "entries": 37,
-    "head": "c7a260d043048208279532e7a46ffd206b7a7fbb6d86a97075147befb80eba3f"
+    "entries": 61,
+    "head": "7e3fb294661049356ae3f4bf8ffef5f870ea1a41cf557046c5d44e22eaa9146c"
    },
    {
     "valid": true,
-    "entries": 37,
-    "head": "2e279cabf43cbbc443d406100638029045cb1961d3e97b0bd26c61630380fb99"
+    "entries": 61,
+    "head": "cd4e9494312455c7443e9ff984c0a1538ae9a52b6f115d46175a2095bb0e1289"
+   },
+   {
+    "valid": true,
+    "entries": 61,
+    "head": "3d864a819287ca759adbded50346d15eaccd5d40bdb6fec2284cf8c7fffbe641"
+   },
+   {
+    "valid": true,
+    "entries": 61,
+    "head": "21223d83b74f02248c1955a2b1658f5ebe0c07a17c668f32bffee56f349a626c"
+   },
+   {
+    "valid": true,
+    "entries": 61,
+    "head": "832d8e222d24fd9919c7f54d0601bcafd2b420f634ae42e17513825924bb51bc"
    }
   ],
   "bolt-raw": [
    {
     "valid": true,
-    "entries": 37,
-    "head": "ba4d5ec570d447132104c1cf68bec30f6fdbe0e472fee73d296907d941e933fd"
+    "entries": 61,
+    "head": "8ae0f2f118e206bf5df9bcbe489fef69d14db1068df11e0e2f331f2bf1b37111"
    },
    {
     "valid": true,
-    "entries": 37,
-    "head": "3b89b305b2978629dc9abc43c508c910a2aeb48266180c7395b6fa9b545fb99e"
+    "entries": 61,
+    "head": "aa6e5dbc86b5d59facb838c16fce50228576868a063305df067b051d97af3e26"
+   },
+   {
+    "valid": true,
+    "entries": 61,
+    "head": "ca528e53fb289751e17cd5ebe06fdd0a587560c1da1a041f30dd602112143756"
+   },
+   {
+    "valid": true,
+    "entries": 61,
+    "head": "e91ac43ef8810715181f163ae9fbfcdbf85f5a801974efdc31b82838e6291f49"
+   },
+   {
+    "valid": true,
+    "entries": 61,
+    "head": "a35ebc72be9554a9c9b08474df5780eb3082410e736da9d1fd811a990b6b3c0e"
    }
   ],
   "qwen-raw": [
    {
     "valid": true,
-    "entries": 37,
-    "head": "7e161d5c532d20626ca45fb5dac8001e6795a3091587f3675e05b2b4db4497d7"
+    "entries": 61,
+    "head": "298bfdaa8dada042590af680928ab261fe5cf6902de10b55e0a83051979eda6a"
    },
    {
     "valid": true,
-    "entries": 37,
-    "head": "67ec757ade4bfdb6092ae5747340d68ad3cb152f5b4c8da9a330278cb67e65b2"
+    "entries": 61,
+    "head": "b3d515459445fdc70893d529a79a126ce5db818e2aaa0745436e9eecbf7f7661"
+   },
+   {
+    "valid": true,
+    "entries": 61,
+    "head": "b643dd7a593e584fb40f14ee7f22fe4fb071f9cd5e3156023cc0ba190434b60a"
+   },
+   {
+    "valid": true,
+    "entries": 61,
+    "head": "92077f4ef8c9d0393cf8356b67b60d8008bc3c8da8bb2196a667e323b424bc3c"
+   },
+   {
+    "valid": true,
+    "entries": 61,
+    "head": "0546ef41f481c36f7f2fb0abeb923c4bfeed7fea4b976958d5201b87a3ce3da9"
    }
   ]
  },
@@ -139,26 +184,26 @@
      "spread_multiplier": 2.0,
      "candidate_not_found": 0,
      "baseline_not_found": 0,
-     "n_candidate": 24,
-     "n_baseline": 24,
-     "candidate_mean": 0.833333,
-     "baseline_mean": 0.791667,
-     "gain": 0.041667,
-     "bootstrap_spread": 0.11249,
-     "paired_bootstrap_spread": 0.072509,
-     "gate_threshold": 0.22498,
+     "n_candidate": 100,
+     "n_baseline": 100,
+     "candidate_mean": 0.94,
+     "baseline_mean": 0.93,
+     "gain": 0.01,
+     "bootstrap_spread": 0.034771,
+     "paired_bootstrap_spread": 0.00988,
+     "gate_threshold": 0.069541,
      "gate_passed": false,
      "earlier_pass_regression": {
-      "n": 19,
+      "n": 93,
       "baseline_pass_mean": 1.0,
-      "candidate_on_those_mean": 0.947368,
-      "drop": 0.052632,
-      "spread": 0.052439,
-      "threshold": 0.104878,
+      "candidate_on_those_mean": 1.0,
+      "drop": 0.0,
+      "spread": 0.0,
+      "threshold": 0.0,
       "regressed_beyond_gate": false
      },
      "verdict": "HOLD",
-     "reason": "gain 0.0417 does not exceed 2x spread 0.1125",
+     "reason": "gain 0.0100 does not exceed 2x spread 0.0348",
      "candidate_not_found_items": 0,
      "baseline_not_found_items": 0
     },
@@ -169,26 +214,26 @@
      "spread_multiplier": 2.0,
      "candidate_not_found": 0,
      "baseline_not_found": 0,
-     "n_candidate": 24,
-     "n_baseline": 24,
-     "candidate_mean": 0.875,
-     "baseline_mean": 0.833333,
-     "gain": 0.041667,
-     "bootstrap_spread": 0.104204,
-     "paired_bootstrap_spread": 0.042439,
-     "gate_threshold": 0.208408,
+     "n_candidate": 100,
+     "n_baseline": 100,
+     "candidate_mean": 0.9,
+     "baseline_mean": 0.9,
+     "gain": 0.0,
+     "bootstrap_spread": 0.042645,
+     "paired_bootstrap_spread": 0.014308,
+     "gate_threshold": 0.085291,
      "gate_passed": false,
      "earlier_pass_regression": {
-      "n": 20,
+      "n": 90,
       "baseline_pass_mean": 1.0,
-      "candidate_on_those_mean": 1.0,
-      "drop": 0.0,
-      "spread": 0.0,
-      "threshold": 0.0,
+      "candidate_on_those_mean": 0.988889,
+      "drop": 0.011111,
+      "spread": 0.011119,
+      "threshold": 0.022239,
       "regressed_beyond_gate": false
      },
-     "verdict": "HOLD",
-     "reason": "gain 0.0417 does not exceed 2x spread 0.1042",
+     "verdict": "REJECT",
+     "reason": "no held-out gain over baseline",
      "candidate_not_found_items": 0,
      "baseline_not_found_items": 0
     },
@@ -199,8 +244,8 @@
      "spread_multiplier": 2.0,
      "candidate_not_found": 0,
      "baseline_not_found": 0,
-     "n_candidate": 24,
-     "n_baseline": 24,
+     "n_candidate": 100,
+     "n_baseline": 100,
      "candidate_mean": 1.0,
      "baseline_mean": 1.0,
      "gain": 0.0,
@@ -209,7 +254,7 @@
      "gate_threshold": 0.0,
      "gate_passed": false,
      "earlier_pass_regression": {
-      "n": 24,
+      "n": 100,
       "baseline_pass_mean": 1.0,
       "candidate_on_those_mean": 1.0,
       "drop": 0.0,
@@ -229,33 +274,33 @@
      "spread_multiplier": 2.0,
      "candidate_not_found": 0,
      "baseline_not_found": 0,
-     "n_candidate": 72,
-     "n_baseline": 72,
-     "candidate_mean": 0.902778,
-     "baseline_mean": 0.875,
-     "gain": 0.027778,
-     "bootstrap_spread": 0.052834,
-     "paired_bootstrap_spread": 0.028247,
-     "gate_threshold": 0.105669,
+     "n_candidate": 300,
+     "n_baseline": 300,
+     "candidate_mean": 0.946667,
+     "baseline_mean": 0.943333,
+     "gain": 0.003333,
+     "bootstrap_spread": 0.018424,
+     "paired_bootstrap_spread": 0.005867,
+     "gate_threshold": 0.036848,
      "gate_passed": false,
      "earlier_pass_regression": {
-      "n": 63,
+      "n": 283,
       "baseline_pass_mean": 1.0,
-      "candidate_on_those_mean": 0.984127,
-      "drop": 0.015873,
-      "spread": 0.016187,
-      "threshold": 0.032373,
+      "candidate_on_those_mean": 0.996466,
+      "drop": 0.003534,
+      "spread": 0.003577,
+      "threshold": 0.007154,
       "regressed_beyond_gate": false
      },
      "verdict": "HOLD",
-     "reason": "gain 0.0278 does not exceed 2x spread 0.0528",
+     "reason": "gain 0.0033 does not exceed 2x spread 0.0184",
      "candidate_not_found_items": 0,
      "baseline_not_found_items": 0
     }
    }
   },
   "bolt-raw_vs_qwen-raw": {
-   "verdict": "DISPUTED",
+   "verdict": "HOLD",
    "kept": false,
    "per_benchmark": {
     "gsm8k": {
@@ -265,26 +310,26 @@
      "spread_multiplier": 2.0,
      "candidate_not_found": 0,
      "baseline_not_found": 0,
-     "n_candidate": 24,
-     "n_baseline": 24,
-     "candidate_mean": 0.791667,
-     "baseline_mean": 0.583333,
-     "gain": 0.208333,
-     "bootstrap_spread": 0.132812,
-     "paired_bootstrap_spread": 0.081415,
-     "gate_threshold": 0.265624,
-     "gate_passed": false,
+     "n_candidate": 100,
+     "n_baseline": 100,
+     "candidate_mean": 0.93,
+     "baseline_mean": 0.6,
+     "gain": 0.33,
+     "bootstrap_spread": 0.054742,
+     "paired_bootstrap_spread": 0.052312,
+     "gate_threshold": 0.109485,
+     "gate_passed": true,
      "earlier_pass_regression": {
-      "n": 14,
+      "n": 60,
       "baseline_pass_mean": 1.0,
-      "candidate_on_those_mean": 1.0,
-      "drop": 0.0,
-      "spread": 0.0,
-      "threshold": 0.0,
+      "candidate_on_those_mean": 0.95,
+      "drop": 0.05,
+      "spread": 0.02849,
+      "threshold": 0.056979,
       "regressed_beyond_gate": false
      },
-     "verdict": "HOLD",
-     "reason": "gain 0.2083 does not exceed 2x spread 0.1328",
+     "verdict": "PROMOTE",
+     "reason": "gain 0.3300 > 2x spread 0.0547",
      "candidate_not_found_items": 0,
      "baseline_not_found_items": 0
     },
@@ -295,26 +340,26 @@
      "spread_multiplier": 2.0,
      "candidate_not_found": 0,
      "baseline_not_found": 0,
-     "n_candidate": 24,
-     "n_baseline": 24,
-     "candidate_mean": 0.833333,
-     "baseline_mean": 0.291667,
-     "gain": 0.541667,
-     "bootstrap_spread": 0.121573,
-     "paired_bootstrap_spread": 0.103515,
-     "gate_threshold": 0.243146,
+     "n_candidate": 100,
+     "n_baseline": 100,
+     "candidate_mean": 0.9,
+     "baseline_mean": 0.33,
+     "gain": 0.57,
+     "bootstrap_spread": 0.055043,
+     "paired_bootstrap_spread": 0.052601,
+     "gate_threshold": 0.110085,
      "gate_passed": true,
      "earlier_pass_regression": {
-      "n": 7,
+      "n": 33,
       "baseline_pass_mean": 1.0,
-      "candidate_on_those_mean": 1.0,
-      "drop": 0.0,
-      "spread": 0.0,
-      "threshold": 0.0,
+      "candidate_on_those_mean": 0.939394,
+      "drop": 0.060606,
+      "spread": 0.041052,
+      "threshold": 0.082103,
       "regressed_beyond_gate": false
      },
      "verdict": "PROMOTE",
-     "reason": "gain 0.5417 > 2x spread 0.1216",
+     "reason": "gain 0.5700 > 2x spread 0.0550",
      "candidate_not_found_items": 0,
      "baseline_not_found_items": 0
     },
@@ -325,17 +370,17 @@
      "spread_multiplier": 2.0,
      "candidate_not_found": 0,
      "baseline_not_found": 0,
-     "n_candidate": 24,
-     "n_baseline": 24,
+     "n_candidate": 100,
+     "n_baseline": 100,
      "candidate_mean": 1.0,
-     "baseline_mean": 1.0,
-     "gain": 0.0,
-     "bootstrap_spread": 0.0,
-     "paired_bootstrap_spread": 0.0,
-     "gate_threshold": 0.0,
-     "gate_passed": false,
+     "baseline_mean": 0.94,
+     "gain": 0.06,
+     "bootstrap_spread": 0.02348,
+     "paired_bootstrap_spread": 0.023829,
+     "gate_threshold": 0.046961,
+     "gate_passed": true,
      "earlier_pass_regression": {
-      "n": 24,
+      "n": 94,
       "baseline_pass_mean": 1.0,
       "candidate_on_those_mean": 1.0,
       "drop": 0.0,
@@ -343,8 +388,8 @@
       "threshold": 0.0,
       "regressed_beyond_gate": false
      },
-     "verdict": "REJECT",
-     "reason": "no held-out gain over baseline",
+     "verdict": "PROMOTE",
+     "reason": "gain 0.0600 > 2x spread 0.0235",
      "candidate_not_found_items": 0,
      "baseline_not_found_items": 0
     },
@@ -355,26 +400,26 @@
      "spread_multiplier": 2.0,
      "candidate_not_found": 0,
      "baseline_not_found": 0,
-     "n_candidate": 72,
-     "n_baseline": 72,
-     "candidate_mean": 0.875,
-     "baseline_mean": 0.625,
-     "gain": 0.25,
-     "bootstrap_spread": 0.069945,
-     "paired_bootstrap_spread": 0.052156,
-     "gate_threshold": 0.13989,
+     "n_candidate": 300,
+     "n_baseline": 300,
+     "candidate_mean": 0.943333,
+     "baseline_mean": 0.623333,
+     "gain": 0.32,
+     "bootstrap_spread": 0.029994,
+     "paired_bootstrap_spread": 0.028326,
+     "gate_threshold": 0.059988,
      "gate_passed": true,
      "earlier_pass_regression": {
-      "n": 45,
+      "n": 187,
       "baseline_pass_mean": 1.0,
-      "candidate_on_those_mean": 1.0,
-      "drop": 0.0,
-      "spread": 0.0,
-      "threshold": 0.0,
-      "regressed_beyond_gate": false
+      "candidate_on_those_mean": 0.973262,
+      "drop": 0.026738,
+      "spread": 0.012016,
+      "threshold": 0.024031,
+      "regressed_beyond_gate": true
      },
-     "verdict": "PROMOTE",
-     "reason": "gain 0.2500 > 2x spread 0.0699",
+     "verdict": "HOLD",
+     "reason": "gain passed the gate but earlier passing items regressed beyond the gate",
      "candidate_not_found_items": 0,
      "baseline_not_found_items": 0
     }
@@ -382,5 +427,5 @@
   }
  },
  "note": "Promotion uses the seeded unpaired bootstrap: PROMOTE only if held-out gain > 2x spread, and earlier passing items do not regress beyond that gate. Paired spread is reported beside it.",
- "sha12": "6db79b039d6d"
+ "sha12": "9aaea7fbb8ef"
 }
