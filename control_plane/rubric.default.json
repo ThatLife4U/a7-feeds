@@ -1,0 +1,39 @@
+{
+  "schema": "a7-rubric-v1",
+  "description": "Default multi-criteria rubric for a7 eval gates. Scores in [0,1]; NOT_FOUND criteria are excluded, never scored 0. Inspired by Nemotron-3.5-Decision-8B calibrated choice/rubric probabilities (deterministic stand-in, no model call).",
+  "criteria": [
+    {
+      "id": "completeness",
+      "weight": 0.25,
+      "description": "All required fields/sections of the artifact are present and non-empty."
+    },
+    {
+      "id": "evidence_grounding",
+      "weight": 0.3,
+      "description": "Claims cite a receipt/observation/source recorded for the run."
+    },
+    {
+      "id": "numeric_format_integrity",
+      "weight": 0.2,
+      "description": "Numbers, dates, paths and schema fields parse and are internally consistent."
+    },
+    {
+      "id": "constraint_compliance",
+      "weight": 0.15,
+      "description": "Seat rules respected (NOT_FOUND != 0, DISPUTED never averaged, no secrets)."
+    },
+    {
+      "id": "conciseness",
+      "weight": 0.1,
+      "description": "No padding; within length budget."
+    }
+  ],
+  "min_score": 0.7,
+  "min_criterion_score": 0.4,
+  "max_missing_weight": 0.3,
+  "temperature": 0.1,
+  "bootstrap_iterations": 2000,
+  "bootstrap_seed": 7,
+  "spread_multiplier": 2,
+  "promotion_rule": "PROMOTE only if candidate mean - baseline mean > spread_multiplier * unpaired bootstrap spread of the difference, and candidate passes min_score/min_criterion/guardrail checks."
+}

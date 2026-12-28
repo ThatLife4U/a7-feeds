@@ -1,0 +1,157 @@
+name: harness-ablation
+# Public repo, free Actions minutes. Head-to-head:
+# raw Nemotron-3.5-Bolt-E4B vs Nemotron-3.5-Bolt-E4B + custom harness, plus raw Qwen2.5-1.5B.
+# Same seeded held-out GSM8K + IFEval + synthetic tool-call items, split across shards.
+on:
+  schedule:
+    - cron: "23 10 * * 0"
+  workflow_dispatch:
+    inputs:
+      n:
+        description: "items per benchmark (24 smoke, 48, or 100+ held-out)"
+        default: "24"
+      shards:
+        description: "parallel shards per arm"
+        default: "2"
+      seed:
+        description: "sampling seed"
+        default: "7"
+permissions:
+  contents: write
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: deps
+        run: |
+          pip install --quiet nltk langdetect immutabledict absl-py
+          python -c "import nltk; [nltk.download(x, quiet=True) for x in ('punkt','punkt_tab')]"
+      - name: selftest
+        run: python3 harness/selftest.py
+  matrix:
+    needs: selftest
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.s.outputs.m }}
+    steps:
+      - id: s
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          shards = int(os.environ.get("SHARDS") or "2")
+          arms = [
+            {"arm": "bolt-raw", "repo": "bartowski/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF", "file": "NVIDIA-Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf"},
+            {"arm": "bolt-harness", "repo": "bartowski/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF", "file": "NVIDIA-Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf"},
+            {"arm": "qwen-raw", "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF", "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf"},
+          ]
+          include = []
+          for a in arms:
+              for s in range(max(1, shards)):
+                  row = dict(a)
+                  row["shard"] = s
+                  row["shards"] = max(1, shards)
+                  include.append(row)
+          print("m=" + json.dumps({"include": include}))
+          PY
+        env:
+          SHARDS: ${{ inputs.shards || '2' }}
+  bench:
+    needs: matrix
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.matrix.outputs.m) }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: deps
+        run: |
+          pip install --quiet nltk langdetect immutabledict absl-py
+          python -c "import nltk; [nltk.download(x, quiet=True) for x in ('punkt','punkt_tab')]"
+      - name: llama.cpp
+        run: |
+          mkdir -p "$HOME/llama-cache"
+          TAG=b12977
+          if [ ! -x "$HOME/llama-cache/llama-$TAG/llama-server" ]; then
+            curl -fsSL --retry 3 -o "$HOME/llama-cache/l.tgz" "https://github.com/ggml-org/llama.cpp/releases/download/$TAG/llama-$TAG-bin-ubuntu-x64.tar.gz"
+            tar -xzf "$HOME/llama-cache/l.tgz" -C "$HOME/llama-cache"
+          fi
+          ls "$HOME/llama-cache/llama-$TAG/llama-server"
+      - name: model
+        run: |
+          curl -fL --retry 5 --retry-delay 10 -C - -o "$HOME/llama-cache/${{ matrix.file }}" \
+            "https://huggingface.co/${{ matrix.repo }}/resolve/main/${{ matrix.file }}"
+          ls -lh "$HOME/llama-cache/${{ matrix.file }}"
+      - name: serve
+        run: |
+          TAG=b12977
+          BIN="$HOME/llama-cache/llama-$TAG"
+          export LD_LIBRARY_PATH="$BIN:${LD_LIBRARY_PATH:-}"
+          nohup "$BIN/llama-server" -m "$HOME/llama-cache/${{ matrix.file }}" -t "$(nproc)" -c 4096 \
+            --host 127.0.0.1 --port 8080 --jinja --chat-template-kwargs '{"enable_thinking":false}' \
+            -a "${{ matrix.arm }}" > /tmp/llama-server.log 2>&1 &
+          for i in $(seq 1 180); do
+            if curl -fsS http://127.0.0.1:8080/health >/dev/null 2>&1; then echo healthy; exit 0; fi
+            sleep 2
+          done
+          echo "server not healthy"; tail -40 /tmp/llama-server.log; exit 1
+      - name: shard
+        env:
+          N: ${{ inputs.n || '24' }}
+          SEED: ${{ inputs.seed || '7' }}
+        run: |
+          python3 harness/run_shard.py --arm "${{ matrix.arm }}" --shard "${{ matrix.shard }}" \
+            --shards "${{ matrix.shards }}" --n "$N" --seed "$SEED" --base-url http://127.0.0.1:8080 --out out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.arm }}-${{ matrix.shard }}
+          path: out/
+          retention-days: 14
+  publish:
+    needs: bench
+    if: always() && needs.bench.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with:
+          path: _art
+      - name: collect shards
+        run: |
+          mkdir -p out
+          find _art -name '*-shard*.json' -exec cp {} out/ \;
+          find _art -name '*.audit.jsonl' -exec cp {} out/ \;
+          ls -la out || true
+      - name: aggregate
+        run: |
+          python3 harness/aggregate.py --in out --out out/ablation --n "${{ inputs.n || '24' }}" \
+            --run-url "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+      - name: Checkout data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash collect/data_branch.sh checkout
+      - name: stage receipt
+        run: |
+          run="${GITHUB_RUN_ID}"
+          mkdir -p "data/harness-ablation/$run"
+          cp out/ablation/summary.json "data/harness-ablation/$run/summary.json"
+          cp out/ablation/summary.md "data/harness-ablation/$run/summary.md"
+          cp out/ablation/summary.json data/harness-ablation/latest.json
+          cp out/ablation/summary.md data/harness-ablation/latest.md
+          cp out/*-shard*.json "data/harness-ablation/$run/" || true
+          cp out/*.audit.jsonl "data/harness-ablation/$run/" || true
+      - name: Push data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash collect/data_branch.sh push "harness-ablation ${{ github.run_id }}"

@@ -25,3 +25,13 @@ Raw read (no token): `https://raw.githubusercontent.com/ThatLife4U/a7-feeds/data
 
 ## Selftest
 Each run fails (after the data is pushed) when a source that previously returned items now returns empty or errors.
+
+## Custom harness ablation
+
+`harness-ablation.yml` compares raw `Nemotron-3.5-Bolt-E4B`, the same model inside the custom verification harness, and raw `Qwen2.5-1.5B` on the same seeded public GSM8K, IFEval and synthetic tool-call items. Dispatch inputs: `n` (items per benchmark), `shards`, `seed`. Receipts go to the `data` branch under `harness-ablation/`.
+
+The harness is one generation plus deterministic verifiers and at most one targeted repair. It does not use the gold answer when deciding to repair. Promotion requires a held-out gain greater than 2x the seeded unpaired bootstrap spread, and earlier passing items must not regress beyond that gate.
+
+Bake-off composite fix: GSM8K accuracy is stored by inspect_evals as `match.accuracy`. The old lookup missed that key, so GSM8K was dropped from `quality`. `quality_clean` is the mean of GSM8K, IFEval prompt-strict and tool-call accuracy. Missing components are excluded, never scored 0.
+
+Local check: `python3 harness/selftest.py` (IFEval checker needs nltk, langdetect, immutabledict, absl-py).

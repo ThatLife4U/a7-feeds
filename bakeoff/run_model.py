@@ -287,7 +287,7 @@ def _acc(d, *keys):
         if isinstance(v, (int, float)): return float(v)
     return None
 comps = {}
-g = _acc(R.get("inspect", {}).get("gsm8k"), "accuracy.mean", "accuracy", "exact_match.mean")
+g = _acc(R.get("inspect", {}).get("gsm8k"), "match.accuracy", "match.mean", "accuracy.mean", "accuracy", "exact_match.mean")
 if g is not None: comps["gsm8k_accuracy"] = round(g, 4)
 f = _acc(R.get("inspect", {}).get("ifeval"), "prompt_level_strict.mean", "prompt_strict_acc.mean", "accuracy.mean", "final_acc.mean")
 if f is None:
@@ -305,5 +305,13 @@ R["quality"] = round(sum(comps.values()) / len(comps), 4) if comps else "NOT_FOU
 billed = max(1, math.ceil(R["total_seconds"] / 60))
 R["billed_minutes_est"] = billed
 R["quality_per_runner_minute"] = round(R["quality"] / billed, 5) if comps else "NOT_FOUND"
+# Clean composite: GSM8K + IFEval prompt-strict + tool-call accuracy. JSON reliability is reported separately.
+# Missing components stay out of the mean (NOT_FOUND is never scored 0).
+clean_keys = ("gsm8k_accuracy", "ifeval_prompt_strict", "tool_call_accuracy")
+clean = {k: comps[k] for k in clean_keys if k in comps}
+R["quality_clean_components"] = clean if clean else "NOT_FOUND"
+R["quality_clean_missing"] = [k for k in clean_keys if k not in clean]
+R["quality_clean"] = round(sum(clean.values()) / len(clean), 4) if clean else "NOT_FOUND"
+R["quality_clean_per_runner_minute"] = round(R["quality_clean"] / billed, 5) if clean else "NOT_FOUND"
 save()
 print("RESULT_JSON_BEGIN"); print(json.dumps(R)); print("RESULT_JSON_END")

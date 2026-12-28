@@ -1,0 +1,29 @@
+{
+  "schema": "a7-control-plane-policy-v1",
+  "description": "Public a7-feeds scope policy. Default-deny filesystem, commands, network, time and output. No credentials are used by the harness.",
+  "fs_read_roots": [".", "/tmp", "/home/runner"],
+  "fs_write_roots": [".", "/tmp", "/home/runner"],
+  "fs_denied_roots": [
+    "**/skills/**",
+    "**/.ssh/**",
+    "**/.aws/**",
+    "**/.gnupg/**",
+    "**/.config/gh/**",
+    "**/.netrc",
+    "**/.git-credentials",
+    "/proc/*/environ"
+  ],
+  "command_allow_prefixes": [["python3"], ["echo"], ["cat"], ["ls"], ["head"], ["wc"], ["sha256sum"], ["true"], ["false"]],
+  "command_deny_basenames": ["rm", "rmdir", "dd", "mkfs", "shred", "shutdown", "reboot", "halt", "poweroff", "sudo", "su", "chmod", "chown", "kill", "pkill", "killall", "curl", "wget", "nc", "ssh", "scp", "git", "pip", "pip3", "apt", "apt-get", "bash", "sh", "env", "printenv", "crontab", "systemctl"],
+  "denied_arg_patterns": ["[;|&`$<>\\n\\r]", "\\$\\(", "-rf\\b", "--no-preserve-root"],
+  "network_allowed_hosts": [],
+  "max_timeout_s": 60,
+  "max_output_bytes": 65536,
+  "approval_default_ttl_s": 600,
+  "risk_rules": {
+    "allow_kinds": ["read", "compute", "echo"],
+    "require_approval_kinds": ["write", "network", "exec_inline", "delete"],
+    "read_only_basenames": ["echo", "cat", "ls", "head", "wc", "sha256sum", "true", "false"],
+    "unknown_default": "deny"
+  }
+}

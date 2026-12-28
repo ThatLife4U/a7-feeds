@@ -94,7 +94,7 @@ jobs:
                            "ifeval": (ins.get("ifeval") or {}).get("metrics", "NOT_FOUND"), "ifeval_n": (ins.get("ifeval") or {}).get("n", "NOT_FOUND"),
                            "json_correct": (d.get("json_test") or {}).get("correct_values", "NOT_FOUND"), "json_n": (d.get("json_test") or {}).get("n", "NOT_FOUND"),
                            "tool_correct": (d.get("tool_test") or {}).get("correct", "NOT_FOUND"), "tool_n": (d.get("tool_test") or {}).get("n", "NOT_FOUND"),
-                           "quality": d.get("quality", "NOT_FOUND"), "quality_missing": d.get("quality_missing", "NOT_FOUND"),
+                           "quality": d.get("quality", "NOT_FOUND"), "quality_missing": d.get("quality_missing", "NOT_FOUND"), "quality_clean": d.get("quality_clean", "NOT_FOUND"), "quality_clean_missing": d.get("quality_clean_missing", "NOT_FOUND"), "quality_clean_per_runner_minute": d.get("quality_clean_per_runner_minute", "NOT_FOUND"),
                            "total_seconds": d.get("total_seconds", "NOT_FOUND"), "billed_minutes_est": d.get("billed_minutes_est", "NOT_FOUND"),
                            "quality_per_runner_minute": d.get("quality_per_runner_minute", "NOT_FOUND"),
                            "rss_peak_gb": d.get("rss_peak_gb", "NOT_FOUND"), "errors": d.get("errors", {})})
