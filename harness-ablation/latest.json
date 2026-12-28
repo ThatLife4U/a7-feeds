@@ -1,0 +1,386 @@
+{
+ "schema": "a7-harness-ablation-v1",
+ "at_utc": "2026-12-28T19:16:26Z",
+ "n": "24",
+ "run_url": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52362289258",
+ "arms": {
+  "bolt-raw": {
+   "n_items": 72,
+   "gsm8k": {
+    "accuracy": 0.7917,
+    "n_scored": 24,
+    "n_not_found": 0
+   },
+   "ifeval": {
+    "accuracy": 0.8333,
+    "n_scored": 24,
+    "n_not_found": 0
+   },
+   "tool": {
+    "accuracy": 1.0,
+    "n_scored": 24,
+    "n_not_found": 0
+   },
+   "composite": 0.875,
+   "composite_missing_benchmarks": [],
+   "n_not_found": 0,
+   "seconds": 2243.67,
+   "output_tokens": 14229,
+   "tokens_per_s": 6.342,
+   "retries": 0,
+   "verifier_triggers": 0,
+   "billed_minutes_est": 38,
+   "quality_per_runner_minute": 0.02303
+  },
+  "bolt-harness": {
+   "n_items": 72,
+   "gsm8k": {
+    "accuracy": 0.8333,
+    "n_scored": 24,
+    "n_not_found": 0
+   },
+   "ifeval": {
+    "accuracy": 0.875,
+    "n_scored": 24,
+    "n_not_found": 0
+   },
+   "tool": {
+    "accuracy": 1.0,
+    "n_scored": 24,
+    "n_not_found": 0
+   },
+   "composite": 0.9028,
+   "composite_missing_benchmarks": [],
+   "n_not_found": 0,
+   "seconds": 2382.68,
+   "output_tokens": 17171,
+   "tokens_per_s": 7.207,
+   "retries": 12,
+   "verifier_triggers": 23,
+   "billed_minutes_est": 40,
+   "quality_per_runner_minute": 0.02257
+  },
+  "qwen-raw": {
+   "n_items": 72,
+   "gsm8k": {
+    "accuracy": 0.5833,
+    "n_scored": 24,
+    "n_not_found": 0
+   },
+   "ifeval": {
+    "accuracy": 0.2917,
+    "n_scored": 24,
+    "n_not_found": 0
+   },
+   "tool": {
+    "accuracy": 1.0,
+    "n_scored": 24,
+    "n_not_found": 0
+   },
+   "composite": 0.625,
+   "composite_missing_benchmarks": [],
+   "n_not_found": 0,
+   "seconds": 540.88,
+   "output_tokens": 14134,
+   "tokens_per_s": 26.131,
+   "retries": 0,
+   "verifier_triggers": 0,
+   "billed_minutes_est": 9,
+   "quality_per_runner_minute": 0.06944
+  }
+ },
+ "audits": {
+  "bolt-harness": [
+   {
+    "valid": true,
+    "entries": 37,
+    "head": "c7a260d043048208279532e7a46ffd206b7a7fbb6d86a97075147befb80eba3f"
+   },
+   {
+    "valid": true,
+    "entries": 37,
+    "head": "2e279cabf43cbbc443d406100638029045cb1961d3e97b0bd26c61630380fb99"
+   }
+  ],
+  "bolt-raw": [
+   {
+    "valid": true,
+    "entries": 37,
+    "head": "ba4d5ec570d447132104c1cf68bec30f6fdbe0e472fee73d296907d941e933fd"
+   },
+   {
+    "valid": true,
+    "entries": 37,
+    "head": "3b89b305b2978629dc9abc43c508c910a2aeb48266180c7395b6fa9b545fb99e"
+   }
+  ],
+  "qwen-raw": [
+   {
+    "valid": true,
+    "entries": 37,
+    "head": "7e161d5c532d20626ca45fb5dac8001e6795a3091587f3675e05b2b4db4497d7"
+   },
+   {
+    "valid": true,
+    "entries": 37,
+    "head": "67ec757ade4bfdb6092ae5747340d68ad3cb152f5b4c8da9a330278cb67e65b2"
+   }
+  ]
+ },
+ "comparisons": {
+  "bolt-harness_vs_bolt-raw": {
+   "verdict": "HOLD",
+   "kept": false,
+   "per_benchmark": {
+    "gsm8k": {
+     "schema": "a7-promotion-gate-v1",
+     "seed": 7,
+     "iterations": 2000,
+     "spread_multiplier": 2.0,
+     "candidate_not_found": 0,
+     "baseline_not_found": 0,
+     "n_candidate": 24,
+     "n_baseline": 24,
+     "candidate_mean": 0.833333,
+     "baseline_mean": 0.791667,
+     "gain": 0.041667,
+     "bootstrap_spread": 0.11249,
+     "paired_bootstrap_spread": 0.072509,
+     "gate_threshold": 0.22498,
+     "gate_passed": false,
+     "earlier_pass_regression": {
+      "n": 19,
+      "baseline_pass_mean": 1.0,
+      "candidate_on_those_mean": 0.947368,
+      "drop": 0.052632,
+      "spread": 0.052439,
+      "threshold": 0.104878,
+      "regressed_beyond_gate": false
+     },
+     "verdict": "HOLD",
+     "reason": "gain 0.0417 does not exceed 2x spread 0.1125",
+     "candidate_not_found_items": 0,
+     "baseline_not_found_items": 0
+    },
+    "ifeval": {
+     "schema": "a7-promotion-gate-v1",
+     "seed": 7,
+     "iterations": 2000,
+     "spread_multiplier": 2.0,
+     "candidate_not_found": 0,
+     "baseline_not_found": 0,
+     "n_candidate": 24,
+     "n_baseline": 24,
+     "candidate_mean": 0.875,
+     "baseline_mean": 0.833333,
+     "gain": 0.041667,
+     "bootstrap_spread": 0.104204,
+     "paired_bootstrap_spread": 0.042439,
+     "gate_threshold": 0.208408,
+     "gate_passed": false,
+     "earlier_pass_regression": {
+      "n": 20,
+      "baseline_pass_mean": 1.0,
+      "candidate_on_those_mean": 1.0,
+      "drop": 0.0,
+      "spread": 0.0,
+      "threshold": 0.0,
+      "regressed_beyond_gate": false
+     },
+     "verdict": "HOLD",
+     "reason": "gain 0.0417 does not exceed 2x spread 0.1042",
+     "candidate_not_found_items": 0,
+     "baseline_not_found_items": 0
+    },
+    "tool": {
+     "schema": "a7-promotion-gate-v1",
+     "seed": 7,
+     "iterations": 2000,
+     "spread_multiplier": 2.0,
+     "candidate_not_found": 0,
+     "baseline_not_found": 0,
+     "n_candidate": 24,
+     "n_baseline": 24,
+     "candidate_mean": 1.0,
+     "baseline_mean": 1.0,
+     "gain": 0.0,
+     "bootstrap_spread": 0.0,
+     "paired_bootstrap_spread": 0.0,
+     "gate_threshold": 0.0,
+     "gate_passed": false,
+     "earlier_pass_regression": {
+      "n": 24,
+      "baseline_pass_mean": 1.0,
+      "candidate_on_those_mean": 1.0,
+      "drop": 0.0,
+      "spread": 0.0,
+      "threshold": 0.0,
+      "regressed_beyond_gate": false
+     },
+     "verdict": "REJECT",
+     "reason": "no held-out gain over baseline",
+     "candidate_not_found_items": 0,
+     "baseline_not_found_items": 0
+    },
+    "pooled": {
+     "schema": "a7-promotion-gate-v1",
+     "seed": 7,
+     "iterations": 2000,
+     "spread_multiplier": 2.0,
+     "candidate_not_found": 0,
+     "baseline_not_found": 0,
+     "n_candidate": 72,
+     "n_baseline": 72,
+     "candidate_mean": 0.902778,
+     "baseline_mean": 0.875,
+     "gain": 0.027778,
+     "bootstrap_spread": 0.052834,
+     "paired_bootstrap_spread": 0.028247,
+     "gate_threshold": 0.105669,
+     "gate_passed": false,
+     "earlier_pass_regression": {
+      "n": 63,
+      "baseline_pass_mean": 1.0,
+      "candidate_on_those_mean": 0.984127,
+      "drop": 0.015873,
+      "spread": 0.016187,
+      "threshold": 0.032373,
+      "regressed_beyond_gate": false
+     },
+     "verdict": "HOLD",
+     "reason": "gain 0.0278 does not exceed 2x spread 0.0528",
+     "candidate_not_found_items": 0,
+     "baseline_not_found_items": 0
+    }
+   }
+  },
+  "bolt-raw_vs_qwen-raw": {
+   "verdict": "DISPUTED",
+   "kept": false,
+   "per_benchmark": {
+    "gsm8k": {
+     "schema": "a7-promotion-gate-v1",
+     "seed": 7,
+     "iterations": 2000,
+     "spread_multiplier": 2.0,
+     "candidate_not_found": 0,
+     "baseline_not_found": 0,
+     "n_candidate": 24,
+     "n_baseline": 24,
+     "candidate_mean": 0.791667,
+     "baseline_mean": 0.583333,
+     "gain": 0.208333,
+     "bootstrap_spread": 0.132812,
+     "paired_bootstrap_spread": 0.081415,
+     "gate_threshold": 0.265624,
+     "gate_passed": false,
+     "earlier_pass_regression": {
+      "n": 14,
+      "baseline_pass_mean": 1.0,
+      "candidate_on_those_mean": 1.0,
+      "drop": 0.0,
+      "spread": 0.0,
+      "threshold": 0.0,
+      "regressed_beyond_gate": false
+     },
+     "verdict": "HOLD",
+     "reason": "gain 0.2083 does not exceed 2x spread 0.1328",
+     "candidate_not_found_items": 0,
+     "baseline_not_found_items": 0
+    },
+    "ifeval": {
+     "schema": "a7-promotion-gate-v1",
+     "seed": 7,
+     "iterations": 2000,
+     "spread_multiplier": 2.0,
+     "candidate_not_found": 0,
+     "baseline_not_found": 0,
+     "n_candidate": 24,
+     "n_baseline": 24,
+     "candidate_mean": 0.833333,
+     "baseline_mean": 0.291667,
+     "gain": 0.541667,
+     "bootstrap_spread": 0.121573,
+     "paired_bootstrap_spread": 0.103515,
+     "gate_threshold": 0.243146,
+     "gate_passed": true,
+     "earlier_pass_regression": {
+      "n": 7,
+      "baseline_pass_mean": 1.0,
+      "candidate_on_those_mean": 1.0,
+      "drop": 0.0,
+      "spread": 0.0,
+      "threshold": 0.0,
+      "regressed_beyond_gate": false
+     },
+     "verdict": "PROMOTE",
+     "reason": "gain 0.5417 > 2x spread 0.1216",
+     "candidate_not_found_items": 0,
+     "baseline_not_found_items": 0
+    },
+    "tool": {
+     "schema": "a7-promotion-gate-v1",
+     "seed": 7,
+     "iterations": 2000,
+     "spread_multiplier": 2.0,
+     "candidate_not_found": 0,
+     "baseline_not_found": 0,
+     "n_candidate": 24,
+     "n_baseline": 24,
+     "candidate_mean": 1.0,
+     "baseline_mean": 1.0,
+     "gain": 0.0,
+     "bootstrap_spread": 0.0,
+     "paired_bootstrap_spread": 0.0,
+     "gate_threshold": 0.0,
+     "gate_passed": false,
+     "earlier_pass_regression": {
+      "n": 24,
+      "baseline_pass_mean": 1.0,
+      "candidate_on_those_mean": 1.0,
+      "drop": 0.0,
+      "spread": 0.0,
+      "threshold": 0.0,
+      "regressed_beyond_gate": false
+     },
+     "verdict": "REJECT",
+     "reason": "no held-out gain over baseline",
+     "candidate_not_found_items": 0,
+     "baseline_not_found_items": 0
+    },
+    "pooled": {
+     "schema": "a7-promotion-gate-v1",
+     "seed": 7,
+     "iterations": 2000,
+     "spread_multiplier": 2.0,
+     "candidate_not_found": 0,
+     "baseline_not_found": 0,
+     "n_candidate": 72,
+     "n_baseline": 72,
+     "candidate_mean": 0.875,
+     "baseline_mean": 0.625,
+     "gain": 0.25,
+     "bootstrap_spread": 0.069945,
+     "paired_bootstrap_spread": 0.052156,
+     "gate_threshold": 0.13989,
+     "gate_passed": true,
+     "earlier_pass_regression": {
+      "n": 45,
+      "baseline_pass_mean": 1.0,
+      "candidate_on_those_mean": 1.0,
+      "drop": 0.0,
+      "spread": 0.0,
+      "threshold": 0.0,
+      "regressed_beyond_gate": false
+     },
+     "verdict": "PROMOTE",
+     "reason": "gain 0.2500 > 2x spread 0.0699",
+     "candidate_not_found_items": 0,
+     "baseline_not_found_items": 0
+    }
+   }
+  }
+ },
+ "note": "Promotion uses the seeded unpaired bootstrap: PROMOTE only if held-out gain > 2x spread, and earlier passing items do not regress beyond that gate. Paired spread is reported beside it.",
+ "sha12": "6db79b039d6d"
+}
