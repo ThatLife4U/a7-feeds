@@ -2,100 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 26,
- "prev_n": 20,
+ "n": 28,
+ "prev_n": 26,
  "error": null,
  "first_run": false,
- "n_changes": 14,
+ "n_changes": 17,
  "changes": [
   {
    "kind": "new",
-   "key": "51080837",
-   "points": 907,
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop"
+   "key": "51086611",
+   "points": 1666,
+   "title": "Anthropic is stealing researchers' work and banning their accounts?"
   },
   {
    "kind": "new",
-   "key": "51080871",
-   "points": 290,
-   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"
+   "key": "51083354",
+   "points": 768,
+   "title": "US launches airstrikes on Cuba"
   },
   {
    "kind": "new",
-   "key": "51079241",
-   "points": 247,
-   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""
+   "key": "51093837",
+   "points": 599,
+   "title": "Time to DeClaude"
   },
   {
    "kind": "new",
-   "key": "51080089",
-   "points": 152,
-   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'"
+   "key": "51086663",
+   "points": 369,
+   "title": "SomebodyGPT – Humans Replace AI"
   },
   {
    "kind": "new",
-   "key": "51079731",
-   "points": 151,
-   "title": "Anthropic engineer argues Claude should have conditional lethal authority"
+   "key": "51093851",
+   "points": 338,
+   "title": "Check if Claude's trojan ran on your device"
   },
   {
    "kind": "new",
-   "key": "51079804",
-   "points": 100,
-   "title": "AI in 2050: Three obsessions and a utopia"
+   "key": "51086720",
+   "points": 173,
+   "title": "FastAPI now supports MCP (powered by FastMCP)"
   },
   {
    "kind": "new",
-   "key": "51080492",
-   "points": 75,
-   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities"
+   "key": "51093131",
+   "points": 138,
+   "title": "The Mind of a DeepSeek Engineer"
   },
   {
    "kind": "new",
-   "key": "51078365",
-   "points": 68,
-   "title": "US AI Compute to More Than Quintuple by 2028"
+   "key": "51091536",
+   "points": 132,
+   "title": "Mistral AI discloses breach, asks users to rotate credentials"
   },
   {
    "kind": "new",
-   "key": "51079145",
-   "points": 53,
-   "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10"
+   "key": "51089986",
+   "points": 61,
+   "title": "Doomerism is more exhausting than AI"
   },
   {
    "kind": "new",
-   "key": "51081563",
-   "points": 46,
-   "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer"
+   "key": "51081568",
+   "points": 60,
+   "title": "Time for Anthropic to Build the Tower"
   },
   {
    "kind": "new",
-   "key": "51081490",
-   "points": 34,
-   "title": "Microsoft CEO admits he's not convinced AI is improving people's lives"
+   "key": "51093899",
+   "points": 57,
+   "title": "Fraude – Anthropic Wall of Shame"
   },
   {
    "kind": "new",
-   "key": "51081082",
-   "points": 34,
-   "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch"
+   "key": "51087197",
+   "points": 51,
+   "title": "AI will go down as the worst invention by humankind"
   },
   {
    "kind": "new",
-   "key": "51078967",
-   "points": 27,
-   "title": "My framework for AI-free game dev"
+   "key": "51092266",
+   "points": 38,
+   "title": "Claude Desktop ran hidden system checks on users' PCs"
   },
   {
    "kind": "new",
-   "key": "51074967",
-   "points": 16,
-   "title": "If someone you love is freaking out about AI, have them read this article"
+   "key": "51087862",
+   "points": 31,
+   "title": "US launches airstrikes on Cuba after threatening the island for months"
+  },
+  {
+   "kind": "new",
+   "key": "51082303",
+   "points": 17,
+   "title": "Ask HN: What does AI 2.0 look like?"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-28T06:53:59Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52243136985"
+ "secs": 1.1,
+ "at_utc": "2026-12-28T22:38:48Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52400827787"
 }

@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-28T21:42:50Z
+# a7-feeds digest 2026-12-28T22:38:49Z
 
 Sources ok: 26/27
 
@@ -12,15 +12,15 @@ Sources ok: 26/27
 | hf_daily_papers | daily | ok | 100 | 100 | 21 | 2026-12-28T21:41:40Z |
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-28T21:41:45Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-28T21:41:39Z |
-| hn | 6h | ok | 26 | 20 | 14 | 2026-12-28T06:53:59Z |
+| hn | 6h | ok | 28 | 26 | 17 | 2026-12-28T22:38:48Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-28T16:09:26Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-28T16:09:26Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2026-12-28T16:09:26Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-28T16:09:26Z |
-| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-28T06:54:00Z |
+| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-28T22:38:49Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-28T21:40:57Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-28T21:41:46Z |
-| lobsters | 6h | ok | 52 | 52 | 1 | 2026-12-28T06:53:59Z |
+| lobsters | 6h | ok | 51 | 52 | 1 | 2026-12-28T22:38:48Z |
 | npm | daily | ok | 14 | 14 | 0 | 2026-12-28T21:41:43Z |
 | openreview | weekly | ok | 300 | 300 | 11 | 2026-12-21T21:27:54Z |
 | openrouter | daily | ok | 491 | 496 | 17 | 2026-12-28T21:40:56Z |
@@ -70,11 +70,11 @@ Sources ok: 26/27
 - {"kind": "new", "key": "datasets|BOB12311/Orpheus_Hearing", "pos": 52}
 - {"kind": "new", "key": "datasets|josie-labs/JOSIE-Live-0-Duplex-180H", "pos": 56}
 ### hn
-- {"kind": "new", "key": "51080837", "points": 907, "title": "Anthropic engineer confirms putting a trojan in Claude Desktop"}
-- {"kind": "new", "key": "51080871", "points": 290, "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"}
-- {"kind": "new", "key": "51079241", "points": 247, "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""}
-- {"kind": "new", "key": "51080089", "points": 152, "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'"}
-- {"kind": "new", "key": "51079731", "points": 151, "title": "Anthropic engineer argues Claude should have conditional lethal authority"}
+- {"kind": "new", "key": "51086611", "points": 1666, "title": "Anthropic is stealing researchers' work and banning their accounts?"}
+- {"kind": "new", "key": "51083354", "points": 768, "title": "US launches airstrikes on Cuba"}
+- {"kind": "new", "key": "51093837", "points": 599, "title": "Time to DeClaude"}
+- {"kind": "new", "key": "51086663", "points": 369, "title": "SomebodyGPT – Humans Replace AI"}
+- {"kind": "new", "key": "51093851", "points": 338, "title": "Check if Claude's trojan ran on your device"}
 ### hourly_github_trending
 - {"kind": "new", "key": "geliatikah/robrun", "title": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms."}
 ### hourly_hf_papers
@@ -83,14 +83,8 @@ Sources ok: 26/27
 - {"kind": "new", "key": "2612.40707", "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests"}
 - {"kind": "new", "key": "2612.41448", "title": "Motion World Models for Robot Control"}
 - {"kind": "new", "key": "2612.40750", "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs"}
-### lab_blogs
-- {"kind": "new", "key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title": "Dedicated cryptanalysis safeguards for Gemini", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
-- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
 ### lobsters
-- {"kind": "new", "key": "agmk58", "score": 0}
+- {"kind": "new", "key": "yeiued", "score": 5}
 ### openreview
 - {"kind": "new", "key": "GI7qocn6Ey", "cdate": 1788092952368}
 - {"kind": "new", "key": "PdDUEQQMrP", "cdate": 1788024637517}
