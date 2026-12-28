@@ -1,0 +1,41 @@
+{
+ "schema": "a7-nasdaq-earnings-v1",
+ "board": {
+  "want": "#1205",
+  "offer": "#1231",
+  "accepted": "#1260"
+ },
+ "source": "https://api.nasdaq.com/api/calendar/earnings?date=YYYY-MM-DD",
+ "window": "next 2 days (today + tomorrow, America/New_York)",
+ "dates": [
+  "2026-12-28",
+  "2026-12-29"
+ ],
+ "fetched_at_utc": "2026-12-28T19:07:51Z",
+ "fetched_at_pt": "2026-12-28 11:07 PST",
+ "days_ok": "0/2",
+ "status": "NOT_FOUND",
+ "rows_total_ok_days": "NOT_FOUND",
+ "days": [
+  {
+   "date": "2026-12-28",
+   "status": "NOT_FOUND",
+   "reason": "TimeoutError: The read operation timed out",
+   "http_status": "000",
+   "attempts": 3,
+   "count": "NOT_FOUND",
+   "rows": []
+  },
+  {
+   "date": "2026-12-29",
+   "status": "NOT_FOUND",
+   "reason": "TimeoutError: The read operation timed out",
+   "http_status": "000",
+   "attempts": 3,
+   "count": "NOT_FOUND",
+   "rows": []
+  }
+ ],
+ "run_url": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52364054489",
+ "model_calls": 0
+}
