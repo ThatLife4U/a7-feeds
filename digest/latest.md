@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-28T06:54:00Z
+# a7-feeds digest 2026-12-28T16:09:26Z
 
 Sources ok: 26/27
 
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-27T17:30:03Z |
 | hf_trending | daily | ok | 90 | 90 | 8 | 2026-12-27T17:30:00Z |
 | hn | 6h | ok | 26 | 20 | 14 | 2026-12-28T06:53:59Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-28T05:51:11Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-28T05:51:11Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 11 | 2026-12-28T05:51:11Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-28T05:51:11Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-28T16:09:26Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-28T16:09:26Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2026-12-28T16:09:26Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-28T16:09:26Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-28T06:54:00Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-27T17:29:33Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-27T17:30:04Z |
@@ -64,13 +64,13 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51080089", "points": 152, "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'"}
 - {"kind": "new", "key": "51079731", "points": 151, "title": "Anthropic engineer argues Claude should have conditional lethal authority"}
 ### hourly_github_trending
-- {"kind": "new", "key": "LiteLoaderCC/LiteloaderCC", "title": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"}
+- {"kind": "new", "key": "geliatikah/robrun", "title": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms."}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.41334", "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale"}
-- {"kind": "new", "key": "2612.37753", "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation"}
-- {"kind": "new", "key": "2612.40423", "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts"}
-- {"kind": "new", "key": "2612.40471", "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction"}
-- {"kind": "new", "key": "2612.37610", "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent"}
+- {"kind": "new", "key": "2612.40950", "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos"}
+- {"kind": "new", "key": "2612.32646", "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences"}
+- {"kind": "new", "key": "2612.40707", "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests"}
+- {"kind": "new", "key": "2612.41448", "title": "Motion World Models for Robot Control"}
+- {"kind": "new", "key": "2612.40750", "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title": "Dedicated cryptanalysis safeguards for Gemini", "lab": "deepmind"}
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}

@@ -103,6 +103,17 @@
     ],
     "hf_papers": [
       {
+        "id": "2612.37610",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "url": "https://huggingface.co/papers/2612.37610",
+        "score": 5.5,
+        "terms": [
+          "agent_evals:benchmark",
+          "harness:harness"
+        ],
+        "upvotes": 30
+      },
+      {
         "id": "2612.39353",
         "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
         "url": "https://huggingface.co/papers/2612.39353",
@@ -124,35 +135,14 @@
         "upvotes": 34
       },
       {
-        "id": "2612.37610",
-        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-        "url": "https://huggingface.co/papers/2612.37610",
-        "score": 4.2,
-        "terms": [
-          "agent_evals:benchmark",
-          "harness:harness"
-        ],
-        "upvotes": 4
-      },
-      {
-        "id": "2612.31967",
-        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-        "url": "https://huggingface.co/papers/2612.31967",
-        "score": 3.5,
-        "terms": [
-          "self_improvement:self-evolv"
-        ],
-        "upvotes": 62
-      },
-      {
         "id": "2612.37753",
         "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
         "url": "https://huggingface.co/papers/2612.37753",
-        "score": 2.15,
+        "score": 2.3,
         "terms": [
           "harness:harness"
         ],
-        "upvotes": 3
+        "upvotes": 6
       },
       {
         "id": "2612.37946",
@@ -173,6 +163,14 @@
         "upvotes": 2
       },
       {
+        "id": "2612.27098",
+        "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+        "url": "https://huggingface.co/papers/2612.27098",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 11
+      },
+      {
         "id": "2612.30876",
         "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
         "url": "https://huggingface.co/papers/2612.30876",
@@ -189,12 +187,12 @@
         "upvotes": 9
       },
       {
-        "id": "2612.32047",
-        "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-        "url": "https://huggingface.co/papers/2612.32047",
+        "id": "2612.32646",
+        "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+        "url": "https://huggingface.co/papers/2612.32646",
         "score": 0.0,
         "terms": [],
-        "upvotes": 11
+        "upvotes": 3
       }
     ],
     "github_trending": [
@@ -202,42 +200,42 @@
         "id": "vunokfertoas/codex-jailbreak",
         "title": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
         "url": "https://github.com/vunokfertoas/codex-jailbreak",
-        "score": 5.963,
+        "score": 5.985,
         "terms": [
           "mcp_security:jailbreak"
         ],
-        "stars": 1622
+        "stars": 1921
       },
       {
         "id": "binkljinokef/dsh-purge",
-        "title": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules \u2014 refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a\u3002 \u76f8\u5173\uff1adsh purge, dsh purge \u7834\u7532, purge prom",
+        "title": "dsh-purge \u00b7 DeepSeek Harness \u7834\u7532 \u2014 \u63d0\u793a\u8bcd\u7ba1\u7406\u3001\u72b6\u6001\u8bca\u65ad\u3001\u4e00\u952e\u56de\u6eda\u7684 DSH \u63d2\u4ef6\uff1bdsh purge CLI \u68c0\u67e5\u5e76\u6e05\u9664\u516d\u7c7b\u63d0\u793a\u8bcd\u7b56\u7565\uff08refusal_preamble / disclaimer_tail / hedging_phrases / safety_boilerplate / moralizing_closer\uff09\uff0c\u652f\u6301 Windows / macOS / Linux\u3002dsh purge jailbreak for DeepSeek ",
         "url": "https://github.com/binkljinokef/dsh-purge",
-        "score": 5.902,
+        "score": 5.917,
         "terms": [
           "harness:harness",
           "mcp_security:jailbreak"
         ],
-        "stars": 1013
+        "stars": 1137
       },
       {
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 3.063,
+        "score": 3.08,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3496
+        "stars": 3993
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.157,
+        "score": 2.164,
         "terms": [
           "harness:harness"
         ],
-        "stars": 7195
+        "stars": 7602
       },
       {
         "id": "21ar/open-ui",
@@ -245,7 +243,7 @@
         "url": "https://github.com/21ar/open-ui",
         "score": 0.0,
         "terms": [],
-        "stars": 5610
+        "stars": 5901
       },
       {
         "id": "LiteLoaderCC/LiteloaderCC",
@@ -253,7 +251,7 @@
         "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
         "score": 0.0,
         "terms": [],
-        "stars": 1375
+        "stars": 2256
       },
       {
         "id": "Revealer-team/Terminus",
@@ -261,7 +259,7 @@
         "url": "https://github.com/Revealer-team/Terminus",
         "score": 0.0,
         "terms": [],
-        "stars": 994
+        "stars": 1050
       },
       {
         "id": "Symbolia-Assurance/hybrid-cls-v2",
@@ -269,15 +267,7 @@
         "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
         "score": 0.0,
         "terms": [],
-        "stars": 1097
-      },
-      {
-        "id": "ThornMinister31/Lossless-Scaling-Desktop",
-        "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-        "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1644
+        "stars": 1112
       },
       {
         "id": "User-fpj/-NSFW-AI-Image-Video-Generator",
@@ -285,7 +275,15 @@
         "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
         "score": 0.0,
         "terms": [],
-        "stars": 2615
+        "stars": 2613
+      },
+      {
+        "id": "adaptyteam/paywall-expert",
+        "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1252
       }
     ]
   },
@@ -296,7 +294,7 @@
   },
   "n_nonzero": {
     "arxiv": 7,
-    "hf_papers": 6,
+    "hf_papers": 5,
     "github_trending": 4
   }
 }

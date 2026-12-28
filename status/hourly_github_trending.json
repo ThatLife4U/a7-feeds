@@ -10,16 +10,16 @@
  "changes": [
   {
    "kind": "new",
-   "key": "LiteLoaderCC/LiteloaderCC",
-   "title": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
+   "key": "geliatikah/robrun",
+   "title": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms."
   }
  ],
  "extra": {
   "n_new": 1,
-  "rolling_72h": 45
+  "rolling_72h": 44
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-28T05:51:11Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52234733787"
+ "at_utc": "2026-12-28T16:09:26Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52333450604"
 }
