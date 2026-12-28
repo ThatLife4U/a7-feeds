@@ -6,52 +6,57 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 8,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "models|TelegramMessenger/TinyASR",
-   "pos": 14
+   "key": "models|oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+   "pos": 28
   },
   {
    "kind": "new",
-   "key": "models|nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "key": "models|facebook/sam3",
    "pos": 29
   },
   {
    "kind": "new",
-   "key": "datasets|codepawl/simready-glb",
-   "pos": 50
+   "key": "models|meta-llama/Meta-Llama-3-8B-Instruct",
+   "pos": 30
   },
   {
    "kind": "new",
-   "key": "datasets|stdlogits/bing-chat-sydney",
-   "pos": 53
+   "key": "datasets|BOB12311/Orpheus_Hearing",
+   "pos": 52
   },
   {
    "kind": "new",
-   "key": "datasets|openai/gsm8k",
-   "pos": 54
-  },
-  {
-   "kind": "new",
-   "key": "datasets|nvidia/simready-central-library",
-   "pos": 55
-  },
-  {
-   "kind": "new",
-   "key": "datasets|WaltonFuture/Riemann-8K-SFT",
+   "key": "datasets|josie-labs/JOSIE-Live-0-Duplex-180H",
    "pos": 56
   },
   {
    "kind": "new",
-   "key": "spaces|makes-sense/keyboard",
-   "pos": 90
+   "key": "datasets|atomscott/soccertrack-v2",
+   "pos": 59
+  },
+  {
+   "kind": "new",
+   "key": "datasets|commoncrawl/atlantic-cc-v1.0",
+   "pos": 60
+  },
+  {
+   "kind": "new",
+   "key": "spaces|Viggle/Qwen-Image-2.1-viggle-turbo",
+   "pos": 80
+  },
+  {
+   "kind": "new",
+   "key": "spaces|rafaelcaricio/portrait-acting-studio",
+   "pos": 85
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.1,
- "at_utc": "2026-12-27T17:30:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52145237982"
+ "secs": 0.4,
+ "at_utc": "2026-12-28T21:41:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52391403040"
 }

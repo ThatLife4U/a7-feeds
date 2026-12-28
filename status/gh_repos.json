@@ -10,100 +10,100 @@
  "changes": [
   {
    "kind": "release",
-   "key": "langchain-ai/langchain",
-   "from": "langchain-anthropic==1.9.3",
-   "to": "langchain-core==1.9.7"
-  },
-  {
-   "kind": "release",
    "key": "crewAIInc/crewAI",
-   "from": "1.15.54",
-   "to": "1.15.55"
+   "from": "1.15.55",
+   "to": "1.15.56"
   },
   {
    "kind": "release",
    "key": "ggml-org/llama.cpp",
-   "from": "b13721",
-   "to": "b13733"
+   "from": "b13733",
+   "to": "b13760"
   },
   {
    "kind": "release",
    "key": "openai/codex",
-   "from": "rust-v0.181.0-alpha.23",
-   "to": "rust-v0.181.0-alpha.30"
+   "from": "rust-v0.181.0-alpha.30",
+   "to": "rust-v0.181.0-alpha.34"
+  },
+  {
+   "kind": "release",
+   "key": "pydantic/pydantic-ai",
+   "from": "clai2-bleeding",
+   "to": "v2.85.0"
   },
   {
    "kind": "release",
    "key": "Significant-Gravitas/AutoGPT",
-   "from": "autogpt-platform-beta-v0.12.24",
-   "to": "autogpt-platform-beta-v0.12.26"
+   "from": "autogpt-platform-beta-v0.12.26",
+   "to": "autogpt-platform-beta-v0.12.27"
   },
   {
    "kind": "stars",
    "key": "sst/opencode",
-   "delta": 280,
-   "stars": 236833
-  },
-  {
-   "kind": "stars",
-   "key": "ggml-org/llama.cpp",
-   "delta": 165,
-   "stars": 140962
+   "delta": 412,
+   "stars": 237245
   },
   {
    "kind": "stars",
    "key": "NVIDIA/garak",
-   "delta": 142,
-   "stars": 13460
+   "delta": 161,
+   "stars": 13621
   },
   {
    "kind": "stars",
    "key": "openai/codex",
-   "delta": 138,
-   "stars": 140271
+   "delta": 160,
+   "stars": 140431
   },
   {
    "kind": "stars",
    "key": "anthropics/claude-code",
-   "delta": 123,
-   "stars": 160658
+   "delta": 154,
+   "stars": 160812
   },
   {
    "kind": "stars",
    "key": "ollama/ollama",
-   "delta": 102,
-   "stars": 191597
+   "delta": 146,
+   "stars": 191743
   },
   {
    "kind": "stars",
-   "key": "browser-use/browser-use",
-   "delta": 76,
-   "stars": 124490
+   "key": "ggml-org/llama.cpp",
+   "delta": 124,
+   "stars": 141086
   },
   {
    "kind": "stars",
    "key": "All-Hands-AI/OpenHands",
-   "delta": 69,
-   "stars": 96490
+   "delta": 116,
+   "stars": 96606
   },
   {
    "kind": "stars",
-   "key": "vllm-project/vllm",
-   "delta": 65,
-   "stars": 99702
+   "key": "browser-use/browser-use",
+   "delta": 96,
+   "stars": 124586
   },
   {
    "kind": "stars",
    "key": "BerriAI/litellm",
-   "delta": 45,
-   "stars": 66222
+   "delta": 83,
+   "stars": 66305
+  },
+  {
+   "kind": "stars",
+   "key": "vllm-project/vllm",
+   "delta": 76,
+   "stars": 99778
   }
  ],
  "extra": {
   "errors": []
  },
  "regressed": false,
- "secs": 26.5,
- "at_utc": "2026-12-27T17:30:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52145237982"
+ "secs": 41.5,
+ "at_utc": "2026-12-28T21:41:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52391403040"
 }

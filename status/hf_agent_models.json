@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 156,
- "prev_n": 159,
+ "n": 160,
+ "prev_n": 156,
  "error": null,
  "first_run": false,
  "n_changes": 41,
  "changes": [
   {
    "kind": "new",
-   "key": "mjo-at-huggingface/AgentCPM-Explore-IQ4_NL-GGUF",
-   "created": "2026-12-27T17:00:54.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianUCB_global_forced_k1-9860a4f881ab",
+   "created": "2026-12-28T21:38:28.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen25_15b-gaussianUCB_per_arm_refresh_k1-ccba3415af9c",
-   "created": "2026-12-27T16:59:04.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step325",
+   "created": "2026-12-28T21:30:24.000Z"
   },
   {
    "kind": "new",
-   "key": "DailyDarkWeb/agentic-defense-pack",
-   "created": "2026-12-27T16:41:49.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_win_10_v2_eval2_r2-e5543612ba9d",
+   "created": "2026-12-28T21:22:20.000Z"
   },
   {
    "kind": "new",
-   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-6bit",
-   "created": "2026-12-27T15:51:03.000Z"
+   "key": "Xylolabs/Agent-Venus-35BA3B-NVFP4",
+   "created": "2026-12-28T21:00:16.000Z"
   },
   {
    "kind": "new",
-   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-2.5bit",
-   "created": "2026-12-27T15:46:04.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_win_10_v2_consecutive_noise010_per_arm_-2f5a1f6d7492",
+   "created": "2026-12-28T20:59:35.000Z"
   },
   {
    "kind": "new",
-   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-3bit",
-   "created": "2026-12-27T15:38:14.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_global_forced_noise010-8d1147690e1f",
+   "created": "2026-12-28T20:38:26.000Z"
   },
   {
    "kind": "new",
-   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-4bit",
-   "created": "2026-12-27T15:28:37.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_beta6_train_ema02_win10_v2_eval2_r8-833b51292a44",
+   "created": "2026-12-28T20:37:49.000Z"
   },
   {
    "kind": "new",
-   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-5bit",
-   "created": "2026-12-27T14:45:12.000Z"
+   "key": "LeonidasTGBU/Temple-Medium-Agent-Venus-35BA3B-Complete",
+   "created": "2026-12-28T20:16:13.000Z"
   },
   {
    "kind": "new",
-   "key": "oreriano/agent-rsi-harnesses",
-   "created": "2026-12-27T14:44:25.000Z"
+   "key": "LeonidasTGBU/Temple-Medium-Agent-Venus-35BA3B-NVFP4",
+   "created": "2026-12-28T20:07:24.000Z"
   },
   {
    "kind": "new",
-   "key": "netprojects/Agent-Venus-35BA3B-LayerFit-MLX-8bit",
-   "created": "2026-12-27T14:36:43.000Z"
+   "key": "LeonidasTGBU/Temple-Medium-Agent-Venus-35BA3B-Neutrino",
+   "created": "2026-12-28T19:58:47.000Z"
   },
   {
    "kind": "new",
-   "key": "yaseralabbasi1/medical-assistant-agent-hub-model",
-   "created": "2026-12-27T13:47:01.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_beta6_train_delta_win10_v2_eval2_r8-5822a142969d",
+   "created": "2026-12-28T19:58:37.000Z"
   },
   {
    "kind": "new",
-   "key": "yyrgzn/Agent-Venus-35BA3B-LiberShift-MXFP8-Basalt",
-   "created": "2026-12-27T13:36:47.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_win_10_v2_consecutive_noise013-076cb016f8db",
+   "created": "2026-12-28T19:58:37.000Z"
   },
   {
    "kind": "new",
-   "key": "moonSea/qwen3-4b-rar-agentic-contrast7-medicine",
-   "created": "2026-12-27T13:27:40.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_beta5_warm5_win10_v2_eval2_r2-953c6d463b22",
+   "created": "2026-12-28T19:58:37.000Z"
   },
   {
    "kind": "new",
-   "key": "moonSea/qwen3-4b-rar-agentic-contrast7-science",
-   "created": "2026-12-27T13:27:37.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step260",
+   "created": "2026-12-28T18:54:46.000Z"
   },
   {
    "kind": "new",
-   "key": "netprojects/Agent-Venus-35BA3B-GGUF",
-   "created": "2026-12-27T12:33:13.000Z"
+   "key": "johnlockejrr/Agent-Venus-35B-A3B-ht5-HGN",
+   "created": "2026-12-28T18:33:52.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.1,
- "at_utc": "2026-12-27T17:30:00Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52145237982"
+ "secs": 0.5,
+ "at_utc": "2026-12-28T21:41:40Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52391403040"
 }
