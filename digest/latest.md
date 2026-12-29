@@ -1,6 +1,6 @@
-# a7-feeds digest 2026-12-29T08:01:05Z
+# a7-feeds digest 2026-12-29T16:23:12Z
 
-Sources ok: 26/27
+Sources ok: 27/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-28T21:41:45Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-28T21:41:39Z |
 | hn | 6h | ok | 24 | 28 | 10 | 2026-12-29T07:21:19Z |
-| hourly_arxiv | hourly | error | NOT_FOUND | 40 | NOT_FOUND | 2026-12-29T08:01:05Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-29T08:01:05Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 9 | 2026-12-29T08:01:05Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-29T08:01:05Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-29T16:23:12Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-29T16:23:12Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 20 | 2026-12-29T16:23:12Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-29T16:23:12Z |
 | lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-29T07:21:20Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-28T21:40:57Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-28T21:41:46Z |
@@ -74,15 +74,22 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51096845", "points": 70, "title": "Inference Cooperative"}
 - {"kind": "new", "key": "51096430", "points": 68, "title": "American companies must protect 'open-weight' AI from regulatory capture"}
 - {"kind": "new", "key": "51099528", "points": 65, "title": "AI Is Making Everything Sound the Same"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.45391v1", "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents"}
+- {"kind": "new", "key": "2612.45387v1", "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"}
+- {"kind": "new", "key": "2612.45385v1", "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory"}
+- {"kind": "new", "key": "2612.45381v1", "title": "A Theory of Collective Communications"}
+- {"kind": "new", "key": "2612.45380v1", "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models"}
 ### hourly_github_trending
-- {"kind": "new", "key": "zhinea/tinydroid", "title": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the bro"}
-- {"kind": "new", "key": "justinterviewed/interview-questions", "title": "Real interview questions by company, with report counts and dates"}
+- {"kind": "new", "key": "andrew-babo/gflow4ai", "title": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi"}
+- {"kind": "new", "key": "NarYuki/Droidmony", "title": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"}
+- {"kind": "new", "key": "ApexAdmiralSwitch/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.44397", "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models"}
-- {"kind": "new", "key": "2612.41976", "title": "Real-Time Computer Use Agents with Asymmetric Self-Play"}
-- {"kind": "new", "key": "2612.44071", "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose"}
-- {"kind": "new", "key": "2612.42483", "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance"}
-- {"kind": "new", "key": "2612.27445", "title": "Improving Generalist Policies via Contrastive Flow at Test-Time"}
+- {"kind": "new", "key": "2612.37636", "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents"}
+- {"kind": "new", "key": "2612.44197", "title": "Contextual Person Search with Extended Identity"}
+- {"kind": "new", "key": "2612.41896", "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers"}
+- {"kind": "new", "key": "2612.44518", "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback"}
+- {"kind": "new", "key": "2612.44265", "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation"}
 ### lobsters
 - {"kind": "new", "key": "rpiohy", "score": 1}
 ### openreview

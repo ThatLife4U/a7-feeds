@@ -6,25 +6,30 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "zhinea/tinydroid",
-   "title": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the bro"
+   "key": "andrew-babo/gflow4ai",
+   "title": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi"
   },
   {
    "kind": "new",
-   "key": "justinterviewed/interview-questions",
-   "title": "Real interview questions by company, with report counts and dates"
+   "key": "NarYuki/Droidmony",
+   "title": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+  },
+  {
+   "kind": "new",
+   "key": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+   "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 48
+  "n_new": 3,
+  "rolling_72h": 51
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-29T08:01:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52477576995"
+ "at_utc": "2026-12-29T16:23:12Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52562871286"
 }

@@ -6,60 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 20,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.44397",
-   "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models"
+   "key": "2612.37636",
+   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents"
   },
   {
    "kind": "new",
-   "key": "2612.41976",
-   "title": "Real-Time Computer Use Agents with Asymmetric Self-Play"
+   "key": "2612.44197",
+   "title": "Contextual Person Search with Extended Identity"
   },
   {
    "kind": "new",
-   "key": "2612.44071",
-   "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose"
+   "key": "2612.41896",
+   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers"
   },
   {
    "kind": "new",
-   "key": "2612.42483",
-   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance"
+   "key": "2612.44518",
+   "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback"
   },
   {
    "kind": "new",
-   "key": "2612.27445",
-   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time"
+   "key": "2612.44265",
+   "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation"
   },
   {
    "kind": "new",
-   "key": "2612.38874",
-   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers"
+   "key": "2612.31986",
+   "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs"
   },
   {
    "kind": "new",
-   "key": "2612.42338",
-   "title": "Code2World2Action: Code-Guided World Action Models"
+   "key": "2612.45296",
+   "title": "OMNIVIA Technical Report"
   },
   {
    "kind": "new",
-   "key": "2612.41890",
-   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents"
+   "key": "2612.45136",
+   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference"
   },
   {
    "kind": "new",
-   "key": "2612.42213",
-   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views"
+   "key": "2612.45090",
+   "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines"
+  },
+  {
+   "kind": "new",
+   "key": "2612.44332",
+   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration"
   }
  ],
  "extra": {
-  "n_new": 9,
-  "rolling_72h": 80
+  "n_new": 20,
+  "rolling_72h": 100
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-29T08:01:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52477576995"
+ "at_utc": "2026-12-29T16:23:12Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52562871286"
 }
