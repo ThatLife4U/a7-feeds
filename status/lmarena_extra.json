@@ -2,12 +2,102 @@
  "source": "lmarena_extra",
  "cadence": "daily",
  "status": "ok",
- "n": 609,
+ "n": 613,
  "prev_n": 609,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 208,
+ "changes": [
+  {
+   "kind": "moved",
+   "key": "agent_capability|Claude Sonnet 5.5 (High)",
+   "from": 18,
+   "to": 22
+  },
+  {
+   "kind": "moved",
+   "key": "text_factuality|Claude Opus 5.6 (Medium)",
+   "from": 26,
+   "to": 30
+  },
+  {
+   "kind": "moved",
+   "key": "agent_task_outcome|Gemini 3.8 Flash (High)",
+   "from": 40,
+   "to": 37
+  },
+  {
+   "kind": "moved",
+   "key": "agent_capability|Muse Ember 1.0 (Max)",
+   "from": 41,
+   "to": 38
+  },
+  {
+   "kind": "moved",
+   "key": "text_factuality|Kimi K3.2 Flash (Max)",
+   "from": 35,
+   "to": 38
+  },
+  {
+   "kind": "moved",
+   "key": "agent_task_outcome|GLM-5.3 (Max)",
+   "from": 36,
+   "to": 39
+  },
+  {
+   "kind": "moved",
+   "key": "agent_capability|Grok 4.7 (xHigh)",
+   "from": 44,
+   "to": 41
+  },
+  {
+   "kind": "moved",
+   "key": "agent_capability|Claude Sonnet 5 (High)",
+   "from": 47,
+   "to": 42
+  },
+  {
+   "kind": "moved",
+   "key": "agent_capability|DeepSeek-V4.1-Flash-20261017 (Max)",
+   "from": 40,
+   "to": 43
+  },
+  {
+   "kind": "new",
+   "key": "document|Muse Glimmer 1.5 (xhigh)",
+   "rank": 43
+  },
+  {
+   "kind": "moved",
+   "key": "agent_tool_efficiency|MiMo-V2.6-Pro",
+   "from": 39,
+   "to": 45
+  },
+  {
+   "kind": "moved",
+   "key": "agent_task_outcome|Muse Spark 1.3 (Max)",
+   "from": 42,
+   "to": 45
+  },
+  {
+   "kind": "moved",
+   "key": "agent_capability|GLM-5.3 (Max)",
+   "from": 43,
+   "to": 47
+  },
+  {
+   "kind": "moved",
+   "key": "agent_task_outcome|Claude Sonnet 5 (High)",
+   "from": 54,
+   "to": 49
+  },
+  {
+   "kind": "moved",
+   "key": "agent_capability|Mistral 5 Nano (max)",
+   "from": 53,
+   "to": 50
+  }
+ ],
  "extra": {
   "top3": {
    "agent_capability": [
@@ -17,13 +107,13 @@
    ],
    "agent_tool_efficiency": [
     "Claude Fable 5.2 (Max)",
-    "Claude Sonnet 5.6 (Max)",
+    "Claude Sonnet 5.5 (Max)",
     "Claude Opus 5.5 (Max)"
    ],
    "agent_task_outcome": [
     "Claude Fable 5.2 (Max)",
     "GPT-6.3 Astra (Max)",
-    "Claude Opus 5.5 (Max)"
+    "Claude Opus 5.6 (High)"
    ],
    "document": [
     "GPT-6.3 Astra (Max)",
@@ -54,7 +144,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 1.4,
- "at_utc": "2026-12-28T21:41:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52391403040"
+ "secs": 2.0,
+ "at_utc": "2026-12-29T19:04:47Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52592167556"
 }

@@ -2,69 +2,76 @@
  "source": "cisa_kev",
  "cadence": "daily",
  "status": "ok",
- "n": 91,
- "prev_n": 88,
+ "n": 93,
+ "prev_n": 91,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "kev_added",
-   "key": "CVE-2026-152654",
-   "vendor": "SonicWall",
-   "product": "SMA1000 Appliances",
-   "added": "2026-12-28"
+   "key": "CVE-2026-161211",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "added": "2026-12-29"
   },
   {
    "kind": "kev_added",
-   "key": "CVE-2026-139968",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "added": "2026-12-28"
+   "key": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "added": "2026-12-29"
   },
   {
    "kind": "kev_added",
-   "key": "CVE-2026-155261",
-   "vendor": "Rocket Software",
-   "product": "Rocket Terminal Emulator",
-   "added": "2026-12-28"
+   "key": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "added": "2026-12-29"
+  },
+  {
+   "kind": "kev_added",
+   "key": "CVE-2026-149358",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "added": "2026-12-29"
   }
  ],
  "extra": {
-  "catalog_total": 1870,
-  "catalog_version": "2026.12.28",
-  "date_released": "2026-12-28T18:50:03.3861Z",
+  "catalog_total": 1874,
+  "catalog_version": "2026.12.29",
+  "date_released": "2026-12-29T17:48:43.0698Z",
   "window_days": 45,
   "latest": [
+   [
+    "CVE-2026-161211",
+    "Validator",
+    "2026-12-29"
+   ],
+   [
+    "CVE-2026-52728",
+    "pluginsGLPI",
+    "2026-12-29"
+   ],
+   [
+    "CVE-2020-15175",
+    "GLPI Project / Teclib",
+    "2026-12-29"
+   ],
+   [
+    "CVE-2026-149358",
+    "CAREL",
+    "2026-12-29"
+   ],
    [
     "CVE-2026-152654",
     "SonicWall",
     "2026-12-28"
-   ],
-   [
-    "CVE-2026-139968",
-    "Six Apart",
-    "2026-12-28"
-   ],
-   [
-    "CVE-2026-155261",
-    "Rocket Software",
-    "2026-12-28"
-   ],
-   [
-    "CVE-2026-156442",
-    "Quantum",
-    "2026-12-23"
-   ],
-   [
-    "CVE-2026-156441",
-    "Quantum",
-    "2026-12-23"
    ]
   ]
  },
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-28T21:41:46Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52391403040"
+ "secs": 0.3,
+ "at_utc": "2026-12-29T19:04:48Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52592167556"
 }

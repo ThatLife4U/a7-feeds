@@ -6,19 +6,25 @@
  "prev_n": 27,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "moved",
-   "key": "crewai",
-   "from": "1.15.55",
-   "to": "1.15.56"
+   "key": "langchain-core",
+   "from": "1.9.7",
+   "to": "1.9.8"
   },
   {
    "kind": "moved",
-   "key": "pydantic-ai",
-   "from": "2.84.0",
-   "to": "2.85.0"
+   "key": "fastmcp",
+   "from": "4.2.11",
+   "to": "4.2.12"
+  },
+  {
+   "kind": "moved",
+   "key": "trl",
+   "from": "1.20.0",
+   "to": "1.21.0"
   }
  ],
  "extra": {
@@ -26,6 +32,6 @@
  },
  "regressed": false,
  "secs": 2.0,
- "at_utc": "2026-12-28T21:41:42Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52391403040"
+ "at_utc": "2026-12-29T19:04:42Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52592167556"
 }

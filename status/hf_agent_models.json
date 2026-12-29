@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 160,
- "prev_n": 156,
+ "n": 158,
+ "prev_n": 160,
  "error": null,
  "first_run": false,
- "n_changes": 41,
+ "n_changes": 40,
  "changes": [
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianUCB_global_forced_k1-9860a4f881ab",
-   "created": "2026-12-28T21:38:28.000Z"
+   "key": "DataScience-UIBK/Reason2Vec-Agent-4B",
+   "created": "2026-12-29T18:19:48.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step325",
-   "created": "2026-12-28T21:30:24.000Z"
+   "key": "ilgduhdfkugzd/Agent-Venus-35BA3B-W4A16-AutoRound",
+   "created": "2026-12-29T17:45:15.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_win_10_v2_eval2_r2-e5543612ba9d",
-   "created": "2026-12-28T21:22:20.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step845",
+   "created": "2026-12-29T17:32:41.000Z"
   },
   {
    "kind": "new",
-   "key": "Xylolabs/Agent-Venus-35BA3B-NVFP4",
-   "created": "2026-12-28T21:00:16.000Z"
+   "key": "charlesnchr/Qwen3.5-4B-Agent-GGUF",
+   "created": "2026-12-29T15:23:42.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_win_10_v2_consecutive_noise010_per_arm_-2f5a1f6d7492",
-   "created": "2026-12-28T20:59:35.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step780",
+   "created": "2026-12-29T15:02:02.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_global_forced_noise010-8d1147690e1f",
-   "created": "2026-12-28T20:38:26.000Z"
+   "key": "kusuriya-labs/Agent-Venus-125BA6B-EXL3-INT8-3.05bpw",
+   "created": "2026-12-29T14:30:17.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_beta6_train_ema02_win10_v2_eval2_r8-833b51292a44",
-   "created": "2026-12-28T20:37:49.000Z"
+   "key": "BennettYeung/SRE-Agent-LoRA",
+   "created": "2026-12-29T13:40:02.000Z"
   },
   {
    "kind": "new",
-   "key": "LeonidasTGBU/Temple-Medium-Agent-Venus-35BA3B-Complete",
-   "created": "2026-12-28T20:16:13.000Z"
+   "key": "AMAImediacom/Qwen4-35BA3B-Agent-Venus-BF16-FP16-MLX-4bit",
+   "created": "2026-12-29T12:37:09.000Z"
   },
   {
    "kind": "new",
-   "key": "LeonidasTGBU/Temple-Medium-Agent-Venus-35BA3B-NVFP4",
-   "created": "2026-12-28T20:07:24.000Z"
+   "key": "mlx-community/Agent-Venus-35BA3B-OptiQ-4bit",
+   "created": "2026-12-29T12:31:33.000Z"
   },
   {
    "kind": "new",
-   "key": "LeonidasTGBU/Temple-Medium-Agent-Venus-35BA3B-Neutrino",
-   "created": "2026-12-28T19:58:47.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step715",
+   "created": "2026-12-29T12:26:25.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_beta6_train_delta_win10_v2_eval2_r8-5822a142969d",
-   "created": "2026-12-28T19:58:37.000Z"
+   "key": "AMAImediacom/Qwen4-35BA3B-Agent-Venus-BF16-MLX-fp16",
+   "created": "2026-12-29T11:48:52.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_win_10_v2_consecutive_noise013-076cb016f8db",
-   "created": "2026-12-28T19:58:37.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianUCB_global_early_refresh_min3_k2-f50fe0636f37",
+   "created": "2026-12-29T11:44:14.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_beta5_warm5_win10_v2_eval2_r2-953c6d463b22",
-   "created": "2026-12-28T19:58:37.000Z"
+   "key": "resto-demo-agent/resto-app",
+   "created": "2026-12-29T11:09:53.000Z"
   },
   {
    "kind": "new",
-   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step260",
-   "created": "2026-12-28T18:54:46.000Z"
+   "key": "fengdi/Agent-Venus-125BA6B-v2.hgn",
+   "created": "2026-12-29T10:42:42.000Z"
   },
   {
    "kind": "new",
-   "key": "johnlockejrr/Agent-Venus-35B-A3B-ht5-HGN",
-   "created": "2026-12-28T18:33:52.000Z"
+   "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step650",
+   "created": "2026-12-29T09:57:30.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.5,
- "at_utc": "2026-12-28T21:41:40Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52391403040"
+ "at_utc": "2026-12-29T19:04:40Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52592167556"
 }

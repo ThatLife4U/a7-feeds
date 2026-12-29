@@ -6,46 +6,125 @@
  "prev_n": 174,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 8,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.45391",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "published": "2026-12-28",
+   "terms": [
+    "recursive self-improvement",
+    "self-evolving",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.45343",
+   "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+   "published": "2026-12-28",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement",
+    "self-improving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.45062",
+   "title": "ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus",
+   "published": "2026-12-28",
+   "terms": [
+    "recursive self-improvement",
+    "self-improvement"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.44748",
+   "title": "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis",
+   "published": "2026-12-28",
+   "terms": [
+    "self-evolving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.44287",
+   "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
+   "published": "2026-12-28",
+   "terms": [
+    "self-evolving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.42872",
+   "title": "EVOTEST: Self-Evolving Agent for Test Suite Generation with Repository Context",
+   "published": "2026-12-26",
+   "terms": [
+    "self-evolving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.41673",
+   "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+   "published": "2026-12-25",
+   "terms": [
+    "self-improvement",
+    "self-improving"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.43961",
+   "title": "RESIST: Compiler-Assisted Crash-Consistency Enforcement for Self-Improving Storage Systems",
+   "published": "2026-12-24",
+   "terms": [
+    "self-improving"
+   ]
+  }
+ ],
  "extra": {
   "latest": [
    [
-    "2612.41292",
-    "2026-12-24",
-    "Beyond target-score optimization: safety-gated recursive self-improvement of cli"
+    "2612.45391",
+    "2026-12-28",
+    "Reelvolve: Recursively Self-Evolving Code-Video Agents"
    ],
    [
-    "2612.40227",
-    "2026-12-24",
-    "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution"
+    "2612.45343",
+    "2026-12-28",
+    "Constant Share: Compute-Optimal Recursive Self-Improvement"
    ],
    [
-    "2612.38463",
-    "2026-12-23",
-    "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries"
+    "2612.45062",
+    "2026-12-28",
+    "ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus"
    ],
    [
-    "2612.36417",
-    "2026-12-22",
-    "EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intellige"
+    "2612.44748",
+    "2026-12-28",
+    "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysi"
    ],
    [
-    "2612.36177",
-    "2026-12-22",
-    "Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self"
+    "2612.44287",
+    "2026-12-28",
+    "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents"
    ],
    [
-    "2612.36225",
-    "2026-12-22",
-    "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution"
+    "2612.42872",
+    "2026-12-26",
+    "EVOTEST: Self-Evolving Agent for Test Suite Generation with Repository Context"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 48.6,
- "at_utc": "2026-12-28T21:42:35Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52391403040"
+ "secs": 51.0,
+ "at_utc": "2026-12-29T19:05:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52592167556"
 }
