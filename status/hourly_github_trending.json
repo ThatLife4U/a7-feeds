@@ -6,45 +6,25 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 6,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "Lavenderbytreat/Lossless-Scaling-Desktop",
-   "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
+   "key": "zhinea/tinydroid",
+   "title": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the bro"
   },
   {
    "kind": "new",
-   "key": "zeeekh35k/deepseek-pojia",
-   "title": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"
-  },
-  {
-   "kind": "new",
-   "key": "AgentlyLabs/OpenFactory",
-   "title": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: "
-  },
-  {
-   "kind": "new",
-   "key": "devzeroo/PacketTriage",
-   "title": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, wo"
-  },
-  {
-   "kind": "new",
-   "key": "andrewtdiz/anime-pilot",
-   "title": "An anime character built from code in Clay Engine"
-  },
-  {
-   "kind": "new",
-   "key": "gwevans/skills",
-   "title": "Skills for coding agents"
+   "key": "justinterviewed/interview-questions",
+   "title": "Real interview questions by company, with report counts and dates"
   }
  ],
  "extra": {
-  "n_new": 6,
-  "rolling_72h": 47
+  "n_new": 2,
+  "rolling_72h": 48
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-29T00:54:44Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52420699655"
+ "at_utc": "2026-12-29T08:01:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52477576995"
 }

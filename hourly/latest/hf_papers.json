@@ -1,11 +1,83 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-28 16:54:39 PT",
-  "fetched_at_utc": "2026-12-29T00:54:39Z",
+  "fetched_at_pt": "2026-12-29 00:00:59 PT",
+  "fetched_at_utc": "2026-12-29T08:00:59Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
+    {
+      "id": "2612.44397",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "published_at": "2026-12-27T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "gbcfchc",
+      "url": "https://huggingface.co/papers/2612.44397"
+    },
+    {
+      "id": "2612.41976",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "published_at": "2026-12-24T19:00:00.000Z",
+      "upvotes": 4,
+      "submitted_by": "Rongjiehuang",
+      "url": "https://huggingface.co/papers/2612.41976"
+    },
+    {
+      "id": "2612.44071",
+      "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+      "published_at": "2026-12-27T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "ReaganWZY",
+      "url": "https://huggingface.co/papers/2612.44071"
+    },
+    {
+      "id": "2612.42483",
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "published_at": "2026-12-25T19:00:00.000Z",
+      "upvotes": 4,
+      "submitted_by": "Awesome-GraphRAG",
+      "url": "https://huggingface.co/papers/2612.42483"
+    },
+    {
+      "id": "2612.27445",
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "published_at": "2026-12-21T19:00:00.000Z",
+      "upvotes": 5,
+      "submitted_by": "Dwipz",
+      "url": "https://huggingface.co/papers/2612.27445"
+    },
+    {
+      "id": "2612.38874",
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "published_at": "2026-12-22T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "prabalg",
+      "url": "https://huggingface.co/papers/2612.38874"
+    },
+    {
+      "id": "2612.42338",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "published_at": "2026-12-24T19:00:00.000Z",
+      "upvotes": 2,
+      "submitted_by": "ruirui4",
+      "url": "https://huggingface.co/papers/2612.42338"
+    },
+    {
+      "id": "2612.41890",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "published_at": "2026-12-24T19:00:00.000Z",
+      "upvotes": 7,
+      "submitted_by": "DavidPigeon",
+      "url": "https://huggingface.co/papers/2612.41890"
+    },
+    {
+      "id": "2612.42213",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "published_at": "2026-12-24T19:00:00.000Z",
+      "upvotes": 14,
+      "submitted_by": "ewrfcas",
+      "url": "https://huggingface.co/papers/2612.42213"
+    },
     {
       "id": "2612.40160",
       "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
@@ -42,7 +114,7 @@
       "id": "2612.32646",
       "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
       "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 8,
       "submitted_by": "zzu819",
       "url": "https://huggingface.co/papers/2612.32646"
     },
@@ -66,7 +138,7 @@
       "id": "2612.40750",
       "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "RedRoman",
       "url": "https://huggingface.co/papers/2612.40750"
     },
@@ -74,7 +146,7 @@
       "id": "2612.37545",
       "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 11,
+      "upvotes": 15,
       "submitted_by": "aerdna",
       "url": "https://huggingface.co/papers/2612.37545"
     },
@@ -82,7 +154,7 @@
       "id": "2612.27098",
       "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 14,
+      "upvotes": 15,
       "submitted_by": "Skywalker0410",
       "url": "https://huggingface.co/papers/2612.27098"
     },
@@ -90,7 +162,7 @@
       "id": "2612.41334",
       "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 14,
+      "upvotes": 15,
       "submitted_by": "SatsukiVie",
       "url": "https://huggingface.co/papers/2612.41334"
     },
@@ -98,7 +170,7 @@
       "id": "2612.37753",
       "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 8,
       "submitted_by": "Guomh0707",
       "url": "https://huggingface.co/papers/2612.37753"
     },
@@ -130,7 +202,7 @@
       "id": "2612.41456",
       "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 84,
+      "upvotes": 91,
       "submitted_by": "Catalan258",
       "url": "https://huggingface.co/papers/2612.41456"
     },
@@ -138,7 +210,7 @@
       "id": "2612.34357",
       "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
       "published_at": "2026-12-20T19:00:00.000Z",
-      "upvotes": 53,
+      "upvotes": 56,
       "submitted_by": "espen123",
       "url": "https://huggingface.co/papers/2612.34357"
     },
@@ -154,7 +226,7 @@
       "id": "2612.39241",
       "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 15,
+      "upvotes": 16,
       "submitted_by": "debangshubanerjee",
       "url": "https://huggingface.co/papers/2612.39241"
     },
@@ -170,7 +242,7 @@
       "id": "2612.40074",
       "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 10,
+      "upvotes": 11,
       "submitted_by": "kkt94",
       "url": "https://huggingface.co/papers/2612.40074"
     },
@@ -202,7 +274,7 @@
       "id": "2612.41450",
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 192,
+      "upvotes": 194,
       "submitted_by": "AgPerry",
       "url": "https://huggingface.co/papers/2612.41450"
     },
@@ -282,7 +354,7 @@
       "id": "2612.39025",
       "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 14,
       "submitted_by": "zzzzzzzzzzhao",
       "url": "https://huggingface.co/papers/2612.39025"
     },
@@ -321,8 +393,8 @@
     {
       "id": "2612.41291",
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 240,
+      "published_at": "2026-12-26T19:00:00.000Z",
+      "upvotes": 243,
       "submitted_by": "xyh110sym",
       "url": "https://huggingface.co/papers/2612.41291"
     },
@@ -333,78 +405,6 @@
       "upvotes": 4,
       "submitted_by": "Boqian-Li",
       "url": "https://huggingface.co/papers/2612.40532"
-    },
-    {
-      "id": "2612.30876",
-      "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
-      "published_at": "2026-12-17T19:00:00.000Z",
-      "upvotes": 6,
-      "submitted_by": "lyhisme",
-      "url": "https://huggingface.co/papers/2612.30876"
-    },
-    {
-      "id": "2612.41368",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 34,
-      "submitted_by": "Kling-Keye-Official",
-      "url": "https://huggingface.co/papers/2612.41368"
-    },
-    {
-      "id": "2612.39173",
-      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-      "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 5,
-      "submitted_by": "Watay",
-      "url": "https://huggingface.co/papers/2612.39173"
-    },
-    {
-      "id": "2612.41332",
-      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-      "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 12,
-      "submitted_by": "YuchiWang",
-      "url": "https://huggingface.co/papers/2612.41332"
-    },
-    {
-      "id": "2612.40097",
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 13,
-      "submitted_by": "BanmaXM",
-      "url": "https://huggingface.co/papers/2612.40097"
-    },
-    {
-      "id": "2612.41441",
-      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
-      "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 15,
-      "submitted_by": "vveicao",
-      "url": "https://huggingface.co/papers/2612.41441"
-    },
-    {
-      "id": "2612.41454",
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 15,
-      "submitted_by": "weq121",
-      "url": "https://huggingface.co/papers/2612.41454"
-    },
-    {
-      "id": "2612.33738",
-      "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
-      "published_at": "2026-12-19T19:00:00.000Z",
-      "upvotes": 7,
-      "submitted_by": "yujieouo",
-      "url": "https://huggingface.co/papers/2612.33738"
-    },
-    {
-      "id": "2612.41443",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 36,
-      "submitted_by": "Enderfga",
-      "url": "https://huggingface.co/papers/2612.41443"
     }
   ],
   "error": null,

@@ -1,6 +1,6 @@
-# a7-feeds digest 2026-12-29T07:21:20Z
+# a7-feeds digest 2026-12-29T08:01:05Z
 
-Sources ok: 27/27
+Sources ok: 26/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-28T21:41:45Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-28T21:41:39Z |
 | hn | 6h | ok | 24 | 28 | 10 | 2026-12-29T07:21:19Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-29T00:54:44Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 6 | 2026-12-29T00:54:44Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 3 | 2026-12-29T00:54:44Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-29T00:54:44Z |
+| hourly_arxiv | hourly | error | NOT_FOUND | 40 | NOT_FOUND | 2026-12-29T08:01:05Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-29T08:01:05Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 9 | 2026-12-29T08:01:05Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-29T08:01:05Z |
 | lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-29T07:21:20Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-28T21:40:57Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-28T21:41:46Z |
@@ -75,15 +75,14 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51096430", "points": 68, "title": "American companies must protect 'open-weight' AI from regulatory capture"}
 - {"kind": "new", "key": "51099528", "points": 65, "title": "AI Is Making Everything Sound the Same"}
 ### hourly_github_trending
-- {"kind": "new", "key": "Lavenderbytreat/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
-- {"kind": "new", "key": "zeeekh35k/deepseek-pojia", "title": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"}
-- {"kind": "new", "key": "AgentlyLabs/OpenFactory", "title": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: "}
-- {"kind": "new", "key": "devzeroo/PacketTriage", "title": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, wo"}
-- {"kind": "new", "key": "andrewtdiz/anime-pilot", "title": "An anime character built from code in Clay Engine"}
+- {"kind": "new", "key": "zhinea/tinydroid", "title": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the bro"}
+- {"kind": "new", "key": "justinterviewed/interview-questions", "title": "Real interview questions by company, with report counts and dates"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.40160", "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS"}
-- {"kind": "new", "key": "2612.38166", "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"}
-- {"kind": "new", "key": "2612.27322", "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages"}
+- {"kind": "new", "key": "2612.44397", "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models"}
+- {"kind": "new", "key": "2612.41976", "title": "Real-Time Computer Use Agents with Asymmetric Self-Play"}
+- {"kind": "new", "key": "2612.44071", "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose"}
+- {"kind": "new", "key": "2612.42483", "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance"}
+- {"kind": "new", "key": "2612.27445", "title": "Improving Generalist Policies via Contrastive Flow at Test-Time"}
 ### lobsters
 - {"kind": "new", "key": "rpiohy", "score": 1}
 ### openreview

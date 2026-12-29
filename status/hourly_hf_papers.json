@@ -6,30 +6,60 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.40160",
-   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS"
+   "key": "2612.44397",
+   "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models"
   },
   {
    "kind": "new",
-   "key": "2612.38166",
-   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"
+   "key": "2612.41976",
+   "title": "Real-Time Computer Use Agents with Asymmetric Self-Play"
   },
   {
    "kind": "new",
-   "key": "2612.27322",
-   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages"
+   "key": "2612.44071",
+   "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose"
+  },
+  {
+   "kind": "new",
+   "key": "2612.42483",
+   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance"
+  },
+  {
+   "kind": "new",
+   "key": "2612.27445",
+   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time"
+  },
+  {
+   "kind": "new",
+   "key": "2612.38874",
+   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers"
+  },
+  {
+   "kind": "new",
+   "key": "2612.42338",
+   "title": "Code2World2Action: Code-Guided World Action Models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.41890",
+   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.42213",
+   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 71
+  "n_new": 9,
+  "rolling_72h": 80
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-29T00:54:44Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52420699655"
+ "at_utc": "2026-12-29T08:01:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52477576995"
 }
