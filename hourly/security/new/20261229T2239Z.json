@@ -1,0 +1,18 @@
+{
+  "as_of_utc": "2026-12-29T22:39:09Z",
+  "items": [
+    {
+      "source": "ghsa",
+      "kind": "watch",
+      "id": "GHSA-wgjf-2hg5-2533",
+      "cve": null,
+      "severity": "medium",
+      "packages": [
+        "n8n"
+      ],
+      "summary": "Duplicate Advisory: n8n has Webhook Forgery on Zendesk Trigger Node",
+      "published_at": "2026-07-08T15:32:01Z",
+      "url": "https://github.com/advisories/GHSA-wgjf-2hg5-2533"
+    }
+  ]
+}

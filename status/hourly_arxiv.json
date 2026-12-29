@@ -6,65 +6,14 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 40,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.45391v1",
-   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45387v1",
-   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45385v1",
-   "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45381v1",
-   "title": "A Theory of Collective Communications"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45380v1",
-   "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45376v1",
-   "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45373v1",
-   "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45368v1",
-   "title": "Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45365v1",
-   "title": "Accelerated Gauss-Newton Methods: Uniform Optimality with Inexact, Sketched and Stochastic Linearizations"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45361v1",
-   "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 40,
+  "n_new": 0,
   "rolling_72h": 80
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-29T16:23:12Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52562871286"
+ "at_utc": "2026-12-29T22:39:09Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52629228257"
 }

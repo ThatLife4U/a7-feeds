@@ -2,19 +2,25 @@
  "source": "hourly_security_watch",
  "cadence": "hourly",
  "status": "ok",
- "n": 0,
+ "n": 1,
  "prev_n": 0,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 1,
+ "changes": [
+  {
+   "kind": "advisory",
+   "key": "GHSA-wgjf-2hg5-2533",
+   "title": "Duplicate Advisory: n8n has Webhook Forgery on Zendesk Trigger Node"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 0,
+  "n_new": 1,
+  "rolling_72h": 1,
   "cold_start": false
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-29T16:23:12Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52562871286"
+ "at_utc": "2026-12-29T22:39:09Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52629228257"
 }

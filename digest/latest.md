@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-29T20:25:05Z
+# a7-feeds digest 2026-12-29T22:39:09Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-29T19:04:45Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-29T19:04:39Z |
 | hn | 6h | ok | 32 | 24 | 19 | 2026-12-29T20:07:05Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-29T16:23:12Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-29T16:23:12Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 20 | 2026-12-29T16:23:12Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-29T16:23:12Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-29T22:39:09Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-29T22:39:09Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 5 | 2026-12-29T22:39:09Z |
+| hourly_security_watch | hourly | ok | 1 | 0 | 1 | 2026-12-29T22:39:09Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-29T20:07:06Z |
 | lmarena | daily | ok | 427 | 426 | 219 | 2026-12-29T19:04:04Z |
 | lmarena_extra | daily | ok | 613 | 609 | 208 | 2026-12-29T19:04:47Z |
@@ -73,22 +73,17 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51101985", "points": 565, "title": "Anthropic removes Claude feature that silently scanned your devices"}
 - {"kind": "new", "key": "51107845", "points": 229, "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company"}
 - {"kind": "new", "key": "51101800", "points": 164, "title": "Anthropic has lost the plot"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.45391v1", "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents"}
-- {"kind": "new", "key": "2612.45387v1", "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation"}
-- {"kind": "new", "key": "2612.45385v1", "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory"}
-- {"kind": "new", "key": "2612.45381v1", "title": "A Theory of Collective Communications"}
-- {"kind": "new", "key": "2612.45380v1", "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models"}
 ### hourly_github_trending
-- {"kind": "new", "key": "andrew-babo/gflow4ai", "title": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi"}
-- {"kind": "new", "key": "NarYuki/Droidmony", "title": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"}
-- {"kind": "new", "key": "ApexAdmiralSwitch/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
+- {"kind": "new", "key": "constantterm/gln", "title": ""}
+- {"kind": "new", "key": "FogTsuchikage/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.37636", "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents"}
-- {"kind": "new", "key": "2612.44197", "title": "Contextual Person Search with Extended Identity"}
-- {"kind": "new", "key": "2612.41896", "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers"}
-- {"kind": "new", "key": "2612.44518", "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback"}
-- {"kind": "new", "key": "2612.44265", "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation"}
+- {"kind": "new", "key": "2612.45073", "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models"}
+- {"kind": "new", "key": "2612.21216", "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs"}
+- {"kind": "new", "key": "2612.31372", "title": "Social Robots and Loneliness: A Meta-Analysis"}
+- {"kind": "new", "key": "2612.42892", "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction"}
+- {"kind": "new", "key": "2612.42984", "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation"}
+### hourly_security_watch
+- {"kind": "advisory", "key": "GHSA-wgjf-2hg5-2533", "title": "Duplicate Advisory: n8n has Webhook Forgery on Zendesk Trigger Node"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title": "Dedicated cryptanalysis safeguards for Gemini", "lab": "deepmind"}
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
