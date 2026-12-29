@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-28T23:00:56Z
+# a7-feeds digest 2026-12-29T00:54:44Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-28T21:41:45Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-28T21:41:39Z |
 | hn | 6h | ok | 28 | 26 | 17 | 2026-12-28T22:38:48Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-28T16:09:26Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-28T16:09:26Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2026-12-28T16:09:26Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-28T16:09:26Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-29T00:54:44Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 6 | 2026-12-29T00:54:44Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 3 | 2026-12-29T00:54:44Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-29T00:54:44Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-28T22:38:49Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-28T21:40:57Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-28T21:41:46Z |
@@ -75,13 +75,15 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51086663", "points": 369, "title": "SomebodyGPT – Humans Replace AI"}
 - {"kind": "new", "key": "51093851", "points": 338, "title": "Check if Claude's trojan ran on your device"}
 ### hourly_github_trending
-- {"kind": "new", "key": "geliatikah/robrun", "title": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms."}
+- {"kind": "new", "key": "Lavenderbytreat/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
+- {"kind": "new", "key": "zeeekh35k/deepseek-pojia", "title": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"}
+- {"kind": "new", "key": "AgentlyLabs/OpenFactory", "title": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: "}
+- {"kind": "new", "key": "devzeroo/PacketTriage", "title": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, wo"}
+- {"kind": "new", "key": "andrewtdiz/anime-pilot", "title": "An anime character built from code in Clay Engine"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.40950", "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos"}
-- {"kind": "new", "key": "2612.32646", "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences"}
-- {"kind": "new", "key": "2612.40707", "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests"}
-- {"kind": "new", "key": "2612.41448", "title": "Motion World Models for Robot Control"}
-- {"kind": "new", "key": "2612.40750", "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs"}
+- {"kind": "new", "key": "2612.40160", "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS"}
+- {"kind": "new", "key": "2612.38166", "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"}
+- {"kind": "new", "key": "2612.27322", "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages"}
 ### lobsters
 - {"kind": "new", "key": "yeiued", "score": 5}
 ### openreview

@@ -6,50 +6,30 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 7,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.40950",
-   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos"
+   "key": "2612.40160",
+   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS"
   },
   {
    "kind": "new",
-   "key": "2612.32646",
-   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences"
+   "key": "2612.38166",
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"
   },
   {
    "kind": "new",
-   "key": "2612.40707",
-   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41448",
-   "title": "Motion World Models for Robot Control"
-  },
-  {
-   "kind": "new",
-   "key": "2612.40750",
-   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37545",
-   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training"
-  },
-  {
-   "kind": "new",
-   "key": "2612.27098",
-   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech"
+   "key": "2612.27322",
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages"
   }
  ],
  "extra": {
-  "n_new": 7,
-  "rolling_72h": 69
+  "n_new": 3,
+  "rolling_72h": 71
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-28T16:09:26Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52333450604"
+ "at_utc": "2026-12-29T00:54:44Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52420699655"
 }

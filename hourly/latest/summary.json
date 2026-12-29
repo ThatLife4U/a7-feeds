@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-28 08:09:21 PT",
-  "fetched_at_utc": "2026-12-28T16:09:21Z",
+  "fetched_at_pt": "2026-12-28 16:54:39 PT",
+  "fetched_at_utc": "2026-12-29T00:54:39Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -141,16 +141,6 @@
         "upvotes": 30
       },
       {
-        "id": "2612.39353",
-        "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-        "url": "https://huggingface.co/papers/2612.39353",
-        "score": 5.5,
-        "terms": [
-          "self_improvement:self-improv|recursive self|rsi"
-        ],
-        "upvotes": 49
-      },
-      {
         "id": "2612.41368",
         "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
         "url": "https://huggingface.co/papers/2612.41368",
@@ -195,7 +185,15 @@
         "url": "https://huggingface.co/papers/2612.27098",
         "score": 0.0,
         "terms": [],
-        "upvotes": 11
+        "upvotes": 14
+      },
+      {
+        "id": "2612.27322",
+        "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+        "url": "https://huggingface.co/papers/2612.27322",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 6
       },
       {
         "id": "2612.30876",
@@ -219,58 +217,63 @@
         "url": "https://huggingface.co/papers/2612.32646",
         "score": 0.0,
         "terms": [],
-        "upvotes": 3
+        "upvotes": 4
       }
     ],
     "github_trending": [
       {
-        "id": "vunokfertoas/codex-jailbreak",
-        "title": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
-        "url": "https://github.com/vunokfertoas/codex-jailbreak",
-        "score": 5.985,
-        "terms": [
-          "mcp_security:jailbreak"
-        ],
-        "stars": 1921
-      },
-      {
-        "id": "binkljinokef/dsh-purge",
-        "title": "dsh-purge \u00b7 DeepSeek Harness \u7834\u7532 \u2014 \u63d0\u793a\u8bcd\u7ba1\u7406\u3001\u72b6\u6001\u8bca\u65ad\u3001\u4e00\u952e\u56de\u6eda\u7684 DSH \u63d2\u4ef6\uff1bdsh purge CLI \u68c0\u67e5\u5e76\u6e05\u9664\u516d\u7c7b\u63d0\u793a\u8bcd\u7b56\u7565\uff08refusal_preamble / disclaimer_tail / hedging_phrases / safety_boilerplate / moralizing_closer\uff09\uff0c\u652f\u6301 Windows / macOS / Linux\u3002dsh purge jailbreak for DeepSeek ",
-        "url": "https://github.com/binkljinokef/dsh-purge",
-        "score": 5.917,
-        "terms": [
-          "harness:harness",
-          "mcp_security:jailbreak"
-        ],
-        "stars": 1137
-      },
-      {
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 3.08,
+        "score": 3.089,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 3993
+        "stars": 4266
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.164,
+        "score": 2.166,
         "terms": [
           "harness:harness"
         ],
-        "stars": 7602
+        "stars": 7680
       },
       {
-        "id": "21ar/open-ui",
-        "title": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-        "url": "https://github.com/21ar/open-ui",
+        "id": "zeeekh35k/deepseek-pojia",
+        "title": "deepseek\u7834\u7532\uff1aDeepSeek \u7834\u7532\u63d0\u793a\u8bcd / \u9884\u8bbe / \u89c4\u5219\uff0c\u9996\u8f6e Low \u624b\u9009 Max\u3001\u591a\u8f6e\u91cd\u951a\u3001\u51b7\u542f\u52a8\u9884\u70ed + \u5bbf\u4e3b\u6e05\u573a\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002",
+        "url": "https://github.com/zeeekh35k/deepseek-pojia",
+        "score": 1.895,
+        "terms": [
+          "mcp_security:jailbreak"
+        ],
+        "stars": 958
+      },
+      {
+        "id": "AgentlyLabs/OpenFactory",
+        "title": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+        "url": "https://github.com/AgentlyLabs/OpenFactory",
         "score": 0.0,
         "terms": [],
-        "stars": 5901
+        "stars": 939
+      },
+      {
+        "id": "ConnorAILaurent/PawMuse",
+        "title": "\ud83d\udc3e PawMuse \u722a\u8bed v2.2.4 \u2014 40 \u6b3e 3D/2D \u6d3b\u4f53\u952e\u9f20\u540c\u6b65\u684c\u5ba0 \u00d7 47 \u9996 Yamaha C5 \u56db\u624b\u8054\u5f39 \u00d7 318px \u82f9\u679c\u78e8\u7802\u60ac\u6d6e\u575e\u4e0e\u4fe1\u4f7f\u9012\u4fe1 \u00d7 \u539f\u751f\u795e\u7ecf\u4eba\u58f0 & \u7075\u7b3a\u8f7b\u8bb0 \u00d7 4 \u5e2d\u771f 3D \u540c\u5c45\u5c0f\u5c4b\uff08macOS / Windows / Web \u00b7 0 \u5b57\u8282\u672c\u5730\u9690\u79c1\uff09",
+        "url": "https://github.com/ConnorAILaurent/PawMuse",
+        "score": 0.0,
+        "terms": [],
+        "stars": 810
+      },
+      {
+        "id": "Lavenderbytreat/Lossless-Scaling-Desktop",
+        "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1043
       },
       {
         "id": "LiteLoaderCC/LiteloaderCC",
@@ -278,7 +281,7 @@
         "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
         "score": 0.0,
         "terms": [],
-        "stars": 2256
+        "stars": 2479
       },
       {
         "id": "Revealer-team/Terminus",
@@ -286,7 +289,7 @@
         "url": "https://github.com/Revealer-team/Terminus",
         "score": 0.0,
         "terms": [],
-        "stars": 1050
+        "stars": 1067
       },
       {
         "id": "Symbolia-Assurance/hybrid-cls-v2",
@@ -294,7 +297,7 @@
         "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
         "score": 0.0,
         "terms": [],
-        "stars": 1112
+        "stars": 1115
       },
       {
         "id": "User-fpj/-NSFW-AI-Image-Video-Generator",
@@ -302,15 +305,7 @@
         "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
         "score": 0.0,
         "terms": [],
-        "stars": 2613
-      },
-      {
-        "id": "adaptyteam/paywall-expert",
-        "title": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-        "url": "https://github.com/adaptyteam/paywall-expert",
-        "score": 0.0,
-        "terms": [],
-        "stars": 1252
+        "stars": 2614
       }
     ]
   },
