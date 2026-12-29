@@ -2,106 +2,76 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 28,
- "prev_n": 26,
+ "n": 24,
+ "prev_n": 28,
  "error": null,
  "first_run": false,
- "n_changes": 17,
+ "n_changes": 10,
  "changes": [
   {
    "kind": "new",
-   "key": "51086611",
-   "points": 1666,
-   "title": "Anthropic is stealing researchers' work and banning their accounts?"
+   "key": "51097445",
+   "points": 409,
+   "title": "Removing a fraud prevention test from Claude"
   },
   {
    "kind": "new",
-   "key": "51083354",
-   "points": 768,
-   "title": "US launches airstrikes on Cuba"
+   "key": "51098769",
+   "points": 243,
+   "title": "Every \"rogue AI\" incident was prompted to go rogue"
   },
   {
    "kind": "new",
-   "key": "51093837",
-   "points": 599,
-   "title": "Time to DeClaude"
+   "key": "51096845",
+   "points": 70,
+   "title": "Inference Cooperative"
   },
   {
    "kind": "new",
-   "key": "51086663",
-   "points": 369,
-   "title": "SomebodyGPT – Humans Replace AI"
+   "key": "51096430",
+   "points": 68,
+   "title": "American companies must protect 'open-weight' AI from regulatory capture"
   },
   {
    "kind": "new",
-   "key": "51093851",
-   "points": 338,
-   "title": "Check if Claude's trojan ran on your device"
+   "key": "51099528",
+   "points": 65,
+   "title": "AI Is Making Everything Sound the Same"
   },
   {
    "kind": "new",
-   "key": "51086720",
-   "points": 173,
-   "title": "FastAPI now supports MCP (powered by FastMCP)"
+   "key": "51094216",
+   "points": 35,
+   "title": "AI is becoming a second brain at the expense of your first one"
   },
   {
    "kind": "new",
-   "key": "51093131",
-   "points": 138,
-   "title": "The Mind of a DeepSeek Engineer"
+   "key": "51093486",
+   "points": 35,
+   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI"
   },
   {
    "kind": "new",
-   "key": "51091536",
-   "points": 132,
-   "title": "Mistral AI discloses breach, asks users to rotate credentials"
+   "key": "51094140",
+   "points": 23,
+   "title": "LLMs compel us to do more and more, faster and faster, less and less well"
   },
   {
    "kind": "new",
-   "key": "51089986",
-   "points": 61,
-   "title": "Doomerism is more exhausting than AI"
+   "key": "51099141",
+   "points": 19,
+   "title": "Anthropic under fire for hoovering up metadata on Claude users"
   },
   {
    "kind": "new",
-   "key": "51081568",
-   "points": 60,
-   "title": "Time for Anthropic to Build the Tower"
-  },
-  {
-   "kind": "new",
-   "key": "51093899",
-   "points": 57,
-   "title": "Fraude – Anthropic Wall of Shame"
-  },
-  {
-   "kind": "new",
-   "key": "51087197",
-   "points": 51,
-   "title": "AI will go down as the worst invention by humankind"
-  },
-  {
-   "kind": "new",
-   "key": "51092266",
-   "points": 38,
-   "title": "Claude Desktop ran hidden system checks on users' PCs"
-  },
-  {
-   "kind": "new",
-   "key": "51087862",
-   "points": 31,
-   "title": "US launches airstrikes on Cuba after threatening the island for months"
-  },
-  {
-   "kind": "new",
-   "key": "51082303",
+   "key": "51093831",
    "points": 17,
-   "title": "Ask HN: What does AI 2.0 look like?"
+   "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 1.1,
- "at_utc": "2026-12-28T22:38:48Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52400827787"
+ "secs": 0.5,
+ "at_utc": "2026-12-29T07:21:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52472003712"
 }

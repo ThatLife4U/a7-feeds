@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-29T00:54:44Z
+# a7-feeds digest 2026-12-29T07:21:20Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 21 | 2026-12-28T21:41:40Z |
 | hf_lab_models | daily | ok | 122 | 122 | 1 | 2026-12-28T21:41:45Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-28T21:41:39Z |
-| hn | 6h | ok | 28 | 26 | 17 | 2026-12-28T22:38:48Z |
+| hn | 6h | ok | 24 | 28 | 10 | 2026-12-29T07:21:19Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-29T00:54:44Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 6 | 2026-12-29T00:54:44Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 3 | 2026-12-29T00:54:44Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-29T00:54:44Z |
-| lab_blogs | 6h | ok | 60 | 75 | 0 | 2026-12-28T22:38:49Z |
+| lab_blogs | 6h | ok | 60 | 60 | 0 | 2026-12-29T07:21:20Z |
 | lmarena | daily | ok | 426 | 426 | 0 | 2026-12-28T21:40:57Z |
 | lmarena_extra | daily | ok | 609 | 609 | 0 | 2026-12-28T21:41:46Z |
-| lobsters | 6h | ok | 51 | 52 | 1 | 2026-12-28T22:38:48Z |
+| lobsters | 6h | ok | 51 | 51 | 1 | 2026-12-29T07:21:19Z |
 | npm | daily | ok | 14 | 14 | 0 | 2026-12-28T21:41:43Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
 | openrouter | daily | ok | 491 | 496 | 17 | 2026-12-28T21:40:56Z |
@@ -69,11 +69,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|BOB12311/Orpheus_Hearing", "pos": 52}
 - {"kind": "new", "key": "datasets|josie-labs/JOSIE-Live-0-Duplex-180H", "pos": 56}
 ### hn
-- {"kind": "new", "key": "51086611", "points": 1666, "title": "Anthropic is stealing researchers' work and banning their accounts?"}
-- {"kind": "new", "key": "51083354", "points": 768, "title": "US launches airstrikes on Cuba"}
-- {"kind": "new", "key": "51093837", "points": 599, "title": "Time to DeClaude"}
-- {"kind": "new", "key": "51086663", "points": 369, "title": "SomebodyGPT – Humans Replace AI"}
-- {"kind": "new", "key": "51093851", "points": 338, "title": "Check if Claude's trojan ran on your device"}
+- {"kind": "new", "key": "51097445", "points": 409, "title": "Removing a fraud prevention test from Claude"}
+- {"kind": "new", "key": "51098769", "points": 243, "title": "Every \"rogue AI\" incident was prompted to go rogue"}
+- {"kind": "new", "key": "51096845", "points": 70, "title": "Inference Cooperative"}
+- {"kind": "new", "key": "51096430", "points": 68, "title": "American companies must protect 'open-weight' AI from regulatory capture"}
+- {"kind": "new", "key": "51099528", "points": 65, "title": "AI Is Making Everything Sound the Same"}
 ### hourly_github_trending
 - {"kind": "new", "key": "Lavenderbytreat/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
 - {"kind": "new", "key": "zeeekh35k/deepseek-pojia", "title": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"}
@@ -85,7 +85,7 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.38166", "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills"}
 - {"kind": "new", "key": "2612.27322", "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages"}
 ### lobsters
-- {"kind": "new", "key": "yeiued", "score": 5}
+- {"kind": "new", "key": "rpiohy", "score": 1}
 ### openreview
 - {"kind": "new", "key": "JaRihIHbZm", "cdate": 1727480124961}
 - {"kind": "new", "key": "HK9OWSMgoq", "cdate": 1778306096417}

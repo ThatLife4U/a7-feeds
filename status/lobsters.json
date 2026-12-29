@@ -3,20 +3,20 @@
  "cadence": "6h",
  "status": "ok",
  "n": 51,
- "prev_n": 52,
+ "prev_n": 51,
  "error": null,
  "first_run": false,
  "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "yeiued",
-   "score": 5
+   "key": "rpiohy",
+   "score": 1
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.7,
- "at_utc": "2026-12-28T22:38:48Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52400827787"
+ "secs": 0.8,
+ "at_utc": "2026-12-29T07:21:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52472003712"
 }
