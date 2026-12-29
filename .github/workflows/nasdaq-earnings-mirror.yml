@@ -28,27 +28,81 @@ jobs:
         with:
           python-version: "3.12"
       - name: Selftest (offline fixtures)
-        run: python nasdaq/selftest_nasdaq.py
+        run: python nasdaq/selftest_nasdaq.py && python nasdaq/selftest_earnings_fallback.py
       - name: Fetch next 2 days
+        id: fetch
+        continue-on-error: true
         run: |
           python nasdaq/nasdaq_earnings.py --out out/nasdaq/nasdaq-latest.json \
             --run-url "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
       - name: Checkout data branch
+        if: steps.fetch.outcome == 'success'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash collect/data_branch.sh checkout
       - name: Stage
+        if: steps.fetch.outcome == 'success'
         run: |
           mkdir -p data/nasdaq/history
           cp out/nasdaq/nasdaq-latest.json data/nasdaq/nasdaq-latest.json
           cp out/nasdaq/nasdaq-latest.json "data/nasdaq/history/nasdaq-${GITHUB_RUN_ID}.json"
       - name: Push data branch
+        if: steps.fetch.outcome == 'success'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash collect/data_branch.sh push "nasdaq-earnings ${GITHUB_RUN_ID}"
+      - name: "Create failure diagnostic data"
+        id: diagnostic
+        if: always() && steps.fetch.outcome == 'failure'
+        run: |
+          mkdir -p out/nasdaq
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          try:
+              data = json.loads(Path("out/nasdaq/nasdaq-latest.json").read_text(encoding="utf-8"))
+          except Exception:
+              data = None
+          valid = isinstance(data, dict)
+          doc = {
+              "schema": "a7-nasdaq-diagnostic-v1",
+              "status": data.get("status", "NOT_FOUND") if valid else "NOT_FOUND",
+              "at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "run_url": "https://github.com/%s/actions/runs/%s" % (os.environ.get("GITHUB_REPOSITORY", ""), os.environ.get("GITHUB_RUN_ID", "")),
+              "rows_total_ok_days": data.get("rows_total_ok_days", "NOT_FOUND") if valid else "NOT_FOUND",
+              "calendar": data if valid else "NOT_FOUND",
+              "reason": "Earnings calendar fetch incomplete or publication failed",
+          }
+          Path("out/nasdaq/nasdaq-diagnostic.json").write_text(json.dumps(doc, indent=1) + chr(10), encoding="utf-8")
+          PY
+      - name: "Checkout data branch for diagnostics"
+        id: diag_checkout
+        if: steps.diagnostic.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          bash collect/data_branch.sh checkout
+      - name: "Publish failure diagnostics to data branch"
+        if: steps.diag_checkout.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p data/nasdaq/history
+          cp out/nasdaq/nasdaq-diagnostic.json data/nasdaq/nasdaq-diagnostic.json
+          cp out/nasdaq/nasdaq-diagnostic.json "data/nasdaq/history/diagnostic-$GITHUB_RUN_ID.json"
+          if [ -f out/nasdaq/nasdaq-latest.json ]; then
+            cp out/nasdaq/nasdaq-latest.json data/nasdaq/nasdaq-latest.json
+            cp out/nasdaq/nasdaq-latest.json "data/nasdaq/history/nasdaq-$GITHUB_RUN_ID.json"
+          fi
+          bash collect/data_branch.sh push "nasdaq-earnings diagnostics $GITHUB_RUN_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: nasdaq-latest
           path: out/nasdaq/
           retention-days: 14
+      - name: "Keep failed fetch marked as failed"
+        if: always() && steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::Earnings fetch failed; see diagnostic data"; exit 1
