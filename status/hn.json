@@ -2,76 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 24,
- "prev_n": 28,
+ "n": 32,
+ "prev_n": 24,
  "error": null,
  "first_run": false,
- "n_changes": 10,
+ "n_changes": 19,
  "changes": [
   {
    "kind": "new",
-   "key": "51097445",
-   "points": 409,
-   "title": "Removing a fraud prevention test from Claude"
+   "key": "51104148",
+   "points": 744,
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude"
   },
   {
    "kind": "new",
-   "key": "51098769",
-   "points": 243,
-   "title": "Every \"rogue AI\" incident was prompted to go rogue"
+   "key": "51102198",
+   "points": 619,
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
   },
   {
    "kind": "new",
-   "key": "51096845",
+   "key": "51101985",
+   "points": 565,
+   "title": "Anthropic removes Claude feature that silently scanned your devices"
+  },
+  {
+   "kind": "new",
+   "key": "51107845",
+   "points": 229,
+   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company"
+  },
+  {
+   "kind": "new",
+   "key": "51101800",
+   "points": 164,
+   "title": "Anthropic has lost the plot"
+  },
+  {
+   "kind": "new",
+   "key": "51104907",
+   "points": 153,
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude"
+  },
+  {
+   "kind": "new",
+   "key": "51106023",
+   "points": 152,
+   "title": "Building language models from scratch [video]"
+  },
+  {
+   "kind": "new",
+   "key": "51101734",
    "points": 70,
-   "title": "Inference Cooperative"
+   "title": "UK jobs being 'devoured' by AI"
   },
   {
    "kind": "new",
-   "key": "51096430",
+   "key": "51105698",
+   "points": 69,
+   "title": "Anthropic ignores training opt-out if your account is flagged for safety review"
+  },
+  {
+   "kind": "new",
+   "key": "51100230",
    "points": 68,
-   "title": "American companies must protect 'open-weight' AI from regulatory capture"
+   "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?"
   },
   {
    "kind": "new",
-   "key": "51099528",
-   "points": 65,
-   "title": "AI Is Making Everything Sound the Same"
+   "key": "51104172",
+   "points": 51,
+   "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?"
   },
   {
    "kind": "new",
-   "key": "51094216",
-   "points": 35,
-   "title": "AI is becoming a second brain at the expense of your first one"
+   "key": "51108219",
+   "points": 42,
+   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag"
   },
   {
    "kind": "new",
-   "key": "51093486",
-   "points": 35,
-   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI"
+   "key": "51108165",
+   "points": 32,
+   "title": "Ask HN: What is the end game of AI?"
   },
   {
    "kind": "new",
-   "key": "51094140",
-   "points": 23,
-   "title": "LLMs compel us to do more and more, faster and faster, less and less well"
+   "key": "51106096",
+   "points": 31,
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
   },
   {
    "kind": "new",
-   "key": "51099141",
-   "points": 19,
-   "title": "Anthropic under fire for hoovering up metadata on Claude users"
-  },
-  {
-   "kind": "new",
-   "key": "51093831",
-   "points": 17,
-   "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive"
+   "key": "51100913",
+   "points": 29,
+   "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.5,
- "at_utc": "2026-12-29T07:21:19Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52472003712"
+ "secs": 0.8,
+ "at_utc": "2026-12-29T20:07:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52603365941"
 }
