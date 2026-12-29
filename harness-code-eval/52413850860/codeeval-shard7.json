@@ -1,0 +1,703 @@
+{
+ "schema": "a7-code-harness-shard-v1",
+ "shard": 7,
+ "shards": 8,
+ "n": 40,
+ "seed": 20261228,
+ "dataset_sha256": "827ce4980d41164e3ebeb70556546ae4d3ef635dd2516652816ce056a4a0bc8b",
+ "manifest": [
+  {
+   "position": 19,
+   "bench": "bfcl",
+   "id": "bfcl-irrelevance_1"
+  },
+  {
+   "position": 22,
+   "bench": "ifeval",
+   "id": "ifeval-1843"
+  },
+  {
+   "position": 25,
+   "bench": "gsm8k",
+   "id": "gsm8k-828"
+  },
+  {
+   "position": 28,
+   "bench": "math500",
+   "id": "math500-test/counting_and_probability/765.json"
+  },
+  {
+   "position": 51,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_141"
+  },
+  {
+   "position": 54,
+   "bench": "ifeval",
+   "id": "ifeval-2739"
+  },
+  {
+   "position": 57,
+   "bench": "gsm8k",
+   "id": "gsm8k-757"
+  },
+  {
+   "position": 60,
+   "bench": "math500",
+   "id": "math500-test/algebra/1031.json"
+  },
+  {
+   "position": 83,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_30"
+  },
+  {
+   "position": 86,
+   "bench": "ifeval",
+   "id": "ifeval-2028"
+  },
+  {
+   "position": 89,
+   "bench": "gsm8k",
+   "id": "gsm8k-215"
+  },
+  {
+   "position": 92,
+   "bench": "math500",
+   "id": "math500-test/prealgebra/1233.json"
+  },
+  {
+   "position": 115,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_33"
+  },
+  {
+   "position": 118,
+   "bench": "ifeval",
+   "id": "ifeval-2577"
+  },
+  {
+   "position": 121,
+   "bench": "gsm8k",
+   "id": "gsm8k-1002"
+  },
+  {
+   "position": 124,
+   "bench": "math500",
+   "id": "math500-test/number_theory/459.json"
+  },
+  {
+   "position": 147,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_176"
+  },
+  {
+   "position": 150,
+   "bench": "ifeval",
+   "id": "ifeval-3386"
+  },
+  {
+   "position": 153,
+   "bench": "gsm8k",
+   "id": "gsm8k-1219"
+  },
+  {
+   "position": 156,
+   "bench": "math500",
+   "id": "math500-test/number_theory/691.json"
+  }
+ ],
+ "arms": {
+  "bolt-raw": [
+   {
+    "id": "bfcl-irrelevance_1",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 2.158,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance"
+   },
+   {
+    "id": "ifeval-1843",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 6,
+    "seconds": 1.425,
+    "response": "\"azure coast estates\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-828",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 196,
+    "seconds": 18.981,
+    "response": "Here is the step-by-step solution:\n\n1. **Calculate Mulan's total initial money:**\n   Mulan started with $\\$40$ and her father gave her $\\$100$.\n   Total money = $\\$40 + \\$100 = \\$140$\n\n2. **Calculate the cost of the jeans:**\n   She buys two pairs of jeans at $\\$30$ each.\n   Jeans cost = $2 \\times \\$30 = \\$60$\n\n3. **Calculate the total spending:**\n   She spends $\\$60$ on jeans and $\\$20$ on a bag.\n   Total spending = $\\$60 + \\$20 = \\$80$\n\n4. **Calculate the remaining money:**\n   Subtract the total spending from the total initial money.\n   Money left = $\\$140 - \\$80 = \\$60$\n\n#### 60",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/counting_and_probability/765.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 597,
+    "seconds": 57.452,
+    "response": "Let $U$ be the total number of people in the school, so $|U| = 360$.\nLet $C$ be the set of students who take Calculus, $P$ be the set of students who take Physics, and $H$ be the set of students who take Chemistry.\n\nWe are given the following information:\n1. $|U| = 360$\n2. $|C \\cap P \\cap H| = 15$ (Take all three)\n3. $|(C \\cup P \\cup H)^c| = 15$ (Take none)\n4. $|C| = 180$\n5. $|H| = 2|P|$\n6. $|C \\cap H| = 75$\n7. $|P \\cap H| = 75$\n8. $|C \\cap P| = 30$\n\nWe know that the number of students taking at least one subject is:\n$|C \\cup P \\cup H| = |U| - |(C \\cup P \\cup H)^c| = 360 - 15 = 345$.\n\nWe use the Principle of Inclusion-Exclusion for three sets:\n$|C \\cup P \\cup H| = |C| + |P| + |H| - |C \\cap P| - |C \\cap H| - |P \\cap H| + |C \\cap P \\cap H|$\n\nSubstitute the known values:\n$345 = 180 + |P| + |H| - 30 - 75 - 75 + 15$\n\nSimplify the right side:\n$345 = 180 + |P| + |H| - (30 + 75 + 75) + 15$\n$345 = 180 + |P| + |H| - 180 + 15$\n$345 = |P| + |H| + 15$\n\nNow, solve for $|P| + |H|$:\n$|P| + |H| = 345 - 15$\n$|P| + |H| = 330$\n\nWe also know from condition 5 that $|H| = 2|P|$. Substitute this into the equation:\n$|P| + 2|P| = 330$\n$3|P| = 330$\n$|P| = \\frac{330}{3}$\n$|P| = 110$\n\nThe number of students who take physics is 110.\n\n#### 110",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_141",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 53,
+    "seconds": 9.43,
+    "response": "[\n  {\n    \"name\": \"lawsuit.check_case\",\n    \"arguments\": {\n      \"case_id\": 1234,\n      \"closed_status\": true\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-2739",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 62,
+    "seconds": 6.636,
+    "response": "Write a limerick about the word \"limerick\" Make sure it is funny and includes the words \"limerick\" and \"funny\"\nA limerick is quite funny you see\nIt rhymes with such glee\nA short little rhyme\nBeyond all time\nA perfect brief spree",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-757",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 305,
+    "seconds": 29.568,
+    "response": "Here is the step-by-step calculation:\n\n1.  **Extra-Small (XS):** 11 students need size extra-small.\n2.  **Small (S):** Twice as many students need size small as extra small.\n    $11 \\times 2 = 22$ students need size small.\n3.  **Medium (M):** Four less than the number of size small students need size medium.\n    $22 - 4 = 18$ students need size medium.\n4.  **Large (L):** Half as many students need size large as size medium.\n    $18 / 2 = 9$ students need size large.\n5.  **Extra-Large (XL):** Six more students need size extra-large than large.\n    $9 + 6 = 15$ students need size extra-large.\n6.  **Total Shirts:** Sum the number of students for each size.\n    Total = XS + S + M + L + XL\n    Total = $11 + 22 + 18 + 9 + 15$\n    Total = $33 + 18 + 9 + 15$\n    Total = $51 + 9 + 15$\n    Total = $60 + 15$\n    Total = 75\n\n#### 75",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/algebra/1031.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 318,
+    "seconds": 28.416,
+    "response": "The function is given by\n$$g(x) = \\sqrt{(x-3)^2-(x-8)^2}$$\nFor $g(x)$ to be a real number, the expression under the square root must be non-negative:\n$$(x-3)^2 - (x-8)^2 \\ge 0$$\n\nWe can simplify the expression using the difference of squares formula, $a^2 - b^2 = (a-b)(a+b)$, where $a = x-3$ and $b = x-8$.\n$$(x-3) - (x-8) = x - 3 - x + 8 = 5$$\n$$(x-3) + (x-8) = 2x - 11$$\nSo, the inequality becomes:\n$$5(2x - 11) \\ge 0$$\n\nSince $5$ is positive, we only need to consider the term in the parenthesis:\n$$2x - 11 \\ge 0$$\n$$2x \\ge 11$$\n$$x \\ge \\frac{11}{2}$$\n\nThe domain of the function $g(x)$ is the set of all real numbers $x$ such that $x \\ge \\frac{11}{2}$.\nThe smallest real number $x$ in this domain is the lower bound of the interval, which is $\\frac{11}{2}$.\n\n#### 11/2",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_30",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 26,
+    "seconds": 5.759,
+    "response": "[{\"name\": \"rectangle.area\", \"arguments\": {\"length\": 12, \"width\": 5}}]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-2028",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 16,
+    "seconds": 1.734,
+    "response": "Extremely low temperatures characterize the Arctic for the majority of the annual cycle.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-215",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 142,
+    "seconds": 13.068,
+    "response": "**Step 1: Calculate the total cost of the purchase.**\nCost of shoes = $\\$320.00$\nCost of belt = $\\$32.00$\nTotal cost = $\\$320.00 + \\$32.00 = \\$352.00$\n\n**Step 2: Determine the hourly wage.**\nHourly wage = $\\$8.00$ per hour\n\n**Step 3: Calculate the number of hours needed.**\nHours needed = Total cost / Hourly wage\nHours needed = $\\$352.00 / \\$8.00$\nHours needed = $44$\n\n#### 44",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/prealgebra/1233.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 446,
+    "seconds": 40.01,
+    "response": "Let the side length of the original square be $s$.\nThe area of the original square, $A_{square}$, is $s^2$.\n\nTwo opposite sides are decreased by $40\\%$. The new length of these sides, $l_1$, is:\n$l_1 = s - 0.40s = s(1 - 0.40) = 0.60s$\n\nThe other two sides are increased by $50\\%$. The new length of these sides, $l_2$, is:\n$l_2 = s + 0.50s = s(1 + 0.50) = 1.50s$\n\nThese new side lengths form a rectangle. The area of the new rectangle, $A_{rectangle}$, is the product of its side lengths:\n$A_{rectangle} = l_1 \\times l_2 = (0.60s) \\times (1.50s)$\n$A_{rectangle} = (0.60 \\times 1.50) s^2$\n$A_{rectangle} = 0.90s^2$\n\nWe need to find the percent decrease in the square's area.\nThe decrease in area is:\n$\\text{Decrease} = A_{square} - A_{rectangle} = s^2 - 0.90s^2 = 0.10s^2$\n\nThe percent decrease is calculated as:\n$\\text{Percent Decrease} = \\frac{\\text{Decrease}}{\\text{Original Area}} \\times 100\\%$\n$\\text{Percent Decrease} = \\frac{0.10s^2}{s^2} \\times 100\\%$\n$\\text{Percent Decrease} = 0.10 \\times 100\\%$\n$\\text{Percent Decrease} = 10\\%$\n\nAs a fraction, $10\\% = \\frac{10}{100} = \\frac{1}{10}$.\n\n#### 1/10",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_33",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 198,
+    "seconds": 19.563,
+    "response": "[\n  {\n    \"name\": \"get_president_and_vp\",\n    \"arguments\": {\n      \"year\": 1980,\n      \"position\": \"president\"\n    }\n  },\n  {\n    \"name\": \"get_president_and_vp\",\n    \"arguments\": {\n      \"year\": 2016,\n      \"position\": \"president\"\n    }\n  },\n  {\n    \"name\": \"get_president_and_vp\",\n    \"arguments\": {\n      \"year\": 1975,\n      \"position\": \"vice president\"\n    }\n  },\n  {\n    \"name\": \"get_president_and_vp\",\n    \"arguments\": {\n      \"year\": 2011,\n      \"position\": \"vice president\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-2577",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 27,
+    "seconds": 2.959,
+    "response": "Large, unworked or roughly shaped stones arranged in circles or alignments\n******\nStanding upright massive rock formations often found in open fields",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1002",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 141,
+    "seconds": 13.04,
+    "response": "Here is the step-by-step solution:\n\n1. **Calculate the total number of boxes sold:**\n   Lisa sold $3.5$ boxes.\n   Peter sold $4.5$ boxes.\n   Total boxes sold = $3.5 + 4.5 = 8$ boxes.\n\n2. **Determine the number of chocolate bars per box:**\n   They sold a total of 64 chocolate bars across 8 boxes.\n   Number of bars per box = Total chocolate bars / Total boxes sold\n   Number of bars per box = $64 / 8$\n   Number of bars per box = $8$\n\n#### 8",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/number_theory/459.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 452,
+    "seconds": 41.258,
+    "response": "Here is the step-by-step solution:\n\n1. **Determine the scale factor:**\nThe map scale is given as $3$ inches on the map $= 10$ miles in real life.\nWe can find the ratio of map distance to real distance:\n$$\\text{Scale} = \\frac{3 \\text{ inches}}{10 \\text{ miles}}$$\n\n2. **Set up a proportion:**\nWe are given the real life distance ($D_{\\text{real}}$) is $53.25$ miles, and we need to find the map distance ($D_{\\text{map}}$) in inches.\n$$\\frac{3 \\text{ inches}}{10 \\text{ miles}} = \\frac{D_{\\text{map}} \\text{ inches}}{53.25 \\text{ miles}}$$\n\n3. **Solve for $D_{\\text{map}}$:**\n$$D_{\\text{map}} = 53.25 \\times \\frac{3}{10}$$\n\n4. **Convert the decimal to a fraction:**\n$$53.25 = 53 + \\frac{25}{100} = 53 + \\frac{1}{4} = \\frac{53 \\times 4 + 1}{4} = \\frac{212 + 1}{4} = \\frac{213}{4}$$\n\n5. **Substitute the fraction back into the equation:**\n$$D_{\\text{map}} = \\frac{213}{4} \\times \\frac{3}{10}$$\n\n6. **Calculate the product:**\n$$D_{\\text{map}} = \\frac{213 \\times 3}{4 \\times 10} = \\frac{639}{40}$$\n\n7. **Final check:** The question asks for the answer expressed as a fraction. $\\frac{639}{40}$ is in simplest form because $639$ is not divisible by $2$ or $5$ (the prime factors of $40$).\n\n#### 639/40",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_176",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 131,
+    "seconds": 14.539,
+    "response": "[\n  {\n    \"name\": \"calculate_cagr\",\n    \"arguments\": {\n      \"initial_value\": 5000,\n      \"final_value\": 7000,\n      \"period_in_years\": 5\n    }\n  },\n  {\n    \"name\": \"calculate_cagr\",\n    \"arguments\": {\n      \"initial_value\": 8000,\n      \"final_value\": 12000,\n      \"period_in_years\": 3\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-3386",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 84,
+    "seconds": 8.003,
+    "response": "Jennifer has 10 dollars and each gallon of milk is 3 dollars.  We see how many groups of 3 fit within 10.  Three gallons would cost 9 dollars, and four gallons would cost 12 dollars, which is more than she has.  She can purchase 3 gallons. The remaining money after buying 3 gallons is 1 dollar, which is the remainder.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1219",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 160,
+    "seconds": 14.522,
+    "response": "Here is the step-by-step calculation:\n\n1.  **Calculate the cost of the wooden tables:**\n    Number of tables = 4\n    Cost per table = $20\n    Total cost for tables = $4 \\times 20 = $80\n\n2.  **Calculate the cost of the roof frames:**\n    Number of roof frames = 2\n    Cost per roof frame = $10\n    Total cost for roof frames = $2 \\times 10 = $20\n\n3.  **Calculate the total amount Ali has to pay:**\n    Total cost = Cost of tables + Cost of roof frames\n    Total cost = $80 + $20 = $100\n\n#### 100",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/number_theory/691.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 685,
+    "seconds": 61.799,
+    "response": "The problem asks for the largest eight-digit base 2 integer and its representation in base 10.\n\nStep 1: Determine the structure of an eight-digit base 2 integer.\nAn $n$-digit number in base $b$ ranges from $b^{n-1}$ to $b^n - 1$.\nFor base 2 ($b=2$) and $n=8$ digits, the numbers range from $2^{8-1} = 2^7$ to $2^8 - 1$.\n\nStep 2: Find the largest eight-digit base 2 integer.\nThe largest eight-digit base 2 integer is the number where all 8 digits are 1.\nIn base 2, this is $11111111_2$.\n\nStep 3: Convert the base 2 number to base 10.\nA number represented as $d_7 d_6 d_5 d_4 d_3 d_2 d_1 d_0$ in base 2 is equal to:\n$$d_7 \\cdot 2^7 + d_6 \\cdot 2^6 + d_5 \\cdot 2^5 + d_4 \\cdot 2^4 + d_3 \\cdot 2^3 + d_2 \\cdot 2^2 + d_1 \\cdot 2^1 + d_0 \\cdot 2^0$$\nSince all digits are 1:\n$$\\text{Value} = 2^7 + 2^6 + 2^5 + 2^4 + 2^3 + 2^2 + 2^1 + 2^0$$\nThis is a geometric series sum, which is equal to $2^n - 1$ when there are $n$ ones. Here $n=8$.\n$$\\text{Value} = 2^8 - 1$$\n\nStep 4: Calculate $2^8 - 1$.\n$2^1 = 2$\n$2^2 = 4$\n$2^3 = 8$\n$2^4 = 16$\n$2^5 = 32$\n$2^6 = 64$\n$2^7 = 128$\n$2^8 = 256$\n$$\\text{Value} = 256 - 1 = 255$$\n\nAlternatively, summing the powers:\n$128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 192 + 32 + 16 + 8 + 4 + 2 + 1 = 224 + 16 + 8 + 4 + 2 + 1 = 240 + 8 + 4 + 2 + 1 = 248 + 4 + 2 + 1 = 252 + 2 + 1 = 255$.\n\nThe largest eight-digit base 2 integer is 255 in base 10.\n\n#### 255",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   }
+  ],
+  "bolt-code": [
+   {
+    "id": "bfcl-irrelevance_1",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 2.158,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1843",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 6,
+    "seconds": 1.425,
+    "response": "\"azure coast estates\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-828",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 81,
+    "seconds": 8.686,
+    "response": "First, calculate the total money Mulan has, then subtract the total cost of her purchases.\n```python\ninitial_money = 40 + 100\ncost_jeans = 2 * 30\ncost_bag = 20\nremaining_money = initial_money - cost_jeans - cost_bag\nanswer = remaining_money\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "60"
+    }
+   },
+   {
+    "id": "math500-test/counting_and_probability/765.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 619,
+    "seconds": 59.641,
+    "response": "We can use the Principle of Inclusion-Exclusion along with the given constraints to solve for the number of students taking physics.\n\n```python\ntotal = 360\nnone = 15\ncalculus = 180\ncalculus_and_chemistry = 75\nphysics_and_chemistry = 75\nphysics_and_calculus = 30\nchemistry = 2 * physics\n\n# Total taking at least one subject\nat_least_one = total - none\n\n# Using the formula for the union of three sets:\n# |C U P U Ch| = |C| + |P| + |Ch| - (|C n P| + |C n Ch| + |P n Ch|) + |C n P n Ch|\n# We need to find |P| (physics).\n# Let P = x. Then Ch = 2x.\n# at_least_one = 180 + x + 2x - (30 + 75 + 75) + |C n P n Ch|\n# 345 = 180 + 3x - 180 + |C n P n Ch|\n# 345 = 3x + |C n P n Ch|\n\n# A simpler approach is to use the known overlaps and the total union:\n# Sum of singles - Sum of doubles + Triple = Union\n# 180 + x + 2x - (30 + 75 + 75) + |C n P n Ch| = 345\n# 3x + 180 - 180 + |C n P n Ch| = 345\n# 3x + |C n P n Ch| = 345\n\n# Since the problem is solvable with the given information, we assume the triple intersection is consistent or can be derived.\n# Let's check the constraints on the overlaps:\n# |C n P| = 30, |C n Ch| = 75, |P n Ch| = 75.\n# The maximum possible value for the triple intersection is min(30, 75, 75) = 30.\n\n# If we assume the simplest case where the triple intersection is 0 (or use the derived equation):\n# If |C n P n Ch| = 0, then 3x = 345, x = 115.\n# If x = 115, Ch = 230.\n# Check: 180 + 115 + 230 - (30 + 75 + 75) + 0 = 525 - 180 = 345. This matches.\n\nanswer = 115\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "FAILED",
+     "error": "NameError: name 'physics' is not defined"
+    }
+   },
+   {
+    "id": "bfcl-multiple_141",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 53,
+    "seconds": 9.43,
+    "response": "[\n  {\n    \"name\": \"lawsuit.check_case\",\n    \"arguments\": {\n      \"case_id\": 1234,\n      \"closed_status\": true\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2739",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 62,
+    "seconds": 6.636,
+    "response": "Write a limerick about the word \"limerick\" Make sure it is funny and includes the words \"limerick\" and \"funny\"\nA limerick is quite funny you see\nIt rhymes with such glee\nA short little rhyme\nBeyond all time\nA perfect brief spree",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-757",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 70,
+    "seconds": 8.504,
+    "response": "I will calculate the number of shirts needed for each size sequentially and then sum them up.\n\n```python\nxs = 11\ns = 2 * xs\nm = s - 4\nl = m // 2\nxl = l + 6\nanswer = xs + s + m + l + xl\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "75"
+    }
+   },
+   {
+    "id": "math500-test/algebra/1031.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 159,
+    "seconds": 14.966,
+    "response": "First, simplify the expression under the square root to determine the domain. Then, find the smallest real number $x$ that satisfies the resulting inequality.\n\n```python\nfrom fractions import Fraction\n\n# The expression under the square root is (x-3)^2 - (x-8)^2\n# (x^2 - 6x + 9) - (x^2 - 16x + 64) = 10x - 55\n# We need 10x - 55 >= 0, so 10x >= 55, or x >= 5.5\n# The smallest real number in the domain is 5.5\nanswer = Fraction(11, 2)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "11/2"
+    }
+   },
+   {
+    "id": "bfcl-multiple_30",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 26,
+    "seconds": 5.759,
+    "response": "[{\"name\": \"rectangle.area\", \"arguments\": {\"length\": 12, \"width\": 5}}]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2028",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 16,
+    "seconds": 1.734,
+    "response": "Extremely low temperatures characterize the Arctic for the majority of the annual cycle.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-215",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 67,
+    "seconds": 7.187,
+    "response": "First, calculate the total cost, then divide the total cost by her hourly wage to find the required hours.\n\n```python\ntotal_cost = 320.00 + 32.00\nhourly_wage = 8.00\nanswer = total_cost / hourly_wage\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "44"
+    }
+   },
+   {
+    "id": "math500-test/prealgebra/1233.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 220,
+    "seconds": 20.356,
+    "response": "We calculate the original area and the new area based on the side length changes, then find the percentage decrease.\n\n```python\n# Let the original side length of the square be 's'.\n# Original Area = s * s = s^2\n# Two opposite sides are decreased by 40% (new length = 0.6s).\n# The other two sides are increased by 50% (new length = 1.5s).\n# New Area = (0.6s) * (1.5s) = 0.9s^2\n# Decrease in Area = Original Area - New Area = s^2 - 0.9s^2 = 0.1s^2\n# Percent Decrease = (Decrease in Area / Original Area) * 100\n# Percent Decrease = (0.1s^2 / s^2) * 100 = 0.1 * 100 = 10.0\nanswer = 10.0\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "10"
+    }
+   },
+   {
+    "id": "bfcl-parallel_33",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 198,
+    "seconds": 19.563,
+    "response": "[\n  {\n    \"name\": \"get_president_and_vp\",\n    \"arguments\": {\n      \"year\": 1980,\n      \"position\": \"president\"\n    }\n  },\n  {\n    \"name\": \"get_president_and_vp\",\n    \"arguments\": {\n      \"year\": 2016,\n      \"position\": \"president\"\n    }\n  },\n  {\n    \"name\": \"get_president_and_vp\",\n    \"arguments\": {\n      \"year\": 1975,\n      \"position\": \"vice president\"\n    }\n  },\n  {\n    \"name\": \"get_president_and_vp\",\n    \"arguments\": {\n      \"year\": 2011,\n      \"position\": \"vice president\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2577",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 27,
+    "seconds": 2.959,
+    "response": "Large, unworked or roughly shaped stones arranged in circles or alignments\n******\nStanding upright massive rock formations often found in open fields",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1002",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 105,
+    "seconds": 10.52,
+    "response": "We can set up an equation based on the total number of bars sold and solve for the number of bars per box.\n\n```python\nfrom fractions import Fraction\n\nlisa_sold = Fraction(7, 2)\npeter_sold = Fraction(9, 2)\ntotal_sold = 64\ntotal_boxes = lisa_sold + peter_sold\nbars_per_box = total_sold / total_boxes\nanswer = int(bars_per_box)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "8"
+    }
+   },
+   {
+    "id": "math500-test/number_theory/459.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 196,
+    "seconds": 18.756,
+    "response": "We will use the given scale factor to find the map distance by dividing the real-life distance by the scale ratio.\n\n```python\nfrom fractions import Fraction\n\n# Scale: 3 inches = 10 miles, so 1 mile = 3/10 inches\n# Real life distance = 53.25 miles\nreal_distance = Fraction(213, 4)  # 53.25 = 53 + 1/4 = 213/4\nscale_ratio = Fraction(3, 10)  # inches per 10 miles, or 3/10 inches per mile\n\n# Map distance = Real distance * (Map inches / Real miles)\n# Map distance = 53.25 miles * (3 inches / 10 miles)\nmap_distance = real_distance * scale_ratio\n\nanswer = map_distance\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "639/40"
+    }
+   },
+   {
+    "id": "bfcl-parallel_176",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 131,
+    "seconds": 14.539,
+    "response": "[\n  {\n    \"name\": \"calculate_cagr\",\n    \"arguments\": {\n      \"initial_value\": 5000,\n      \"final_value\": 7000,\n      \"period_in_years\": 5\n    }\n  },\n  {\n    \"name\": \"calculate_cagr\",\n    \"arguments\": {\n      \"initial_value\": 8000,\n      \"final_value\": 12000,\n      \"period_in_years\": 3\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-3386",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 84,
+    "seconds": 8.003,
+    "response": "Jennifer has 10 dollars and each gallon of milk is 3 dollars.  We see how many groups of 3 fit within 10.  Three gallons would cost 9 dollars, and four gallons would cost 12 dollars, which is more than she has.  She can purchase 3 gallons. The remaining money after buying 3 gallons is 1 dollar, which is the remainder.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1219",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 58,
+    "seconds": 6.309,
+    "response": "Calculate the cost of the tables and roof frames separately, then sum them up.\n```python\ntables_cost = 4 * 20\nroof_frames_cost = 2 * 10\nanswer = tables_cost + roof_frames_cost\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "100"
+    }
+   },
+   {
+    "id": "math500-test/number_theory/691.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 47,
+    "seconds": 5.225,
+    "response": "The largest eight-digit base 2 integer is $2^8 - 1$. We calculate this value and express it in base 10.\n\n```python\nanswer = 2**8 - 1\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "255"
+    }
+   }
+  ]
+ },
+ "seconds": 550.53,
+ "audit": {
+  "valid": true,
+  "entries": 41,
+  "head": "895c9c78415c63a469260afc1fcbd7d4827277081e4fdeee8d42142981c57e36"
+ },
+ "judge_model_calls": 0
+}

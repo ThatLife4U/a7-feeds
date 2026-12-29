@@ -1,0 +1,304 @@
+{
+ "schema": "a7-code-harness-v1",
+ "at_utc": "2026-12-29T00:29:26Z",
+ "run_url": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52413850860",
+ "n": 40,
+ "seed": 20261228,
+ "dataset_sha256": "827ce4980d41164e3ebeb70556546ae4d3ef635dd2516652816ce056a4a0bc8b",
+ "shards_received": 8,
+ "arms": {
+  "bolt-raw": {
+   "n_items": 160,
+   "math500": {
+    "accuracy": 0.55,
+    "n_scored": 40,
+    "n_not_found": 0
+   },
+   "gsm8k": {
+    "accuracy": 0.925,
+    "n_scored": 40,
+    "n_not_found": 0
+   },
+   "ifeval": {
+    "accuracy": 0.675,
+    "n_scored": 40,
+    "n_not_found": 0
+   },
+   "bfcl": {
+    "accuracy": 0.9,
+    "n_scored": 40,
+    "n_not_found": 0
+   },
+   "composite": 0.7625,
+   "composite_missing_benchmarks": [],
+   "n_not_found": 0,
+   "seconds": 6095.82,
+   "output_tokens": 46089,
+   "tokens_per_s": 7.561,
+   "retries": 0,
+   "verifier_triggers": 0,
+   "billed_minutes_est": 102,
+   "quality_per_runner_minute": 0.00748
+  },
+  "bolt-code": {
+   "n_items": 160,
+   "math500": {
+    "accuracy": 0.65,
+    "n_scored": 40,
+    "n_not_found": 0
+   },
+   "gsm8k": {
+    "accuracy": 0.925,
+    "n_scored": 40,
+    "n_not_found": 0
+   },
+   "ifeval": {
+    "accuracy": 0.675,
+    "n_scored": 40,
+    "n_not_found": 0
+   },
+   "bfcl": {
+    "accuracy": 0.9,
+    "n_scored": 40,
+    "n_not_found": 0
+   },
+   "composite": 0.7875,
+   "composite_missing_benchmarks": [],
+   "n_not_found": 0,
+   "seconds": 3851.72,
+   "output_tokens": 26835,
+   "tokens_per_s": 6.967,
+   "retries": 0,
+   "verifier_triggers": 0,
+   "billed_minutes_est": 65,
+   "quality_per_runner_minute": 0.01212
+  }
+ },
+ "paired_changes": {
+  "math500": {
+   "improved": 9,
+   "regressed": 5,
+   "unchanged": 26,
+   "NOT_FOUND": 0
+  },
+  "gsm8k": {
+   "improved": 1,
+   "regressed": 1,
+   "unchanged": 38,
+   "NOT_FOUND": 0
+  },
+  "ifeval": {
+   "improved": 0,
+   "regressed": 0,
+   "unchanged": 40,
+   "NOT_FOUND": 0
+  },
+  "bfcl": {
+   "improved": 0,
+   "regressed": 0,
+   "unchanged": 40,
+   "NOT_FOUND": 0
+  }
+ },
+ "bfcl_categories": {
+  "multiple": {
+   "bolt-raw": {
+    "accuracy": 1.0,
+    "n_scored": 16,
+    "n_not_found": 0
+   },
+   "bolt-code": {
+    "accuracy": 1.0,
+    "n_scored": 16,
+    "n_not_found": 0
+   }
+  },
+  "parallel": {
+   "bolt-raw": {
+    "accuracy": 0.875,
+    "n_scored": 16,
+    "n_not_found": 0
+   },
+   "bolt-code": {
+    "accuracy": 0.875,
+    "n_scored": 16,
+    "n_not_found": 0
+   }
+  },
+  "irrelevance": {
+   "bolt-raw": {
+    "accuracy": 0.75,
+    "n_scored": 8,
+    "n_not_found": 0
+   },
+   "bolt-code": {
+    "accuracy": 0.75,
+    "n_scored": 8,
+    "n_not_found": 0
+   }
+  }
+ },
+ "code_execution": {
+  "OK": 72,
+  "FAILED": 8
+ },
+ "comparison": {
+  "verdict": "HOLD",
+  "kept": false,
+  "per_benchmark": {
+   "math500": {
+    "schema": "a7-promotion-gate-v1",
+    "seed": 7,
+    "iterations": 2000,
+    "spread_multiplier": 2.0,
+    "candidate_not_found": 0,
+    "baseline_not_found": 0,
+    "n_candidate": 40,
+    "n_baseline": 40,
+    "candidate_mean": 0.65,
+    "baseline_mean": 0.55,
+    "gain": 0.1,
+    "bootstrap_spread": 0.11003,
+    "paired_bootstrap_spread": 0.092908,
+    "gate_threshold": 0.22006,
+    "gate_passed": false,
+    "earlier_pass_regression": {
+     "n": 22,
+     "baseline_pass_mean": 1.0,
+     "candidate_on_those_mean": 0.772727,
+     "drop": 0.227273,
+     "spread": 0.089542,
+     "threshold": 0.179085,
+     "regressed_beyond_gate": true
+    },
+    "verdict": "HOLD",
+    "reason": "gain 0.1000 does not exceed 2x spread 0.1100",
+    "candidate_not_found_items": 0,
+    "baseline_not_found_items": 0
+   },
+   "gsm8k": {
+    "schema": "a7-promotion-gate-v1",
+    "seed": 7,
+    "iterations": 2000,
+    "spread_multiplier": 2.0,
+    "candidate_not_found": 0,
+    "baseline_not_found": 0,
+    "n_candidate": 40,
+    "n_baseline": 40,
+    "candidate_mean": 0.925,
+    "baseline_mean": 0.925,
+    "gain": 0.0,
+    "bootstrap_spread": 0.057341,
+    "paired_bootstrap_spread": 0.03633,
+    "gate_threshold": 0.114683,
+    "gate_passed": false,
+    "earlier_pass_regression": {
+     "n": 37,
+     "baseline_pass_mean": 1.0,
+     "candidate_on_those_mean": 0.972973,
+     "drop": 0.027027,
+     "spread": 0.026295,
+     "threshold": 0.05259,
+     "regressed_beyond_gate": false
+    },
+    "verdict": "REJECT",
+    "reason": "no held-out gain over baseline",
+    "candidate_not_found_items": 0,
+    "baseline_not_found_items": 0
+   },
+   "ifeval": {
+    "schema": "a7-promotion-gate-v1",
+    "seed": 7,
+    "iterations": 2000,
+    "spread_multiplier": 2.0,
+    "candidate_not_found": 0,
+    "baseline_not_found": 0,
+    "n_candidate": 40,
+    "n_baseline": 40,
+    "candidate_mean": 0.675,
+    "baseline_mean": 0.675,
+    "gain": 0.0,
+    "bootstrap_spread": 0.105126,
+    "paired_bootstrap_spread": 0.0,
+    "gate_threshold": 0.210252,
+    "gate_passed": false,
+    "earlier_pass_regression": {
+     "n": 27,
+     "baseline_pass_mean": 1.0,
+     "candidate_on_those_mean": 1.0,
+     "drop": 0.0,
+     "spread": 0.0,
+     "threshold": 0.0,
+     "regressed_beyond_gate": false
+    },
+    "verdict": "REJECT",
+    "reason": "no held-out gain over baseline",
+    "candidate_not_found_items": 0,
+    "baseline_not_found_items": 0
+   },
+   "bfcl": {
+    "schema": "a7-promotion-gate-v1",
+    "seed": 7,
+    "iterations": 2000,
+    "spread_multiplier": 2.0,
+    "candidate_not_found": 0,
+    "baseline_not_found": 0,
+    "n_candidate": 40,
+    "n_baseline": 40,
+    "candidate_mean": 0.9,
+    "baseline_mean": 0.9,
+    "gain": 0.0,
+    "bootstrap_spread": 0.067049,
+    "paired_bootstrap_spread": 0.0,
+    "gate_threshold": 0.134098,
+    "gate_passed": false,
+    "earlier_pass_regression": {
+     "n": 36,
+     "baseline_pass_mean": 1.0,
+     "candidate_on_those_mean": 1.0,
+     "drop": 0.0,
+     "spread": 0.0,
+     "threshold": 0.0,
+     "regressed_beyond_gate": false
+    },
+    "verdict": "REJECT",
+    "reason": "no held-out gain over baseline",
+    "candidate_not_found_items": 0,
+    "baseline_not_found_items": 0
+   },
+   "pooled": {
+    "schema": "a7-promotion-gate-v1",
+    "seed": 7,
+    "iterations": 2000,
+    "spread_multiplier": 2.0,
+    "candidate_not_found": 0,
+    "baseline_not_found": 0,
+    "n_candidate": 160,
+    "n_baseline": 160,
+    "candidate_mean": 0.7875,
+    "baseline_mean": 0.7625,
+    "gain": 0.025,
+    "bootstrap_spread": 0.046577,
+    "paired_bootstrap_spread": 0.024507,
+    "gate_threshold": 0.093154,
+    "gate_passed": false,
+    "earlier_pass_regression": {
+     "n": 122,
+     "baseline_pass_mean": 1.0,
+     "candidate_on_those_mean": 0.95082,
+     "drop": 0.04918,
+     "spread": 0.020308,
+     "threshold": 0.040616,
+     "regressed_beyond_gate": true
+    },
+    "verdict": "HOLD",
+    "reason": "gain 0.0250 does not exceed 2x spread 0.0466",
+    "candidate_not_found_items": 0,
+    "baseline_not_found_items": 0
+   }
+  }
+ },
+ "completeness_problems": [],
+ "default_enabled": false,
+ "note": "Unchanged aggregate.compare and bakeoff.score.promotion_gate. IFEval and BFCL use the identical single raw response in both candidate and baseline; their tokens and seconds are included in both arm totals. This evaluation never enables a harness automatically. NOT_FOUND is never scored 0."
+}

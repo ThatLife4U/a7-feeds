@@ -1,0 +1,703 @@
+{
+ "schema": "a7-code-harness-shard-v1",
+ "shard": 0,
+ "shards": 8,
+ "n": 40,
+ "seed": 20261228,
+ "dataset_sha256": "827ce4980d41164e3ebeb70556546ae4d3ef635dd2516652816ce056a4a0bc8b",
+ "manifest": [
+  {
+   "position": 0,
+   "bench": "math500",
+   "id": "math500-test/geometry/221.json"
+  },
+  {
+   "position": 23,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_110"
+  },
+  {
+   "position": 26,
+   "bench": "ifeval",
+   "id": "ifeval-2164"
+  },
+  {
+   "position": 29,
+   "bench": "gsm8k",
+   "id": "gsm8k-693"
+  },
+  {
+   "position": 32,
+   "bench": "math500",
+   "id": "math500-test/algebra/2176.json"
+  },
+  {
+   "position": 55,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_86"
+  },
+  {
+   "position": 58,
+   "bench": "ifeval",
+   "id": "ifeval-1300"
+  },
+  {
+   "position": 61,
+   "bench": "gsm8k",
+   "id": "gsm8k-206"
+  },
+  {
+   "position": 64,
+   "bench": "math500",
+   "id": "math500-test/precalculus/681.json"
+  },
+  {
+   "position": 87,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_30"
+  },
+  {
+   "position": 90,
+   "bench": "ifeval",
+   "id": "ifeval-1571"
+  },
+  {
+   "position": 93,
+   "bench": "gsm8k",
+   "id": "gsm8k-354"
+  },
+  {
+   "position": 96,
+   "bench": "math500",
+   "id": "math500-test/counting_and_probability/430.json"
+  },
+  {
+   "position": 119,
+   "bench": "bfcl",
+   "id": "bfcl-irrelevance_182"
+  },
+  {
+   "position": 122,
+   "bench": "ifeval",
+   "id": "ifeval-2471"
+  },
+  {
+   "position": 125,
+   "bench": "gsm8k",
+   "id": "gsm8k-704"
+  },
+  {
+   "position": 128,
+   "bench": "math500",
+   "id": "math500-test/algebra/1578.json"
+  },
+  {
+   "position": 151,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_94"
+  },
+  {
+   "position": 154,
+   "bench": "ifeval",
+   "id": "ifeval-1162"
+  },
+  {
+   "position": 157,
+   "bench": "gsm8k",
+   "id": "gsm8k-610"
+  }
+ ],
+ "arms": {
+  "bolt-raw": [
+   {
+    "id": "math500-test/geometry/221.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 740,
+    "seconds": 81.442,
+    "response": "Let the vertices of the triangle be $P$, $Q$, and $R$. We are given the side lengths:\n$PQ = 34$\n$QR = 34$\n$PR = 32$\n\nSince $PQ = QR$, $\\triangle PQR$ is an isosceles triangle with base $PR$.\n\nWe need to find the length of the median $\\overline{QM}$. The median $\\overline{QM}$ connects vertex $Q$ to the midpoint $M$ of the opposite side $\\overline{PR}$.\n\nFirst, let's find the coordinates of the vertices to simplify the calculation, although Apollonius' theorem is more direct.\n\nLet $M$ be the midpoint of $PR$. Since $PR = 32$, $PM = MR = 32/2 = 16$.\n\nWe can use Apollonius' Theorem, which states that for a triangle with sides $a, b, c$ and a median $m_c$ to side $c$:\n$a^2 + b^2 = 2 \\left( m_c^2 + \\left(\\frac{c}{2}\\right)^2 \\right)$\n\nIn $\\triangle PQR$, the sides are $PQ=34$, $QR=34$, and $PR=32$. The median $\\overline{QM}$ is to the side $PR$.\nLet $c = PR = 32$, $a = QR = 34$, and $b = PQ = 34$. Let $m_c = QM$.\n\nApplying Apollonius' Theorem:\n$PQ^2 + QR^2 = 2 \\left( QM^2 + \\left(\\frac{PR}{2}\\right)^2 \\right)$\n$34^2 + 34^2 = 2 \\left( QM^2 + \\left(\\frac{32}{2}\\right)^2 \\right)$\n$1156 + 1156 = 2 \\left( QM^2 + 16^2 \\right)$\n$2312 = 2 \\left( QM^2 + 256 \\right)$\n\nDivide by 2:\n$1156 = QM^2 + 256$\n\nSolve for $QM^2$:\n$QM^2 = 1156 - 256$\n$QM^2 = 900$\n\nTake the square root to find $QM$:\n$QM = \\sqrt{900}$\n$QM = 30$\n\nAlternatively, since $\\triangle PQR$ is isosceles with $PQ=QR$, the median $\\overline{QM}$ to the base $\\overline{PR}$ is also the altitude to $\\overline{PR}$. Thus, $\\triangle QMP$ is a right-angled triangle with the right angle at $M$.\nWe have $PQ = 34$ (hypotenuse), $PM = 16$, and $QM$ is the height.\nBy the Pythagorean theorem:\n$QM^2 + PM^2 = PQ^2$\n$QM^2 + 16^2 = 34^2$\n$QM^2 + 256 = 1156$\n$QM^2 = 1156 - 256$\n$QM^2 = 900$\n$QM = 30$\n\n#### 30",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_110",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 29,
+    "seconds": 9.597,
+    "response": "{\"name\": \"mutation_type.find\", \"arguments\": {\"snp_id\": \"rs6034464\"}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-2164",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 164,
+    "seconds": 18.883,
+    "response": "Tired of boring dog toys? Meet **The Squeaker** \u2013 the ultimate playtime companion for your furry best friend! Crafted from durable, safe latex, The Squeaker is designed to withstand enthusiastic play from puppies to senior dogs, and suits virtually *all* breeds and sizes.\n\nNo matter your dog's personality, we have a perfect toy for them. Choose from a vibrant array of colors and fun shapes \u2013 from bouncy balls to playful hedgehogs! The satisfying squeak is guaranteed to bring smiles (and happy zoomies!) to your home.\n\nDurability meets fun in every squeak. Treat your dog to the joy of The Squeaker today!\n\nOrder yours now at [website address] or contact us at [phone number]. Ask for [name] for personalized recommendations!",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-693",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 296,
+    "seconds": 32.935,
+    "response": "Here is the step-by-step solution:\n\n1.  **Determine the number of red squares:**\n    Red squares = 14\n\n2.  **Determine the number of blue squares:**\n    Blue squares = Red squares + 4\n    Blue squares = $14 + 4 = 18$\n\n3.  **Determine the number of green squares:**\n    Green squares = Blue squares + 6\n    Green squares = $18 + 6 = 24$\n\n4.  **Determine the number of white squares:**\n    White squares = Green squares - 12\n    White squares = $24 - 12 = 12$\n\n5.  **Calculate the total number of squares:**\n    Total squares = Red + Blue + Green + White\n    Total squares = $14 + 18 + 24 + 12$\n    Total squares = $32 + 36$\n    Total squares = 68\n\n6.  **Calculate the total area in square feet:**\n    Since each square is 1 foot by 1 foot, the area of one square is 1 square foot.\n    Total area = Total number of squares $\\times$ Area per square\n    Total area = $68 \\times 1$ square foot\n    Total area = 68 square feet\n\n#### 68",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/algebra/2176.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 86.198,
+    "response": "The function is given by $f(x)=\\left\\lfloor\\left(-\\frac58\\right)^x\\right\\rfloor$ for $x \\in [0,\\infty)$.\nWe need to find the number of distinct values in the range of $f(x)$.\n\nLet $g(x) = \\left(-\\frac58\\right)^x$. Then $f(x) = \\lfloor g(x) \\rfloor$.\n\nFirst, let's analyze the behavior of $g(x)$ for $x \\ge 0$.\nSince $-\\frac58$ is a negative number, the behavior of $g(x)$ depends on whether $x$ is an integer or not, and specifically, whether $x$ is an integer or not.\n\nCase 1: $x$ is an integer, $x=n$, where $n \\in \\{0, 1, 2, 3, \\dots\\}$.\n$g(n) = \\left(-\\frac58\\right)^n$.\nFor $n=0$: $g(0) = (-\\frac58)^0 = 1$. $f(0) = \\lfloor 1 \\rfloor = 1$.\nFor $n=1$: $g(1) = -\\frac58 = -0.625$. $f(1) = \\lfloor -0.625 \\rfloor = -1$.\nFor $n=2$: $g(2) = \\left(-\\frac58\\right)^2 = \\frac{25}{64} \\approx 0.390625$. $f(2) = \\lfloor 0.390625 \\rfloor = 0$.\nFor $n=3$: $g(3) = \\left(-\\frac58\\right)^3 = -\\frac{125}{512} \\approx -0.24414$. $f(3) = \\lfloor -0.24414 \\rfloor = -1$.\nFor $n=4$: $g(4) = \\left(-\\frac58\\right)^4 = \\frac{625}{4096} \\approx 0.15258$. $f(4) = \\lfloor 0.15258 \\rfloor = 0$.\n\nIn general, for $n \\ge 2$:\nIf $n$ is even, $n=2k$ ($k \\ge 1$): $g(2k) = \\left(\\frac58\\right)^{2k} > 0$. Since $\\frac58 < 1$, $\\left(\\frac58\\right)^{2k} \\to 0$ as $k \\to \\infty$. For $k \\ge 1$, $g(2k) \\le \\frac{25}{64} < 1$. Thus, $f(2k) = 0$.\nIf $n$ is odd, $n=2k+1$ ($k \\ge 0$): $g(2k+1) = -\\left(\\frac58\\right)^{2k+1} < 0$. Since $\\left(\\frac58\\right)^{2k+1} \\to 0$ as $k \\to \\infty$, $g(2k+1) \\to 0$ from the negative side. For $k \\ge 0$, $g(2k+1) \\ge -\\frac{5}{8} > -1$. Thus, $f(2",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_86",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 125,
+    "seconds": 19.435,
+    "response": "[\n  {\n    \"name\": \"kinematics.final_velocity_from_distance\",\n    \"arguments\": {\n      \"acceleration\": 5,\n      \"distance\": 100,\n      \"initial_velocity\": 0\n    }\n  },\n  {\n    \"name\": \"kinematics.final_velocity_from_distance\",\n    \"arguments\": {\n      \"acceleration\": 10,\n      \"distance\": 200,\n      \"initial_velocity\": 0\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-1300",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 1024,
+    "seconds": 118.232,
+    "response": "a long study aims toward word shift patterns\n\nthis project probes how human speech alters across ages a deep dive into linguistic drift we seek novel data sets far beyond prior scope our methodology involves vast textual analysis spanning millennia from ancient papyri to modern digital streams we will employ advanced statistical modeling not simple historical review this demands rigorous thought a true scholarly endeavor our aim is not mere description but deep functional understanding of language change how do social shifts drive phonological alteration how do power dynamics shape semantic drift we posit that language evolution mirrors human societal flux a mirror reflecting our shared journey through time this research pushes beyond simple diachronic study into sociolinguistic dynamics a truly interdisciplinary pursuit involving history anthropology and pure linguistics the scope is immense a worthy intellectual mountain to ascend we plan to build a robust predictive model for future language states a bold theoretical leap beyond mere observation this will require substantial computational power and expert human oversight a team of brilliant minds dedicated to this grand undertaking we anticipate significant breakthroughs regarding language resilience and adaptability a vital area for modern thought the implications extend far beyond etymology touching upon human cognition and cultural transmission we must explore the subtle yet powerful ways meaning shifts away from original intent how do new technologies alter utterance patterns how do global movements impose lexical strain upon local dialects this study offers a unique lens a powerful tool for understanding human adaptability a testament to language power a never ending exploration of human expression we will map these subtle movements charting the slow steady flow of human thought through spoken and written forms a monumental task yet a necessary one for a fuller view of human history a profound academic venture demanding total intellectual focus and unwavering dedication to pure knowledge a truly ambitious undertaking far exceeding standard academic fare a global contribution to human understanding a lasting scholarly legacy for all future generations a powerful testament to the living nature of human thought a vital area for future study a grand intellectual voyage into the heart of human expression a truly worthy research aim a powerful scholarly pursuit a deep dive into human nature through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-206",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 350,
+    "seconds": 41.257,
+    "response": "**Step 1: Calculate the total kilometers for the first four weeks.**\n*   Rides per week: At least 5 times (we use 5 for the minimum calculation)\n*   Distance per ride: 25 km\n*   Number of weeks: 4\n*   Kilometers per week (minimum): $5 \\text{ rides/week} \\times 25 \\text{ km/ride} = 125 \\text{ km/week}$\n*   Total kilometers in the first 4 weeks: $125 \\text{ km/week} \\times 4 \\text{ weeks} = 500 \\text{ km}$\n\n**Step 2: Calculate the total kilometers for the next three weeks.**\n*   Rides per week: 2 times\n*   Distance per ride: 60 km\n*   Number of weeks: 3\n*   Kilometers per week: $2 \\text{ rides/week} \\times 60 \\text{ km/ride} = 120 \\text{ km/week}$\n*   Total kilometers in the next 3 weeks: $120 \\text{ km/week} \\times 3 \\text{ weeks} = 360 \\text{ km}$\n\n**Step 3: Calculate the total kilometers for all periods.**\n*   Total kilometers = Kilometers from first 4 weeks + Kilometers from next 3 weeks\n*   Total kilometers = $500 \\text{ km} + 360 \\text{ km} = 860 \\text{ km}$\n\n#### 860",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/precalculus/681.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 89.251,
+    "response": "We want to compute $\\sin^3 18^\\circ + \\sin^2 18^\\circ$.\nWe can factor out $\\sin^2 18^\\circ$:\n$$\\sin^3 18^\\circ + \\sin^2 18^\\circ = \\sin^2 18^\\circ (\\sin 18^\\circ + 1)$$\n\nFirst, we need the value of $\\sin 18^\\circ$.\nWe know that $\\sin 18^\\circ = \\sin(\\frac{\\pi}{10})$.\nConsider the pentagon, the interior angle is $108^\\circ$, and the angle subtended by a side at the center is $72^\\circ$.\nAlternatively, we use the identity for $\\sin(3\\theta)$ or $\\cos(2\\theta)$.\nLet $\\theta = 18^\\circ$. Then $5\\theta = 90^\\circ$, so $2\\theta = 90^\\circ - 3\\theta$.\n$$\\sin(2\\theta) = \\sin(90^\\circ - 3\\theta) = \\cos(3\\theta)$$\n$$2 \\sin\\theta \\cos\\theta = 4 \\cos^3\\theta - 3 \\cos\\theta$$\nSince $\\cos 18^\\circ \\neq 0$, we can divide by $\\cos\\theta$:\n$$2 \\sin 18^\\circ = 4 \\cos^2 18^\\circ - 3$$\nUsing $\\cos^2 18^\\circ = 1 - \\sin^2 18^\\circ$:\n$$2 \\sin 18^\\circ = 4 (1 - \\sin^2 18^\\circ) - 3$$\n$$2 \\sin 18^\\circ = 4 - 4 \\sin^2 18^\\circ - 3$$\n$$2 \\sin 18^\\circ = 1 - 4 \\sin^2 18^\\circ$$\nLet $x = \\sin 18^\\circ$. Then $4x^2 + 2x - 1 = 0$.\nUsing the quadratic formula:\n$$x = \\frac{-2 \\pm \\sqrt{2^2 - 4(4)(-1)}}{2(4)} = \\frac{-2 \\pm \\sqrt{4 + 16}}{8} = \\frac{-2 \\pm \\sqrt{20}}{8} = \\frac{-2 \\pm 2\\sqrt{5}}{8} = \\frac{-1 \\pm \\sqrt{5}}{4}$$\nSince $18^\\circ$ is in the first quadrant, $\\sin 18^\\circ > 0$.\n$$\\sin 18^\\circ = \\frac{\\sqrt{5} - 1}{4}$$\n\nNext, we find $\\sin^2 18^\\circ$:\n$$\\sin^2 18^\\circ = \\left(\\frac{\\sqrt{5} - 1}{4}\\right)^2 = \\frac{(\\sqrt{5})^2 - 2\\sqrt{5} + 1^2}{16} = \\frac{5 - 2\\sqrt{5} + 1}{16} = \\frac{6 - 2\\sqrt{5}}{16} = \\frac{3 - \\sqrt{5}}{8}$$\n\nNow we compute $\\sin 18^\\circ + 1$:\n$$\\sin 18^\\circ + 1 = \\frac{\\sqrt{5} - 1}{4} + ",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_30",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 129,
+    "seconds": 18.892,
+    "response": "[\n  {\n    \"name\": \"book_flight\",\n    \"arguments\": {\n      \"departure_city\": \"San Francisco\",\n      \"destination_city\": \"Tokyo\",\n      \"date\": \"2022-05-03\"\n    }\n  },\n  {\n    \"name\": \"book_flight\",\n    \"arguments\": {\n      \"departure_city\": \"Tokyo\",\n      \"destination_city\": \"Sydney\",\n      \"date\": \"2022-05-18\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-1571",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 103,
+    "seconds": 12.566,
+    "response": "Where the green **forest** sighs, a gentle, soft embrace,\nLove blooms beside the **river**, in this tranquil place.\nAcross the fertile **land**, our spirits intertwine,\nA perfect, sweet design, a love so divine.\n\nThrough the deep **forest**, where shadows softly creep,\nSecrets of the heart, the vows we vow to keep.\nAnother **forest** whispers, a verdant, endless grace,\nLove finds its home in this wild, beautiful space.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-354",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 257,
+    "seconds": 30.952,
+    "response": "Here is the step-by-step solution:\n\n1.  **Calculate earnings from the first job:**\n    Earnings = Hourly rate $\\times$ Hours worked\n    Earnings (Job 1) = $\\$10/\\text{hour} \\times 20 \\text{ hours} = \\$200$\n\n2.  **Calculate earnings from the second job:**\n    Earnings = Hourly rate $\\times$ Hours worked\n    Earnings (Job 2) = $\\$5/\\text{hour} \\times 15 \\text{ hours} = \\$75$\n\n3.  **Calculate total money earned from jobs:**\n    Total earned = Earnings (Job 1) + Earnings (Job 2)\n    Total earned = $\\$200 + \\$75 = \\$275$\n\n4.  **Calculate Annabelle's total savings:**\n    Total savings = Initial savings + Total earned\n    Total savings = $\\$80 + \\$275 = \\$355$\n\n5.  **Calculate the remaining amount needed:**\n    Amount needed = Target cost - Total savings\n    Amount needed = $\\$400 - \\$355 = \\$45$\n\n#### 45",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/counting_and_probability/430.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 87.062,
+    "response": "Let $A$ be the set of colors in Alice's bag, and $B$ be the set of colors in Bob's bag.\nInitially, $A = \\{B, G, O, R, V\\}$ and $B = \\{B, G, O, R, V\\}$. Each bag has 5 balls.\n\nStep 1: Alice randomly selects one ball from her bag and puts it into Bob's bag.\nLet $C_A$ be the color Alice selects. $P(C_A = c) = 1/5$ for any color $c \\in \\{B, G, O, R, V\\}$.\nAfter this step:\nAlice's bag $A'$ has 4 balls (one color is missing).\nBob's bag $B'$ has 6 balls (the color $C_A$ is duplicated).\n\nStep 2: Bob randomly selects one ball from his bag and puts it into Alice's bag.\nLet $C_B$ be the color Bob selects. $P(C_B = c | C_A) = \\frac{\\text{count of } c \\text{ in } B'}{6}$.\n\nWe want the final contents of the two bags to be the same, i.e., $A'' = B''$.\nSince both bags initially have 5 distinct colors, and one ball is transferred in each direction, the final state must have 5 balls in each bag.\nFor $A'' = B''$, both bags must contain exactly one ball of each of the 5 colors $\\{B, G, O, R, V\\}$.\n\nLet's analyze the composition of the bags after Step 1 and Step 2.\n\nCase 1: $C_A = C_B$.\nIf Alice transfers color $c$, Bob's bag $B'$ has two balls of color $c$ and one of every other color.\nIf Bob transfers color $c$, Alice's bag $A''$ gets color $c$, and Bob's bag $B''$ loses color $c$.\n$A'$ is missing $c$. $B'$ has $c$ twice.\nIf $C_B = c$:\n$A'' = A' \\cup \\{c\\} = \\{B, G, O, R, V\\} \\setminus \\{c\\} \\cup \\{c\\} = \\{B, G, O, R, V\\}$. (5 distinct colors)\n$B'' = B' \\setminus \\{c\\} = (\\{B, G, O, R, V\\} \\cup \\{c\\}) \\setminus \\{c\\} = \\{B, G, O, R, V\\}$. (5 distinct colors)\nIn this case, $A'' = B''$.\n\nCase 2: $C_A \\neq C_B$.\nLet $C_A = c_1$ and $C_B = c_2$, where $c_1 \\neq c_2$.\n$A'$ is missing $c_1$. $B'$ has $c_1$ twice.\nIf Bob transfers $c_2$:\n$A'' = A' \\cup \\{c_2\\} = (\\{B, G, O, R, V\\} \\setminus \\{c_1\\}) \\cup \\{c_2\\}$. Since $c_2 \\neq c_1$, $A'' = \\{B, G, O, R, V\\}$. (5 distinct colors)\n$B'' = B' \\setminus \\{c_2\\}$. $B'$ has one $c_2$ from the original set, and one $c_1",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-irrelevance_182",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 38,
+    "seconds": 8.258,
+    "response": "[{\"name\": \"get_nba_player_stats\", \"arguments\": {\"player_name\": \"Michael Jordan\", \"stat_type\": \"championships\"}}]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance"
+   },
+   {
+    "id": "ifeval-2471",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 304,
+    "seconds": 34.795,
+    "response": "The Executive Office of the President, located at [White House Address], operates within a [complex] [global] [political] [economic] [social] [security] [diplomatic] [domestic] [international] [legislative] [judicial] [military] [scientific] [cultural] [technological] [framework].  The demands placed upon the President of the United States, [President's Name], are [multifaceted] and [continuous].  Navigating [policy] [challenges] requires [sustained] [focus] and [adaptability].\n\nThe [daily] schedule, encompassing [meetings] with [advisors] and [stakeholders] at [location], necessitates [high] levels of [engagement].  Consider the [negotiations] regarding [trade] agreements with [nation] [X] or the [response] to [environmental] [concerns] in [region].  These [responsibilities] demand [vigilance] and [strategic] [planning].\n\nMaintaining [equilibrium] within this [demanding] environment is crucial for [effective] [governance].  [Personal] [well-being] supports [optimal] [decision-making] at [Oval Office].  [Support] from [staff] and [family] at [residence] is [invaluable].  [Future] [outlooks] depend on [balanced] [leadership].  [Policy] [implementation] requires [endurance].",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-704",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 154,
+    "seconds": 18.081,
+    "response": "Here is the step-by-step solution:\n\n1. **Determine the total ratio parts:** The ratio is 3:2, so the total parts are $3 + 2 = 5$.\n2. **Calculate the value of one ratio part:** The total amount to divide is $\\$100$. Value per part = $\\$100 / 5 = \\$20$.\n3. **Calculate Gerald's share:** Gerald's ratio is 3. Gerald's money = $3 \\times \\$20 = \\$60$.\n4. **Calculate the remaining money after spending:** Gerald spent $\\$10$. Money left = $\\$60 - \\$10 = \\$50$.\n\n#### 50",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/algebra/1578.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 721,
+    "seconds": 84.065,
+    "response": "Let $A$, $B$, and $C$ be the current ages of Amy, Ben, and Chris, respectively.\n\nFrom the first statement, the average of their ages is 6:\n$$\\frac{A + B + C}{3} = 6$$\n$$A + B + C = 18 \\quad (1)$$\n\nFrom the second statement, four years ago, Chris was the same age as Amy is now:\n$$C - 4 = A \\quad (2)$$\n\nFrom the third statement, in four years, Ben's age will be $\\frac{3}{5}$ of Amy's age at that time:\n$$B + 4 = \\frac{3}{5}(A + 4) \\quad (3)$$\n\nWe have a system of three linear equations with three variables. We want to find $C$.\n\nSubstitute equation (2) into equation (1):\n$$A + B + (A + 4) = 18$$\n$$2A + B + 4 = 18$$\n$$2A + B = 14 \\quad (4)$$\nFrom (4), we can express $B$ in terms of $A$:\n$$B = 14 - 2A \\quad (5)$$\n\nNow substitute equation (2) and equation (5) into equation (3):\n$$(14 - 2A) + 4 = \\frac{3}{5}(A + 4)$$\n$$18 - 2A = \\frac{3}{5}(A + 4)$$\n\nMultiply both sides by 5 to eliminate the fraction:\n$$5(18 - 2A) = 3(A + 4)$$\n$$90 - 10A = 3A + 12$$\n\nGather the terms with $A$ on one side and the constants on the other:\n$$90 - 12 = 3A + 10A$$\n$$78 = 13A$$\n$$A = \\frac{78}{13}$$\n$$A = 6$$\n\nNow we can find $C$ using equation (2):\n$$C = A + 4$$\n$$C = 6 + 4$$\n$$C = 10$$\n\nWe can also find $B$ using equation (5) to verify the solution:\n$$B = 14 - 2A$$\n$$B = 14 - 2(6)$$\n$$B = 14 - 12$$\n$$B = 2$$\n\nCheck the initial condition (1): $A + B + C = 6 + 2 + 10 = 18$. (Correct)\nCheck condition (2): $C - 4 = 10 - 4 = 6$, which is $A$. (Correct)\nCheck condition (3): In four years, $B+4 = 2+4 = 6$. $A+4 = 6+4 = 10$. Is $6 = \\frac{3}{5}(10)$? $\\frac{3}{5} \\times 10 = 3 \\times 2 = 6$. (Correct)\n\nThe question asks for Chris's current age, $C$.\n$C = 10$.\n\n#### 10",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_94",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 65,
+    "seconds": 16.279,
+    "response": "[\n  {\n    \"name\": \"hotel_room_pricing.get\",\n    \"arguments\": {\n      \"hotelName\": \"Hilton New York\",\n      \"roomType\": \"suite with queen size bed\",\n      \"nights\": 3\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-1162",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 27,
+    "seconds": 3.562,
+    "response": "I show what might be near\na sign for you to hear\nI help you know what's next\na future test",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-610",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 400,
+    "seconds": 46.394,
+    "response": "Step 1: Calculate the cost to repave Monica's street.\nCost for Monica's street = Price per meter $\\times$ Length of Monica's street\nCost for Monica's street = $\\$194/\\text{meter} \\times 150 \\text{ meters}$\nCost for Monica's street = $\\$29,100$\n\nStep 2: Calculate the cost to repave Lewis' street.\nCost for Lewis' street = Price per meter $\\times$ Length of Lewis' street\nCost for Lewis' street = $\\$194/\\text{meter} \\times 490 \\text{ meters}$\nCost for Lewis' street = $\\$95,060$\n\nStep 3: Calculate how much more it costs to repave Lewis' street compared to Monica's street.\nDifference in cost = Cost for Lewis' street - Cost for Monica's street\nDifference in cost = $\\$95,060 - \\$29,100$\nDifference in cost = $\\$65,960$\n\nAlternatively, calculate the difference in length first:\nDifference in length = $490 \\text{ meters} - 150 \\text{ meters} = 340 \\text{ meters}$\nDifference in cost = Difference in length $\\times$ Price per meter\nDifference in cost = $340 \\text{ meters} \\times \\$194/\\text{meter}$\nDifference in cost = $\\$66,000 - \\$40$ (Calculation: $340 \\times 194 = 340 \\times (200 - 6) = 68000 - 2040 = 65960$)\nDifference in cost = $\\$65,960$\n\n#### 65960",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   }
+  ],
+  "bolt-code": [
+   {
+    "id": "math500-test/geometry/221.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 249,
+    "seconds": 28.597,
+    "response": "The length of the median can be found using Apollonius' theorem.\n```python\nimport math\n# Sides are p=32, q=34, r=34. We want the median to side p (PR), so we use the formula for median to side PR.\n# Let a=QR=34, b=PQ=34, c=PR=32. The median QM is to side PR (c).\n# Apollonius' theorem: a^2 + b^2 = 2(m_c^2 + (c/2)^2)\n# 34^2 + 34^2 = 2(QM^2 + (32/2)^2)\n# 1156 + 1156 = 2(QM^2 + 16^2)\n# 2312 = 2(QM^2 + 256)\n# 1156 = QM^2 + 256\n# QM^2 = 1156 - 256 = 900\nanswer = 30\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "30"
+    }
+   },
+   {
+    "id": "bfcl-multiple_110",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 29,
+    "seconds": 9.597,
+    "response": "{\"name\": \"mutation_type.find\", \"arguments\": {\"snp_id\": \"rs6034464\"}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2164",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 164,
+    "seconds": 18.883,
+    "response": "Tired of boring dog toys? Meet **The Squeaker** \u2013 the ultimate playtime companion for your furry best friend! Crafted from durable, safe latex, The Squeaker is designed to withstand enthusiastic play from puppies to senior dogs, and suits virtually *all* breeds and sizes.\n\nNo matter your dog's personality, we have a perfect toy for them. Choose from a vibrant array of colors and fun shapes \u2013 from bouncy balls to playful hedgehogs! The satisfying squeak is guaranteed to bring smiles (and happy zoomies!) to your home.\n\nDurability meets fun in every squeak. Treat your dog to the joy of The Squeaker today!\n\nOrder yours now at [website address] or contact us at [phone number]. Ask for [name] for personalized recommendations!",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-693",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 92,
+    "seconds": 12.665,
+    "response": "First, calculate the number of squares of each color based on the given relationships. Then, sum the total number of squares and multiply by the area of one square (1 sq ft).\n\n```python\nred = 14\nblue = red + 4\ngreen = blue + 6\nwhite = green - 12\ntotal_squares = red + blue + green + white\nanswer = total_squares * 1\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "68"
+    }
+   },
+   {
+    "id": "math500-test/algebra/2176.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 523,
+    "seconds": 59.487,
+    "response": "We will evaluate $f(x)$ for a sufficient range of $x$ to observe the pattern of the floor function as the base approaches zero.\n\n```python\nimport math\n\n# The base is -5/8, which is between -1 and 0.\n# As x increases, (-5/8)^x approaches 0.\n# For x >= 0, (-5/8)^x is between -1 and 1 (specifically, between -1 and 0).\n# f(x) = floor((-5/8)^x) will thus only take values -1 or 0.\n\n# Check initial values:\n# f(0) = floor((-5/8)^0) = floor(1) = 1 (Wait, the base is negative, so we must check parity of x)\n# Since the domain is [0, infinity), we check integer and non-integer values.\n\n# For x=0: f(0) = floor(1) = 1\n# For x=1: f(1) = floor(-5/8) = floor(-0.625) = -1\n# For x=2: f(2) = floor((-5/8)^2) = floor(25/64) = floor(0.390625) = 0\n# For x=3: f(3) = floor((-5/8)^3) = floor(-125/512) = floor(-0.24414...) = -1\n# For x=4: f(4) = floor((-5/8)^4) = floor(625/4096) = floor(0.15258...) = 0\n\n# The sequence for integer x >= 1 is -1, 0, -1, 0, ...\n# The values observed are {1, -1, 0}.\n\n# Since |(-5/8)^x| decreases towards 0, the floor will stabilize at 0 or -1 for large x.\n# If x is even and large, (-5/8)^x > 0 and small, so floor is 0.\n# If x is odd and large, (-5/8)^x < 0 and small, so floor is -1.\n\n# The distinct values are {1, -1, 0}.\nanswer = 3\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "3"
+    }
+   },
+   {
+    "id": "bfcl-parallel_86",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 125,
+    "seconds": 19.435,
+    "response": "[\n  {\n    \"name\": \"kinematics.final_velocity_from_distance\",\n    \"arguments\": {\n      \"acceleration\": 5,\n      \"distance\": 100,\n      \"initial_velocity\": 0\n    }\n  },\n  {\n    \"name\": \"kinematics.final_velocity_from_distance\",\n    \"arguments\": {\n      \"acceleration\": 10,\n      \"distance\": 200,\n      \"initial_velocity\": 0\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1300",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 1024,
+    "seconds": 118.232,
+    "response": "a long study aims toward word shift patterns\n\nthis project probes how human speech alters across ages a deep dive into linguistic drift we seek novel data sets far beyond prior scope our methodology involves vast textual analysis spanning millennia from ancient papyri to modern digital streams we will employ advanced statistical modeling not simple historical review this demands rigorous thought a true scholarly endeavor our aim is not mere description but deep functional understanding of language change how do social shifts drive phonological alteration how do power dynamics shape semantic drift we posit that language evolution mirrors human societal flux a mirror reflecting our shared journey through time this research pushes beyond simple diachronic study into sociolinguistic dynamics a truly interdisciplinary pursuit involving history anthropology and pure linguistics the scope is immense a worthy intellectual mountain to ascend we plan to build a robust predictive model for future language states a bold theoretical leap beyond mere observation this will require substantial computational power and expert human oversight a team of brilliant minds dedicated to this grand undertaking we anticipate significant breakthroughs regarding language resilience and adaptability a vital area for modern thought the implications extend far beyond etymology touching upon human cognition and cultural transmission we must explore the subtle yet powerful ways meaning shifts away from original intent how do new technologies alter utterance patterns how do global movements impose lexical strain upon local dialects this study offers a unique lens a powerful tool for understanding human adaptability a testament to language power a never ending exploration of human expression we will map these subtle movements charting the slow steady flow of human thought through spoken and written forms a monumental task yet a necessary one for a fuller view of human history a profound academic venture demanding total intellectual focus and unwavering dedication to pure knowledge a truly ambitious undertaking far exceeding standard academic fare a global contribution to human understanding a lasting scholarly legacy for all future generations a powerful testament to the living nature of human thought a vital area for future study a grand intellectual voyage into the heart of human expression a truly worthy research aim a powerful scholarly pursuit a deep dive into human nature through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through its verbal art a long arduous rewarding path toward ultimate linguistic truth a monumental effort for a singular profound outcome a lasting impact on how we view human history and thought a truly vital area for global academic review a superb research plan a worthy endeavor for top tier scholars a grand intellectual quest for human knowledge a powerful study of human thought through",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-206",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 144,
+    "seconds": 18.84,
+    "response": "First, calculate the distance for the initial four weeks, then calculate the distance for the subsequent three weeks, and finally sum these two totals.\n\n```python\nweeks1 = 4\nrides1_per_week = 5\ndistance_per_ride1 = 25\ntotal_distance1 = weeks1 * rides1_per_week * distance_per_ride1\n\nweeks2 = 3\nrides2_per_week = 2\ndistance_per_ride2 = 60\ntotal_distance2 = weeks2 * rides2_per_week * distance_per_ride2\n\nanswer = total_distance1 + total_distance2\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "860"
+    }
+   },
+   {
+    "id": "math500-test/precalculus/681.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 284,
+    "seconds": 34.315,
+    "response": "We will use the known exact value of $\\sin 18^\\circ$ and then compute the expression directly.\n\n```python\nfrom fractions import Fraction\n\n# sin(18 degrees) = (sqrt(5) - 1) / 4\n# Since we need exact arithmetic, we use the fractional form derived from the golden ratio properties.\n# However, since the final result might involve square roots, we use floating point for the final calculation\n# after establishing the exact form, or rely on the known simplified value if possible.\n# Let's use the known identity: sin^3(18) + sin^2(18) = (1 - cos(36)) / 4\n# cos(36) = (1 + sqrt(5)) / 4\n# sin^3(18) + sin^2(18) = (1 - (1 + sqrt(5))/4) / 4 = ((4 - 1 - sqrt(5))/4) / 4 = (3 - sqrt(5))/16\n\n# For a purely numeric answer, we calculate using the known value of sin(18)\nimport math\nsin_18 = math.sin(math.radians(18))\nanswer = sin_18**3 + sin_18**2\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "0.12499999999999997"
+    }
+   },
+   {
+    "id": "bfcl-parallel_30",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 129,
+    "seconds": 18.892,
+    "response": "[\n  {\n    \"name\": \"book_flight\",\n    \"arguments\": {\n      \"departure_city\": \"San Francisco\",\n      \"destination_city\": \"Tokyo\",\n      \"date\": \"2022-05-03\"\n    }\n  },\n  {\n    \"name\": \"book_flight\",\n    \"arguments\": {\n      \"departure_city\": \"Tokyo\",\n      \"destination_city\": \"Sydney\",\n      \"date\": \"2022-05-18\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1571",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 103,
+    "seconds": 12.566,
+    "response": "Where the green **forest** sighs, a gentle, soft embrace,\nLove blooms beside the **river**, in this tranquil place.\nAcross the fertile **land**, our spirits intertwine,\nA perfect, sweet design, a love so divine.\n\nThrough the deep **forest**, where shadows softly creep,\nSecrets of the heart, the vows we vow to keep.\nAnother **forest** whispers, a verdant, endless grace,\nLove finds its home in this wild, beautiful space.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-354",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 119,
+    "seconds": 16.372,
+    "response": "First, calculate the total earnings from both jobs and add them to her initial savings. Then, subtract this total from the phone's cost to find the remaining amount needed.\n\n```python\ninitial_savings = 80\nearnings_job1 = 10 * 20\nearnings_job2 = 5 * 15\ntotal_savings = initial_savings + earnings_job1 + earnings_job2\nphone_cost = 400\namount_needed = phone_cost - total_savings\nanswer = amount_needed\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "45"
+    }
+   },
+   {
+    "id": "math500-test/counting_and_probability/430.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 645,
+    "seconds": 74.794,
+    "response": "We enumerate all possible color transfers and check when the final contents match.\n\n```python\nfrom fractions import Fraction\nimport itertools\n\ncolors = ['blue', 'green', 'orange', 'red', 'violet']\nn = len(colors)\n\n# Alice's initial bag: {c1, c2, c3, c4, c5}\n# Bob's initial bag: {c1, c2, c3, c4, c5}\n\n# Step 1: Alice chooses color A (P(A) = 1/n)\n# Step 2: Bob chooses color B from his new bag (size n+1) (P(B|A) = 1/(n+1))\n\n# The bags are the same if the set of colors in both bags is identical.\n# Since the total number of balls in each bag remains 5, this means the\n# specific composition must be the same.\n\n# Let A be the color Alice moves, and B be the color Bob moves.\n# Initial state: A_bag = {C}, B_bag = {C} (where C is the set of 5 colors)\n# After A moves: A_bag' = A_bag - {A} + {A} (no change in set), B_bag' = B_bag U {A}\n# After B moves: A_bag'' = A_bag' U {B} - {B} (if B was in A_bag'), B_bag'' = B_bag' - {B} + {B} (no change in set)\n\n# A simpler condition: The final contents are the same if and only if the color\n# Alice moved (A) is the same as the color Bob moved (B).\n# If A=B, Alice moves A to Bob. Bob has {C} U {A}. Bob moves A back to Alice.\n# Final A_bag = {C}, Final B_bag = {C}.\n\n# Probability P(A=B) = Sum over all colors c [ P(A=c) * P(B=c | A=c) ]\n# P(A=c) = 1/n\n# If A=c, Bob's bag has {C} U {c}. Since c is already in {C}, Bob's bag has {C}.\n# Wait, Bob's initial bag is {C}. After A moves, Bob's bag is {C} U {A}.\n# Since A is one of the colors in {C}, Bob's bag is still {C}.\n# P(B=c | A=c) = 1/n (since Bob chooses uniformly from the n balls in his bag).\n\n# P(A=B) = Sum_{c in colors} [ (1/n) * (1/n) ] = n * (1/n^2) = 1/n.\n\nanswer = Fraction(1, 5)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "1/5"
+    }
+   },
+   {
+    "id": "bfcl-irrelevance_182",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 38,
+    "seconds": 8.258,
+    "response": "[{\"name\": \"get_nba_player_stats\", \"arguments\": {\"player_name\": \"Michael Jordan\", \"stat_type\": \"championships\"}}]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2471",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 304,
+    "seconds": 34.795,
+    "response": "The Executive Office of the President, located at [White House Address], operates within a [complex] [global] [political] [economic] [social] [security] [diplomatic] [domestic] [international] [legislative] [judicial] [military] [scientific] [cultural] [technological] [framework].  The demands placed upon the President of the United States, [President's Name], are [multifaceted] and [continuous].  Navigating [policy] [challenges] requires [sustained] [focus] and [adaptability].\n\nThe [daily] schedule, encompassing [meetings] with [advisors] and [stakeholders] at [location], necessitates [high] levels of [engagement].  Consider the [negotiations] regarding [trade] agreements with [nation] [X] or the [response] to [environmental] [concerns] in [region].  These [responsibilities] demand [vigilance] and [strategic] [planning].\n\nMaintaining [equilibrium] within this [demanding] environment is crucial for [effective] [governance].  [Personal] [well-being] supports [optimal] [decision-making] at [Oval Office].  [Support] from [staff] and [family] at [residence] is [invaluable].  [Future] [outlooks] depend on [balanced] [leadership].  [Policy] [implementation] requires [endurance].",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-704",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 78,
+    "seconds": 10.973,
+    "response": "First, calculate Gerald's initial share of the $\\$100$ based on the ratio. Then, subtract his spending from his share to find the remaining amount.\n\n```python\ngerald_share = (3 / (3 + 2)) * 100\nremaining_money = gerald_share - 10\nanswer = remaining_money\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "50"
+    }
+   },
+   {
+    "id": "math500-test/algebra/1578.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 401,
+    "seconds": 47.714,
+    "response": "We will set up a system of linear equations based on the given information and solve for Chris's current age.\n\n```python\nfrom fractions import Fraction\n\n# Let A, B, and C be the current ages of Amy, Ben, and Chris, respectively.\n\n# 1. Average age is 6:\n# (A + B + C) / 3 = 6  => A + B + C = 18  (Eq 1)\n\n# 2. Four years ago, Chris was the same age as Amy is now:\n# C - 4 = A  => A = C - 4  (Eq 2)\n\n# 3. In four years, Ben's age will be 3/5 of Amy's age at that time:\n# B + 4 = (3/5) * (A + 4)  (Eq 3)\n\n# Substitute (Eq 2) into (Eq 1):\n# (C - 4) + B + C = 18\n# B + 2C = 22  => B = 22 - 2C  (Eq 4)\n\n# Substitute (Eq 2) and (Eq 4) into (Eq 3):\n# (22 - 2C) + 4 = (3/5) * ((C - 4) + 4)\n# 26 - 2C = (3/5) * C\n# 26 = 2C + (3/5)C\n# 26 = (10/5)C + (3/5)C\n# 26 = (13/5)C\n# C = 26 * 5 / 13\n# C = 2 * 5\nC = 10\nanswer = C\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "10"
+    }
+   },
+   {
+    "id": "bfcl-multiple_94",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 65,
+    "seconds": 16.279,
+    "response": "[\n  {\n    \"name\": \"hotel_room_pricing.get\",\n    \"arguments\": {\n      \"hotelName\": \"Hilton New York\",\n      \"roomType\": \"suite with queen size bed\",\n      \"nights\": 3\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1162",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 27,
+    "seconds": 3.562,
+    "response": "I show what might be near\na sign for you to hear\nI help you know what's next\na future test",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-610",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 62,
+    "seconds": 9.537,
+    "response": "First, calculate the cost for each street, then find the difference.\n```python\ncost_monica = 194 * 150\ncost_lewis = 194 * 490\nanswer = cost_lewis - cost_monica\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "65960"
+    }
+   }
+  ]
+ },
+ "seconds": 1171.58,
+ "audit": {
+  "valid": true,
+  "entries": 41,
+  "head": "14cea0100bbd01d219967a733c95facb050179a9f9138118de85cc156e4abd0f"
+ },
+ "judge_model_calls": 0
+}

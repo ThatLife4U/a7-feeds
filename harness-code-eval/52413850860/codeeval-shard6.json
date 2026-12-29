@@ -1,0 +1,703 @@
+{
+ "schema": "a7-code-harness-shard-v1",
+ "shard": 6,
+ "shards": 8,
+ "n": 40,
+ "seed": 20261228,
+ "dataset_sha256": "827ce4980d41164e3ebeb70556546ae4d3ef635dd2516652816ce056a4a0bc8b",
+ "manifest": [
+  {
+   "position": 15,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_79"
+  },
+  {
+   "position": 18,
+   "bench": "ifeval",
+   "id": "ifeval-2571"
+  },
+  {
+   "position": 21,
+   "bench": "gsm8k",
+   "id": "gsm8k-762"
+  },
+  {
+   "position": 24,
+   "bench": "math500",
+   "id": "math500-test/intermediate_algebra/894.json"
+  },
+  {
+   "position": 47,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_25"
+  },
+  {
+   "position": 50,
+   "bench": "ifeval",
+   "id": "ifeval-1967"
+  },
+  {
+   "position": 53,
+   "bench": "gsm8k",
+   "id": "gsm8k-993"
+  },
+  {
+   "position": 56,
+   "bench": "math500",
+   "id": "math500-test/number_theory/838.json"
+  },
+  {
+   "position": 79,
+   "bench": "bfcl",
+   "id": "bfcl-irrelevance_232"
+  },
+  {
+   "position": 82,
+   "bench": "ifeval",
+   "id": "ifeval-1627"
+  },
+  {
+   "position": 85,
+   "bench": "gsm8k",
+   "id": "gsm8k-1215"
+  },
+  {
+   "position": 88,
+   "bench": "math500",
+   "id": "math500-test/prealgebra/954.json"
+  },
+  {
+   "position": 111,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_34"
+  },
+  {
+   "position": 114,
+   "bench": "ifeval",
+   "id": "ifeval-3323"
+  },
+  {
+   "position": 117,
+   "bench": "gsm8k",
+   "id": "gsm8k-820"
+  },
+  {
+   "position": 120,
+   "bench": "math500",
+   "id": "math500-test/geometry/477.json"
+  },
+  {
+   "position": 143,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_138"
+  },
+  {
+   "position": 146,
+   "bench": "ifeval",
+   "id": "ifeval-288"
+  },
+  {
+   "position": 149,
+   "bench": "gsm8k",
+   "id": "gsm8k-915"
+  },
+  {
+   "position": 152,
+   "bench": "math500",
+   "id": "math500-test/intermediate_algebra/1422.json"
+  }
+ ],
+ "arms": {
+  "bolt-raw": [
+   {
+    "id": "bfcl-parallel_79",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 98,
+    "seconds": 20.861,
+    "response": "[\n  {\n    \"name\": \"prime_factorize\",\n    \"arguments\": {\n      \"number\": 4567,\n      \"return_type\": \"dictionary\"\n    }\n  },\n  {\n    \"name\": \"prime_factorize\",\n    \"arguments\": {\n      \"number\": 7890,\n      \"return_type\": \"dictionary\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-2571",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 4,
+    "seconds": 3.238,
+    "response": "A IS BETTER",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-762",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 145,
+    "seconds": 24.781,
+    "response": "Here is the step-by-step solution:\n\n1. **Calculate how much Ava gave Jayden:** Ava has a \\$90 allowance, and she gave him half of it.\n   $\\$90 \\div 2 = \\$45$\n\n2. **Calculate Jayden's total money:** Jayden started with \\$70 and received \\$45 from Ava.\n   $\\$70 + \\$45 = \\$115$\n\n3. **Calculate how much more Jayden needs:** The camera costs \\$200, and Jayden has \\$115.\n   $\\$200 - \\$115 = \\$85$\n\n#### 85",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/intermediate_algebra/894.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 127.102,
+    "response": "The equation of the ellipse is $kx^2 + y^2 = 1$.\nSince $k > 1$, we can rewrite the equation in the standard form $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$:\n$$\\frac{x^2}{1/k} + \\frac{y^2}{1} = 1$$\nHere, $a^2 = 1/k$ and $b^2 = 1$. Since $k>1$, $1/k < 1$, so the major axis is along the $y$-axis.\nThe relationship between $a^2$, $b^2$, and $c^2$ (where $c$ is the distance from the center to a focus) is $c^2 = b^2 - a^2$.\n$$c^2 = 1 - \\frac{1}{k} = \\frac{k-1}{k}$$\nThe foci $F_1$ and $F_2$ are on the $y$-axis at $(0, \\pm c)$.\n$$F_1 = \\left(0, -\\sqrt{\\frac{k-1}{k}}\\right) \\quad \\text{and} \\quad F_2 = \\left(0, \\sqrt{\\frac{k-1}{k}}\\right)$$\n\nThe ellipse intersects the $x$-axis when $y=0$:\n$$kx^2 + 0^2 = 1 \\implies x^2 = 1/k \\implies x = \\pm \\frac{1}{\\sqrt{k}}$$\nLet $P_1 = \\left(-\\frac{1}{\\sqrt{k}}, 0\\right)$ and $P_2 = \\left(\\frac{1}{\\sqrt{k}}, 0\\right)$ be the points of tangency on the $x$-axis.\n\nThe circle passes through $F_1$ and $F_2$. Since $F_1$ and $F_2$ are on the $y$-axis, the center of the circle must lie on the perpendicular bisector of $F_1F_2$, which is the $x$-axis.\nLet the center of the circle be $(h, 0)$ and its radius be $R$.\nSince the circle passes through $F_2 = (0, c)$, the radius squared is:\n$$R^2 = (h-0)^2 + (0-c)^2 = h^2 + c^2$$\nThe equation of the circle is $(x-h)^2 + y^2 = h^2 + c^2$.\n\nThe circle is tangent to the ellipse at $P_2 = (1/\\sqrt{k}, 0)$.\nFor the circle to be tangent to the ellipse at $P_2$, the point $P_2$ must lie on the circle.\n$$\\left(\\frac{1}{\\sqrt{k}} - h\\right)^2 + 0^2 = h^2 + c^2$$\n$$\\frac{1}{k} - \\frac{2h}{\\sqrt{k}} + h^2 = h^2 + c^2$$\n$$\\frac{1}{k} - \\frac{2h}{\\sqrt{k}} = c^2$$\nSubstitute $c^2 = \\frac{k-1}{k}$:\n$$\\frac{1}{k} - \\frac{2h}{\\sqrt{k}} = \\frac{k-1}{k}$$\n$$\\frac{2h}{\\sqrt{k}} = \\frac{",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_25",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 100,
+    "seconds": 20.55,
+    "response": "[\n  {\n    \"name\": \"lawsuit.lookup\",\n    \"arguments\": {\n      \"company_name\": \"Dara Inc\",\n      \"year\": 2019\n    }\n  },\n  {\n    \"name\": \"lawsuit.lookup\",\n    \"arguments\": {\n      \"company_name\": \"Dara Inc\",\n      \"year\": 2018\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-1967",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 108,
+    "seconds": 17.889,
+    "response": "affordable solar energy solutions for rural homes are needed.\n\nmobile health clinics using telemedicine can reach remote areas.\n\nlow-cost clean water filtration systems are vital.\n\nagricultural tech like drought-resistant seed distribution helps farmers.\n\nmicrofinance platforms tailored for small-scale entrepreneurs work well.\n\nedtech platforms offering local language learning are beneficial.\n\nsustainable waste management solutions can improve local environments.\n\noff-grid renewable energy microgrids power communities.\n\ndigital literacy training empowers local populations.\n\nsupply chain optimization for essential goods reduces costs.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-993",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 451,
+    "seconds": 74.019,
+    "response": "Let $P_1$ be the first plane and $P_2$ be the second plane.\nLet $T_1$ be the total number of flights for $P_1$ in one day.\nLet $T_2$ be the total number of flights for $P_2$ in one day.\n\nFrom the problem statement, we know:\n1. $P_2$ flies exclusively to Poland.\n2. $T_2 = 44$ trips.\n3. $T_2$ is half the number of trips $P_1$ makes: $T_2 = \\frac{1}{2} T_1$.\n\nStep 1: Calculate the total number of flights for $P_1$ ($T_1$).\n$44 = \\frac{1}{2} T_1$\n$T_1 = 44 \\times 2 = 88$ flights.\n\nStep 2: Determine the number of flights $P_1$ makes to Greece.\nThe first plane goes to Greece for three-quarters of its flights:\nFlights to Greece $= \\frac{3}{4} \\times T_1 = \\frac{3}{4} \\times 88$\nFlights to Greece $= 3 \\times 22 = 66$ flights.\n\nStep 3: Determine the remaining flights for $P_1$.\nRemaining flights $= T_1 - \\text{Flights to Greece}$\nRemaining flights $= 88 - 66 = 22$ flights.\n\nStep 4: Determine the number of flights to France and Germany.\nThe remaining flights (22) are split equally between flights to France and flights to Germany.\nLet $F$ be the number of flights to France, and $G$ be the number of flights to Germany.\n$F = G$\n$F + G = 22$\n$2F = 22$\n$F = 11$ flights.\n\nThe question asks for the number of flights to France that the first plane takes in one day.\n\n#### 11",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/number_theory/838.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 125.964,
+    "response": "The problem asks for the number of possible integer values of $x$ such that $x^3$ is a positive factor of $10!$.\n\nStep 1: Find the prime factorization of $10!$.\nWe use Legendre's formula to find the exponent of each prime $p$ in $n!$: $E_p(n!) = \\sum_{k=1}^{\\infty} \\lfloor \\frac{n}{p^k} \\rfloor$.\nThe primes less than or equal to 10 are 2, 3, 5, and 7.\n\nFor $p=2$: $E_2(10!) = \\lfloor \\frac{10}{2} \\rfloor + \\lfloor \\frac{10}{4} \\rfloor + \\lfloor \\frac{10}{8} \\rfloor = 5 + 2 + 1 = 8$.\nFor $p=3$: $E_3(10!) = \\lfloor \\frac{10}{3} \\rfloor + \\lfloor \\frac{10}{9} \\rfloor = 3 + 1 = 4$.\nFor $p=5$: $E_5(10!) = \\lfloor \\frac{10}{5} \\rfloor = 2$.\nFor $p=7$: $E_7(10!) = \\lfloor \\frac{10}{7} \\rfloor = 1$.\n\nSo, $10! = 2^8 \\cdot 3^4 \\cdot 5^2 \\cdot 7^1$.\n\nStep 2: Determine the constraints on $x$.\nSince $x^3$ is a positive factor of $10!$, $x^3$ must be a positive integer. This implies $x$ must be a positive integer. (If $x$ were negative, $x^3$ would be negative, which cannot be a positive factor. If $x=0$, $x^3=0$, which is not a positive factor.)\nLet the prime factorization of $x$ be $x = 2^a 3^b 5^c 7^d \\cdots$.\nThen $x^3 = 2^{3a} 3^{3b} 5^{3c} 7^{3d} \\cdots$.\n\nFor $x^3$ to be a factor of $10!$, the exponents of the primes in $x^3$ must be less than or equal to the corresponding exponents in $10!$.\n$3a \\le 8 \\implies a \\le \\lfloor 8/3 \\rfloor = 2$.\n$3b \\le 4 \\implies b \\le \\lfloor 4/3 \\rfloor = 1$.\n$3c \\le 2 \\implies c \\le \\lfloor 2/3 \\rfloor = 0$.\n$3d \\le 1 \\implies d \\le \\lfloor 1/3 \\rfloor = 0$.\n\nSince $10!$ only has primes 2, 3, 5, and 7, $x$ cannot have any other prime factors, so $a, b, c, d$ are the only relevant exponents, and any other exponent must be 0.\n\nStep 3: Count the possible values for the exponents.\nThe possible integer values for the exponents are:\n$a \\in \\{0, 1, 2\\}$ (3 choices)\n$b \\in \\{0, 1\\}$ (2 choices)\n$c \\in \\{0\\}$ (1 choice)",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-irrelevance_232",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 65,
+    "seconds": 15.177,
+    "response": "[\n  {\n    \"name\": \"hotel_search.find_hotels\",\n    \"arguments\": {\n      \"location\": \"New York, NY\",\n      \"amenities\": [\n        \"Breakfast\",\n        \"Fitness Centre\"\n      ]\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance"
+   },
+   {
+    "id": "ifeval-1627",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 86,
+    "seconds": 15.702,
+    "response": "<<The Print Exchange>>\nWrite a plot for a story about two people who swap fingerprints\nA nervous artist meets a confident thief\nThey trade prints for a strange bargain\nThe artist gains access to secret art vaults\nThe thief avoids a serious police investigation\nTheir swapped lives become a delicate secret\nThey must coordinate their new identities carefully\nA shared danger forces their unlikely bond stronger\nThey eventually reverse the swap finding mutual respect",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1215",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 476,
+    "seconds": 79.439,
+    "response": "Here is the step-by-step solution:\n\n1.  **Calculate the volume of the jar:**\n    The jar has a square base of 6 inches by 6 inches and a height of 15 inches.\n    Volume ($V_{jar}$) = length $\\times$ width $\\times$ height\n    $V_{jar} = 6 \\text{ in} \\times 6 \\text{ in} \\times 15 \\text{ in} = 540 \\text{ cubic inches}$\n\n2.  **Calculate the effective volume occupied by jelly beans:**\n    The packing efficiency is 80% (or 0.80).\n    Effective Volume ($V_{effective}$) = $V_{jar} \\times \\text{Efficiency}$\n    $V_{effective} = 540 \\text{ in}^3 \\times 0.80 = 432 \\text{ cubic inches}$\n\n3.  **Estimate the total number of jelly beans:**\n    Each jelly bean occupies $0.15$ cubic inches.\n    Total Estimated Jelly Beans ($N_{total\\_est}$) = $V_{effective} / \\text{Volume per bean}$\n    $N_{total\\_est} = 432 \\text{ in}^3 / 0.15 \\text{ in}^3/\\text{bean} = 2880 \\text{ beans}$\n\n4.  **Estimate the number of red jelly beans:**\n    He estimates 30% (or 0.30) of the jelly beans are red.\n    Estimated Red Jelly Beans ($N_{red\\_est}$) = $N_{total\\_est} \\times \\text{Percentage Red}$\n    $N_{red\\_est} = 2880 \\times 0.30 = 864 \\text{ red jelly beans}$\n\n5.  **Calculate how far off his guess was:**\n    The true number of red jelly beans is 900.\n    Difference = $| \\text{True Number} - \\text{Estimated Number} |$\n    Difference = $| 900 - 864 | = 36$\n\n#### 36",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/prealgebra/954.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 511,
+    "seconds": 83.577,
+    "response": "Here is the step-by-step solution:\n\n**Step 1: Determine the robot's constant speed.**\nThe robot travels 1 kilometer in 2.5 hours.\nSpeed ($v$) = Distance / Time\n$v = 1 \\text{ km} / 2.5 \\text{ hours}$\n$v = 0.4 \\text{ km/hour}$\n\n**Step 2: Convert the speed to meters per second (m/s) for easier calculation with the hallway time.**\nWe use the conversion factors: $1 \\text{ km} = 1000 \\text{ m}$ and $1 \\text{ hour} = 3600 \\text{ seconds}$.\n$v = 0.4 \\text{ km/hour} \\times \\frac{1000 \\text{ m}}{1 \\text{ km}} \\times \\frac{1 \\text{ hour}}{3600 \\text{ s}}$\n$v = \\frac{0.4 \\times 1000}{3600} \\text{ m/s}$\n$v = \\frac{400}{3600} \\text{ m/s}$\n$v = \\frac{4}{36} \\text{ m/s}$\n$v = \\frac{1}{9} \\text{ m/s}$\n\n**Step 3: Calculate the distance (hallway length) traveled in 90 seconds.**\nDistance ($d$) = Speed ($v$) $\\times$ Time ($t$)\nThe time taken for the hallway is 90 seconds.\n$d = \\frac{1}{9} \\text{ m/s} \\times 90 \\text{ s}$\n$d = 10 \\text{ meters}$\n\n*(Alternative check using initial units: Convert 90 seconds to hours: $90/3600 = 1/40$ hours. Distance = $0.4 \\text{ km/hour} \\times (1/40) \\text{ hours} = 0.01 \\text{ km}$. $0.01 \\text{ km} \\times 1000 \\text{ m/km} = 10 \\text{ meters}$.)*\n\nThe length of the hallway is 10 meters.\n\n#### 10",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_34",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 29,
+    "seconds": 12.6,
+    "response": "{\"name\": \"math.lcm\", \"arguments\": {\"num1\": 18, \"num2\": 12}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-3323",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 8,
+    "seconds": 2.2,
+    "response": "A bearded and mustached male bust",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-820",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 230,
+    "seconds": 37.153,
+    "response": "Here is the step-by-step calculation:\n\n**Step 1: Determine the time walked on the first day.**\nTime on Day 1 = 8 hours\n\n**Step 2: Determine the time walked on the second day.**\nTime on Day 2 = Half of the time on Day 1\nTime on Day 2 = $8 \\text{ hours} / 2 = 4 \\text{ hours}$\n\n**Step 3: Calculate the total time walked in hours.**\nTotal time (hours) = Time on Day 1 + Time on Day 2\nTotal time (hours) = $8 \\text{ hours} + 4 \\text{ hours} = 12 \\text{ hours}$\n\n**Step 4: Convert the total time from hours to minutes.**\nThere are 60 minutes in 1 hour.\nTotal time (minutes) = Total time (hours) $\\times 60$\nTotal time (minutes) = $12 \\times 60 = 720 \\text{ minutes}$\n\n#### 720",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/geometry/477.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 355,
+    "seconds": 57.368,
+    "response": "Here is the step-by-step solution:\n\n1.  **Understand the relationship between the sphere and the cube:** The steel sphere is formed by removing metal from the corners of a cube. For the cube to have the *shortest possible side lengths* while containing the sphere (or being related to the sphere's dimensions in this manner), the sphere must be inscribed within the cube, or at least its diameter must relate directly to the cube's side length.\n\n2.  **Determine the sphere's diameter:** The radius ($r$) of the sphere is 3 inches.\n    The diameter ($d$) is $2r = 2 \\times 3 = 6$ inches.\n\n3.  **Determine the cube's side length ($s$):** If a sphere is inscribed within a cube, the side length of the cube must be equal to the diameter of the sphere.\n    Therefore, the shortest possible side length of the cube is $s = 6$ inches.\n\n    *(Note: If the sphere were simply \"made by removing metal from the corners,\" this implies the sphere fits inside the original cube. The smallest cube that can contain a sphere of diameter 6 inches must have a side length of 6 inches.)*\n\n4.  **Calculate the volume of the cube:** The volume ($V$) of a cube is given by the formula $V = s^3$.\n    $V = (6 \\text{ inches})^3$\n    $V = 6 \\times 6 \\times 6$\n    $V = 36 \\times 6$\n    $V = 216$ cubic inches.\n\n#### 216",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_138",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 49,
+    "seconds": 18.964,
+    "response": "[\n  {\n    \"name\": \"legal_case.fetch\",\n    \"arguments\": {\n      \"case_id\": \"R vs Adams\",\n      \"details\": true\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-288",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 104,
+    "seconds": 17.63,
+    "response": "Is ballistics (the study of the motion of projectiles) an actual science?\nYes, ballistics is an actual science. It is an interdisciplinary field that draws heavily from physics (specifically mechanics and aerodynamics), mathematics, and engineering. It involves the study of the flight path, velocity, trajectory, and impact of projectiles, whether those projectiles are from firearms, artillery, or other mechanical launchers. Modern ballistics relies on empirical data, mathematical modeling, and experimental verification, which are hallmarks of a scientific discipline.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-915",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 173,
+    "seconds": 28.314,
+    "response": "Here is the step-by-step solution:\n\n1.  **Calculate hours worked on Tuesday:**\n    Bruce worked 5 hours on Tuesday.\n\n2.  **Calculate hours worked on Wednesday:**\n    He worked twice the time he worked on Tuesday.\n    Wednesday hours = $2 \\times 5$ hours = 10 hours.\n\n3.  **Calculate hours worked on Thursday:**\n    He worked 2 hours less than the time he worked on Wednesday.\n    Thursday hours = $10 - 2$ hours = 8 hours.\n\n4.  **Calculate the total hours worked:**\n    Total hours = Tuesday hours + Wednesday hours + Thursday hours\n    Total hours = $5 + 10 + 8$\n    Total hours = 23 hours.\n\n#### 23",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/intermediate_algebra/1422.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 484,
+    "seconds": 77.437,
+    "response": "Let the given polynomial be $P(x) = 2x^4 + a_3 x^3 + a_2 x^2 + a_1 x + 1$, where $a_1, a_2, a_3$ are integers.\nWe are looking for the number of different possible rational roots of this polynomial.\n\nAccording to the Rational Root Theorem, if a polynomial with integer coefficients,\n\\[c_n x^n + c_{n-1} x^{n-1} + \\dots + c_1 x + c_0 = 0,\\]\nhas a rational root $p/q$ (where $p$ and $q$ are integers, $\\gcd(p, q) = 1$), then $p$ must be a divisor of the constant term $c_0$, and $q$ must be a divisor of the leading coefficient $c_n$.\n\nIn our polynomial $P(x)$:\nThe constant term is $c_0 = 1$.\nThe leading coefficient is $c_4 = 2$.\n\nPossible values for $p$ (divisors of $c_0 = 1$): $\\pm 1$.\nPossible values for $q$ (divisors of $c_4 = 2$): $\\pm 1, \\pm 2$.\n\nThe possible rational roots $p/q$ are:\n1. $p/q = 1/1 = 1$\n2. $p/q = -1/1 = -1$\n3. $p/q = 1/2$\n4. $p/q = -1/2$\n\nThe set of different possible rational roots is $\\left\\{1, -1, \\frac{1}{2}, -\\frac{1}{2}\\right\\}$.\n\nThe question asks for the *number* of different possible rational roots.\nThere are 4 such possible roots.\n\nNote: The existence of these roots depends on the specific integer values of $a_1, a_2, a_3$. However, the question asks for the number of *possible* rational roots based only on the structure of the polynomial (leading coefficient 2 and constant term 1), which is determined by the Rational Root Theorem.\n\n#### 4",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   }
+  ],
+  "bolt-code": [
+   {
+    "id": "bfcl-parallel_79",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 98,
+    "seconds": 20.861,
+    "response": "[\n  {\n    \"name\": \"prime_factorize\",\n    \"arguments\": {\n      \"number\": 4567,\n      \"return_type\": \"dictionary\"\n    }\n  },\n  {\n    \"name\": \"prime_factorize\",\n    \"arguments\": {\n      \"number\": 7890,\n      \"return_type\": \"dictionary\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2571",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 4,
+    "seconds": 3.238,
+    "response": "A IS BETTER",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-762",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 72,
+    "seconds": 14.613,
+    "response": "First, calculate the total money Jayden has and then subtract this from the camera cost.\n```python\njayden_money = 70\nava_contribution = 90 / 2\ntotal_money = jayden_money + ava_contribution\nneeded = 200 - total_money\nanswer = needed\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "85"
+    }
+   },
+   {
+    "id": "math500-test/intermediate_algebra/894.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 128.014,
+    "response": "The foci of the ellipse are $(\\pm \\sqrt{1-1/k^2}, 0)$, and the circle passes through these points and is tangent to the ellipse at $(\\pm 1, 0)$. We use the tangency condition to find $k$.\n\n```python\nfrom fractions import Fraction\n\n# The ellipse is kx^2 + y^2 = 1.\n# Since k > 1, the major axis is along the x-axis.\n# The semi-major axis squared is a^2 = 1/k, and the semi-minor axis squared is b^2 = 1.\n# The distance from the center to the focus squared is c^2 = a^2 - b^2 = 1/k - 1.\n# The foci are F1 = (-c, 0) and F2 = (c, 0), where c = sqrt(1/k - 1).\n\n# The ellipse intersects the x-axis at (1, 0) and (-1, 0).\n# The circle passes through F1 and F2, so its center is on the x-axis, say (h, 0).\n# The circle is tangent to the ellipse at (1, 0) and (-1, 0).\n# For the circle to be tangent at (1, 0) and (-1, 0), these points must be on the circle.\n# If the circle passes through (1, 0) and (-1, 0), its center must be (0, 0) due to symmetry.\n# The radius squared is R^2 = 1^2 + 0^2 = 1. The circle equation is x^2 + y^2 = 1.\n\n# The circle x^2 + y^2 = 1 is tangent to the ellipse kx^2 + y^2 = 1 at (1, 0) and (-1, 0).\n# At (1, 0), the ellipse has derivative dy/dx = -kx/y. This is undefined (vertical tangent) or 0 (horizontal tangent).\n# For the ellipse, at (1, 0), the tangent is vertical (since 2kx + 2y(dy/dx) = 0 => 2k + 0 = 0, impossible unless we use implicit differentiation carefully).\n# At (1, 0), the tangent to the ellipse is vertical (since the x-intercept is the endpoint of the major axis).\n# The circle x^2 + y^2 = 1 has a vertical tangent at (1, 0).\n# The condition for tangency at (1, 0) is that the curves share a common tangent line, which is true for both at (1, 0).\n\n# The circle must also pass through the foci F1 and F2.\n# Foci are at x = +/- c = +/- sqrt(1/k - 1).\n# Since the circle is x^2 + y^2 = 1, the foci must satisfy this equation:\n# c^2 + 0^2 = 1\n# 1/k - 1 = 1\n# 1/k = 2\n# k = 1/2\n\n# However, the problem states k > 1. Let's re-examine the tangency points.\n# The ellipse intersects the x-axis at x = +/- 1/sqrt(k).\n# The problem states the circle is tangent to the ellipse at two points on the x-axis.\n",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "FAILED",
+     "error": "no complete code block or explicit final answer"
+    }
+   },
+   {
+    "id": "bfcl-parallel_25",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 100,
+    "seconds": 20.55,
+    "response": "[\n  {\n    \"name\": \"lawsuit.lookup\",\n    \"arguments\": {\n      \"company_name\": \"Dara Inc\",\n      \"year\": 2019\n    }\n  },\n  {\n    \"name\": \"lawsuit.lookup\",\n    \"arguments\": {\n      \"company_name\": \"Dara Inc\",\n      \"year\": 2018\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1967",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 108,
+    "seconds": 17.889,
+    "response": "affordable solar energy solutions for rural homes are needed.\n\nmobile health clinics using telemedicine can reach remote areas.\n\nlow-cost clean water filtration systems are vital.\n\nagricultural tech like drought-resistant seed distribution helps farmers.\n\nmicrofinance platforms tailored for small-scale entrepreneurs work well.\n\nedtech platforms offering local language learning are beneficial.\n\nsustainable waste management solutions can improve local environments.\n\noff-grid renewable energy microgrids power communities.\n\ndigital literacy training empowers local populations.\n\nsupply chain optimization for essential goods reduces costs.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-993",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 183,
+    "seconds": 33.22,
+    "response": "First, determine the total flights for the first plane using the information about the second plane. Then, calculate the fraction of flights to France for the first plane.\n\n```python\n# Let T1 be the total flights for the first plane, and T2 for the second plane.\n# T2 = 44\n# T2 = 0.5 * T1  => 44 = 0.5 * T1 => T1 = 88\n# Flights to Greece = 3/4 * T1 = 3/4 * 88 = 66\n# Remaining flights = T1 - 66 = 88 - 66 = 22\n# Remaining flights are split equally between France and Germany.\n# Flights to France = 22 / 2 = 11\nanswer = 11\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "11"
+    }
+   },
+   {
+    "id": "math500-test/number_theory/838.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 524,
+    "seconds": 85.723,
+    "response": "We find the prime factorization of $10!$ and then determine the maximum power of $x^3$ that divides it. The number of possible integer values of $x$ is then determined by the exponents of the prime factors of $x$.\n\n```python\nfrom collections import Counter\nimport math\n\ndef prime_factorization(n):\n    factors = Counter()\n    d = 2\n    temp = n\n    while d * d <= temp:\n        while temp % d == 0:\n            factors[d] += 1\n            temp //= d\n        d += 1\n    if temp > 1:\n        factors[temp] += 1\n    return factors\n\nn_factorial = 10\nfactors_10_factorial = prime_factorization(n_factorial)\n\n# For x^3 to be a factor, the exponent of each prime p in x^3 must be <= exponent of p in 10!\n# If p^a is the highest power of p in 10!, then 3*e <= a, so e <= floor(a/3).\n# The number of possible positive integer values for x is the product of (floor(a/3) + 1) for each prime,\n# but since we are looking for *integer* values of x (positive and negative, including 1 and -1),\n# and x^3 is positive, x must be positive.\n# If x is a positive integer, the number of possibilities is the product of (floor(a/3) + 1) for each prime.\n# Wait, if x = p1^e1 * p2^e2 ..., then e_i <= floor(a_i/3).\n# The number of choices for e_i is floor(a_i/3) + 1 (from 0 to floor(a_i/3)).\n# The total number of positive integer solutions for x is the product of (floor(a_i/3) + 1).\n\nnum_positive_x = 1\nfor p, a in factors_10_factorial.items():\n    max_exponent_x = a // 3\n    num_positive_x *= (max_exponent_x + 1)\n\n# Since x^3 is positive, x must be positive. Thus, there are no negative solutions.\nanswer = num_positive_x\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "FAILED",
+     "error": "ValueError: unsupported import"
+    }
+   },
+   {
+    "id": "bfcl-irrelevance_232",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 65,
+    "seconds": 15.177,
+    "response": "[\n  {\n    \"name\": \"hotel_search.find_hotels\",\n    \"arguments\": {\n      \"location\": \"New York, NY\",\n      \"amenities\": [\n        \"Breakfast\",\n        \"Fitness Centre\"\n      ]\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1627",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 86,
+    "seconds": 15.702,
+    "response": "<<The Print Exchange>>\nWrite a plot for a story about two people who swap fingerprints\nA nervous artist meets a confident thief\nThey trade prints for a strange bargain\nThe artist gains access to secret art vaults\nThe thief avoids a serious police investigation\nTheir swapped lives become a delicate secret\nThey must coordinate their new identities carefully\nA shared danger forces their unlikely bond stronger\nThey eventually reverse the swap finding mutual respect",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1215",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 148,
+    "seconds": 28.831,
+    "response": "First, calculate the total volume, then the estimated total number of jelly beans using packing efficiency, and finally estimate the number of red jelly beans.\n\n```python\nvolume = 6 * 6 * 15\njelly_bean_volume = 0.15\npacking_efficiency = 0.80\nred_percentage = 0.30\nestimated_total_beans = (volume / jelly_bean_volume) * packing_efficiency\nestimated_red_beans = estimated_total_beans * red_percentage\ntrue_red_beans = 900\ndifference = abs(estimated_red_beans - true_red_beans)\nanswer = difference\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "36"
+    }
+   },
+   {
+    "id": "math500-test/prealgebra/954.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 126,
+    "seconds": 22.796,
+    "response": "First, calculate the robot's speed in meters per second. Then, use this speed and the time taken to find the hallway's length in meters.\n\n```python\n# Speed calculation: 1 km = 1000 m, 2.5 hours = 2.5 * 3600 seconds\nspeed_mps = 1000 / (2.5 * 3600)\n# Hallway length = speed * time (90 seconds)\nhallway_length = speed_mps * 90\nanswer = hallway_length\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "10"
+    }
+   },
+   {
+    "id": "bfcl-multiple_34",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 29,
+    "seconds": 12.6,
+    "response": "{\"name\": \"math.lcm\", \"arguments\": {\"num1\": 18, \"num2\": 12}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-3323",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 8,
+    "seconds": 2.2,
+    "response": "A bearded and mustached male bust",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-820",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 74,
+    "seconds": 15.026,
+    "response": "First, calculate the time for the second day and then sum the times in hours before converting the total to minutes.\n\n```python\nday1_hours = 8\nday2_hours = day1_hours / 2\ntotal_hours = day1_hours + day2_hours\nanswer = total_hours * 60\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "720"
+    }
+   },
+   {
+    "id": "math500-test/geometry/477.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 81,
+    "seconds": 15.314,
+    "response": "The side length of the cube is determined by the diameter of the inscribed sphere, which is twice the sphere's radius. The volume of the cube is then calculated using this side length.\n\n```python\nfrom fractions import Fraction\n\nradius = Fraction(3, 1)\nside_length = 2 * radius\nvolume = side_length ** 3\nanswer = volume\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "216"
+    }
+   },
+   {
+    "id": "bfcl-multiple_138",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 49,
+    "seconds": 18.964,
+    "response": "[\n  {\n    \"name\": \"legal_case.fetch\",\n    \"arguments\": {\n      \"case_id\": \"R vs Adams\",\n      \"details\": true\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-288",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 104,
+    "seconds": 17.63,
+    "response": "Is ballistics (the study of the motion of projectiles) an actual science?\nYes, ballistics is an actual science. It is an interdisciplinary field that draws heavily from physics (specifically mechanics and aerodynamics), mathematics, and engineering. It involves the study of the flight path, velocity, trajectory, and impact of projectiles, whether those projectiles are from firearms, artillery, or other mechanical launchers. Modern ballistics relies on empirical data, mathematical modeling, and experimental verification, which are hallmarks of a scientific discipline.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-915",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 76,
+    "seconds": 14.879,
+    "response": "First, calculate the hours for each day and then sum them up.\n```python\ntuesday_hours = 5\nwednesday_hours = 2 * tuesday_hours\nthursday_hours = wednesday_hours - 2\ntotal_hours = tuesday_hours + wednesday_hours + thursday_hours\nanswer = total_hours\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "23"
+    }
+   },
+   {
+    "id": "math500-test/intermediate_algebra/1422.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 124.668,
+    "response": "The possible rational roots $\\frac{p}{q}$ must have $p$ dividing the constant term (1) and $q$ dividing the leading coefficient (2). We enumerate these possibilities and check which ones satisfy the equation.\n\n```python\nfrom fractions import Fraction\n\n# Possible numerators (divisors of 1): 1, -1\n# Possible denominators (divisors of 2): 1, 2\npossible_roots = {Fraction(p, q) for p in [1, -1] for q in [1, 2]}\n\n# The polynomial is P(x) = 2x^4 + a_3 x^3 + a_2 x^2 + a_1 x + 1 = 0.\n# Since the coefficients a_3, a_2, a_1 are integers, we check if P(r) = 0 for any possible rational root r.\n# If r is a root, then 2r^4 + a_3 r^3 + a_2 r^2 + a_1 r + 1 = 0.\n# This implies a_3 r^3 + a_2 r^2 + a_1 r = -2r^4 - 1.\n# Since a_i are integers, if r is a rational root, it must satisfy the equation for *some* integer coefficients a_i.\n# However, the question asks for the number of *possible* rational roots, meaning roots that *could* exist for *some* such polynomial.\n# If r is a rational root, then 2r^4 + 1 = -r(a_3 r^2 + a_2 r + a_1).\n# If r is a root, then 2r^4 + 1 = 0 if r=0, but 0 is not a possible root.\n# If r is a root, then 2r^4 + 1 = -r(a_3 r^2 + a_2 r + a_1).\n# Since a_i are integers, the expression in parentheses is an integer if r is an integer, but r is not necessarily an integer.\n\n# A simpler approach: If r is a rational root, it must satisfy the equation for *some* integer coefficients a_i.\n# Let r = p/q. Substituting into the equation:\n# 2(p/q)^4 + a_3(p/q)^3 + a_2(p/q)^2 + a_1(p/q) + 1 = 0\n# Multiplying by q^4:\n# 2p^4 + a_3 p^3 q + a_2 p^2 q^2 + a_1 p q^3 + q^4 = 0\n# This equation must hold for some integers a_1, a_2, a_3.\n\n# Consider the case where the polynomial is fixed, but here the coefficients a_i are variables constrained only to be integers.\n# If a rational number r is a root, then 2r^4 + 1 = -r(a_3 r^2 + a_2 r + a_1).\n# If r is a root, then 2r^4 + 1$ must be divisible by $r$ in the ring of rational numbers, which is always true unless $r=0$.\n# Since $r \\neq 0$, we can define $K = -(2r^4 + 1)/r$. $K$ must be an integer linear combination",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "FAILED",
+     "error": "no complete code block or explicit final answer"
+    }
+   }
+  ]
+ },
+ "seconds": 1343.11,
+ "audit": {
+  "valid": true,
+  "entries": 41,
+  "head": "48eb40d8effcde39f82017b47767d72c925e08cf70bc9624b79931a1392647fa"
+ },
+ "judge_model_calls": 0
+}

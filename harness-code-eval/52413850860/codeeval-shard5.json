@@ -1,0 +1,703 @@
+{
+ "schema": "a7-code-harness-shard-v1",
+ "shard": 5,
+ "shards": 8,
+ "n": 40,
+ "seed": 20261228,
+ "dataset_sha256": "827ce4980d41164e3ebeb70556546ae4d3ef635dd2516652816ce056a4a0bc8b",
+ "manifest": [
+  {
+   "position": 11,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_60"
+  },
+  {
+   "position": 14,
+   "bench": "ifeval",
+   "id": "ifeval-3367"
+  },
+  {
+   "position": 17,
+   "bench": "gsm8k",
+   "id": "gsm8k-1110"
+  },
+  {
+   "position": 20,
+   "bench": "math500",
+   "id": "math500-test/intermediate_algebra/345.json"
+  },
+  {
+   "position": 43,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_139"
+  },
+  {
+   "position": 46,
+   "bench": "ifeval",
+   "id": "ifeval-3744"
+  },
+  {
+   "position": 49,
+   "bench": "gsm8k",
+   "id": "gsm8k-726"
+  },
+  {
+   "position": 52,
+   "bench": "math500",
+   "id": "math500-test/number_theory/769.json"
+  },
+  {
+   "position": 75,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_162"
+  },
+  {
+   "position": 78,
+   "bench": "ifeval",
+   "id": "ifeval-30"
+  },
+  {
+   "position": 81,
+   "bench": "gsm8k",
+   "id": "gsm8k-1289"
+  },
+  {
+   "position": 84,
+   "bench": "math500",
+   "id": "math500-test/number_theory/1055.json"
+  },
+  {
+   "position": 107,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_51"
+  },
+  {
+   "position": 110,
+   "bench": "ifeval",
+   "id": "ifeval-1546"
+  },
+  {
+   "position": 113,
+   "bench": "gsm8k",
+   "id": "gsm8k-1318"
+  },
+  {
+   "position": 116,
+   "bench": "math500",
+   "id": "math500-test/prealgebra/1227.json"
+  },
+  {
+   "position": 139,
+   "bench": "bfcl",
+   "id": "bfcl-irrelevance_233"
+  },
+  {
+   "position": 142,
+   "bench": "ifeval",
+   "id": "ifeval-1307"
+  },
+  {
+   "position": 145,
+   "bench": "gsm8k",
+   "id": "gsm8k-1230"
+  },
+  {
+   "position": 148,
+   "bench": "math500",
+   "id": "math500-test/geometry/627.json"
+  }
+ ],
+ "arms": {
+  "bolt-raw": [
+   {
+    "id": "bfcl-multiple_60",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 29,
+    "seconds": 10.868,
+    "response": "[{\"name\": \"humidity_temperature_forecast\", \"arguments\": {\"location\": \"New York City\", \"days\": 7}}]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-3367",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 153,
+    "seconds": 18.636,
+    "response": "\"Audience 1\nTired of the sugar crash? \ud83d\ude34 Level up your drink game with ZestPop! Real fruit flavors, zero junk, and the energy you actually need for school, sports, and late-night hangs. Grab a pack and ditch the fizz-fail. Find ZestPop at your favorite corner store! #NoSugarNoStress #ZestPopVibes\n\nAudience 2\nFuel your focus, not your cravings. \ud83e\udde0 ZestPop offers the crisp refreshment you crave without the artificial ingredients or sugar spike. Perfect for mid-afternoon slumps or desk-side hydration. Elevate your workday naturally. Available in select grocery and office supply stores. Taste the clean energy. ZestPop.\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1110",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 302,
+    "seconds": 35.762,
+    "response": "Here is the step-by-step solution:\n\n1. **Determine the total number of days in June:** June has 30 days.\n2. **Calculate the total distance Soledad plans to hike:** She plans to hike twice a day, covering 125 miles each time.\n   Total planned distance per day = $2 \\times 125 \\text{ miles} = 250 \\text{ miles/day}$\n   Total planned distance for the month = $250 \\text{ miles/day} \\times 30 \\text{ days} = 7,500 \\text{ miles}$\n3. **Determine the required total distance:** Soledad needs to hike 9,300 miles.\n4. **Calculate the remaining distance needed:**\n   Remaining distance = Required total distance - Planned total distance\n   Remaining distance = $9,300 \\text{ miles} - 7,500 \\text{ miles} = 1,800 \\text{ miles}$\n5. **Calculate the additional miles needed per day:** This remaining distance must be covered over 30 days.\n   Additional miles per day = Remaining distance / Number of days\n   Additional miles per day = $1,800 \\text{ miles} / 30 \\text{ days} = 60 \\text{ miles/day}$\n\n#### 60",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/intermediate_algebra/345.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 90.382,
+    "response": "Let the sequence be $a_1, a_2, a_3, a_4, a_5, a_6, \\dots$.\nThe sequence is strictly increasing and consists of positive integers.\n\nCondition 1: For every positive integer $k$, the subsequence $a_{2k-1}, a_{2k}, a_{2k+1}$ is geometric.\nThis means $\\frac{a_{2k}}{a_{2k-1}} = \\frac{a_{2k+1}}{a_{2k}} = r_k$ for some ratio $r_k$.\nSo, $a_{2k} = a_{2k-1} r_k$ and $a_{2k+1} = a_{2k} r_k = a_{2k-1} r_k^2$.\n\nCondition 2: For every positive integer $k$, the subsequence $a_{2k}, a_{2k+1}, a_{2k+2}$ is arithmetic.\nThis means $a_{2k+1} - a_{2k} = a_{2k+2} - a_{2k+1}$, or $2a_{2k+1} = a_{2k} + a_{2k+2}$.\nSo, $a_{2k+2} = 2a_{2k+1} - a_{2k}$.\n\nLet's examine the first few terms using these relations.\n\nFor $k=1$:\n$a_1, a_2, a_3$ is geometric. Let the ratio be $r_1$.\n$a_2 = a_1 r_1$\n$a_3 = a_2 r_1 = a_1 r_1^2$\n\n$a_2, a_3, a_4$ is arithmetic.\n$2a_3 = a_2 + a_4$\n$a_4 = 2a_3 - a_2 = 2(a_1 r_1^2) - a_1 r_1 = a_1 (2r_1^2 - r_1)$.\n\nFor $k=2$:\n$a_3, a_4, a_5$ is geometric. Let the ratio be $r_2$.\n$a_4 = a_3 r_2$\n$a_5 = a_4 r_2 = a_3 r_2^2$\n\nWe have $a_4 = a_1 (2r_1^2 - r_1)$ and $a_3 = a_1 r_1^2$.\n$r_2 = \\frac{a_4}{a_3} = \\frac{a_1 (2r_1^2 - r_1)}{a_1 r_1^2} = \\frac{2r_1^2 - r_1}{r_1^2} = 2 - \\frac{1}{r_1}$.\n$a_5 = a_3 r_2^2 = a_1 r_1^2 \\left(2 - \\frac{1}{r_1}\\right)^2 = a_1 r_1^2 \\left(\\frac{2r_1 - 1}{r_1}\\right)^2 = a_1 (2r_1 - 1)^2$.\n\n$a_4, a_5, a_6$ is arithmetic.\n$2a_5 = a_4 + a_6$\n",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_139",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 64,
+    "seconds": 20.113,
+    "response": "[\n  {\n    \"name\": \"lawsuit_details.find\",\n    \"arguments\": {\n      \"company_name\": \"Apple Inc.\",\n      \"year\": 2010,\n      \"case_type\": \"Patent\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-3744",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 53,
+    "seconds": 6.94,
+    "response": "\u09e8\u09e6\u09e8\u09e8 \u09b8\u09be\u09b2\u09c7\u09b0 \u0997\u09c1\u0997\u09b2 \u0986\u0987\u0993-\u09a4\u09c7 \u09aa\u09cd\u09b0\u09a7\u09be\u09a8 \u0998\u09cb\u09b7\u09a3\u09be \u099b\u09bf\u09b2 \u0985\u09cd\u09af\u09be\u09a8\u09cd\u09a1\u09cd\u09b0\u09af\u09bc\u09c7\u09a1 \u09e7\u09e9 \u098f\u09ac\u0982 \u099c\u09c7\u09ae\u09bf\u09a8\u09bf (Gemini) \u098f\u09b0 \u09ae\u09a4\u09cb \u09a8\u09a4\u09c1\u09a8 \u098f\u0986\u0987 \u0995\u09cd\u09b7\u09ae\u09a4\u09be\u0997\u09c1\u09b2\u09bf\u09b0 \u0986\u0997\u09ae\u09a8\u0964 [\u09aa\u09a3\u09cd\u09af] \u098f\u09b0 \u0989\u09a8\u09cd\u09a8\u09a4\u09bf \u098f\u09ac\u0982 \u0997\u09c1\u0997\u09b2 \u0993\u09af\u09bc\u09be\u09b0\u09cd\u0995\u09b8\u09cd\u09aa\u09c7\u09b8\u09c7\u09b0 \u0987\u09a8\u09cd\u099f\u09bf\u0997\u09cd\u09b0\u09c7\u09b6\u09a8 \u099b\u09bf\u09b2 \u09ae\u09c2\u09b2 \u0986\u0995\u09b0\u09cd\u09b7\u09a3\u0964",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-726",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 301,
+    "seconds": 35.398,
+    "response": "Here is the step-by-step solution:\n\n**1. Convert Topher's shoe length entirely to inches.**\nWe know that 1 foot = 12 inches.\nTopher's shoe length = 8 feet and 4 inches.\nLength in inches = $(8 \\text{ feet} \\times 12 \\text{ inches/foot}) + 4 \\text{ inches}$\nLength in inches = $96 + 4$\nLength of Topher's shoe ($T$) = 100 inches.\n\n**2. Set up the equation based on the given relationship.**\nThe length of one of Topher's shoes ($T$) is 10 inches longer than 9 times the length of one of Bobby\u2019s shoes ($B$).\n$T = 9B + 10$\n\n**3. Substitute the known value of T into the equation.**\n$100 = 9B + 10$\n\n**4. Solve for B (the length of Bobby's shoe).**\nSubtract 10 from both sides:\n$100 - 10 = 9B$\n$90 = 9B$\n\nDivide by 9:\n$B = \\frac{90}{9}$\n$B = 10$\n\nOne of Bobby's shoes is 10 inches long.\n\n#### 10",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/number_theory/769.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 87.84,
+    "response": "We want to find the remainder when $129^{34}+96^{38}$ is divided by $11$. This is equivalent to calculating $(129^{34}+96^{38}) \\pmod{11}$.\n\nStep 1: Reduce the bases modulo $11$.\nFor $129$:\n$129 = 11 \\times 11 + 8$\nSo, $129 \\equiv 8 \\pmod{11}$.\nAlternatively, $129 = 110 + 19 = 110 + 11 + 8$, so $129 \\equiv 8 \\pmod{11}$.\n\nFor $96$:\n$96 = 11 \\times 8 + 8$\nSo, $96 \\equiv 8 \\pmod{11}$.\n\nStep 2: Substitute the reduced bases into the expression.\n$129^{34}+96^{38} \\equiv 8^{34} + 8^{38} \\pmod{11}$.\n\nStep 3: Use Fermat's Little Theorem.\nSince $11$ is a prime number, for any integer $a$ not divisible by $11$, we have $a^{11-1} \\equiv a^{10} \\equiv 1 \\pmod{11}$.\nHere, $a=8$, and $11$ does not divide $8$. Thus, $8^{10} \\equiv 1 \\pmod{11}$.\n\nStep 4: Reduce the exponents modulo $10$.\nFor $8^{34}$:\n$34 = 3 \\times 10 + 4$\n$8^{34} = 8^{3 \\times 10 + 4} = (8^{10})^3 \\cdot 8^4 \\equiv 1^3 \\cdot 8^4 \\equiv 8^4 \\pmod{11}$.\n\nFor $8^{38}$:\n$38 = 3 \\times 10 + 8$\n$8^{38} = 8^{3 \\times 10 + 8} = (8^{10})^3 \\cdot 8^8 \\equiv 1^3 \\cdot 8^8 \\equiv 8^8 \\pmod{11}$.\n\nStep 5: Calculate $8^4 \\pmod{11}$ and $8^8 \\pmod{11}$.\n$8^2 = 64$.\n$64 = 5 \\times 11 + 9$, so $8^2 \\equiv 9 \\pmod{11}$.\n$8^4 = (8^2)^2 \\equiv 9^2 = 81 \\pmod{11}$.\n$81 = 7 \\times 11 + 4$, so $8^4 \\equiv 4 \\pmod{11}$.\n\n$8^8 = (8^4)^2 \\equiv 4^2 = 16 \\pmod{11}$.\n$16 = 1 \\times 11 + 5$, so $8^8 \\equiv 5 \\pmod{11}$.\n\nStep 6: Calculate the final sum modulo $11$.\n$129^{34}+96^{38} \\equiv 8^{34} + 8^{38} \\equiv 8^4 + 8^8 \\equiv 4 + 5 \\equiv",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_162",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 186,
+    "seconds": 27.058,
+    "response": "[\n  {\n    \"name\": \"probability_of_event\",\n    \"arguments\": {\n      \"success_outcomes\": 4,\n      \"total_outcomes\": 52,\n      \"format_as_ratio\": false\n    }\n  },\n  {\n    \"name\": \"probability_of_event\",\n    \"arguments\": {\n      \"success_outcomes\": 13,\n      \"total_outcomes\": 52,\n      \"format_as_ratio\": false\n    }\n  },\n  {\n    \"name\": \"probability_of_event\",\n    \"arguments\": {\n      \"success_outcomes\": 26,\n      \"total_outcomes\": 52,\n      \"format_as_ratio\": true\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-30",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 726,
+    "seconds": 80.601,
+    "response": "\"the signs and symptoms of abdominal and pelvic dissemination of ovarian cancer can be notoriously vague and often mimic other, less serious gastrointestinal or gynecological conditions, which is a significant challenge in early diagnosis. as the cancer spreads beyond the ovaries, it typically involves the peritoneum (the lining of the abdominal cavity), the bowel, the bladder, and lymph nodes within the pelvis and abdomen. the presentation is rarely a single, dramatic symptom but rather a constellation of persistent, often progressive, discomfort and functional changes.\n\nabdominal symptoms are perhaps the most common manifestation. these usually include persistent, dull, or intermittent abdominal pain, which is often poorly localized and does not resolve with simple analgesics. this pain can range from mild discomfort to severe, debilitating cramping. bloating is another hallmark sign; unlike simple fluid retention, this bloating is often due to the physical presence of tumor implants or ascites (fluid accumulation in the abdomen). this distension can make clothing tight and cause a feeling of fullness, particularly after eating. early satiety, or feeling full very quickly after consuming only small amounts of food, is also frequently reported.\n\ngastrointestinal changes are common because the cancer can involve the bowel serosa or directly invade the bowel wall. these can manifest as changes in bowel habits\u2014alternating between constipation and diarrhea, or persistent, unexplained diarrhea. nausea and vomiting, especially if related to tumor burden or ascites, can also occur. weight loss, unintentional and significant, is a systemic sign of advanced malignancy, often due to cachexia associated with the disease and reduced appetite.\n\npelvic symptoms, while sometimes overlapping with abdominal ones, relate more directly to the pelvic organs. pelvic pain, which may be chronic or intermittent, is a key indicator. dyspareunia (painful intercourse) can occur if the cancer involves the cul-de-sac or uterosacral ligaments. urinary symptoms, such as frequency, urgency, or new onset incontinence, arise when tumor implants irritate or compress the bladder or ureters. similar to bowel involvement, pelvic masses or implants can cause obstructive symptoms.\n\nascites, the accumulation of fluid in the peritoneal cavity, is a critical sign of advanced dissemination. this fluid can cause abdominal distension, discomfort, and in severe cases, respiratory compromise if it is extensive enough to press on the diaphragm.\n\nit is crucial to understand that these symptoms are often insidious; they develop slowly over months rather than weeks. this insidious nature leads to delayed diagnosis, which is why screening and prompt investigation of persistent, unexplained symptoms are vital.\n\nsystemic signs, while not strictly localized to the abdomen or pelvis, accompany dissemination. fatigue, malaise, and unexplained anemia (due to chronic disease or occult bleeding) are common.\n\nthe diagnostic approach relies heavily on physical examination (assessing for ascites, masses, and tenderness), laboratory tests (tumor markers like ca-125, although these are not definitive alone), and imaging (ct scans, pelvic ultrasounds, and often, diagnostic laparoscopy or imaging guided by suspicion).\n\nin summary, the common signs are persistent, vague abdominal and pelvic pain, significant bloating and early satiety, changes in bowel habits, unintentional weight loss, and the presence of ascites. the key takeaway for patients is that if these symptoms are new, persistent (lasting several weeks despite conservative management), and not attributable to other known conditions (like irritable bowel syndrome or simple gynecological issues), prompt consultation with a gynecologic oncologist is necessary. early detection, even when symptoms are mild, significantly improves prognosis, whereas advanced dissemination presents a more complex and challenging clinical picture requiring multidisciplinary management.\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1289",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 259,
+    "seconds": 30.433,
+    "response": "Here is the step-by-step solution:\n\n1.  **Calculate the area from small shirts:**\n    Number of small shirts = 11\n    Area per small shirt = 3 square feet\n    Total area from small shirts = $11 \\times 3 = 33$ square feet.\n\n2.  **Calculate the area from medium shirts:**\n    Number of medium shirts = 8\n    Area per medium shirt = 4 square feet\n    Total area from medium shirts = $8 \\times 4 = 32$ square feet.\n\n3.  **Calculate the area from large shirts:**\n    Number of large shirts = 6\n    Area per large shirt = 6 square feet\n    Total area from large shirts = $6 \\times 6 = 36$ square feet.\n\n4.  **Calculate the total area of the quilt:**\n    Total area = (Area from small) + (Area from medium) + (Area from large)\n    Total area = $33 + 32 + 36$\n    Total area = $65 + 36$\n    Total area = $101$ square feet.\n\n#### 101",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/number_theory/1055.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 88.657,
+    "response": "Let $N$ be the initial number of coins in each of the seven bags.\nThe total number of coins initially was $7N$.\n\nYou find one bag with 53 coins.\nThe total number of coins you have now is $T = 7N + 53$.\n\nYou redistribute these coins into eight bags such that all eight bags have the same number of coins. This means $T$ must be divisible by 8.\n$$7N + 53 \\equiv 0 \\pmod{8}$$\n\nWe can simplify the congruence:\n$53 = 6 \\times 8 + 5$, so $53 \\equiv 5 \\pmod{8}$.\n$$7N + 5 \\equiv 0 \\pmod{8}$$\n$$7N \\equiv -5 \\pmod{8}$$\nSince $-5 \\equiv 3 \\pmod{8}$:\n$$7N \\equiv 3 \\pmod{8}$$\n\nTo solve for $N$, we multiply by the modular inverse of 7 modulo 8. Since $7 \\times 7 = 49 = 6 \\times 8 + 1$, the inverse of 7 modulo 8 is 7.\n$$7 \\times (7N) \\equiv 7 \\times 3 \\pmod{8}$$\n$$49N \\equiv 21 \\pmod{8}$$\n$$N \\equiv 5 \\pmod{8}$$\nSo, $N$ can be written as $N = 8k + 5$ for some non-negative integer $k$.\n\nWe are also given that the total number of coins $T$ is more than 200:\n$$T = 7N + 53 > 200$$\n$$7N > 200 - 53$$\n$$7N > 147$$\n$$N > \\frac{147}{7}$$\n$$N > 21$$\n\nWe need to find the smallest $N$ such that:\n1. $N = 8k + 5$\n2. $N > 21$\n\nLet's test values for $k$:\nIf $k=0$, $N = 8(0) + 5 = 5$. (Not $> 21$)\nIf $k=1$, $N = 8(1) + 5 = 13$. (Not $> 21$)\nIf $k=2$, $N = 8(2) + 5 = 21$. (Not $> 21$)\nIf $k=3$, $N = 8(3) + 5 = 24 + 5 = 29$. (This is $> 21$)\n\nThe smallest integer $N$ satisfying both conditions is $N=29$.\n\nThe question asks for the smallest number of coins you could have had *before* finding the bag of 53 coins. This is the total initial amount, $7N$.\n\nSmallest initial total coins $= 7 \\times 29$.\n$7 \\times 29 = 7 \\times (30 - 1) = 210 - 7 = 203$.\n\nLet's verify the conditions for $N=29$:\n1. Initial coins: $7 \\times 29 = 203$.\n2. Total coins after finding 53: $203 + 53 = 256$.\n3. Redistribution into 8 bags: $256 / 8 = ",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_51",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 86,
+    "seconds": 12.957,
+    "response": "[\n  {\n    \"name\": \"recipe_search.find\",\n    \"arguments\": {\n      \"dish\": \"Chicken Noodle Soup\"\n    }\n  },\n  {\n    \"name\": \"recipe_search.find\",\n    \"arguments\": {\n      \"dish\": \"Vegan Salad\",\n      \"diet\": \"Vegan\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-1546",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 25,
+    "seconds": 3.708,
+    "response": "Write an acoustic song about the Korean peninsula without using any commas\nmountain wind river flows north south divide waits peace comes slow",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1318",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 97,
+    "seconds": 11.796,
+    "response": "Here is the step-by-step solution:\n\n1. **Determine the total number of people:** Henry + 3 friends = 4 people.\n2. **Calculate the total number of pizza slices:** 7 pizzas $\\times$ 8 slices/pizza = 56 slices.\n3. **Divide the total slices equally among the people:** 56 slices $\\div$ 4 people = 14 slices per person.\n\n#### 14",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/prealgebra/1227.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 225,
+    "seconds": 26.369,
+    "response": "Here is the step-by-step solution:\n\n1.  **Identify the groups and sizes:**\n    *   Number of witches ($W$) = 6\n    *   Number of sorcerers ($S$) = 10\n\n2.  **Determine the handshake rules:**\n    *   Witches shake hands with *each* sorcerer.\n    *   Witches do *not* shake hands with other witches.\n    *   Sorcerers do *not* shake hands with other sorcerers.\n\n3.  **Calculate the handshakes:**\n    *   Since every witch shakes hands with every sorcerer, the total number of handshakes is the product of the number of witches and the number of sorcerers.\n    *   Total Handshakes = $W \\times S$\n    *   Total Handshakes = $6 \\times 10$\n    *   Total Handshakes = 60\n\n4.  **Final Answer Formulation:**\n    The total number of handshakes is 60.\n\n#### 60",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-irrelevance_233",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 3.783,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance"
+   },
+   {
+    "id": "ifeval-1307",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 413,
+    "seconds": 45.86,
+    "response": "## Paper Outline: The History of Yemeni Coffee\n\n**I. Introduction**\n* *Hook: The enduring allure of Yemeni coffee*\n* *Background on coffee's global spread*\n* *Thesis Statement: Yemeni coffee possesses a unique and ancient history, shaping global coffee culture while maintaining distinct regional traditions.*\n* *Scope of the paper*\n\n**II. Early Origins and Cultivation in Yemen**\n* *Pre-Islamic evidence of coffee use*\n* *The role of Sufi mystics in early coffee consumption*\n* *Initial cultivation methods in Yemeni highlands*\n\n**III. The Spread and Early Trade Networks**\n* *Movement of coffee from Yemen to the Arabian Peninsula*\n* *Early trade routes (e.g., Mocha port)*\n* *The importance of the port of Mocha*\n\n**IV. Monopoly and Secrecy**\n* *Yemen's historical control over coffee export*\n* *Efforts by other regions (e.g., Java, Ethiopia) to break the monopoly*\n* *The cultural significance of keeping the process secret*\n\n**V. Colonial Influence and Global Expansion**\n* *European interest and early attempts at cultivation outside Yemen*\n* *The impact of global trade demands*\n* *The shift from regional commodity to international staple*\n\n**VI. Modern Challenges and Preservation**\n* *Impact of political instability in Yemen*\n* *Threats to traditional farming practices*\n* *Efforts by local and international NGOs for preservation*\n\n**VII. Distinctive Yemeni Coffee Characteristics**\n* *Unique varietals grown in Yemen*\n* *Traditional roasting and preparation methods (e.g., using specific spices)*\n* *Flavor profile comparison to Arabica/Robusta*\n\n**VIII. Conclusion**\n* *Restatement of thesis in light of evidence*\n* *Summary of Yemeni coffee's historical significance*\n* *Future outlook for Yemeni coffee sustainability*\n* *Final thought on cultural heritage*",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1230",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 257,
+    "seconds": 30.675,
+    "response": "Here is the step-by-step solution:\n\n1.  **Determine the standard lesson rate:**\n    Standard rate = $\\$80$ per hour.\n\n2.  **Calculate the veteran discount:**\n    Discount percentage = $25\\%$.\n    Discount amount = $25\\%$ of $\\$80 = 0.25 \\times 80 = \\$20$.\n\n3.  **Determine the veteran lesson rate:**\n    Veteran rate = Standard rate - Discount amount\n    Veteran rate = $\\$80 - \\$20 = \\$60$ per hour.\n\n4.  **Calculate earnings from standard lessons:**\n    Number of standard lessons = 4\n    Earnings from standard lessons = $4 \\times \\$80 = \\$320$.\n\n5.  **Calculate earnings from veteran lessons:**\n    Number of veteran lessons = 2\n    Earnings from veteran lessons = $2 \\times \\$60 = \\$120$.\n\n6.  **Calculate the total earnings for the day:**\n    Total earnings = Earnings from standard lessons + Earnings from veteran lessons\n    Total earnings = $\\$320 + \\$120 = \\$440$.\n\n#### 440",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/geometry/627.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 89.841,
+    "response": "Let the given vertices be $A = (5, 3)$, $B = (6, 8)$, $C = (7, 4)$, and $D = (x, y)$.\nIn a parallelogram, the diagonals bisect each other, meaning the midpoint of one diagonal is the same as the midpoint of the other diagonal.\n\nThere are three possible ways to form a parallelogram with these four points, depending on the order of the vertices. Since we are given $x > 7$, we can test the possibilities.\n\nCase 1: The vertices are in the order A, B, C, D.\nIn this case, the diagonals are AC and BD.\nMidpoint of AC: $M_{AC} = \\left(\\frac{5+7}{2}, \\frac{3+4}{2}\\right) = \\left(\\frac{12}{2}, \\frac{7}{2}\\right) = \\left(6, \\frac{7}{2}\\right)$.\nMidpoint of BD: $M_{BD} = \\left(\\frac{6+x}{2}, \\frac{8+y}{2}\\right)$.\nEquating the midpoints:\n$\\frac{6+x}{2} = 6 \\implies 6+x = 12 \\implies x = 6$.\n$\\frac{8+y}{2} = \\frac{7}{2} \\implies 8+y = 7 \\implies y = -1$.\nThis contradicts the condition $x > 7$. So, this case is not correct.\n\nCase 2: The vertices are in the order A, C, B, D.\nIn this case, the diagonals are AB and CD. (Wait, this is not a standard ordering for a parallelogram defined by 4 points. The diagonals must connect opposite vertices. If the order is A, C, B, D, the diagonals are AB and CD, or AC and BD. Let's check the pairs of opposite vertices.)\nIf the vertices are A, C, B, D, the opposite pairs are (A, B) and (C, D).\nMidpoint of AB: $M_{AB} = \\left(\\frac{5+6}{2}, \\frac{3+8}{2}\\right) = \\left(\\frac{11}{2}, \\frac{11}{2}\\right)$.\nMidpoint of CD: $M_{CD} = \\left(\\frac{7+x}{2}, \\frac{4+y}{2}\\right)$.\nEquating the midpoints:\n$\\frac{7+x}{2} = \\frac{11}{2} \\implies 7+x = 11 \\implies x = 4$.\nThis contradicts the condition $x > 7$. So, this case is not correct.\n\nCase 3: The vertices are in the order A, B, D, C (or A, C, D, B, etc. We need to find the pair of opposite vertices that results in $x>7$).\nThe possible pairs of opposite vertices are (A, C) and (B, D), or (A, B) and (C, D), or (A, D) and (B, C).\n\nLet's assume the opposite pairs are (A, C) and (B, D) (Case 1, already ruled out).\nLet's assume the opposite pairs are (A, B) and (C, D) (Case 2, already ruled out).\nLet's assume the opposite pairs are (A, D) and (B,",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   }
+  ],
+  "bolt-code": [
+   {
+    "id": "bfcl-multiple_60",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 29,
+    "seconds": 10.868,
+    "response": "[{\"name\": \"humidity_temperature_forecast\", \"arguments\": {\"location\": \"New York City\", \"days\": 7}}]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-3367",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 153,
+    "seconds": 18.636,
+    "response": "\"Audience 1\nTired of the sugar crash? \ud83d\ude34 Level up your drink game with ZestPop! Real fruit flavors, zero junk, and the energy you actually need for school, sports, and late-night hangs. Grab a pack and ditch the fizz-fail. Find ZestPop at your favorite corner store! #NoSugarNoStress #ZestPopVibes\n\nAudience 2\nFuel your focus, not your cravings. \ud83e\udde0 ZestPop offers the crisp refreshment you crave without the artificial ingredients or sugar spike. Perfect for mid-afternoon slumps or desk-side hydration. Elevate your workday naturally. Available in select grocery and office supply stores. Taste the clean energy. ZestPop.\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1110",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 158,
+    "seconds": 20.601,
+    "response": "First, calculate the total miles she will hike in June and then determine the remaining miles needed. Finally, divide the remaining miles by the number of days in June to find the extra daily mileage.\n\n```python\ntotal_miles_needed = 9300\nvacation_days = 30\ndaily_hike_per_session = 125\nsessions_per_day = 2\ntotal_hike_planned = vacation_days * sessions_per_day * daily_hike_per_session\nremaining_miles = total_miles_needed - total_hike_planned\nextra_miles_per_day = remaining_miles / vacation_days\nanswer = extra_miles_per_day\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "60"
+    }
+   },
+   {
+    "id": "math500-test/intermediate_algebra/345.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 90.035,
+    "response": "The problem can be solved by deriving recurrence relations for the sequence elements based on the given geometric and arithmetic properties and then working backward from $a_{13}$.\n\n```python\ndef solve():\n    # Properties:\n    # 1. a_{2k-1}, a_{2k}, a_{2k+1} is geometric: a_{2k}^2 = a_{2k-1} * a_{2k+1}\n    # 2. a_{2k}, a_{2k+1}, a_{2k+2} is arithmetic: 2*a_{2k+1} = a_{2k} + a_{2k+2}\n    \n    # From (1): a_{2k+1} = a_{2k}^2 / a_{2k-1}\n    # From (2): a_{2k+2} = 2*a_{2k+1} - a_{2k}\n    \n    # We need to find a_1 given a_13 = 2016. We work backward.\n    # Let's look at indices around 13:\n    # k=6: a_{11}, a_{12}, a_{13} is geometric. a_{12}^2 = a_{11} * 2016\n    # k=6: a_{12}, a_{13}, a_{14} is arithmetic. 2*2016 = a_{12} + a_{14}\n    \n    # We need relations to go from a_{2k+1} to a_{2k-1} or a_{2k+2} to a_{2k}.\n    \n    # Consider k-1:\n    # a_{2k-3}, a_{2k-2}, a_{2k-1} is geometric: a_{2k-2}^2 = a_{2k-3} * a_{2k-1}\n    # a_{2k-2}, a_{2k-1}, a_{2k} is arithmetic: 2*a_{2k-1} = a_{2k-2} + a_{2k}\n    \n    # From the arithmetic relation: a_{2k} = 2*a_{2k-1} - a_{2k-2}\n    # Substitute into the geometric relation for k:\n    # (2*a_{2k-1} - a_{2k-2})^2 = a_{2k-1} * a_{2k+1}\n    \n    # This seems complicated to invert directly. Let's test small values.\n    # If a_1=1, a_2=2, a_3=4 (geometric ratio 2).\n    # a_2, a_3, a_4 arithmetic: 2*4 = 2 + a_4 => a_4 = 6.\n    # a_3, a_4, a_5 geometric: 6^2 = 4 * a_5 => a_5 = 36/4 = 9.\n    # a_4, a_5, a_6 arithmetic: 2*9 = 6 + a_6 => a_6 = 12.\n    # a_5, a_6, a_7 geometric: 12^2 = 9 * a_7 => a_7 = 144/9 =",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "FAILED",
+     "error": "no complete code block or explicit final answer"
+    }
+   },
+   {
+    "id": "bfcl-multiple_139",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 64,
+    "seconds": 20.113,
+    "response": "[\n  {\n    \"name\": \"lawsuit_details.find\",\n    \"arguments\": {\n      \"company_name\": \"Apple Inc.\",\n      \"year\": 2010,\n      \"case_type\": \"Patent\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-3744",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 53,
+    "seconds": 6.94,
+    "response": "\u09e8\u09e6\u09e8\u09e8 \u09b8\u09be\u09b2\u09c7\u09b0 \u0997\u09c1\u0997\u09b2 \u0986\u0987\u0993-\u09a4\u09c7 \u09aa\u09cd\u09b0\u09a7\u09be\u09a8 \u0998\u09cb\u09b7\u09a3\u09be \u099b\u09bf\u09b2 \u0985\u09cd\u09af\u09be\u09a8\u09cd\u09a1\u09cd\u09b0\u09af\u09bc\u09c7\u09a1 \u09e7\u09e9 \u098f\u09ac\u0982 \u099c\u09c7\u09ae\u09bf\u09a8\u09bf (Gemini) \u098f\u09b0 \u09ae\u09a4\u09cb \u09a8\u09a4\u09c1\u09a8 \u098f\u0986\u0987 \u0995\u09cd\u09b7\u09ae\u09a4\u09be\u0997\u09c1\u09b2\u09bf\u09b0 \u0986\u0997\u09ae\u09a8\u0964 [\u09aa\u09a3\u09cd\u09af] \u098f\u09b0 \u0989\u09a8\u09cd\u09a8\u09a4\u09bf \u098f\u09ac\u0982 \u0997\u09c1\u0997\u09b2 \u0993\u09af\u09bc\u09be\u09b0\u09cd\u0995\u09b8\u09cd\u09aa\u09c7\u09b8\u09c7\u09b0 \u0987\u09a8\u09cd\u099f\u09bf\u0997\u09cd\u09b0\u09c7\u09b6\u09a8 \u099b\u09bf\u09b2 \u09ae\u09c2\u09b2 \u0986\u0995\u09b0\u09cd\u09b7\u09a3\u0964",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-726",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 210,
+    "seconds": 26.237,
+    "response": "First, convert Topher's shoe length to inches. Then, use the given relationship to solve for Bobby's shoe length in inches.\n\n```python\n# Topher's shoe length: 8 feet and 4 inches\ntopher_feet = 8\ntopher_inches = 4\ntopher_total_inches = topher_feet * 12 + topher_inches\n\n# Relationship: Topher's shoe = 9 * Bobby's shoe + 10 inches\n# Let B be the length of Bobby's shoe in inches.\n# topher_total_inches = 9 * B + 10\n# 9 * B = topher_total_inches - 10\n# B = (topher_total_inches - 10) / 9\nbobby_shoe_length = (topher_total_inches - 10) / 9\nanswer = bobby_shoe_length\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "10"
+    }
+   },
+   {
+    "id": "math500-test/number_theory/769.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 142,
+    "seconds": 17.521,
+    "response": "We use modular arithmetic to reduce the bases modulo $11$ and then compute the powers modulo $11$.\n\n```python\ndef power(base, exp, mod):\n    res = 1\n    base %= mod\n    while exp > 0:\n        if exp % 2 == 1:\n            res = (res * base) % mod\n        base = (base * base) % mod\n        exp //= 2\n    return res\n\nresult = (power(129, 34, 11) + power(96, 38, 11)) % 11\nanswer = result\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "9"
+    }
+   },
+   {
+    "id": "bfcl-parallel_162",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 186,
+    "seconds": 27.058,
+    "response": "[\n  {\n    \"name\": \"probability_of_event\",\n    \"arguments\": {\n      \"success_outcomes\": 4,\n      \"total_outcomes\": 52,\n      \"format_as_ratio\": false\n    }\n  },\n  {\n    \"name\": \"probability_of_event\",\n    \"arguments\": {\n      \"success_outcomes\": 13,\n      \"total_outcomes\": 52,\n      \"format_as_ratio\": false\n    }\n  },\n  {\n    \"name\": \"probability_of_event\",\n    \"arguments\": {\n      \"success_outcomes\": 26,\n      \"total_outcomes\": 52,\n      \"format_as_ratio\": true\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-30",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 726,
+    "seconds": 80.601,
+    "response": "\"the signs and symptoms of abdominal and pelvic dissemination of ovarian cancer can be notoriously vague and often mimic other, less serious gastrointestinal or gynecological conditions, which is a significant challenge in early diagnosis. as the cancer spreads beyond the ovaries, it typically involves the peritoneum (the lining of the abdominal cavity), the bowel, the bladder, and lymph nodes within the pelvis and abdomen. the presentation is rarely a single, dramatic symptom but rather a constellation of persistent, often progressive, discomfort and functional changes.\n\nabdominal symptoms are perhaps the most common manifestation. these usually include persistent, dull, or intermittent abdominal pain, which is often poorly localized and does not resolve with simple analgesics. this pain can range from mild discomfort to severe, debilitating cramping. bloating is another hallmark sign; unlike simple fluid retention, this bloating is often due to the physical presence of tumor implants or ascites (fluid accumulation in the abdomen). this distension can make clothing tight and cause a feeling of fullness, particularly after eating. early satiety, or feeling full very quickly after consuming only small amounts of food, is also frequently reported.\n\ngastrointestinal changes are common because the cancer can involve the bowel serosa or directly invade the bowel wall. these can manifest as changes in bowel habits\u2014alternating between constipation and diarrhea, or persistent, unexplained diarrhea. nausea and vomiting, especially if related to tumor burden or ascites, can also occur. weight loss, unintentional and significant, is a systemic sign of advanced malignancy, often due to cachexia associated with the disease and reduced appetite.\n\npelvic symptoms, while sometimes overlapping with abdominal ones, relate more directly to the pelvic organs. pelvic pain, which may be chronic or intermittent, is a key indicator. dyspareunia (painful intercourse) can occur if the cancer involves the cul-de-sac or uterosacral ligaments. urinary symptoms, such as frequency, urgency, or new onset incontinence, arise when tumor implants irritate or compress the bladder or ureters. similar to bowel involvement, pelvic masses or implants can cause obstructive symptoms.\n\nascites, the accumulation of fluid in the peritoneal cavity, is a critical sign of advanced dissemination. this fluid can cause abdominal distension, discomfort, and in severe cases, respiratory compromise if it is extensive enough to press on the diaphragm.\n\nit is crucial to understand that these symptoms are often insidious; they develop slowly over months rather than weeks. this insidious nature leads to delayed diagnosis, which is why screening and prompt investigation of persistent, unexplained symptoms are vital.\n\nsystemic signs, while not strictly localized to the abdomen or pelvis, accompany dissemination. fatigue, malaise, and unexplained anemia (due to chronic disease or occult bleeding) are common.\n\nthe diagnostic approach relies heavily on physical examination (assessing for ascites, masses, and tenderness), laboratory tests (tumor markers like ca-125, although these are not definitive alone), and imaging (ct scans, pelvic ultrasounds, and often, diagnostic laparoscopy or imaging guided by suspicion).\n\nin summary, the common signs are persistent, vague abdominal and pelvic pain, significant bloating and early satiety, changes in bowel habits, unintentional weight loss, and the presence of ascites. the key takeaway for patients is that if these symptoms are new, persistent (lasting several weeks despite conservative management), and not attributable to other known conditions (like irritable bowel syndrome or simple gynecological issues), prompt consultation with a gynecologic oncologist is necessary. early detection, even when symptoms are mild, significantly improves prognosis, whereas advanced dissemination presents a more complex and challenging clinical picture requiring multidisciplinary management.\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1289",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 51,
+    "seconds": 9.092,
+    "response": "Calculate the total area by multiplying the count of each shirt size by its respective area and summing the results.\n\n```python\nanswer = (11 * 3) + (8 * 4) + (6 * 6)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "101"
+    }
+   },
+   {
+    "id": "math500-test/number_theory/1055.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 174,
+    "seconds": 22.582,
+    "response": "We will iterate through possible initial total coin counts, check if the final total is divisible by 8 and greater than 200, and find the smallest initial count that satisfies these conditions.\n\n```python\nfor initial_total in range(1, 1000):\n    # Initial total was 7 * x, so initial_total must be divisible by 7\n    if initial_total % 7 == 0:\n        final_total = initial_total + 53\n        # Check if the final total is divisible by 8 and greater than 200\n        if final_total % 8 == 0 and final_total > 200:\n            # The smallest initial_total satisfying the conditions is the answer\n            answer = initial_total\n            break\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "203"
+    }
+   },
+   {
+    "id": "bfcl-parallel_51",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 86,
+    "seconds": 12.957,
+    "response": "[\n  {\n    \"name\": \"recipe_search.find\",\n    \"arguments\": {\n      \"dish\": \"Chicken Noodle Soup\"\n    }\n  },\n  {\n    \"name\": \"recipe_search.find\",\n    \"arguments\": {\n      \"dish\": \"Vegan Salad\",\n      \"diet\": \"Vegan\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1546",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 25,
+    "seconds": 3.708,
+    "response": "Write an acoustic song about the Korean peninsula without using any commas\nmountain wind river flows north south divide waits peace comes slow",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1318",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 94,
+    "seconds": 12.33,
+    "response": "First, calculate the total number of slices, then divide by the total number of people.\n```python\ntotal_pizzas = 7\nslices_per_pizza = 8\nnum_people = 4  # Henry + 3 friends\ntotal_slices = total_pizzas * slices_per_pizza\nslices_per_person = total_slices // num_people\nanswer = slices_per_person\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "14"
+    }
+   },
+   {
+    "id": "math500-test/prealgebra/1227.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 47,
+    "seconds": 8.059,
+    "response": "The total number of handshakes is the product of the number of witches and the number of sorcerers, as each witch shakes hands with every sorcerer.\n\n```python\nanswer = 6 * 10\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "60"
+    }
+   },
+   {
+    "id": "bfcl-irrelevance_233",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 3.783,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1307",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 413,
+    "seconds": 45.86,
+    "response": "## Paper Outline: The History of Yemeni Coffee\n\n**I. Introduction**\n* *Hook: The enduring allure of Yemeni coffee*\n* *Background on coffee's global spread*\n* *Thesis Statement: Yemeni coffee possesses a unique and ancient history, shaping global coffee culture while maintaining distinct regional traditions.*\n* *Scope of the paper*\n\n**II. Early Origins and Cultivation in Yemen**\n* *Pre-Islamic evidence of coffee use*\n* *The role of Sufi mystics in early coffee consumption*\n* *Initial cultivation methods in Yemeni highlands*\n\n**III. The Spread and Early Trade Networks**\n* *Movement of coffee from Yemen to the Arabian Peninsula*\n* *Early trade routes (e.g., Mocha port)*\n* *The importance of the port of Mocha*\n\n**IV. Monopoly and Secrecy**\n* *Yemen's historical control over coffee export*\n* *Efforts by other regions (e.g., Java, Ethiopia) to break the monopoly*\n* *The cultural significance of keeping the process secret*\n\n**V. Colonial Influence and Global Expansion**\n* *European interest and early attempts at cultivation outside Yemen*\n* *The impact of global trade demands*\n* *The shift from regional commodity to international staple*\n\n**VI. Modern Challenges and Preservation**\n* *Impact of political instability in Yemen*\n* *Threats to traditional farming practices*\n* *Efforts by local and international NGOs for preservation*\n\n**VII. Distinctive Yemeni Coffee Characteristics**\n* *Unique varietals grown in Yemen*\n* *Traditional roasting and preparation methods (e.g., using specific spices)*\n* *Flavor profile comparison to Arabica/Robusta*\n\n**VIII. Conclusion**\n* *Restatement of thesis in light of evidence*\n* *Summary of Yemeni coffee's historical significance*\n* *Future outlook for Yemeni coffee sustainability*\n* *Final thought on cultural heritage*",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1230",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 132,
+    "seconds": 17.595,
+    "response": "First, calculate the revenue from standard lessons and the reduced rate for veteran lessons. Then, sum these amounts to find the total daily earnings.\n\n```python\nstandard_rate = 80\nveteran_discount_percentage = 0.25\nstandard_lessons = 4\nveteran_lessons = 2\n\nveteran_rate = standard_rate * (1 - veteran_discount_percentage)\nstandard_revenue = standard_lessons * standard_rate\nveteran_revenue = veteran_lessons * veteran_rate\ntotal_earnings = standard_revenue + veteran_revenue\nanswer = total_earnings\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "440"
+    }
+   },
+   {
+    "id": "math500-test/geometry/627.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 214,
+    "seconds": 25.862,
+    "response": "The fourth vertex is found by vector addition/subtraction based on the parallelogram property. We can use the property that the diagonals bisect each other, or that opposite sides are parallel and equal in length.\n\n```python\np1 = (5, 3)\np2 = (6, 8)\np3 = (7, 4)\n\n# Assuming the vertices are in order p1, p2, p3, (x, y)\n# Vector p1->p2 = (1, 5)\n# Vector p3->(x, y) must equal p1->p2\n# (x - 7, y - 4) = (1, 5)\n# x - 7 = 1 => x = 8\n# y - 4 = 5 => y = 9\n\n# Check the condition x > 7: 8 > 7 (True)\nx = 8\ny = 9\nanswer = x + y\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "17"
+    }
+   }
+  ]
+ },
+ "seconds": 1007.85,
+ "audit": {
+  "valid": true,
+  "entries": 41,
+  "head": "ec19ea880bf878c7099d7c9ded3bad7724f7ca0e1b5b1346ea3a0d5237a96776"
+ },
+ "judge_model_calls": 0
+}

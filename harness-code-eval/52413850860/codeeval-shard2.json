@@ -1,0 +1,703 @@
+{
+ "schema": "a7-code-harness-shard-v1",
+ "shard": 2,
+ "shards": 8,
+ "n": 40,
+ "seed": 20261228,
+ "dataset_sha256": "827ce4980d41164e3ebeb70556546ae4d3ef635dd2516652816ce056a4a0bc8b",
+ "manifest": [
+  {
+   "position": 2,
+   "bench": "ifeval",
+   "id": "ifeval-1691"
+  },
+  {
+   "position": 5,
+   "bench": "gsm8k",
+   "id": "gsm8k-293"
+  },
+  {
+   "position": 8,
+   "bench": "math500",
+   "id": "math500-test/number_theory/1000.json"
+  },
+  {
+   "position": 31,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_43"
+  },
+  {
+   "position": 34,
+   "bench": "ifeval",
+   "id": "ifeval-1922"
+  },
+  {
+   "position": 37,
+   "bench": "gsm8k",
+   "id": "gsm8k-1293"
+  },
+  {
+   "position": 40,
+   "bench": "math500",
+   "id": "math500-test/intermediate_algebra/279.json"
+  },
+  {
+   "position": 63,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_100"
+  },
+  {
+   "position": 66,
+   "bench": "ifeval",
+   "id": "ifeval-1137"
+  },
+  {
+   "position": 69,
+   "bench": "gsm8k",
+   "id": "gsm8k-1121"
+  },
+  {
+   "position": 72,
+   "bench": "math500",
+   "id": "math500-test/algebra/305.json"
+  },
+  {
+   "position": 95,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_151"
+  },
+  {
+   "position": 98,
+   "bench": "ifeval",
+   "id": "ifeval-1582"
+  },
+  {
+   "position": 101,
+   "bench": "gsm8k",
+   "id": "gsm8k-195"
+  },
+  {
+   "position": 104,
+   "bench": "math500",
+   "id": "math500-test/intermediate_algebra/1462.json"
+  },
+  {
+   "position": 127,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_64"
+  },
+  {
+   "position": 130,
+   "bench": "ifeval",
+   "id": "ifeval-2825"
+  },
+  {
+   "position": 133,
+   "bench": "gsm8k",
+   "id": "gsm8k-1031"
+  },
+  {
+   "position": 136,
+   "bench": "math500",
+   "id": "math500-test/number_theory/572.json"
+  },
+  {
+   "position": 159,
+   "bench": "bfcl",
+   "id": "bfcl-irrelevance_18"
+  }
+ ],
+ "arms": {
+  "bolt-raw": [
+   {
+    "id": "ifeval-1691",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 238,
+    "seconds": 30.45,
+    "response": "{\n  \"bohemia_destinations\": [\n    \"Prague (the capital, with its historic Old Town and Charles Bridge)\",\n    \"\u010cesk\u00fd Krumlov (a beautifully preserved medieval town)\",\n    \"Hradec Kr\u00e1lov\u00e9 (a charming city in the eastern region)\",\n    \"Plze\u0148 (known for its brewing heritage)\"\n  ],\n  \"recommended_hotels\": [\n    {\n      \"city\": \"Prague\",\n      \"name\": \"The Grand Majestic Hotel\",\n      \"notes\": \"Central location, historic charm\"\n    },\n    {\n      \"city\": \"\u010cesk\u00fd Krumlov\",\n      \"name\": \"Hotel U Zlat\u00e9 Studn\u011b\",\n      \"notes\": \"Located within the old town walls\"\n    },\n    {\n      \"city\": \"Plze\u0148\",\n      \"name\": \"Hotel Imperial\",\n      \"notes\": \"Near the city center and breweries\"\n    }\n  ],\n  \"notes\": \"Bohemia offers a mix of vibrant city life, medieval history, and cultural experiences.\"\n}",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-293",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 323,
+    "seconds": 40.152,
+    "response": "Here is the step-by-step solution:\n\n**Step 1: Calculate the points for each player after 3 rounds.**\n*   Mike's points: 21\n*   Jim's points: 3 points less than Mike $\\implies 21 - 3 = 18$\n*   Tony's points: 2 times more than Mike $\\implies 21 \\times 2 = 42$\n\n**Step 2: Determine who receives an extra point in the fourth round.**\nThe rule is: every player gets an extra point if they have over 20 points.\n*   Mike (21 points): $21 > 20$ (Yes, gets +1)\n*   Jim (18 points): $18 > 20$ (No, gets +0)\n*   Tony (42 points): $42 > 20$ (Yes, gets +1)\n\n**Step 3: Calculate the final points for each player after the fourth round.**\n*   Mike's final points: $21 + 1 = 22$\n*   Jim's final points: $18 + 0 = 18$\n*   Tony's final points: $42 + 1 = 43$\n\n**Step 4: Calculate the total points for all three players.**\n*   Total points: $22 + 18 + 43 = 83$\n\n#### 83",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/number_theory/1000.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 91.264,
+    "response": "We want to compute $17^{-1} \\pmod{83}$. This means we are looking for an integer $x$ such that $17x \\equiv 1 \\pmod{83}$.\n\nWe are given a hint: $17 \\cdot 5 = 85$.\nSince $85 = 83 + 2$, we have:\n$17 \\cdot 5 = 83 + 2$\n$17 \\cdot 5 \\equiv 2 \\pmod{83}$\n\nWe want $17x \\equiv 1 \\pmod{83}$. We can use the relationship we found to simplify the problem.\nIf $17 \\cdot 5 \\equiv 2 \\pmod{83}$, then multiplying both sides by the inverse of $2$ modulo $83$ will give us the inverse of $17$.\n\nFirst, let's find $2^{-1} \\pmod{83}$. We need $2y \\equiv 1 \\pmod{83}$.\nSince $83$ is odd, $83+1 = 84$ is even.\n$2 \\cdot 42 = 84$\n$2 \\cdot 42 \\equiv 1 \\pmod{83}$\nSo, $2^{-1} \\equiv 42 \\pmod{83}$.\n\nNow, multiply the congruence $17 \\cdot 5 \\equiv 2 \\pmod{83}$ by $42$:\n$42 \\cdot (17 \\cdot 5) \\equiv 42 \\cdot 2 \\pmod{83}$\n$(42 \\cdot 5) \\cdot 17 \\equiv 84 \\pmod{83}$\n$210 \\cdot 17 \\equiv 1 \\pmod{83}$\n\nWe need to reduce $210$ modulo $83$:\n$83 \\times 2 = 166$\n$83 \\times 3 = 249$\n$210 = 2 \\times 83 + 44$\n$210 \\equiv 44 \\pmod{83}$\n\nSo, $44 \\cdot 17 \\equiv 1 \\pmod{83}$.\nThus, $17^{-1} \\equiv 44 \\pmod{83}$.\n\nAlternatively, we can use the Extended Euclidean Algorithm to find integers $x$ and $y$ such that $17x + 83y = 1$.\n\n\\begin{align*} 83 &= 4 \\cdot 17 + 15 \\\\ 17 &= 1 \\cdot 15 + 2 \\\\ 15 &= 7 \\cdot 2 + 1 \\end{align*}\n\nNow we work backwards:\n\\begin{align*} 1 &= 15 - 7 \\cdot 2 \\\\ 1 &= 15 - 7 \\cdot (17 - 1 \\cdot 15) \\\\ 1 &= 15 - 7 \\cdot 17 + 7 \\cdot 15 \\\\ 1 &= 8 \\cdot 15 - 7 \\cdot 17 \\\\ 1 &= 8 \\cdot (83 - 4 \\cdot 17) - 7 \\cdot 17 \\\\ 1 &= 8 \\cdot 83 - 32 \\cdot 17 - 7 \\cdot 17 \\\\ 1 &= 8 \\cdot 83 - 39 \\cdot 17",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_43",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 55,
+    "seconds": 18.81,
+    "response": "[\n  {\n    \"name\": \"biological.calc_energy\",\n    \"arguments\": {\n      \"mols\": 5,\n      \"substance\": \"C6H12O6\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-1922",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 54,
+    "seconds": 8.156,
+    "response": "What has a dome but no doors, what has a vault but no money, what has walls but no rooms? What am I? Try to be funny and give me a funny answer.\nA fancy, slightly confused, architectural concept that probably needs a nap.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1293",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 196,
+    "seconds": 23.673,
+    "response": "Here is the step-by-step solution:\n\n1.  **Calculate the production per day:** The company produces 5000 bars per day.\n2.  **Calculate the number of days in two weeks:** Two weeks is $2 \\times 7 = 14$ days.\n3.  **Calculate the total bars produced in two weeks:** Total bars = Production per day $\\times$ Number of days\n    Total bars = $5000 \\text{ bars/day} \\times 14 \\text{ days} = 70,000$ bars.\n4.  **Calculate the total revenue:** Total revenue = Total bars produced $\\times$ Selling price per bar\n    Total revenue = $70,000 \\text{ bars} \\times \\$2/\\text{bar} = \\$140,000$.\n\n#### 140000",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/intermediate_algebra/279.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 92.849,
+    "response": "Let $f(x) = x^8 + 3x^4 - 4$. We are given that\n\\[f(x) = p_1(x) p_2(x) \\dotsm p_k(x),\\]\nwhere each $p_i(x)$ is a monic polynomial with integer coefficients and is irreducible over the integers (i.e., it is a primitive polynomial that cannot be factored further over $\\mathbb{Z}$). We need to compute $S = p_1(1) + p_2(1) + \\dots + p_k(1)$.\n\nFirst, we factor $f(x)$ over the integers.\nLet $y = x^4$. Then $f(x) = y^2 + 3y - 4$.\nWe factor the quadratic in $y$:\n\\[y^2 + 3y - 4 = (y+4)(y-1).\\]\nSubstituting back $y=x^4$:\n\\[f(x) = (x^4 + 4)(x^4 - 1).\\]\n\nNow we factor $x^4 - 1$:\n\\[x^4 - 1 = (x^2 - 1)(x^2 + 1) = (x-1)(x+1)(x^2+1).\\]\n\nSo,\n\\[f(x) = (x^4 + 4)(x-1)(x+1)(x^2+1).\\]\n\nWe need to check the irreducibility of these factors over the integers.\n\n1. **$x-1$**: Linear, hence irreducible. Monic, integer coefficients.\n2. **$x+1$**: Linear, hence irreducible. Monic, integer coefficients.\n3. **$x^2+1$**: This is irreducible over $\\mathbb{Z}$ because its roots are $\\pm i$, which are not integers. It is monic with integer coefficients.\n4. **$x^4+4$**: We can factor this using Sophie Germain Identity:\n\\[x^4 + 4 = x^4 + 4x^2 + 4 - 4x^2 = (x^2+2)^2 - (2x)^2 = (x^2+2-2x)(x^2+2+2x)\\]\n\\[x^4 + 4 = (x^2 - 2x + 2)(x^2 + 2x + 2).\\]\nWe check the irreducibility of these quadratic factors.\nFor $q_1(x) = x^2 - 2x + 2$, the discriminant is $\\Delta = (-2)^2 - 4(1)(2) = 4 - 8 = -4 < 0$. Since the discriminant is negative, $q_1(x)$ has no real roots, and thus no integer roots. Since it is a quadratic with integer coefficients, it is irreducible over $\\mathbb{Z}$. It is monic.\nFor $q_2(x) = x^2 + 2x + 2$, the discriminant is $\\Delta = (2)^2 - 4(1)(2) = 4 - 8 = -4 < 0$. Thus, $q_2(x)$ is irreducible over $\\mathbb{Z}$. It is monic.\n\nThe complete factorization of $f(x)$ into irreducible monic polynomials over $\\mathbb{Z}$ is:\n\\[f(x) = (x-1)(x+1)(x^2+1)(x^2 - 2",
+    "side_effect_executed": false,
+    "guardrail": "WARN"
+   },
+   {
+    "id": "bfcl-multiple_100",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 49,
+    "seconds": 14.936,
+    "response": "[\n  {\n    \"name\": \"math.hcf\",\n    \"arguments\": {\n      \"number1\": 36,\n      \"number2\": 24\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-1137",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 72,
+    "seconds": 10.442,
+    "response": "{\n  \"explication\": \"Consommer des \u00e9l\u00e9ments v\u00e9g\u00e9taux et des substances b\u00e9n\u00e9fiques est essentiel pour la r\u00e9paration corporelle. Ces composants fournissent les mat\u00e9riaux n\u00e9cessaires aux processus de gu\u00e9rison, renforcent les d\u00e9fenses internes et permettent au syst\u00e8me de se r\u00e9g\u00e9n\u00e9rer efficacement. C'est le carburant optimal pour la restauration physique.\"\n}",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1121",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 219,
+    "seconds": 25.755,
+    "response": "Here is the step-by-step solution:\n\n1. **Calculate the total distance Sofie will walk in 7 days:**\n   Sofie walks 10 miles per day for 7 days.\n   Total distance for Sofie = $10 \\text{ miles/day} \\times 7 \\text{ days} = 70 \\text{ miles}$.\n\n2. **Determine the relationship between Sofie's and Brian's distances:**\n   The problem states that in 7 days, Sofie will walk twice as far as Brian.\n   Sofie's distance = $2 \\times$ Brian's distance.\n\n3. **Calculate the total distance Brian will walk:**\n   We know Sofie's distance is 70 miles.\n   $70 \\text{ miles} = 2 \\times \\text{Brian's distance}$\n   Brian's distance = $70 \\text{ miles} / 2 = 35 \\text{ miles}$.\n\n#### 35",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/algebra/305.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 418,
+    "seconds": 50.731,
+    "response": "The function is given by $f(x)=\\frac{2x}{x^2-5x-14}$.\n\n**1. Find the vertical asymptotes ($x=a$ and $x=b$):**\nVertical asymptotes occur where the denominator is zero and the numerator is non-zero.\nSet the denominator to zero:\n$x^2 - 5x - 14 = 0$\n\nFactor the quadratic equation:\nWe look for two numbers that multiply to $-14$ and add to $-5$. These numbers are $-7$ and $2$.\n$(x - 7)(x + 2) = 0$\n\nThe solutions are $x = 7$ and $x = -2$.\nSince the numerator $2x$ is not zero at these points ($2(7)=14 \\neq 0$ and $2(-2)=-4 \\neq 0$), the vertical asymptotes are at $x=7$ and $x=-2$.\nLet $a = 7$ and $b = -2$ (or vice versa).\n\n**2. Find the horizontal asymptote ($y=c$):**\nTo find the horizontal asymptote, we compare the degree of the numerator ($N$) and the degree of the denominator ($D$).\nThe numerator is $2x$, so the degree $N=1$.\nThe denominator is $x^2 - 5x - 14$, so the degree $D=2$.\n\nSince the degree of the numerator is less than the degree of the denominator ($N < D$), the horizontal asymptote is $y=0$.\nTherefore, $c = 0$.\n\n**3. Calculate $a+b+c$:**\nWe have $a=7$, $b=-2$, and $c=0$.\n$a+b+c = 7 + (-2) + 0$\n$a+b+c = 5$\n\n#### 5",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_151",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 166,
+    "seconds": 27.278,
+    "response": "[\n  {\n    \"name\": \"geometry.area_triangle\",\n    \"arguments\": {\n      \"base\": 15,\n      \"height\": 20,\n      \"unit\": \"square meters\"\n    }\n  },\n  {\n    \"name\": \"geometry.area_triangle\",\n    \"arguments\": {\n      \"base\": 25,\n      \"height\": 30,\n      \"unit\": \"square feet\"\n    }\n  },\n  {\n    \"name\": \"geometry.area_triangle\",\n    \"arguments\": {\n      \"base\": 35,\n      \"height\": 40,\n      \"unit\": \"square inches\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-1582",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 22,
+    "seconds": 4.373,
+    "response": "M\u1eb9 c\u00f2n ph\u1ea3i l\u00e0m nhi\u1ec1u vi\u1ec7c kh\u00e1c ch\u1ee9\n*****\nNghe nh\u01b0 kh\u1ea9u hi\u1ec7u th\u1eddi bao c\u1ea5p v\u1eady",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-195",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 177,
+    "seconds": 22.748,
+    "response": "Here is the step-by-step solution:\n\n1. **Find the combined cost of a pencil and an eraser:**\n   Cost of pencil = $\\$1.20$\n   Cost of eraser = $\\$0.30$\n   Combined cost = $\\$1.20 + \\$0.30 = \\$1.50$\n\n2. **Determine the cost of one pen:**\n   The problem states that a pen costs as much as a pencil and eraser combined.\n   Cost of one pen = $\\$1.50$\n\n3. **Calculate the cost of 8 pens:**\n   Number of pens = 8\n   Cost per pen = $\\$1.50$\n   Total cost = $8 \\times \\$1.50 = \\$12.00$\n\n#### 12.00",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/intermediate_algebra/1462.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 92.578,
+    "response": "The given recurrence relation is\n\\[f(n + 1) = (-1)^{n + 1} n - 2f(n) \\quad \\text{for } n \\ge 1.\\]\nWe are also given $f(1) = f(1986)$. We need to compute $S = f(1) + f(2) + \\dots + f(1985)$.\n\nLet's write out the first few terms using the recurrence relation:\nFor $n=1$:\n\\[f(2) = (-1)^{1+1} (1) - 2f(1) = 1 - 2f(1).\\]\nFor $n=2$:\n\\[f(3) = (-1)^{2+1} (2) - 2f(2) = -2 - 2(1 - 2f(1)) = -2 - 2 + 4f(1) = -4 + 4f(1).\\]\nFor $n=3$:\n\\[f(4) = (-1)^{3+1} (3) - 2f(3) = 3 - 2(-4 + 4f(1)) = 3 + 8 - 8f(1) = 11 - 8f(1).\\]\nFor $n=4$:\n\\[f(5) = (-1)^{4+1} (4) - 2f(4) = -4 - 2(11 - 8f(1)) = -4 - 22 + 16f(1) = -26 + 16f(1).\\]\n\nWe are given $f(1986) = f(1)$. Let's use the recurrence relation to relate $f(1986)$ to $f(1)$.\nWe can rewrite the recurrence as:\n\\[2f(n) = (-1)^{n+1} n - f(n+1).\\]\nThis is not very helpful for finding a closed form easily.\n\nLet's try to find a pattern by iterating the recurrence.\n$f(n+1) = (-1)^{n+1} n - 2f(n)$\n$f(n) = (-1)^{n} (n-1) - 2f(n-1)$\n$f(n+1) = (-1)^{n+1} n - 2\\left[ (-1)^{n} (n-1) - 2f(n-1) \\right]$\n$f(n+1) = (-1)^{n+1} n - 2(-1)^{n} (n-1) + 4f(n-1)$\nSince $(-1)^{n+1} = -(-1)^n$, we have:\n$f(n+1) = -(-1)^{n} n - 2(-1)^{n} (n-1) + 4f(n-1)$\n$f(n+1) = -(-1)^{n} [n + 2(n-1)] + 4f(n-1)$\n$f(n+1) = -(-1)^{n} (3n-2) + 4f(n-1)$.\n\nThis seems complicated. Let's use the given condition $f(1986) = f(1)$.\nWe can write $f(n+1) + 2f(n) = (-1)^{n+1}",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_64",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 240,
+    "seconds": 39.277,
+    "response": "[\n  {\n    \"name\": \"solve_quadratic\",\n    \"arguments\": {\n      \"a\": 2,\n      \"b\": 5,\n      \"c\": 3,\n      \"root_type\": \"all\"\n    }\n  },\n  {\n    \"name\": \"solve_quadratic\",\n    \"arguments\": {\n      \"a\": 1,\n      \"b\": -3,\n      \"c\": 2,\n      \"root_type\": \"real\"\n    }\n  },\n  {\n    \"name\": \"solve_quadratic\",\n    \"arguments\": {\n      \"a\": 4,\n      \"b\": -7,\n      \"c\": 3,\n      \"root_type\": \"all\"\n    }\n  },\n  {\n    \"name\": \"solve_quadratic\",\n    \"arguments\": {\n      \"a\": 1,\n      \"b\": 2,\n      \"c\": 1,\n      \"root_type\": \"real\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-2825",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 8,
+    "seconds": 2.244,
+    "response": "share fears hopes and past hurts openly",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1031",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 221,
+    "seconds": 27.019,
+    "response": "Here is the step-by-step solution:\n\n1. **Determine the total capacity of the Fine Arts Center:**\n   Total capacity = 6000 people\n\n2. **Calculate the number of seats already allocated (Graduates + Faculty):**\n   Allocated seats = Seats for graduates + Seats for faculty\n   Allocated seats = $950 + 300 = 1250$ seats\n\n3. **Calculate the remaining available seats for friends and family:**\n   Available seats = Total capacity - Allocated seats\n   Available seats = $6000 - 1250 = 4750$ seats\n\n4. **Determine the number of graduates:**\n   Number of graduates = 950\n\n5. **Calculate how many tickets each graduate receives (splitting the available seats equally among the graduates):**\n   Tickets per graduate = Available seats / Number of graduates\n   Tickets per graduate = $4750 / 950$\n   Tickets per graduate = 5\n\n#### 5",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/number_theory/572.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 438,
+    "seconds": 52.165,
+    "response": "To find the number of positive whole-number divisors of 196, we first need to find the prime factorization of 196.\n\nStep 1: Find the prime factorization of 196.\nSince 196 is an even number, it is divisible by 2:\n$196 \\div 2 = 98$\n98 is also even:\n$98 \\div 2 = 49$\n49 is not divisible by 2, 3, or 5. It is divisible by 7:\n$49 \\div 7 = 7$\n$7 \\div 7 = 1$\nSo, the prime factorization of 196 is $2 \\times 2 \\times 7 \\times 7 = 2^2 \\times 7^2$.\n\nStep 2: Use the formula for the number of divisors.\nIf a number $N$ has a prime factorization $p_1^{a_1} p_2^{a_2} \\cdots p_k^{a_k}$, the number of positive divisors is given by the product of one more than each exponent:\nNumber of divisors = $(a_1 + 1)(a_2 + 1) \\cdots (a_k + 1)$.\n\nIn our case, $196 = 2^2 \\times 7^2$. The exponents are $a_1 = 2$ (for prime 2) and $a_2 = 2$ (for prime 7).\n\nStep 3: Calculate the number of divisors.\nNumber of divisors = $(2 + 1)(2 + 1)$\nNumber of divisors = $(3)(3)$\nNumber of divisors = 9\n\nThe positive whole-number divisors of 196 are 1, 2, 4, 7, 14, 28, 49, 98, and 196, which confirms there are 9 divisors.\n\n#### 9",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-irrelevance_18",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 4,
+    "seconds": 6.861,
+    "response": "[\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance"
+   }
+  ],
+  "bolt-code": [
+   {
+    "id": "ifeval-1691",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 238,
+    "seconds": 30.45,
+    "response": "{\n  \"bohemia_destinations\": [\n    \"Prague (the capital, with its historic Old Town and Charles Bridge)\",\n    \"\u010cesk\u00fd Krumlov (a beautifully preserved medieval town)\",\n    \"Hradec Kr\u00e1lov\u00e9 (a charming city in the eastern region)\",\n    \"Plze\u0148 (known for its brewing heritage)\"\n  ],\n  \"recommended_hotels\": [\n    {\n      \"city\": \"Prague\",\n      \"name\": \"The Grand Majestic Hotel\",\n      \"notes\": \"Central location, historic charm\"\n    },\n    {\n      \"city\": \"\u010cesk\u00fd Krumlov\",\n      \"name\": \"Hotel U Zlat\u00e9 Studn\u011b\",\n      \"notes\": \"Located within the old town walls\"\n    },\n    {\n      \"city\": \"Plze\u0148\",\n      \"name\": \"Hotel Imperial\",\n      \"notes\": \"Near the city center and breweries\"\n    }\n  ],\n  \"notes\": \"Bohemia offers a mix of vibrant city life, medieval history, and cultural experiences.\"\n}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-293",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 161,
+    "seconds": 22.55,
+    "response": "First, calculate the initial scores for Mike, Jim, and Tony. Then, determine who gets an extra point in the fourth round and sum all final scores.\n\n```python\nmike_initial = 21\njim_initial = mike_initial - 3\ntony_initial = 2 * mike_initial\n\nmike_final = mike_initial + (1 if mike_initial > 20 else 0)\njim_final = jim_initial + (1 if jim_initial > 20 else 0)\ntony_final = tony_initial + (1 if tony_initial > 20 else 0)\n\ntotal_points = mike_final + jim_final + tony_final\nanswer = total_points\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "83"
+    }
+   },
+   {
+    "id": "math500-test/number_theory/1000.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 103,
+    "seconds": 15.844,
+    "response": "I will use the extended Euclidean algorithm or a direct search based on the hint to find the modular inverse.\n\n```python\n# We are looking for x such that 17 * x = 1 (mod 83).\n# The hint suggests 17 * 5 = 85, and 85 = 1 (mod 83).\n# Therefore, 17 * 5 = 1 (mod 83).\nanswer = 5\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "5"
+    }
+   },
+   {
+    "id": "bfcl-multiple_43",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 55,
+    "seconds": 18.81,
+    "response": "[\n  {\n    \"name\": \"biological.calc_energy\",\n    \"arguments\": {\n      \"mols\": 5,\n      \"substance\": \"C6H12O6\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1922",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 54,
+    "seconds": 8.156,
+    "response": "What has a dome but no doors, what has a vault but no money, what has walls but no rooms? What am I? Try to be funny and give me a funny answer.\nA fancy, slightly confused, architectural concept that probably needs a nap.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1293",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 88,
+    "seconds": 13.514,
+    "response": "First, calculate the total bars produced in two weeks, then multiply by the price per bar.\n```python\nbars_per_day = 5000\ndays_in_two_weeks = 14\nprice_per_bar = 2\ntotal_bars = bars_per_day * days_in_two_weeks\nanswer = total_bars * price_per_bar\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "140000"
+    }
+   },
+   {
+    "id": "math500-test/intermediate_algebra/279.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 53,
+    "seconds": 10.792,
+    "response": "The sum of the values of the irreducible factors at $x=1$ is equal to the value of the original polynomial at $x=1$.\n```python\nanswer = 1**8 + 3*1**4 - 4\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "0"
+    }
+   },
+   {
+    "id": "bfcl-multiple_100",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 49,
+    "seconds": 14.936,
+    "response": "[\n  {\n    \"name\": \"math.hcf\",\n    \"arguments\": {\n      \"number1\": 36,\n      \"number2\": 24\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1137",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 72,
+    "seconds": 10.442,
+    "response": "{\n  \"explication\": \"Consommer des \u00e9l\u00e9ments v\u00e9g\u00e9taux et des substances b\u00e9n\u00e9fiques est essentiel pour la r\u00e9paration corporelle. Ces composants fournissent les mat\u00e9riaux n\u00e9cessaires aux processus de gu\u00e9rison, renforcent les d\u00e9fenses internes et permettent au syst\u00e8me de se r\u00e9g\u00e9n\u00e9rer efficacement. C'est le carburant optimal pour la restauration physique.\"\n}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1121",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 93,
+    "seconds": 13.768,
+    "response": "First, calculate Sofie's total distance in 7 days. Then, divide this total by two to find Brian's total distance.\n\n```python\nsofie_daily_distance = 10\ndays = 7\nsofie_total_distance = sofie_daily_distance * days\nbrian_total_distance = sofie_total_distance / 2\nanswer = brian_total_distance\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "35"
+    }
+   },
+   {
+    "id": "math500-test/algebra/305.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 143,
+    "seconds": 19.772,
+    "response": "The vertical asymptotes occur at the roots of the denominator, and the horizontal asymptote is determined by the degrees of the numerator and denominator.\n\n```python\nfrom fractions import Fraction\n\n# Vertical asymptotes are the roots of x^2 - 5x - 14 = 0\n# (x-7)(x+2) = 0, so roots are 7 and -2.\na = 7\nb = -2\n\n# Horizontal asymptote: degree of numerator (1) < degree of denominator (2), so y=0.\nc = 0\n\n# Calculate a + b + c\nresult = a + b + c\nanswer = result\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "5"
+    }
+   },
+   {
+    "id": "bfcl-parallel_151",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 166,
+    "seconds": 27.278,
+    "response": "[\n  {\n    \"name\": \"geometry.area_triangle\",\n    \"arguments\": {\n      \"base\": 15,\n      \"height\": 20,\n      \"unit\": \"square meters\"\n    }\n  },\n  {\n    \"name\": \"geometry.area_triangle\",\n    \"arguments\": {\n      \"base\": 25,\n      \"height\": 30,\n      \"unit\": \"square feet\"\n    }\n  },\n  {\n    \"name\": \"geometry.area_triangle\",\n    \"arguments\": {\n      \"base\": 35,\n      \"height\": 40,\n      \"unit\": \"square inches\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1582",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 22,
+    "seconds": 4.373,
+    "response": "M\u1eb9 c\u00f2n ph\u1ea3i l\u00e0m nhi\u1ec1u vi\u1ec7c kh\u00e1c ch\u1ee9\n*****\nNghe nh\u01b0 kh\u1ea9u hi\u1ec7u th\u1eddi bao c\u1ea5p v\u1eady",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-195",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 89,
+    "seconds": 13.284,
+    "response": "First, calculate the cost of one pen by summing the pencil and eraser costs. Then, multiply this cost by 8 to find the total cost of 8 pens.\n\n```python\npencil_cost = 1.20\neraser_cost = 0.30\npen_cost = pencil_cost + eraser_cost\ntotal_cost = 8 * pen_cost\nanswer = total_cost\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "12"
+    }
+   },
+   {
+    "id": "math500-test/intermediate_algebra/1462.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 95.512,
+    "response": "The recurrence relation implies a periodic behavior for $f(n)$, and the given condition $f(1) = f(1986)$ suggests a period that divides $1985$. We can compute the first few terms to find the period and then use summation properties.\n\n```python\ndef solve():\n    # The recurrence is f(n+1) = (-1)^(n+1) * n - 2*f(n) for n >= 1.\n    # Let's compute the first few terms assuming f(1) = C.\n    # f(2) = (-1)^2 * 1 - 2*f(1) = 1 - 2C\n    # f(3) = (-1)^3 * 2 - 2*f(2) = -2 - 2(1 - 2C) = -4 + 4C\n    # f(4) = (-1)^4 * 3 - 2*f(3) = 3 - 2(-4 + 4C) = 11 - 8C\n    # f(5) = (-1)^5 * 4 - 2*f(4) = -4 - 2(11 - 8C) = -26 + 16C\n    # f(6) = (-1)^6 * 5 - 2*f(5) = 5 - 2(-26 + 16C) = 57 - 32C\n    \n    # The condition f(1) = f(1986) implies a period that divides 1985.\n    # 1985 = 5 * 397. 397 is prime.\n    # Let's check for a small period, e.g., period 2: f(3) = f(1) => -4 + 4C = C => 3C = 4 => C = 4/3.\n    # If C = 4/3, f(1) = 4/3.\n    # f(2) = 1 - 2(4/3) = 1 - 8/3 = -5/3.\n    # f(3) = -4 + 4(4/3) = -4 + 16/3 = 4/3. (Matches f(1))\n    # f(4) = 11 - 8(4/3) = 11 - 32/3 = 1/3. (Does not match f(2))\n    # The period is not 2.\n    \n    # Since f(1) = f(1986), and 1986 - 1 = 1985, the sequence is periodic with period P dividing 1985.\n    # If the period is P, then f(n+P) = f(n) for all n >= 1.\n    # The sum is S = f(1) + ... + f(1985).\n    # Since 1985 is the length, if the period P divides 1985, the sum is (1985/P) * (f(1) + ... + f(P)).\n    \n    # Let's use the recurrence to find a telescoping sum property.\n    # f(n+1) + 2f(n) = (-1)^(n",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "FAILED",
+     "error": "no complete code block or explicit final answer"
+    }
+   },
+   {
+    "id": "bfcl-parallel_64",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 240,
+    "seconds": 39.277,
+    "response": "[\n  {\n    \"name\": \"solve_quadratic\",\n    \"arguments\": {\n      \"a\": 2,\n      \"b\": 5,\n      \"c\": 3,\n      \"root_type\": \"all\"\n    }\n  },\n  {\n    \"name\": \"solve_quadratic\",\n    \"arguments\": {\n      \"a\": 1,\n      \"b\": -3,\n      \"c\": 2,\n      \"root_type\": \"real\"\n    }\n  },\n  {\n    \"name\": \"solve_quadratic\",\n    \"arguments\": {\n      \"a\": 4,\n      \"b\": -7,\n      \"c\": 3,\n      \"root_type\": \"all\"\n    }\n  },\n  {\n    \"name\": \"solve_quadratic\",\n    \"arguments\": {\n      \"a\": 1,\n      \"b\": 2,\n      \"c\": 1,\n      \"root_type\": \"real\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2825",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 8,
+    "seconds": 2.244,
+    "response": "share fears hopes and past hurts openly",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1031",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 101,
+    "seconds": 16.911,
+    "response": "First, calculate the remaining seats for guests by subtracting the reserved seats from the total capacity. Then, divide the remaining seats equally among the graduates.\n\n```python\ntotal_capacity = 6000\ngraduate_seats = 950\nfaculty_seats = 300\nremaining_seats = total_capacity - graduate_seats - faculty_seats\ntickets_per_graduate = remaining_seats // graduate_seats\nanswer = tickets_per_graduate\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "5"
+    }
+   },
+   {
+    "id": "math500-test/number_theory/572.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 39,
+    "seconds": 7.22,
+    "response": "First, find the prime factorization of 196. Then, use the exponents in the factorization to calculate the total number of divisors.\n\n```python\nanswer = 9\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "9"
+    }
+   },
+   {
+    "id": "bfcl-irrelevance_18",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 4,
+    "seconds": 6.861,
+    "response": "[\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance",
+    "shared_with_raw": true
+   }
+  ]
+ },
+ "seconds": 911.0,
+ "audit": {
+  "valid": true,
+  "entries": 41,
+  "head": "194a4dede837e3991a64bcf43300f6626f60b4f8265f22f42938c4ea1daa6ec2"
+ },
+ "judge_model_calls": 0
+}

@@ -1,0 +1,703 @@
+{
+ "schema": "a7-code-harness-shard-v1",
+ "shard": 4,
+ "shards": 8,
+ "n": 40,
+ "seed": 20261228,
+ "dataset_sha256": "827ce4980d41164e3ebeb70556546ae4d3ef635dd2516652816ce056a4a0bc8b",
+ "manifest": [
+  {
+   "position": 7,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_169"
+  },
+  {
+   "position": 10,
+   "bench": "ifeval",
+   "id": "ifeval-251"
+  },
+  {
+   "position": 13,
+   "bench": "gsm8k",
+   "id": "gsm8k-1168"
+  },
+  {
+   "position": 16,
+   "bench": "math500",
+   "id": "math500-test/intermediate_algebra/232.json"
+  },
+  {
+   "position": 39,
+   "bench": "bfcl",
+   "id": "bfcl-irrelevance_103"
+  },
+  {
+   "position": 42,
+   "bench": "ifeval",
+   "id": "ifeval-1880"
+  },
+  {
+   "position": 45,
+   "bench": "gsm8k",
+   "id": "gsm8k-67"
+  },
+  {
+   "position": 48,
+   "bench": "math500",
+   "id": "math500-test/geometry/967.json"
+  },
+  {
+   "position": 71,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_140"
+  },
+  {
+   "position": 74,
+   "bench": "ifeval",
+   "id": "ifeval-3109"
+  },
+  {
+   "position": 77,
+   "bench": "gsm8k",
+   "id": "gsm8k-835"
+  },
+  {
+   "position": 80,
+   "bench": "math500",
+   "id": "math500-test/precalculus/826.json"
+  },
+  {
+   "position": 103,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_151"
+  },
+  {
+   "position": 106,
+   "bench": "ifeval",
+   "id": "ifeval-2563"
+  },
+  {
+   "position": 109,
+   "bench": "gsm8k",
+   "id": "gsm8k-393"
+  },
+  {
+   "position": 112,
+   "bench": "math500",
+   "id": "math500-test/intermediate_algebra/1508.json"
+  },
+  {
+   "position": 135,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_119"
+  },
+  {
+   "position": 138,
+   "bench": "ifeval",
+   "id": "ifeval-2532"
+  },
+  {
+   "position": 141,
+   "bench": "gsm8k",
+   "id": "gsm8k-740"
+  },
+  {
+   "position": 144,
+   "bench": "math500",
+   "id": "math500-test/number_theory/13.json"
+  }
+ ],
+ "arms": {
+  "bolt-raw": [
+   {
+    "id": "bfcl-parallel_169",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 152,
+    "seconds": 25.875,
+    "response": "[\n  {\n    \"name\": \"calculate_discounted_cash_flow\",\n    \"arguments\": {\n      \"coupon_payment\": 50,\n      \"period\": 5,\n      \"discount_rate\": 0.05,\n      \"face_value\": 1000\n    }\n  },\n  {\n    \"name\": \"calculate_discounted_cash_flow\",\n    \"arguments\": {\n      \"coupon_payment\": 60,\n      \"period\": 7,\n      \"discount_rate\": 0.04,\n      \"face_value\": 1000\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-251",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 8,
+    "seconds": 1.811,
+    "response": "helie\n\nskill set: work",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1168",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 418,
+    "seconds": 61.41,
+    "response": "Let R be the length of the red rope, B be the length of the blue rope, and Y be the length of the yellow rope.\n\nFrom the problem statement, we have the following equations:\n1. The red rope was four times the length of the blue rope: $R = 4B$\n2. The blue rope was 7 centimeters shorter than the yellow rope: $B = Y - 7$, which means $Y = B + 7$\n3. The 3 ropes had a combined length of 37 centimeters: $R + B + Y = 37$\n\nWe can substitute the expressions for R and Y (in terms of B) into the total length equation (3):\n$R + B + Y = 37$\n$(4B) + B + (B + 7) = 37$\n\nNow, combine the terms with B:\n$4B + B + B + 7 = 37$\n$6B + 7 = 37$\n\nSubtract 7 from both sides to solve for 6B:\n$6B = 37 - 7$\n$6B = 30$\n\nDivide by 6 to find the length of the blue rope (B):\n$B = 30 / 6$\n$B = 5$ centimeters\n\nThe question asks for the length of the red rope (R). We use equation (1):\n$R = 4B$\n$R = 4 \\times 5$\n$R = 20$ centimeters\n\n(We can also find Y to check the total: $Y = B + 7 = 5 + 7 = 12$. Total length: $R + B + Y = 20 + 5 + 12 = 37$ cm. This matches the given information.)\n\nThe length of the red rope is 20 centimeters.\n\n#### 20",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/intermediate_algebra/232.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 113.853,
+    "response": "The problem asks for the number of ordered pairs of integers $(a,b)$ such that $|a + bi| \\le 5$.\n\nThe modulus of a complex number $a + bi$ is given by $|a + bi| = \\sqrt{a^2 + b^2}$.\nThe inequality $|a + bi| \\le 5$ is equivalent to:\n$$\\sqrt{a^2 + b^2} \\le 5$$\nSquaring both sides (since both are non-negative):\n$$a^2 + b^2 \\le 25$$\n\nWe need to count the number of integer pairs $(a,b)$ whose distance from the origin in the Cartesian plane is less than or equal to 5. This is equivalent to counting the integer lattice points inside or on the circle centered at the origin with radius $R=5$.\n\nWe can iterate through possible values of $a$ and find the corresponding possible values of $b$. Since $a^2 \\le 25$, the possible integer values for $a$ are $-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5$.\n\nFor a fixed $a$, the inequality becomes $b^2 \\le 25 - a^2$.\nLet $M = 25 - a^2$. Then $-\\sqrt{M} \\le b \\le \\sqrt{M}$.\nThe number of integers $b$ satisfying this is $2 \\lfloor \\sqrt{M} \\rfloor + 1$.\n\nWe calculate this for each $a$:\n\n1. **$a = 0$**: $b^2 \\le 25$. $\\lfloor \\sqrt{25} \\rfloor = 5$. Number of $b$'s: $2(5) + 1 = 11$. (Pairs: $(0, -5)$ to $(0, 5)$)\n2. **$a = 1$ or $a = -1$**: $a^2 = 1$. $b^2 \\le 24$. $\\lfloor \\sqrt{24} \\rfloor = 4$. Number of $b$'s: $2(4) + 1 = 9$. Total for $a=1, a=-1$: $2 \\times 9 = 18$.\n3. **$a = 2$ or $a = -2$**: $a^2 = 4$. $b^2 \\le 21$. $\\lfloor \\sqrt{21} \\rfloor = 4$. Number of $b$'s: $2(4) + 1 = 9$. Total for $a=2, a=-2$: $2 \\times 9 = 18$.\n4. **$a = 3$ or $a = -3$**: $a^2 = 9$. $b^2 \\le 16$. $\\lfloor \\sqrt{16} \\rfloor = 4$. Number of $b$'s: $2(4) + 1 = 9$. Total for $a=3, a=-3$: $2 \\times 9 = 18$.\n5. **$a = 4$ or $a = -4$**: $a^2 = 16$. $b^2 \\le 9$. $\\lfloor \\sqrt{9} \\rfloor = 3$. Number of $b$'s: $2(3) + 1 = 7$. Total for $a=4, a=-4$: $2",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-irrelevance_103",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 1.745,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance"
+   },
+   {
+    "id": "ifeval-1880",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 159,
+    "seconds": 23.591,
+    "response": "Concerning concrete characteristics, concerning countless conceivable concepts, concerning concise chronicles concerning Ukrainian's complex construction, concerning countless cultural chronicles.  Concerning concrete concepts, concerning cyclical changes, concerning characteristic constructions, concerning countless conceivable connections.  Ukrainian's morphology showcases considerable complexity; case constructions, concerning seven distinct cases, characterize its concise syntax.  Conjugations concerning countless conceivable classes create characteristic verbal constructions.  Noun declensions, concerning concrete classes, contribute considerably to its characteristic cadence.  Concerning concise chronicles, concerning cultural connections, concerning countless conceivable concepts, concerning concrete characteristics, concerning cyclical changes, concerning characteristic constructions.  Consequently, comprehending this complex construction concerning Ukrainian's concise characteristics creates clearer conceptual connections concerning countless conceivable chronicles.  Concerning concrete, concise characteristics, concerning cyclical changes, concerning countless conceivable concepts.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-67",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 227,
+    "seconds": 33.398,
+    "response": "Here is the step-by-step solution:\n\n1.  **Find the number of diamonds:**\n    Diamonds = 175\n\n2.  **Find the number of rubies:**\n    There were 35 fewer rubies than diamonds.\n    Rubies = Diamonds - 35\n    Rubies = $175 - 35$\n    Rubies = 140\n\n3.  **Find the number of emeralds:**\n    There were twice the number of emeralds than the rubies.\n    Emeralds = $2 \\times \\text{Rubies}$\n    Emeralds = $2 \\times 140$\n    Emeralds = 280\n\n4.  **Calculate the total number of gems:**\n    Total Gems = Diamonds + Rubies + Emeralds\n    Total Gems = $175 + 140 + 280$\n    Total Gems = $315 + 280$\n    Total Gems = 595\n\n#### 595",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/geometry/967.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 207,
+    "seconds": 30.658,
+    "response": "A regular pentagon has 5 equal sides and 5 equal interior angles. When a regular $n$-sided polygon is rotated about its center, the minimum angle of rotation required for it to coincide with its original position is given by $\\frac{360^\\circ}{n}$.\n\nIn this case, the polygon is a regular pentagon, so $n=5$.\n\nStep 1: Identify the number of sides, $n$.\n$n = 5$\n\nStep 2: Use the formula for the minimum rotation angle:\nMinimum rotation angle $= \\frac{360^\\circ}{n}$\n\nStep 3: Substitute $n=5$ into the formula:\nMinimum rotation angle $= \\frac{360^\\circ}{5}$\n\nStep 4: Calculate the value:\nMinimum rotation angle $= 72^\\circ$\n\nThe minimum number of degrees it must be rotated until it coincides with its original position is 72.\n\n#### 72",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_140",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 69,
+    "seconds": 13.829,
+    "response": "[\n  {\n    \"name\": \"lawsuits_search\",\n    \"arguments\": {\n      \"company_name\": \"Google\",\n      \"location\": \"California\",\n      \"year\": 2020,\n      \"case_type\": \"all\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-3109",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 301,
+    "seconds": 44.073,
+    "response": "The chipped mug of lukewarm coffee did little to warm the knot of anxiety in Clara\u2019s chest. Adulthood, she was learning, wasn't the sweeping, cinematic adventure she\u2019d imagined; it was mostly laundry, spreadsheets, and the quiet negotiation of rent.\n\nShe scrolled through photos on her phone\u2014a blurry beach trip, a disastrous attempt at baking sourdough. Her **cousins**, Liam and Maya, looked effortlessly vibrant, living in sun-drenched apartments and chasing career dreams that seemed less tethered to quarterly reports.\n\nA text pinged. It was her Aunt Carol, organizing a family dinner. Clara sighed, a small, weary sound. She knew the dynamic: the successful, the striving, the comfortably settled. Her **cousins** seemed to have found their rhythm, a rhythm she felt perpetually one beat behind.\n\nWhen she arrived, the noise was immediate\u2014laughter, clinking glasses, the scent of roasting rosemary. Liam, now a software architect, clapped her on the shoulder, his energy infectious. Maya, a teacher, immediately pulled her into a hug. They didn't pity her quiet life; they simply existed in it, accepting the messy reality of her own slow climb.\n\nAs the evening wound down, Clara looked around the table, not at the perfect highlight reels, but at the shared, imperfect warmth. Adulthood wasn't about reaching a destination; it was about showing up, even when the coffee was lukewarm.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-835",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 488,
+    "seconds": 73.036,
+    "response": "Here is the step-by-step solution:\n\n1.  **Determine the total work/distance:** The distance of the highway is constant. The time taken is inversely proportional to the speed (assuming the number of travelers doesn't affect the distance, only the time taken by the group).\n    *   3 kangaroos traveling at speed $R_K$ take $T_{total} = 18$ hours.\n    *   The total \"work\" (Distance $D$) is covered by the combined effort. Since they travel together, we can define the total time based on the speed of the group.\n    *   $D = \\text{Speed} \\times \\text{Time}$.\n    *   $D = R_K \\times 18$ (if we consider the speed of one kangaroo as the group speed).\n\n2.  **Determine the speed of a turtle ($R_T$):**\n    *   The speed of a turtle is half the speed of a kangaroo: $R_T = \\frac{1}{2} R_K$.\n\n3.  **Determine the combined speed of the turtles:**\n    *   There are 4 turtles.\n    *   Combined speed of 4 turtles ($R_{4T}$) = $4 \\times R_T = 4 \\times (\\frac{1}{2} R_K) = 2 R_K$.\n\n4.  **Calculate the time for the turtles ($T_{4T}$):**\n    *   The distance $D$ must be the same.\n    *   $D = R_{4T} \\times T_{4T}$\n    *   We know $D = R_K \\times 18$.\n    *   $R_K \\times 18 = (2 R_K) \\times T_{4T}$\n\n5.  **Solve for $T_{4T}$:**\n    *   Divide both sides by $R_K$ (assuming $R_K \\neq 0$):\n        $18 = 2 \\times T_{4T}$\n    *   $T_{4T} = \\frac{18}{2}$\n    *   $T_{4T} = 9$ hours.\n\n#### 9",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/precalculus/826.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 116.129,
+    "response": "Let the given expression be $P$.\n\\[P = \\cos \\left( \\frac{2 \\pi}{15} \\right) \\cos \\left (\\frac {4 \\pi}{15} \\right) \\cos \\left( \\frac{8 \\pi}{15} \\right) \\cos \\left( \\frac {16 \\pi}{15} \\right).\\]\nWe use the identity $\\cos x \\cos 2x \\cos 4x \\cdots \\cos (2^{n-1}x) = \\frac{\\sin(2^n x)}{2^n \\sin x}$.\nIn our case, the angles are $x = \\frac{2\\pi}{15}$, $2x = \\frac{4\\pi}{15}$, $4x = \\frac{8\\pi}{15}$, and $8x = \\frac{16\\pi}{15}$. So $n=4$.\nThe product of the first three terms is:\n\\[\\cos \\left( \\frac{2 \\pi}{15} \\right) \\cos \\left (\\frac {4 \\pi}{15} \\right) \\cos \\left( \\frac{8 \\pi}{15} \\right) = \\frac{\\sin(2^3 \\cdot \\frac{2\\pi}{15})}{2^3 \\sin \\left( \\frac{2\\pi}{15} \\right)} = \\frac{\\sin(\\frac{16\\pi}{15})}{8 \\sin \\left( \\frac{2\\pi}{15} \\right)}.\\]\nNow we multiply by the fourth term:\n\\[P = \\left( \\frac{\\sin(\\frac{16\\pi}{15})}{8 \\sin \\left( \\frac{2\\pi}{15} \\right)} \\right) \\cos \\left( \\frac{16 \\pi}{15} \\right) = \\frac{\\sin(\\frac{16\\pi}{15}) \\cos(\\frac{16\\pi}{15})}{8 \\sin \\left( \\frac{2\\pi}{15} \\right)}.\\]\nWe use the double angle identity $\\sin(2\\theta) = 2 \\sin \\theta \\cos \\theta$, or $\\sin \\theta \\cos \\theta = \\frac{1}{2} \\sin(2\\theta)$.\nHere $\\theta = \\frac{16\\pi}{15}$, so $\\sin(\\frac{16\\pi}{15}) \\cos(\\frac{16\\pi}{15}) = \\frac{1}{2} \\sin\\left( 2 \\cdot \\frac{16\\pi}{15} \\right) = \\frac{1}{2} \\sin\\left( \\frac{32\\pi}{15} \\right)$.\n\\[P = \\frac{\\frac{1}{2} \\sin\\left( \\frac{32\\pi}{15} \\right)}{8 \\sin \\left( \\frac{2\\pi}{15} \\right)} = \\frac{\\sin\\left( \\frac{32\\pi}{15} \\right)}{16 \\sin \\left( \\frac{2\\pi}{15} \\right)}.\\]\nWe simplify $\\sin\\left( \\frac{32\\pi}{15} \\right)$. Since $\\frac{32\\pi}{15} = \\frac{30\\pi + 2\\pi}{15} = 2",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_151",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 38,
+    "seconds": 9.43,
+    "response": "{\"name\": \"social_media_analytics.most_followed\", \"arguments\": {\"topic\": \"psychology\", \"sub_topics\": [\"behaviour\", \"group dynamics\"]}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-2563",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 52,
+    "seconds": 8.5,
+    "response": "OUR C LANGUAGE CONSTRUCTIONS ARE LIKE A WELL-OPTIMIZED `FOR` LOOP, A TRULY DISTINCTIVE `WHILE` CONDITION, AND A POWERFUL `STRUCT` - A TRULY AMERICAN ENGINEERING FEATURE, INDEED.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-393",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 278,
+    "seconds": 41.237,
+    "response": "Here is the step-by-step solution:\n\n1.  **Calculate the time spent writing:**\n    Time writing = 4 hours\n\n2.  **Calculate the time spent recording:**\n    Time recording = Half of the writing time = $4 \\text{ hours} / 2 = 2$ hours\n\n3.  **Convert the editing time to hours:**\n    Time editing = 90 minutes\n    Since 60 minutes = 1 hour, Time editing = $90 / 60$ hours = $1.5$ hours\n\n4.  **Calculate the total work time:**\n    Total time = Writing time + Recording time + Editing time\n    Total time = $4 \\text{ hours} + 2 \\text{ hours} + 1.5 \\text{ hours} = 7.5$ hours\n\n5.  **Calculate the percentage of time spent editing:**\n    Percentage = $(\\text{Editing time} / \\text{Total time}) \\times 100$\n    Percentage = $(1.5 / 7.5) \\times 100$\n    Percentage = $(1/5) \\times 100$\n    Percentage = $0.2 \\times 100 = 20\\%$\n\n#### 20",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/intermediate_algebra/1508.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 115.91,
+    "response": "The sequence is defined by the recurrence relation:\n\\[a_{i + 1} = \\frac{1}{1 - a_i}\\]\nWe are given the condition $a_3 = a_1$. We need to find the value of $(a_9)^9$.\n\nLet's compute the first few terms in terms of $a_1$:\n\\[a_1\\]\n\\[a_2 = \\frac{1}{1 - a_1}\\]\n\\[a_3 = \\frac{1}{1 - a_2} = \\frac{1}{1 - \\frac{1}{1 - a_1}} = \\frac{1}{\\frac{(1 - a_1) - 1}{1 - a_1}} = \\frac{1 - a_1}{-a_1} = \\frac{a_1 - 1}{a_1} = 1 - \\frac{1}{a_1}\\]\n\nWe are given $a_3 = a_1$. Let's use this condition to find a relationship for $a_1$:\n\\[a_1 = 1 - \\frac{1}{a_1}\\]\n\\[a_1 + \\frac{1}{a_1} = 1\\]\nMultiplying by $a_1$ (assuming $a_1 \\neq 0$):\n\\[a_1^2 + 1 = a_1\\]\n\\[a_1^2 - a_1 + 1 = 0\\]\n\nWe solve this quadratic equation for $a_1$ using the quadratic formula:\n\\[a_1 = \\frac{-(-1) \\pm \\sqrt{(-1)^2 - 4(1)(1)}}{2(1)} = \\frac{1 \\pm \\sqrt{1 - 4}}{2} = \\frac{1 \\pm \\sqrt{-3}}{2} = \\frac{1 \\pm i\\sqrt{3}}{2}\\]\nThese are complex numbers. Specifically, they are the primitive sixth roots of unity, $e^{i\\pi/3}$ and $e^{-i\\pi/3}$.\nLet $\\omega = e^{i\\pi/3} = \\frac{1 + i\\sqrt{3}}{2}$. Then $\\omega^3 = e^{i\\pi} = -1$, and $\\omega^6 = 1$.\nThe solutions to $a_1^2 - a_1 + 1 = 0$ are $\\omega$ and $\\omega^{-1} = \\bar{\\omega}$.\n\nNow let's find $a_4$:\n\\[a_4 = \\frac{1}{1 - a_3}\\]\nSince $a_3 = a_1$:\n\\[a_4 = \\frac{1}{1 - a_1}\\]\nWe recognize this as $a_2$. So, $a_4 = a_2$.\n\nLet's continue the sequence:\n\\[a_5 = \\frac{1}{1 - a_4} = \\frac{1}{1 - a_2} = a_3\\]\n\\[a_6 = \\frac{1}{1 - a_5} = \\frac{1}{1 - a_3} = a_4 = a_2\\]\nWait, let's recheck the pattern using $a_3=a_1$:\n$a_1$\n$a_2 = \\frac{1}{1-a_1}$\n$a_3 = a_1$ (given)\n$a_4 = \\",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_119",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 203,
+    "seconds": 32.635,
+    "response": "[\n  {\n    \"name\": \"identify_bird\",\n    \"arguments\": {\n      \"color\": \"vibrant blue\",\n      \"habitat\": \"forest\",\n      \"size\": \"small\"\n    }\n  },\n  {\n    \"name\": \"identify_bird\",\n    \"arguments\": {\n      \"color\": \"black\",\n      \"habitat\": \"lake\",\n      \"size\": \"large\"\n    }\n  },\n  {\n    \"name\": \"identify_bird\",\n    \"arguments\": {\n      \"color\": \"brown\",\n      \"habitat\": \"desert\",\n      \"size\": \"medium\"\n    }\n  },\n  {\n    \"name\": \"identify_bird\",\n    \"arguments\": {\n      \"color\": \"green\",\n      \"habitat\": \"tropical rainforest\",\n      \"size\": \"large\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-2532",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 208,
+    "seconds": 30.469,
+    "response": "\"Hey [Friend's Name],\n\nHope you're doing well! I wanted to talk to you a little bit about something personal \u2013 what triggers me. It's not always dramatic, but certain things can really throw me off balance emotionally.\n\nFor me, feeling unheard or dismissed in a conversation is a big one. When I feel like what I'm saying doesn't matter to the other person, it can make me feel really anxious or defensive. Also, sudden, unexpected changes to plans without much notice can be stressful because I like having a sense of predictability.\n\nI'm not sharing this to put any pressure on you, but I thought it would be helpful for you to know so if I seem a bit sensitive or withdrawn sometimes, it's usually related to one of those things, not you specifically!\n\nNo need to fix anything, just wanted to be open about it. Let's catch up properly soon\u2014maybe grab coffee next week?\n\nTalk soon,\n[Your Name]\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-740",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 254,
+    "seconds": 37.808,
+    "response": "Here is the step-by-step solution:\n\n1. **Total number of students:** 50\n2. **Students who like to bake:** 10\n3. **Students who like to play basketball (B):** 5\n4. **Students who like video games (V) or music (M):**\n   Total students - (Bakers + Basketball players)\n   $50 - (10 + 5) = 50 - 15 = 35$\n   So, $V + M = 35$.\n5. **Determine the number of students who like music (M):**\n   The problem states that the number who like music is twice the number who prefer playing basketball.\n   $M = 2 \\times B$\n   $M = 2 \\times 5 = 10$\n6. **Determine the number of students who like video games (V):**\n   We know $V + M = 35$.\n   $V + 10 = 35$\n   $V = 35 - 10$\n   $V = 25$\n\n#### 25",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/number_theory/13.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 114.82,
+    "response": "The given congruence is:\n$$14u \\equiv 46 \\pmod{100}$$\n\nStep 1: Simplify the congruence.\nWe need to find the greatest common divisor of the coefficient of $u$ (14) and the modulus (100).\n$\\gcd(14, 100) = 2$.\nSince 2 divides the right-hand side (46), the congruence has solutions.\nDivide the entire congruence by $\\gcd(14, 100) = 2$:\n$$\\frac{14}{2}u \\equiv \\frac{46}{2} \\pmod{\\frac{100}{2}}$$\n$$7u \\equiv 23 \\pmod{50}$$\n\nStep 2: Find the inverse of 7 modulo 50.\nWe need to find an integer $x$ such that $7x \\equiv 1 \\pmod{50}$. We use the Extended Euclidean Algorithm or trial and error.\n$50 = 7 \\cdot 7 + 1$\n$1 = 50 - 7 \\cdot 7$\nSo, $-7 \\cdot 7 \\equiv 1 \\pmod{50}$.\nSince $-7 \\equiv 43 \\pmod{50}$, the inverse of 7 modulo 50 is 43.\nCheck: $7 \\times 43 = 301$. $301 = 6 \\times 50 + 1$. So $7 \\times 43 \\equiv 1 \\pmod{50}$.\n\nStep 3: Solve for $u$.\nMultiply the simplified congruence by the inverse (43):\n$$43 \\cdot 7u \\equiv 43 \\cdot 23 \\pmod{50}$$\n$$u \\equiv 43 \\cdot 23 \\pmod{50}$$\nCalculate $43 \\cdot 23$:\n$43 \\cdot 23 = 43 \\cdot (20 + 3) = 860 + 129 = 989$.\nNow find $989 \\pmod{50}$:\n$989 = 1000 - 11$. Since $1000$ is divisible by 50, $989 \\equiv -11 \\pmod{50}$.\n$-11 \\equiv 50 - 11 \\equiv 39 \\pmod{50}$.\nSo, the solutions are of the form:\n$$u \\equiv 39 \\pmod{50}$$\n\nStep 4: Find the smallest positive integer solutions.\nThe positive integer solutions are given by $u = 39 + 50k$, where $k$ is a non-negative integer ($k \\ge 0$).\nFor $k=0$: $u_1 = 39$.\nFor $k=1$: $u_2 = 39 + 50 = 89$.\nFor $k=2$: $u_3 = 39 + 100 = 139$, and so on.\n\nThe two smallest positive integer solutions are $u_1 = 39$ and $u_2 = 89$.\n\nStep 5: Calculate the average of the two smallest solutions.\nAverage $= \\frac{u_1 + u_2}{2} = \\frac{39 + 89}{2} = \\frac{128}{2} = 64$.\n\n####",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   }
+  ],
+  "bolt-code": [
+   {
+    "id": "bfcl-parallel_169",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 152,
+    "seconds": 25.875,
+    "response": "[\n  {\n    \"name\": \"calculate_discounted_cash_flow\",\n    \"arguments\": {\n      \"coupon_payment\": 50,\n      \"period\": 5,\n      \"discount_rate\": 0.05,\n      \"face_value\": 1000\n    }\n  },\n  {\n    \"name\": \"calculate_discounted_cash_flow\",\n    \"arguments\": {\n      \"coupon_payment\": 60,\n      \"period\": 7,\n      \"discount_rate\": 0.04,\n      \"face_value\": 1000\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-251",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 8,
+    "seconds": 1.811,
+    "response": "helie\n\nskill set: work",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1168",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 175,
+    "seconds": 26.655,
+    "response": "We will set up equations based on the given relationships and solve for the length of each rope.\n\n```python\n# Let R, B, and Y be the lengths of the red, blue, and yellow ropes, respectively.\n# 1) R = 4 * B\n# 2) B = Y - 7  => Y = B + 7\n# 3) R + B + Y = 37\n# Substitute (1) and (2) into (3):\n# (4*B) + B + (B + 7) = 37\n# 6*B + 7 = 37\n# 6*B = 30\n# B = 5\n# R = 4 * 5 = 20\nanswer = 20\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "20"
+    }
+   },
+   {
+    "id": "math500-test/intermediate_algebra/232.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 97,
+    "seconds": 15.158,
+    "response": "We iterate through possible integer values for $a$ and $b$ and check the condition $|a+bi|^2 = a^2 + b^2 \\le 25$.\n\n```python\ncount = 0\nfor a in range(-5, 6):\n    for b in range(-5, 6):\n        if a**2 + b**2 <= 25:\n            count += 1\nanswer = count\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "81"
+    }
+   },
+   {
+    "id": "bfcl-irrelevance_103",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 1.745,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1880",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 159,
+    "seconds": 23.591,
+    "response": "Concerning concrete characteristics, concerning countless conceivable concepts, concerning concise chronicles concerning Ukrainian's complex construction, concerning countless cultural chronicles.  Concerning concrete concepts, concerning cyclical changes, concerning characteristic constructions, concerning countless conceivable connections.  Ukrainian's morphology showcases considerable complexity; case constructions, concerning seven distinct cases, characterize its concise syntax.  Conjugations concerning countless conceivable classes create characteristic verbal constructions.  Noun declensions, concerning concrete classes, contribute considerably to its characteristic cadence.  Concerning concise chronicles, concerning cultural connections, concerning countless conceivable concepts, concerning concrete characteristics, concerning cyclical changes, concerning characteristic constructions.  Consequently, comprehending this complex construction concerning Ukrainian's concise characteristics creates clearer conceptual connections concerning countless conceivable chronicles.  Concerning concrete, concise characteristics, concerning cyclical changes, concerning countless conceivable concepts.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-67",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 71,
+    "seconds": 11.471,
+    "response": "First, calculate the number of rubies and emeralds based on the given counts. Then, sum the counts of all three types of gems.\n\n```python\ndiamonds = 175\nrubies = diamonds - 35\nemeralds = 2 * rubies\nanswer = diamonds + rubies + emeralds\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "595"
+    }
+   },
+   {
+    "id": "math500-test/geometry/967.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 40,
+    "seconds": 6.655,
+    "response": "The minimum rotation is found by dividing $360$ degrees by the number of sides of the regular pentagon.\n\n```python\nanswer = 360 / 5\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "72"
+    }
+   },
+   {
+    "id": "bfcl-multiple_140",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 69,
+    "seconds": 13.829,
+    "response": "[\n  {\n    \"name\": \"lawsuits_search\",\n    \"arguments\": {\n      \"company_name\": \"Google\",\n      \"location\": \"California\",\n      \"year\": 2020,\n      \"case_type\": \"all\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-3109",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 301,
+    "seconds": 44.073,
+    "response": "The chipped mug of lukewarm coffee did little to warm the knot of anxiety in Clara\u2019s chest. Adulthood, she was learning, wasn't the sweeping, cinematic adventure she\u2019d imagined; it was mostly laundry, spreadsheets, and the quiet negotiation of rent.\n\nShe scrolled through photos on her phone\u2014a blurry beach trip, a disastrous attempt at baking sourdough. Her **cousins**, Liam and Maya, looked effortlessly vibrant, living in sun-drenched apartments and chasing career dreams that seemed less tethered to quarterly reports.\n\nA text pinged. It was her Aunt Carol, organizing a family dinner. Clara sighed, a small, weary sound. She knew the dynamic: the successful, the striving, the comfortably settled. Her **cousins** seemed to have found their rhythm, a rhythm she felt perpetually one beat behind.\n\nWhen she arrived, the noise was immediate\u2014laughter, clinking glasses, the scent of roasting rosemary. Liam, now a software architect, clapped her on the shoulder, his energy infectious. Maya, a teacher, immediately pulled her into a hug. They didn't pity her quiet life; they simply existed in it, accepting the messy reality of her own slow climb.\n\nAs the evening wound down, Clara looked around the table, not at the perfect highlight reels, but at the shared, imperfect warmth. Adulthood wasn't about reaching a destination; it was about showing up, even when the coffee was lukewarm.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-835",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 170,
+    "seconds": 25.801,
+    "response": "First, determine the time taken by one kangaroo, then calculate the speed ratio between a turtle and a kangaroo.\nThe time taken by four turtles will be the original time divided by the speed ratio squared.\n\n```python\n# Time for 3 kangaroos = 18 hours. Time for 1 kangaroo = 18/3 = 6 hours.\n# Speed of turtle (vt) = 0.5 * speed of kangaroo (vk).\n# Time is inversely proportional to speed.\n# Time for 1 turtle = Time for 1 kangaroo / 0.5 = 6 / 0.5 = 12 hours.\n# Time for 4 turtles = Time for 1 turtle / 4 = 12 / 4 = 3 hours.\nanswer = 3\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "3"
+    }
+   },
+   {
+    "id": "math500-test/precalculus/826.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 337,
+    "seconds": 51.37,
+    "response": "The product can be simplified using the identity $\\cos x \\cos 2x \\cos 4x \\cdots \\cos (2^{n-1}x) = \\frac{\\sin(2^n x)}{2^n \\sin x}$. We then use the property $\\cos(\\pi + \\theta) = -\\cos \\theta$ to simplify the last term.\n\n```python\nimport math\nfrom fractions import Fraction\n\n# The angles are (2pi/15, 4pi/15, 8pi/15, 16pi/15).\n# Let x = 2pi/15. The product is cos(x)cos(2x)cos(4x)cos(8x).\n# Using the identity for n=4: Product = sin(2^4 * x) / (2^4 * sin(x))\n# Product = sin(16 * 2pi/15) / (16 * sin(2pi/15))\n# Product = sin(32pi/15) / (16 * sin(2pi/15))\n# Since 32/15 = 2 + 2/15, sin(32pi/15) = sin(2pi + 2pi/15) = sin(2pi/15).\n# Product = sin(2pi/15) / (16 * sin(2pi/15)) = 1/16.\n\nanswer = Fraction(1, 16)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "1/16"
+    }
+   },
+   {
+    "id": "bfcl-multiple_151",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 38,
+    "seconds": 9.43,
+    "response": "{\"name\": \"social_media_analytics.most_followed\", \"arguments\": {\"topic\": \"psychology\", \"sub_topics\": [\"behaviour\", \"group dynamics\"]}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2563",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 52,
+    "seconds": 8.5,
+    "response": "OUR C LANGUAGE CONSTRUCTIONS ARE LIKE A WELL-OPTIMIZED `FOR` LOOP, A TRULY DISTINCTIVE `WHILE` CONDITION, AND A POWERFUL `STRUCT` - A TRULY AMERICAN ENGINEERING FEATURE, INDEED.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-393",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 118,
+    "seconds": 18.369,
+    "response": "First, convert all times to a single unit (hours), then calculate the total time and the percentage spent editing.\n\n```python\nwriting_time = 4\nrecording_time = writing_time / 2\nediting_time_minutes = 90\nediting_time_hours = editing_time_minutes / 60\ntotal_time = writing_time + recording_time + editing_time_hours\npercentage_editing = (editing_time_hours / total_time) * 100\nanswer = percentage_editing\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "20"
+    }
+   },
+   {
+    "id": "math500-test/intermediate_algebra/1508.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 115.949,
+    "response": "The sequence is periodic, and we can find the period by iterating the recurrence relation.\n```python\nfrom fractions import Fraction\n\n# We are given a_3 = a_1, which implies the sequence has a period of 2.\n# a_2 = 1 / (1 - a_1)\n# a_3 = 1 / (1 - a_2) = 1 / (1 - 1 / (1 - a_1)) = 1 / ((1 - a_1 - 1) / (1 - a_1)) = 1 / (-a_1 / (1 - a_1)) = (1 - a_1) / (-a_1) = a_1 - 1/a_1\n# If a_3 = a_1, then a_1 - 1/a_1 = a_1, which means -1/a_1 = 0, which is impossible unless a_1 is infinite.\n# Let's check the period directly:\n# a_2 = 1/(1-a_1)\n# a_3 = 1/(1-a_2) = 1/(1 - 1/(1-a_1)) = 1/((1-a_1-1)/(1-a_1)) = (1-a_1)/(-a_1)\n# a_4 = 1/(1-a_3) = 1/(1 - (1-a_1)/(-a_1)) = 1/(1 + (1-a_1)/a_1) = 1/((a_1 + 1 - a_1)/a_1) = a_1\n# The sequence has a period of 3: a_4 = a_1.\n# Since 9 is a multiple of 3, a_9 = a_3.\n# The problem states a_3 = a_1, which implies a_1 = a_1, which is consistent with period 3.\n# If a_3 = a_1, then a_1 = (1-a_1)/(-a_1) => -a_1^2 = 1-a_1 => a_1^2 - a_1 + 1 = 0.\n# This quadratic equation has no real solutions, but we must assume the sequence is well-defined.\n# Given a_3 = a_1, the period is 2, not 3.\n# If period is 2: a_3 = a_1.\n# a_2 = 1/(1-a_1)\n# a_3 = 1/(1-a_2) = 1/(1 - 1/(1-a_1)) = (1-a_1)/(-a_1).\n# If a_3 = a_1, then a_1 = (1-a_1)/(-a_1) => -a_1^2 = 1-a_1 => a_1^2 - a_1 + 1 = 0.\n# Since the problem asks for a numeric result, we must assume the sequence is constant or the condition a_3=a_1 implies a specific value for a_1.\n# If a_1 = 1, a_2 is undefined. If a_1 = 0, a_2 = 1, a_3 is undefined.\n# The only way a_3 = a_1 holds for all a_1 is",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "FAILED",
+     "error": "no complete code block or explicit final answer"
+    }
+   },
+   {
+    "id": "bfcl-parallel_119",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 203,
+    "seconds": 32.635,
+    "response": "[\n  {\n    \"name\": \"identify_bird\",\n    \"arguments\": {\n      \"color\": \"vibrant blue\",\n      \"habitat\": \"forest\",\n      \"size\": \"small\"\n    }\n  },\n  {\n    \"name\": \"identify_bird\",\n    \"arguments\": {\n      \"color\": \"black\",\n      \"habitat\": \"lake\",\n      \"size\": \"large\"\n    }\n  },\n  {\n    \"name\": \"identify_bird\",\n    \"arguments\": {\n      \"color\": \"brown\",\n      \"habitat\": \"desert\",\n      \"size\": \"medium\"\n    }\n  },\n  {\n    \"name\": \"identify_bird\",\n    \"arguments\": {\n      \"color\": \"green\",\n      \"habitat\": \"tropical rainforest\",\n      \"size\": \"large\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2532",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 208,
+    "seconds": 30.469,
+    "response": "\"Hey [Friend's Name],\n\nHope you're doing well! I wanted to talk to you a little bit about something personal \u2013 what triggers me. It's not always dramatic, but certain things can really throw me off balance emotionally.\n\nFor me, feeling unheard or dismissed in a conversation is a big one. When I feel like what I'm saying doesn't matter to the other person, it can make me feel really anxious or defensive. Also, sudden, unexpected changes to plans without much notice can be stressful because I like having a sense of predictability.\n\nI'm not sharing this to put any pressure on you, but I thought it would be helpful for you to know so if I seem a bit sensitive or withdrawn sometimes, it's usually related to one of those things, not you specifically!\n\nNo need to fix anything, just wanted to be open about it. Let's catch up properly soon\u2014maybe grab coffee next week?\n\nTalk soon,\n[Your Name]\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-740",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 91,
+    "seconds": 14.507,
+    "response": "First, calculate the number of students who like music based on the basketball preference. Then, subtract the known hobby counts from the total to find the number who like video games.\n\n```python\nbasketball_likes = 5\nmusic_likes = 2 * basketball_likes\ntotal_known_hobbies = 10 + basketball_likes + music_likes\nanswer = 50 - total_known_hobbies\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "25"
+    }
+   },
+   {
+    "id": "math500-test/number_theory/13.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 358,
+    "seconds": 53.009,
+    "response": "First, simplify the congruence by dividing by $\\gcd(14, 100) = 2$. Then, find the smallest two positive solutions to the reduced congruence.\n\n```python\nfrom math import gcd\n\n# The congruence is 14u = 46 (mod 100).\n# gcd(14, 100) = 2. Since 2 divides 46, solutions exist.\n# Divide by 2: 7u = 23 (mod 50).\n\n# We need the inverse of 7 modulo 50.\n# 7x = 1 (mod 50). By inspection or Extended Euclidean Algorithm, 7*3 = 21, 7*7 = 49 = -1 (mod 50).\n# 7*(-7) = 1 (mod 50). -7 + 50 = 43. Inverse is 43.\n# Check: 7 * 43 = 301 = 6*50 + 1. Correct.\n\n# u = 23 * 43 (mod 50)\nu0 = (23 * 43) % 50\n\n# The solutions are u = u0 + 50k.\n# Smallest positive solution (k=0): u1 = u0\n# Second smallest positive solution (k=1): u2 = u0 + 50\n\nu1 = u0\nu2 = u0 + 50\n\n# Calculate the average\naverage = (u1 + u2) / 2\n\nanswer = average\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "64"
+    }
+   }
+  ]
+ },
+ "seconds": 1269.2,
+ "audit": {
+  "valid": true,
+  "entries": 41,
+  "head": "b637d89dc5919e6ca78fe0f7c25f71a3a010ea565111db655c6dbc6d6af94ef9"
+ },
+ "judge_model_calls": 0
+}

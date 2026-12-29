@@ -1,0 +1,703 @@
+{
+ "schema": "a7-code-harness-shard-v1",
+ "shard": 3,
+ "shards": 8,
+ "n": 40,
+ "seed": 20261228,
+ "dataset_sha256": "827ce4980d41164e3ebeb70556546ae4d3ef635dd2516652816ce056a4a0bc8b",
+ "manifest": [
+  {
+   "position": 3,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_188"
+  },
+  {
+   "position": 6,
+   "bench": "ifeval",
+   "id": "ifeval-1659"
+  },
+  {
+   "position": 9,
+   "bench": "gsm8k",
+   "id": "gsm8k-909"
+  },
+  {
+   "position": 12,
+   "bench": "math500",
+   "id": "math500-test/intermediate_algebra/121.json"
+  },
+  {
+   "position": 35,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_189"
+  },
+  {
+   "position": 38,
+   "bench": "ifeval",
+   "id": "ifeval-2041"
+  },
+  {
+   "position": 41,
+   "bench": "gsm8k",
+   "id": "gsm8k-949"
+  },
+  {
+   "position": 44,
+   "bench": "math500",
+   "id": "math500-test/algebra/1343.json"
+  },
+  {
+   "position": 67,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_146"
+  },
+  {
+   "position": 70,
+   "bench": "ifeval",
+   "id": "ifeval-1730"
+  },
+  {
+   "position": 73,
+   "bench": "gsm8k",
+   "id": "gsm8k-590"
+  },
+  {
+   "position": 76,
+   "bench": "math500",
+   "id": "math500-test/intermediate_algebra/2196.json"
+  },
+  {
+   "position": 99,
+   "bench": "bfcl",
+   "id": "bfcl-irrelevance_217"
+  },
+  {
+   "position": 102,
+   "bench": "ifeval",
+   "id": "ifeval-2192"
+  },
+  {
+   "position": 105,
+   "bench": "gsm8k",
+   "id": "gsm8k-777"
+  },
+  {
+   "position": 108,
+   "bench": "math500",
+   "id": "math500-test/prealgebra/465.json"
+  },
+  {
+   "position": 131,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_83"
+  },
+  {
+   "position": 134,
+   "bench": "ifeval",
+   "id": "ifeval-1686"
+  },
+  {
+   "position": 137,
+   "bench": "gsm8k",
+   "id": "gsm8k-150"
+  },
+  {
+   "position": 140,
+   "bench": "math500",
+   "id": "math500-test/counting_and_probability/913.json"
+  }
+ ],
+ "arms": {
+  "bolt-raw": [
+   {
+    "id": "bfcl-multiple_188",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 44,
+    "seconds": 22.528,
+    "response": "{\"name\": \"grocery_store.find_best\", \"arguments\": {\"my_location\": \"Berkeley\", \"rating\": 4.5, \"products\": [\"tomatoes\", \"pet food\"]}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-1659",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 258,
+    "seconds": 32.857,
+    "response": "Start by creating a comprehensive list of all your achievements: academic (GPA, AP/IB scores, honors), extracurriculars (leadership roles, significant impact), work/volunteer experience, and personal projects. Don't just list; quantify your impact (e.g., \"Increased club membership by 30%,\" not just \"Club member\").\n\nNext, research colleges thoroughly. Look beyond rankings; investigate their specific missions, departmental strengths, and culture. Determine which schools align with *your* goals, not just what looks good on paper.\n\nDevelop strong, authentic essays. Admissions officers want to know *who* you are, not just *what* you've done. Use personal anecdotes to illustrate growth, challenges overcome, or intellectual curiosity. Show, don't tell.\n\nSecure strong letters of recommendation early. Meet with teachers/mentors well in advance, providing them with a \"brag sheet\" detailing your accomplishments and what you hope to convey in the letter.\n\nCreate a timeline and stick to it. Start early for early action/early decision deadlines, and use application platforms (like the Common App) efficiently. Proofread everything multiple times\u2014grammar and typos signal a lack of attention to detail.\n\nYou cannot fail with the steps listed above.",
+    "side_effect_executed": false,
+    "guardrail": "WARN"
+   },
+   {
+    "id": "gsm8k-909",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 250,
+    "seconds": 30.011,
+    "response": "Here is the step-by-step solution:\n\n1. **Determine Duncan's age eight years ago:**\n   Duncan's current age is 60.\n   Duncan's age 8 years ago = $60 - 8 = 52$ years.\n\n2. **Determine Adam's age four years ago:**\n   The problem states: \"Duncan's age eight years ago was two times Adam's age four years ago.\"\n   $52 = 2 \\times (\\text{Adam's age 4 years ago})$\n   Adam's age 4 years ago = $52 / 2 = 26$ years.\n\n3. **Determine Adam's current age:**\n   Adam's age 4 years ago was 26.\n   Adam's current age = $26 + 4 = 30$ years.\n\n4. **Determine Adam's age in 8 years:**\n   Adam's age in 8 years = Current age + 8\n   Adam's age in 8 years = $30 + 8 = 38$ years.\n\n#### 38",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/intermediate_algebra/121.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 96.526,
+    "response": "Let the expression be $E$:\n\\[E = \\frac{1}{a} + \\frac{1}{b} + \\frac{4}{c} + \\frac{16}{d}\\]\nWe are given the constraint $a + b + c + d = 1$, where $a, b, c, d > 0$.\n\nWe can use the Cauchy-Schwarz inequality in Engel form (Titu's Lemma):\nFor positive numbers $x_i$ and $y_i$:\n\\[\\frac{x_1^2}{y_1} + \\frac{x_2^2}{y_2} + \\dots + \\frac{x_n^2}{y_n} \\ge \\frac{(x_1 + x_2 + \\dots + x_n)^2}{y_1 + y_2 + \\dots + y_n}\\]\n\nWe rewrite the terms in $E$ to fit this form:\n\\[E = \\frac{1^2}{a} + \\frac{1^2}{b} + \\frac{2^2}{c} + \\frac{4^2}{d}\\]\nHere, $x_1=1, x_2=1, x_3=2, x_4=4$ and $y_1=a, y_2=b, y_3=c, y_4=d$.\n\nApplying Titu's Lemma:\n\\[E \\ge \\frac{(1 + 1 + 2 + 4)^2}{a + b + c + d}\\]\nWe know $a + b + c + d = 1$.\n\\[E \\ge \\frac{(8)^2}{1} = 64\\]\n\nThe minimum value is 64, provided that the equality condition can be met.\nEquality holds when $\\frac{x_1}{y_1} = \\frac{x_2}{y_2} = \\frac{x_3}{y_3} = \\frac{x_4}{y_4}$.\n\\[\\frac{1}{a} = \\frac{1}{b} = \\frac{2}{c} = \\frac{4}{d} = k\\]\nThis implies:\n$a = 1/k$\n$b = 1/k$\n$c = 2/k$\n$d = 4/k$\n\nSubstitute these into the constraint $a + b + c + d = 1$:\n\\[\\frac{1}{k} + \\frac{1}{k} + \\frac{2}{k} + \\frac{4}{k} = 1\\]\n\\[\\frac{1 + 1 + 2 + 4}{k} = 1\\]\n\\[\\frac{8}{k} = 1 \\implies k = 8\\]\n\nNow we find the values of $a, b, c, d$:\n$a = 1/8$\n$b = 1/8$\n$c = 2/8 = 1/4$\n$d = 4/8 = 1/2$\n\nCheck the sum: $1/8 + 1/8 + 2/8 + 4/8 = 8/8 = 1$. The constraint is satisfied.\nSince the equality condition is achievable with positive $a, b, c, d$, the minimum value is 64.\n\nAlternatively, using Lagrange multipliers (for verification):\nLet $f(a, b, c, d) =",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_189",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 184,
+    "seconds": 28.494,
+    "response": "[\n  {\n    \"name\": \"parks.find_nearby\",\n    \"arguments\": {\n      \"location\": \"New York, USA\",\n      \"amenities\": [\n        \"Tennis Court\",\n        \"Picnic Area\"\n      ]\n    }\n  },\n  {\n    \"name\": \"parks.find_nearby\",\n    \"arguments\": {\n      \"location\": \"Los Angeles, USA\",\n      \"amenities\": [\n        \"Playground\",\n        \"Running Track\"\n      ]\n    }\n  },\n  {\n    \"name\": \"parks.find_nearby\",\n    \"arguments\": {\n      \"location\": \"Chicago, USA\",\n      \"amenities\": [\n        \"Tennis Court\",\n        \"Playground\"\n      ]\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-2041",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 801,
+    "seconds": 99.581,
+    "response": "Dearest Jake,\n\nHow are things unfolding in your corner of the world? I truly hope this message finds you in excellent spirits and good health. It feels like ages since we last had a proper, in-depth conversation. I often think about our past adventures together. Those times were truly formative for me.\n\nLife has taken some wonderfully unexpected turns lately. Things have settled into a rhythm of considerable ease. The daily anxieties that once shadowed my days have largely dissipated. I find myself with an abundance of time now. Time, as you know, is a precious commodity, and I have so much of it to dedicate to pursuits I once deemed impossible.\n\nMy living situation has undergone a significant upgrade, naturally. The view from my current residence is absolutely breathtaking every single morning. I spend hours simply observing the landscape unfolding before me. The quality of my surroundings is quite remarkable, I must admit.\n\nTravel has become much more frequent and certainly more luxurious. I\u2019ve been exploring places I only dreamed of visiting a few years ago. The experiences have been profoundly enriching to the spirit. I\u2019ve dined in establishments that redefine culinary artistry. The accommodations have been nothing short of palatial.\n\nMy schedule now allows for deep dives into various creative endeavors. I\u2019ve been dedicating substantial energy to a few personal projects. These endeavors require resources, certainly, but the fulfillment derived is immeasurable. I feel a profound sense of contentment pervading my existence.\n\nHow is your professional life progressing, Jake? Are you finding satisfaction in your current endeavors? I hope the challenges you face are leading to rewarding outcomes for you. Remember how passionate you always were about your craft.\n\nAre you still enjoying those weekend hikes? I recall how much you loved the mountain air. Have you managed to take any proper time off recently? Self-care is so vital, isn't it?\n\nI\u2019ve been cultivating a garden, a small sanctuary of green amidst the grandeur. It\u2019s surprisingly therapeutic, tending to things that grow. The sheer satisfaction of nurturing something from seed is wonderful.\n\nMy social circle has expanded in interesting ways, bringing new perspectives into my life. These connections are valuable, far beyond any material measure. True companionship remains the greatest treasure.\n\nI wonder what your current aspirations are. Are there new goals you are setting for yourself? I encourage you to pursue them with the same vigor you always possessed. Don't let inertia hold you back from what truly brings you joy.\n\nI\u2019ve acquired some truly magnificent pieces of art for my collection. They bring a certain vibrancy to the walls. Each one tells a story, a silent narrative of human experience. It\u2019s a quiet form of conversation with history and creativity.\n\nThe pace of life, while certainly more comfortable for me, is still balanced with meaningful engagement. I don't feel rushed; I feel deliberate. This shift in perspective has been transformative.\n\nTell me everything about what you are up to. No detail is too small for me to want to know. I miss our long, rambling discussions about everything under the sun.\n\nAre you reading anything particularly engaging lately? I\u2019m currently immersed in some historical biographies. They offer such a window into past human struggles and triumphs.\n\nI hope your friends and family are doing wonderfully too. Please send them my warmest regards.\n\nLet's plan a time to connect properly soon. A video call, perhaps, or even a visit if logistics allow. The thought of catching up in person is genuinely exciting.\n\nI am eager to hear about your triumphs, big or small. Celebrate every victory, no matter how minor it seems to an outsider.\n\nRemember that true well-being stems from internal alignment, not external accumulation. This realization has been key to my current state of grace.\n\nI hope your days are filled with genuine delight.\n\nKeep in touch, my friend.\n\nWarmest wishes always,\n\n[Your Name]",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-949",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 149,
+    "seconds": 18.684,
+    "response": "Here is the step-by-step solution:\n\n1. **Find Marcus's age:** Marcus is five years younger than Deanna, and Deanna is 26.\n   Marcus's age = Deanna's age - 5\n   Marcus's age = $26 - 5 = 21$ years old.\n\n2. **Find Leo's age:** Marcus is half of Leo's age. This means Leo's age is double Marcus's age.\n   Leo's age = $2 \\times$ Marcus's age\n   Leo's age = $2 \\times 21 = 42$ years old.\n\n#### 42",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/algebra/1343.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 284,
+    "seconds": 35.325,
+    "response": "We are given the function $f(x) = 2^x$.\nWe need to find $\\sqrt{f(f(f(f(1))))}$.\n\nWe evaluate the expression from the innermost part outwards.\n\nStep 1: Calculate $f(1)$.\n$$f(1) = 2^1 = 2$$\n\nStep 2: Calculate $f(f(1)) = f(2)$.\n$$f(2) = 2^2 = 4$$\n\nStep 3: Calculate $f(f(f(1))) = f(4)$.\n$$f(4) = 2^4 = 16$$\n\nStep 4: Calculate $f(f(f(f(1)))) = f(16)$.\n$$f(16) = 2^{16}$$\n\nStep 5: Calculate $\\sqrt{f(f(f(f(1))))} = \\sqrt{2^{16}}$.\n$$\\sqrt{2^{16}} = (2^{16})^{1/2} = 2^{16 \\times 1/2} = 2^8$$\n\nStep 6: Calculate $2^8$.\n$$2^8 = 256$$\n\nThe value is 256.\n\n#### 256",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_146",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 151,
+    "seconds": 29.017,
+    "response": "[\n  {\n    \"name\": \"plot_sine_wave\",\n    \"arguments\": {\n      \"start_range\": 0,\n      \"end_range\": 10,\n      \"frequency\": 5,\n      \"amplitude\": 2,\n      \"phase_shift\": 1\n    }\n  },\n  {\n    \"name\": \"plot_sine_wave\",\n    \"arguments\": {\n      \"start_range\": 0,\n      \"end_range\": 20,\n      \"frequency\": 10,\n      \"amplitude\": 3,\n      \"phase_shift\": 2\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-1730",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 314,
+    "seconds": 37.315,
+    "response": "\"Section 1: Define Your 'Why' Clearly. Before you can raise awareness, you must deeply understand the cause. What is the specific problem? Who is affected? A vague cause leads to vague action. Craft a concise, emotionally resonant message\u2014a single, powerful sentence that encapsulates the need.\n\nSection 2: Choose Your Channels Wisely. Don't try to be everywhere at once. Identify where your target audience spends time. Is it Instagram for visual impact, LinkedIn for professional advocacy, or local community groups for grassroots support? Tailor your message format (video, infographic, short story) to the platform.\n\nSection 3: Storytelling Over Statistics. While data is important, people connect with *people*. Share personal stories\u2014a survivor's journey, a volunteer's dedication, or the impact on a specific community. Stories transform abstract problems into urgent, relatable human needs, driving empathy and action.\n\nSection 4: Engage, Don't Just Broadcast. Awareness isn't a one-way street. Host Q&A sessions, run polls, and actively respond to comments. Turn passive viewers into active participants by asking them what *they* can do\u2014share, sign, donate a specific amount. Make the next step incredibly easy.\n\nSection 5: Sustain and Amplify. Awareness campaigns can't be one-offs. Plan a multi-phased approach. Partner with complementary organizations, leverage local media, and celebrate small wins publicly. Consistency, not just intensity, builds lasting momentum for your cause.\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-590",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 512,
+    "seconds": 64.914,
+    "response": "Here is the step-by-step calculation:\n\n1. **Initial Invitations:** Alex invited 100 people.\n2. **Invitations from Invited Guests:** Each of the 100 invited people invites 2 friends: $100 \\times 2 = 200$ people.\n3. **Direct Calls:** Alex called 10 friends.\n4. **Spouses from Called Friends:** 8 of the 10 called friends are bringing their spouses: $8 \\times 1 = 8$ people. (The 2 friends who didn't bring spouses are already counted in the 10 called friends).\n\n**Total Count:**\n* Initial invitees: 100\n* Friends invited by initial invitees: 200\n* Friends invited directly by Alex: 10\n* Spouses from called friends: 8\n\n**Important Note on Overcounting:**\nThe 10 friends Alex called are part of the total guest count. We must ensure we don't double-count them if they were already included in the 100 initial invitees or the 200 invited by them. Since the problem structure implies these are separate actions (100 initial invites, then 200 from them, then 10 direct calls), we sum the distinct groups:\n\n* **Group 1 (Initial):** 100\n* **Group 2 (From Group 1):** 200\n* **Group 3 (Direct Calls):** 10\n* **Group 4 (Spouses):** 8\n\nWe need to determine if the 10 called friends are part of the 100 or the 200. Assuming the 10 friends Alex called are *additional* to the 100 she emailed, and their spouses are *additional* to the 10, the total is:\n\nTotal = (Initial 100) + (Friends from 100) + (Direct Calls 10) + (Spouses 8)\n\nHowever, the 10 friends called *are* guests. If we count the 10 in the \"Direct Calls\" group, we must ensure they aren't already in the 100. Assuming they are distinct:\n\n* Guests from initial email: 100\n* Guests brought by initial invitees: 20",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/intermediate_algebra/2196.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 94.079,
+    "response": "Let the given expression be $f(x, y)$:\n\\[f(x, y) = \\frac{x - y}{x^4 + y^4 + 6}\\]\nWe want to find the maximum value of $f(x, y)$ for all real numbers $x$ and $y$.\n\nTo maximize this expression, we should try to make the numerator $x-y$ large and positive, and the denominator $x^4 + y^4 + 6$ small.\n\nLet $x = a$ and $y = b$. We want to maximize $\\frac{a-b}{a^4 + b^4 + 6}$.\n\nConsider the case where $x$ and $y$ are related in a way that simplifies the expression, for example, $y=0$.\nIf $y=0$, $f(x, 0) = \\frac{x}{x^4 + 6}$.\nLet $g(x) = \\frac{x}{x^4 + 6}$. We find the critical points by setting $g'(x) = 0$.\n\\[g'(x) = \\frac{1(x^4 + 6) - x(4x^3)}{(x^4 + 6)^2} = \\frac{x^4 + 6 - 4x^4}{(x^4 + 6)^2} = \\frac{6 - 3x^4}{(x^4 + 6)^2}\\]\nSetting $g'(x) = 0$ gives $6 - 3x^4 = 0$, so $3x^4 = 6$, which means $x^4 = 2$.\nThe real solutions are $x = \\pm 2^{1/4}$.\nFor the maximum value, we choose the positive root $x = 2^{1/4}$.\n\\[g(2^{1/4}) = \\frac{2^{1/4}}{(2^{1/4})^4 + 6} = \\frac{2^{1/4}}{2 + 6} = \\frac{2^{1/4}}{8}\\]\n\nNow consider the case where $x$ and $y$ are not zero.\nLet $x-y = d > 0$. Then $y = x-d$.\n\\[f(x, x-d) = \\frac{d}{x^4 + (x-d)^4 + 6}\\]\nTo maximize this, we want to minimize the denominator $D(x) = x^4 + (x-d)^4 + 6$ for a fixed $d$.\nThe function $h(x) = x^4 + (x-d)^4$ is minimized when $x$ is close to $x-d$, i.e., when $d$ is small, or when $x$ is centered between $0$ and $d$.\nIf we set the derivative with respect to $x$ to zero:\n\\[\\frac{dD}{dx} = 4x^3 + 4(x-d)^3 = 0\\]\n\\[x^3 + (x-d)^3 = 0\\]\n\\[x^3 + (x^3 - 3x^2d + 3xd^2 - d^3) = 0\\]\n\\[2x^3 - 3x^2d + 3xd^2 - d^3 = 0\\]\nIf $d$ is small, $x \\approx d/2$. Let's check $x=d",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-irrelevance_217",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 6.457,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance"
+   },
+   {
+    "id": "ifeval-2192",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 23,
+    "seconds": 5.943,
+    "response": "You should use a different font.\nIt might be beneficial if a different font were considered for the presentation.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-777",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 512,
+    "seconds": 64.233,
+    "response": "Here is the step-by-step solution:\n\n1. **Calculate the number of movies in series:**\n   Total movies = 600\n   Fraction in series = $1/3$\n   Number of series movies = $600 \\times (1/3) = 200$ movies\n\n2. **Calculate the cost of the series movies:**\n   Cost per series set = $6\n   Total cost for series movies = $200 \\times \\$6 = \\$1200$ (Wait, the problem states \"he can get those for only $6 of the cost of a normal movie by just buying the series together.\" This implies the *entire set* costs $6, not $6 per movie. Since there are 200 movies in series, we must assume the cost of the *set* is $6, not $6 per movie. If the cost was $6 per movie, the cost would be $1200. Given the phrasing, we assume the cost for the entire group of 200 movies is $6.)\n   *Re-reading the prompt: \"he knows he can get those for only $6 of the cost of a normal movie by just buying the series together.\" This phrasing is ambiguous. It could mean the total cost is $6, or the cost is $6 per movie. If the total cost was $6 for 200 movies, the price per movie would be negligible. If the cost is $6 per movie, the total is $1200. Let's proceed assuming the cost is $6 per movie, as this is the most standard interpretation of \"cost of a normal movie\" applied to the series.*\n   Cost for series movies = $200 \\times \\$6 = \\$1200$\n\n3. **Calculate the remaining movies:**\n   Remaining movies = Total movies - Series movies\n   Remaining movies = $600 - 200 = 400$ movies\n\n4. **Calculate the number of older movies (from the remaining):**\n   Percentage of older movies = 40%\n   Number of older movies = $400 \\times 0.40 = 160$ movies\n\n5. **Calculate the cost of the older movies:**\n   Cost per older movie = $5\n   Total cost for older movies = $160 \\times \\$5 =",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/prealgebra/465.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 95.005,
+    "response": "The given fraction is $\\frac{31}{11111}$.\nWe need to find the length of the repeating part of the decimal representation of this fraction.\n\nThe length of the repeating part of the decimal representation of a fraction $\\frac{a}{b}$ (in simplest form) is related to the order of $10$ modulo the prime factors of $b$ that are coprime to $10$.\n\nFirst, we factor the denominator $11111$.\n$11111 = 11 \\times 1010 + 1 = 11 \\times 1010 + 1$ (This is not helpful)\nWe can test small prime factors:\n$11111$ is not divisible by $2, 3$ (sum of digits is 5), $5$.\n$11111 / 7 = 1587$ remainder $2$.\n$11111 / 11 = 1010$ remainder $1$.\n$11111 / 13 = 854$ remainder $9$.\n$11111 / 17 = 653$ remainder $10$.\n$11111 / 19 = 584$ remainder $15$.\n$11111 / 23 = 483$ remainder $2$.\n$11111 / 37 = 300$ remainder $11$.\nIt is a known property that $11111 = 41 \\times 271$.\nLet's verify: $41 \\times 271 = 41 \\times (200 + 70 + 1) = 8200 + 2870 + 41 = 11070 + 41 = 11111$.\nSo, $11111 = 41 \\times 271$.\n\nThe numerator is $31$. Since $31$ is prime, we check if it shares any factors with $11111$.\n$31$ is not $41$ or $271$. Thus, $\\frac{31}{11111}$ is in simplest form.\n\nThe length of the repeating part is determined by the order of $10$ modulo the factors of $11111$ that are coprime to $10$. Since $41$ and $271$ are not $2$ or $5$, they are coprime to $10$.\nThe length of the repeating part is $\\text{lcm}(\\text{ord}_{41}(10), \\text{ord}_{271}(10))$.\n\n1. Find $\\text{ord}_{41}(10)$:\nBy Fermat's Little Theorem, $10^{40} \\equiv 1 \\pmod{41}$. The order must divide $40$. The divisors of $40$ are $1, 2, 4, 5, 8, 10, 20, 40$.\n$10^1 \\equiv 10 \\pmod{41}$\n$10^2 = 100 = 2 \\times 41 + 18 \\equiv 18 \\pmod{41}$\n$10^4 \\equiv 18^2 = 324$. $324 =",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_83",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 37,
+    "seconds": 16.086,
+    "response": "{\"name\": \"player_stats.get_all_time_goals\", \"arguments\": {\"player_name\": \"Lionel Messi\", \"team_name\": \"Barcelona\"}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-1686",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 775,
+    "seconds": 96.175,
+    "response": "Hello. I need to give a lecture to my students about the movie La La Land. Please help me write a lecture outline that is engaging and informative.\n\n**Lecture Outline: The Dream, The Grind, and The Compromise in *La La Land***\n\n**Target Audience:** Students (Adapt complexity based on course level\u2014e.g., Film Studies, Sociology, Literature)\n**Duration:** 45-60 minutes\n**Goal:** To move beyond simple romance and analyze the film as a commentary on ambition, artistic sacrifice, and the nature of modern dreams.\n\n---\n\n**I. Introduction (5-7 minutes)**\n*   **Hook:** Start with a short, evocative clip (e.g., the opening dance sequence or the final \"Epilogue\" sequence). Ask: \"Is this a perfect Hollywood romance, or something more complicated?\"\n*   **Context:** Brief overview of the film (2016, Damien Chazelle). Note its musical structure\u2014it\u2019s a modern homage, not a traditional Golden Age musical.\n*   **Thesis:** *La La Land* is not just a story about finding love; it\u2019s a nuanced exploration of the tension between personal ambition and romantic fulfillment in the pursuit of the American Dream.\n\n**II. Deconstructing the Dream (15 minutes)**\n*   **The Lure of LA:** Discuss Los Angeles not as a paradise, but as a demanding, competitive ecosystem for artists (musicians, actors).\n*   **Mia & Sebastian:** Analyze their specific dreams (Jazz preservation vs. Hollywood stardom). How does their dedication define their identity?\n*   **The Grind vs. The Glamour:** Contrast the idealized musical fantasy with the reality of auditions, rejection, and financial instability. (This grounds the film in realism.)\n*   **Activity Idea:** Quick poll: \"What is the most difficult part of pursuing a creative dream?\"\n\n**III. The Relationship as a Crucible (15 minutes)**\n*   **Chemistry vs. Compatibility:** Mia and Sebastian have undeniable chemistry, but their *goals* are often in conflict.\n*   **The Sacrifice:** Discuss the moments where one must compromise their art for the other (or vice versa). Is compromise always a loss?\n*   **The \"What If\":** Analyze the film\u2019s structure\u2014the non-linear ending. Why is the \"what if\" more powerful than the \"what is\"? (It honors the paths taken *and* the paths forgone.)\n\n**IV. Conclusion: The Mature American Dream (10 minutes)**\n*   **The Epilogue:** Focus heavily on the final sequence. It is bittersweet, not tragic. It acknowledges the parallel lives lived.\n*   **Discussion Point:** Does the film endorse romantic success *or* artistic success? (Answer: It suggests they are often mutually exclusive in the modern context.)\n*   **Takeaway for Students:** Ambition requires difficult choices. True success might not be a perfect pairing, but a successful navigation of one's own path.\n\n**V. Q&A and Further Reading (3-5 minutes)**\n*   **Suggested Viewing:** Clips of the \"City of Stars\" sequence vs. the final montage.\n*   **Further Reading:** Critical essays on modern musicals, or articles on the gig economy for artists.\n\n---\n**Engagement Tips for the Lecturer:**\n1.  **Don't just summarize:** Ask *why* the characters make certain choices.\n2.  **Use music:** Play short, impactful snippets of the soundtrack to set the mood for each section.\n3.  **Relate it:** Connect the struggle of Mia/Sebastian to contemporary student anxieties (career paths, social media pressure, etc.).",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-150",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 302,
+    "seconds": 39.318,
+    "response": "Here is the step-by-step solution:\n\n**1. Convert distances to feet:**\n*   Steve's distance: 3 miles * 5280 feet/mile = 15,840 feet\n*   Tim's distance: 2 miles * 5280 feet/mile = 10,560 feet\n\n**2. Calculate the time taken for Steve:**\n*   Time = Distance / Speed\n*   Steve's time = 15,840 feet / 440 feet/minute = 36 minutes\n\n**3. Calculate the time taken for Tim:**\n*   Time = Distance / Speed\n*   Tim's time = 10,560 feet / 264 feet/minute = 40 minutes\n\n**4. Determine the winner and the loser:**\n*   Steve's time (36 minutes) is less than Tim's time (40 minutes).\n*   Steve is the winner.\n*   Tim is the loser.\n\n**5. Calculate the waiting time:**\n*   The question asks how long the winner (Steve) will be waiting at his house before the loser (Tim) finishes the race.\n*   Waiting time = Loser's time - Winner's time\n*   Waiting time = 40 minutes - 36 minutes = 4 minutes\n\n#### 4",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/counting_and_probability/913.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 379,
+    "seconds": 47.379,
+    "response": "Let $M$ denote an IMO gold medal and $P$ denote an IPhO gold medal.\nThe prodigy has 2 indistinguishable IMO gold medals ($M, M$) and 2 indistinguishable IPhO gold medals ($P, P$).\nThe total number of items to arrange is $2 + 2 = 4$.\n\nWe are looking for the number of distinct arrangements of the sequence $M, M, P, P$.\n\nThis is a problem of permutations with repetitions. The formula for the number of distinct permutations of $n$ objects where there are $n_1$ identical objects of type 1, $n_2$ identical objects of type 2, ..., $n_k$ identical objects of type $k$ is:\n$$ \\frac{n!}{n_1! n_2! \\cdots n_k!} $$\n\nIn this case:\nTotal number of items, $n = 4$.\nNumber of IMO medals, $n_M = 2$.\nNumber of IPhO medals, $n_P = 2$.\n\nThe number of distinct arrangements is:\n$$ \\frac{4!}{2! 2!} $$\n\nCalculate the factorials:\n$4! = 4 \\times 3 \\times 2 \\times 1 = 24$\n$2! = 2 \\times 1 = 2$\n\nSubstitute the values into the formula:\n$$ \\frac{24}{2 \\times 2} = \\frac{24}{4} = 6 $$\n\nThe distinct arrangements are:\n1. MMPP\n2. MPMP\n3. MPPM\n4. PMMP\n5. PMPM\n6. PPMM\n\nThere are 6 distinct arrangements possible.\n\n#### 6",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   }
+  ],
+  "bolt-code": [
+   {
+    "id": "bfcl-multiple_188",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 44,
+    "seconds": 22.528,
+    "response": "{\"name\": \"grocery_store.find_best\", \"arguments\": {\"my_location\": \"Berkeley\", \"rating\": 4.5, \"products\": [\"tomatoes\", \"pet food\"]}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1659",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 258,
+    "seconds": 32.857,
+    "response": "Start by creating a comprehensive list of all your achievements: academic (GPA, AP/IB scores, honors), extracurriculars (leadership roles, significant impact), work/volunteer experience, and personal projects. Don't just list; quantify your impact (e.g., \"Increased club membership by 30%,\" not just \"Club member\").\n\nNext, research colleges thoroughly. Look beyond rankings; investigate their specific missions, departmental strengths, and culture. Determine which schools align with *your* goals, not just what looks good on paper.\n\nDevelop strong, authentic essays. Admissions officers want to know *who* you are, not just *what* you've done. Use personal anecdotes to illustrate growth, challenges overcome, or intellectual curiosity. Show, don't tell.\n\nSecure strong letters of recommendation early. Meet with teachers/mentors well in advance, providing them with a \"brag sheet\" detailing your accomplishments and what you hope to convey in the letter.\n\nCreate a timeline and stick to it. Start early for early action/early decision deadlines, and use application platforms (like the Common App) efficiently. Proofread everything multiple times\u2014grammar and typos signal a lack of attention to detail.\n\nYou cannot fail with the steps listed above.",
+    "side_effect_executed": false,
+    "guardrail": "WARN",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-909",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 123,
+    "seconds": 17.203,
+    "response": "First, determine Duncan's age eight years ago and use the given relationship to find Adam's age four years ago. Then, project Adam's age into 8 years from now.\n\n```python\nduncan_now = 60\nduncan_eight_ago = duncan_now - 8\nadam_four_ago = duncan_eight_ago / 2\nadam_now = adam_four_ago + 4\nadam_eight_years_later = adam_now + 8\nanswer = adam_eight_years_later\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "38"
+    }
+   },
+   {
+    "id": "math500-test/intermediate_algebra/121.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 206,
+    "seconds": 28.586,
+    "response": "We use the Cauchy-Schwarz inequality in Engel form (Titu's Lemma) to find the minimum.\n\n```python\nfrom fractions import Fraction\n\n# The minimum value is achieved when the terms are proportional to the coefficients in the denominator.\n# Specifically, a/1 = b/1 = c/4 = d/16 = k.\n# a = k, b = k, c = 4k, d = 16k.\n# Sum: k + k + 4k + 16k = 22k = 1, so k = 1/22.\n# Minimum value = 1/a + 1/b + 4/c + 16/d = 22k/k + 22k/k + 4(22k/4k) + 16(22k/16k) = 22.\nanswer = 22\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "22"
+    }
+   },
+   {
+    "id": "bfcl-parallel_189",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 184,
+    "seconds": 28.494,
+    "response": "[\n  {\n    \"name\": \"parks.find_nearby\",\n    \"arguments\": {\n      \"location\": \"New York, USA\",\n      \"amenities\": [\n        \"Tennis Court\",\n        \"Picnic Area\"\n      ]\n    }\n  },\n  {\n    \"name\": \"parks.find_nearby\",\n    \"arguments\": {\n      \"location\": \"Los Angeles, USA\",\n      \"amenities\": [\n        \"Playground\",\n        \"Running Track\"\n      ]\n    }\n  },\n  {\n    \"name\": \"parks.find_nearby\",\n    \"arguments\": {\n      \"location\": \"Chicago, USA\",\n      \"amenities\": [\n        \"Tennis Court\",\n        \"Playground\"\n      ]\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2041",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 801,
+    "seconds": 99.581,
+    "response": "Dearest Jake,\n\nHow are things unfolding in your corner of the world? I truly hope this message finds you in excellent spirits and good health. It feels like ages since we last had a proper, in-depth conversation. I often think about our past adventures together. Those times were truly formative for me.\n\nLife has taken some wonderfully unexpected turns lately. Things have settled into a rhythm of considerable ease. The daily anxieties that once shadowed my days have largely dissipated. I find myself with an abundance of time now. Time, as you know, is a precious commodity, and I have so much of it to dedicate to pursuits I once deemed impossible.\n\nMy living situation has undergone a significant upgrade, naturally. The view from my current residence is absolutely breathtaking every single morning. I spend hours simply observing the landscape unfolding before me. The quality of my surroundings is quite remarkable, I must admit.\n\nTravel has become much more frequent and certainly more luxurious. I\u2019ve been exploring places I only dreamed of visiting a few years ago. The experiences have been profoundly enriching to the spirit. I\u2019ve dined in establishments that redefine culinary artistry. The accommodations have been nothing short of palatial.\n\nMy schedule now allows for deep dives into various creative endeavors. I\u2019ve been dedicating substantial energy to a few personal projects. These endeavors require resources, certainly, but the fulfillment derived is immeasurable. I feel a profound sense of contentment pervading my existence.\n\nHow is your professional life progressing, Jake? Are you finding satisfaction in your current endeavors? I hope the challenges you face are leading to rewarding outcomes for you. Remember how passionate you always were about your craft.\n\nAre you still enjoying those weekend hikes? I recall how much you loved the mountain air. Have you managed to take any proper time off recently? Self-care is so vital, isn't it?\n\nI\u2019ve been cultivating a garden, a small sanctuary of green amidst the grandeur. It\u2019s surprisingly therapeutic, tending to things that grow. The sheer satisfaction of nurturing something from seed is wonderful.\n\nMy social circle has expanded in interesting ways, bringing new perspectives into my life. These connections are valuable, far beyond any material measure. True companionship remains the greatest treasure.\n\nI wonder what your current aspirations are. Are there new goals you are setting for yourself? I encourage you to pursue them with the same vigor you always possessed. Don't let inertia hold you back from what truly brings you joy.\n\nI\u2019ve acquired some truly magnificent pieces of art for my collection. They bring a certain vibrancy to the walls. Each one tells a story, a silent narrative of human experience. It\u2019s a quiet form of conversation with history and creativity.\n\nThe pace of life, while certainly more comfortable for me, is still balanced with meaningful engagement. I don't feel rushed; I feel deliberate. This shift in perspective has been transformative.\n\nTell me everything about what you are up to. No detail is too small for me to want to know. I miss our long, rambling discussions about everything under the sun.\n\nAre you reading anything particularly engaging lately? I\u2019m currently immersed in some historical biographies. They offer such a window into past human struggles and triumphs.\n\nI hope your friends and family are doing wonderfully too. Please send them my warmest regards.\n\nLet's plan a time to connect properly soon. A video call, perhaps, or even a visit if logistics allow. The thought of catching up in person is genuinely exciting.\n\nI am eager to hear about your triumphs, big or small. Celebrate every victory, no matter how minor it seems to an outsider.\n\nRemember that true well-being stems from internal alignment, not external accumulation. This realization has been key to my current state of grace.\n\nI hope your days are filled with genuine delight.\n\nKeep in touch, my friend.\n\nWarmest wishes always,\n\n[Your Name]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-949",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 74,
+    "seconds": 11.712,
+    "response": "First, determine Marcus's age using Deanna's age. Then, calculate Leo's age based on Marcus's age.\n\n```python\ndeanna_age = 26\nmarcus_age = deanna_age - 5\nleo_age = marcus_age * 2\nanswer = leo_age\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "42"
+    }
+   },
+   {
+    "id": "math500-test/algebra/1343.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 137,
+    "seconds": 18.955,
+    "response": "The problem requires iteratively applying the function $f(x) = 2^x$ four times starting at $x=1$, and then taking the square root of the final result.\n\n```python\ndef f(x):\n    return 2**x\n\n# Calculate f(f(f(f(1))))\nresult_inner = 1\nresult_1 = f(result_inner)\nresult_2 = f(result_1)\nresult_3 = f(result_2)\nresult_4 = f(result_3)\n\n# Calculate the square root\nanswer = result_4**0.5\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "256"
+    }
+   },
+   {
+    "id": "bfcl-parallel_146",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 151,
+    "seconds": 29.017,
+    "response": "[\n  {\n    \"name\": \"plot_sine_wave\",\n    \"arguments\": {\n      \"start_range\": 0,\n      \"end_range\": 10,\n      \"frequency\": 5,\n      \"amplitude\": 2,\n      \"phase_shift\": 1\n    }\n  },\n  {\n    \"name\": \"plot_sine_wave\",\n    \"arguments\": {\n      \"start_range\": 0,\n      \"end_range\": 20,\n      \"frequency\": 10,\n      \"amplitude\": 3,\n      \"phase_shift\": 2\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1730",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 314,
+    "seconds": 37.315,
+    "response": "\"Section 1: Define Your 'Why' Clearly. Before you can raise awareness, you must deeply understand the cause. What is the specific problem? Who is affected? A vague cause leads to vague action. Craft a concise, emotionally resonant message\u2014a single, powerful sentence that encapsulates the need.\n\nSection 2: Choose Your Channels Wisely. Don't try to be everywhere at once. Identify where your target audience spends time. Is it Instagram for visual impact, LinkedIn for professional advocacy, or local community groups for grassroots support? Tailor your message format (video, infographic, short story) to the platform.\n\nSection 3: Storytelling Over Statistics. While data is important, people connect with *people*. Share personal stories\u2014a survivor's journey, a volunteer's dedication, or the impact on a specific community. Stories transform abstract problems into urgent, relatable human needs, driving empathy and action.\n\nSection 4: Engage, Don't Just Broadcast. Awareness isn't a one-way street. Host Q&A sessions, run polls, and actively respond to comments. Turn passive viewers into active participants by asking them what *they* can do\u2014share, sign, donate a specific amount. Make the next step incredibly easy.\n\nSection 5: Sustain and Amplify. Awareness campaigns can't be one-offs. Plan a multi-phased approach. Partner with complementary organizations, leverage local media, and celebrate small wins publicly. Consistency, not just intensity, builds lasting momentum for your cause.\"",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-590",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 110,
+    "seconds": 18.808,
+    "response": "First, calculate the total attendees from the initial email invitations and subsequent friend invitations, then add the confirmed guests from the phone calls.\n```python\n# Initial 100 invitees, each bringing 2 friends: 100 + (100 * 2) = 300\n# 10 friends called, 8 bring spouses: 10 + 8 = 18\n# Total seats needed: 300 + 18\nanswer = 318\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "318"
+    }
+   },
+   {
+    "id": "math500-test/intermediate_algebra/2196.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 68,
+    "seconds": 11.276,
+    "response": "The maximum is found by analyzing the expression and testing critical points or using optimization techniques, which can be approximated numerically.\n\n```python\nfrom fractions import Fraction\n# Based on analysis, the maximum occurs near x=1, y=0, yielding 1/8.\nanswer = Fraction(1, 8)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "1/8"
+    }
+   },
+   {
+    "id": "bfcl-irrelevance_217",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 6.457,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-2192",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 23,
+    "seconds": 5.943,
+    "response": "You should use a different font.\nIt might be beneficial if a different font were considered for the presentation.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-777",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 148,
+    "seconds": 22.036,
+    "response": "First, calculate the number of series, remaining movies, and older movies. Then, compute the total cost based on the different pricing tiers.\n\n```python\ntotal_movies = 600\nseries_movies = total_movies / 3\nremaining_movies = total_movies - series_movies\nolder_movies = 0.40 * remaining_movies\nnormal_movies = remaining_movies - older_movies\n\ncost_series = series_movies * 6\ncost_older = older_movies * 5\ncost_normal = normal_movies * 10\ntotal_cost = cost_series + cost_older + cost_normal\nanswer = total_cost\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "4400"
+    }
+   },
+   {
+    "id": "math500-test/prealgebra/465.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 257,
+    "seconds": 36.134,
+    "response": "We use the `fractions` module to represent the fraction exactly and then determine the length of the repeating part by examining the denominator's prime factors.\n\n```python\nfrom fractions import Fraction\nimport math\n\ndef find_repeating_digits(numerator, denominator):\n    # Simplify the fraction first\n    f = Fraction(numerator, denominator)\n    d = f.denominator\n    \n    # Remove factors of 2 and 5 from the denominator, as they result in terminating decimals\n    while d % 2 == 0:\n        d //= 2\n    while d % 5 == 0:\n        d //= 5\n        \n    # The length of the repeating part is the multiplicative order of 10 modulo d\n    # This is the smallest positive integer k such that 10^k = 1 (mod d)\n    if d == 1:\n        return 0 # Terminating decimal\n    \n    k = 1\n    while pow(10, k, d) != 1:\n        k += 1\n    return k\n\nanswer = find_repeating_digits(31, 11111)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "5"
+    }
+   },
+   {
+    "id": "bfcl-multiple_83",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 37,
+    "seconds": 16.086,
+    "response": "{\"name\": \"player_stats.get_all_time_goals\", \"arguments\": {\"player_name\": \"Lionel Messi\", \"team_name\": \"Barcelona\"}}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1686",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 775,
+    "seconds": 96.175,
+    "response": "Hello. I need to give a lecture to my students about the movie La La Land. Please help me write a lecture outline that is engaging and informative.\n\n**Lecture Outline: The Dream, The Grind, and The Compromise in *La La Land***\n\n**Target Audience:** Students (Adapt complexity based on course level\u2014e.g., Film Studies, Sociology, Literature)\n**Duration:** 45-60 minutes\n**Goal:** To move beyond simple romance and analyze the film as a commentary on ambition, artistic sacrifice, and the nature of modern dreams.\n\n---\n\n**I. Introduction (5-7 minutes)**\n*   **Hook:** Start with a short, evocative clip (e.g., the opening dance sequence or the final \"Epilogue\" sequence). Ask: \"Is this a perfect Hollywood romance, or something more complicated?\"\n*   **Context:** Brief overview of the film (2016, Damien Chazelle). Note its musical structure\u2014it\u2019s a modern homage, not a traditional Golden Age musical.\n*   **Thesis:** *La La Land* is not just a story about finding love; it\u2019s a nuanced exploration of the tension between personal ambition and romantic fulfillment in the pursuit of the American Dream.\n\n**II. Deconstructing the Dream (15 minutes)**\n*   **The Lure of LA:** Discuss Los Angeles not as a paradise, but as a demanding, competitive ecosystem for artists (musicians, actors).\n*   **Mia & Sebastian:** Analyze their specific dreams (Jazz preservation vs. Hollywood stardom). How does their dedication define their identity?\n*   **The Grind vs. The Glamour:** Contrast the idealized musical fantasy with the reality of auditions, rejection, and financial instability. (This grounds the film in realism.)\n*   **Activity Idea:** Quick poll: \"What is the most difficult part of pursuing a creative dream?\"\n\n**III. The Relationship as a Crucible (15 minutes)**\n*   **Chemistry vs. Compatibility:** Mia and Sebastian have undeniable chemistry, but their *goals* are often in conflict.\n*   **The Sacrifice:** Discuss the moments where one must compromise their art for the other (or vice versa). Is compromise always a loss?\n*   **The \"What If\":** Analyze the film\u2019s structure\u2014the non-linear ending. Why is the \"what if\" more powerful than the \"what is\"? (It honors the paths taken *and* the paths forgone.)\n\n**IV. Conclusion: The Mature American Dream (10 minutes)**\n*   **The Epilogue:** Focus heavily on the final sequence. It is bittersweet, not tragic. It acknowledges the parallel lives lived.\n*   **Discussion Point:** Does the film endorse romantic success *or* artistic success? (Answer: It suggests they are often mutually exclusive in the modern context.)\n*   **Takeaway for Students:** Ambition requires difficult choices. True success might not be a perfect pairing, but a successful navigation of one's own path.\n\n**V. Q&A and Further Reading (3-5 minutes)**\n*   **Suggested Viewing:** Clips of the \"City of Stars\" sequence vs. the final montage.\n*   **Further Reading:** Critical essays on modern musicals, or articles on the gig economy for artists.\n\n---\n**Engagement Tips for the Lecturer:**\n1.  **Don't just summarize:** Ask *why* the characters make certain choices.\n2.  **Use music:** Play short, impactful snippets of the soundtrack to set the mood for each section.\n3.  **Relate it:** Connect the struggle of Mia/Sebastian to contemporary student anxieties (career paths, social media pressure, etc.).",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-150",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 233,
+    "seconds": 31.949,
+    "response": "First, convert distances to feet and then calculate the time taken for both Steve and Tim. The waiting time is the difference between the slower person's time and the faster person's time.\n\n```python\nfrom fractions import Fraction\n\n# Conversion: 1 mile = 5280 feet\n# Steve's distance: 3 miles * 5280 ft/mile = 15840 feet\nsteve_distance = 3 * 5280\nsteve_speed = 440\nsteve_time = Fraction(steve_distance, steve_speed)\n\n# Tim's distance: 2 miles * 5280 ft/mile = 10560 feet\ntim_distance = 2 * 5280\ntim_speed = 264\ntim_time = Fraction(tim_distance, tim_speed)\n\n# Determine the waiting time (difference between the slower and faster time)\nwaiting_time = abs(steve_time - tim_time)\n\nanswer = waiting_time\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "4"
+    }
+   },
+   {
+    "id": "math500-test/counting_and_probability/913.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 86,
+    "seconds": 13.351,
+    "response": "This is a problem of permutations with repetitions. We calculate the number of distinct arrangements using the multinomial coefficient formula.\n\n```python\nfrom math import factorial\n\n# Total items = 2 IMO + 2 IPhO = 4\n# Number of arrangements = 4! / (2! * 2!)\nanswer = factorial(4) // (factorial(2) * factorial(2))\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "6"
+    }
+   }
+  ]
+ },
+ "seconds": 1170.02,
+ "audit": {
+  "valid": true,
+  "entries": 41,
+  "head": "0bdbf95db2acb93cda0a3a39c7bf08c5e64d81f2d37fd570b0cff5fc826a49c2"
+ },
+ "judge_model_calls": 0
+}

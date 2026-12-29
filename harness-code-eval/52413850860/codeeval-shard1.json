@@ -1,0 +1,703 @@
+{
+ "schema": "a7-code-harness-shard-v1",
+ "shard": 1,
+ "shards": 8,
+ "n": 40,
+ "seed": 20261228,
+ "dataset_sha256": "827ce4980d41164e3ebeb70556546ae4d3ef635dd2516652816ce056a4a0bc8b",
+ "manifest": [
+  {
+   "position": 1,
+   "bench": "gsm8k",
+   "id": "gsm8k-580"
+  },
+  {
+   "position": 4,
+   "bench": "math500",
+   "id": "math500-test/prealgebra/1558.json"
+  },
+  {
+   "position": 27,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_81"
+  },
+  {
+   "position": 30,
+   "bench": "ifeval",
+   "id": "ifeval-3350"
+  },
+  {
+   "position": 33,
+   "bench": "gsm8k",
+   "id": "gsm8k-1135"
+  },
+  {
+   "position": 36,
+   "bench": "math500",
+   "id": "math500-test/algebra/224.json"
+  },
+  {
+   "position": 59,
+   "bench": "bfcl",
+   "id": "bfcl-irrelevance_230"
+  },
+  {
+   "position": 62,
+   "bench": "ifeval",
+   "id": "ifeval-1561"
+  },
+  {
+   "position": 65,
+   "bench": "gsm8k",
+   "id": "gsm8k-795"
+  },
+  {
+   "position": 68,
+   "bench": "math500",
+   "id": "math500-test/geometry/561.json"
+  },
+  {
+   "position": 91,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_89"
+  },
+  {
+   "position": 94,
+   "bench": "ifeval",
+   "id": "ifeval-1644"
+  },
+  {
+   "position": 97,
+   "bench": "gsm8k",
+   "id": "gsm8k-178"
+  },
+  {
+   "position": 100,
+   "bench": "math500",
+   "id": "math500-test/algebra/769.json"
+  },
+  {
+   "position": 123,
+   "bench": "bfcl",
+   "id": "bfcl-multiple_177"
+  },
+  {
+   "position": 126,
+   "bench": "ifeval",
+   "id": "ifeval-1242"
+  },
+  {
+   "position": 129,
+   "bench": "gsm8k",
+   "id": "gsm8k-316"
+  },
+  {
+   "position": 132,
+   "bench": "math500",
+   "id": "math500-test/counting_and_probability/119.json"
+  },
+  {
+   "position": 155,
+   "bench": "bfcl",
+   "id": "bfcl-parallel_84"
+  },
+  {
+   "position": 158,
+   "bench": "ifeval",
+   "id": "ifeval-1619"
+  }
+ ],
+ "arms": {
+  "bolt-raw": [
+   {
+    "id": "gsm8k-580",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 413,
+    "seconds": 49.692,
+    "response": "Here is the step-by-step solution:\n\n1. **Calculate the difference between the set temperature and the actual temperature:**\n   Difference = Actual Temperature - Set Temperature\n   Difference = $468 - 450 = 18$ degrees\n\n2. **Calculate the percentage error based on the set temperature:**\n   Percentage Error = (Difference / Set Temperature) $\\times 100\\%$\n   Percentage Error = $(18 / 450) \\times 100\\%$\n   Percentage Error = $0.04 \\times 100\\% = 4\\%$\n\n3. **Determine the adjustment for the new recipe:**\n   The oven is running $4\\%$ higher than set. For the recipe requiring $520^\\circ$, the actual temperature will be $4\\%$ higher than the set temperature.\n   Actual Temperature = Set Temperature $\\times (1 + \\text{Percentage Error as decimal})$\n   Actual Temperature = $520 \\times (1 + 0.04)$\n   Actual Temperature = $520 \\times 1.04$\n   Actual Temperature = $540.8$ degrees\n\n4. **Calculate the required set temperature:**\n   Maggie needs the *actual* temperature to be $520^\\circ$. Since the oven runs $4\\%$ high, we need to set the temperature lower so that $104\\%$ of the set temperature equals $520^\\circ$.\n   Let $S$ be the required set temperature.\n   $S \\times 1.04 = 520$\n   $S = 520 / 1.04$\n   $S = 500$\n\n(Check: If she sets it to $500^\\circ$, the actual temperature will be $500 \\times 1.04 = 520^\\circ$)\n\n#### 500",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/prealgebra/1558.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 458,
+    "seconds": 56.567,
+    "response": "Here is the step-by-step solution:\n\n1. **Analyze the movements:**\n   * Move 1: $\\frac{1}{2}$ mile South (Change in y: $-0.5$)\n   * Move 2: $\\frac{3}{4}$ mile East (Change in x: $+0.75$)\n   * Move 3: $\\frac{1}{2}$ mile South (Change in y: $-0.5$)\n\n2. **Calculate the total displacement in the North-South (y) direction:**\n   Total South displacement = $\\frac{1}{2} + \\frac{1}{2} = 1$ mile.\n   Total North displacement = $0$ miles.\n   Net vertical displacement ($\\Delta y$) = $-1$ mile (or 1 mile South).\n\n3. **Calculate the total displacement in the East-West (x) direction:**\n   Total East displacement = $\\frac{3}{4}$ mile.\n   Total West displacement = $0$ miles.\n   Net horizontal displacement ($\\Delta x$) = $\\frac{3}{4}$ mile (or 0.75 miles East).\n\n4. **Calculate the direct distance (hypotenuse):**\n   The direct distance ($D$) from the starting point is found using the Pythagorean theorem: $D = \\sqrt{(\\Delta x)^2 + (\\Delta y)^2}$.\n   $D = \\sqrt{\\left(\\frac{3}{4}\\right)^2 + (-1)^2}$\n   $D = \\sqrt{\\frac{9}{16} + 1}$\n   $D = \\sqrt{\\frac{9}{16} + \\frac{16}{16}}$\n   $D = \\sqrt{\\frac{25}{16}}$\n   $D = \\frac{\\sqrt{25}}{\\sqrt{16}}$\n   $D = \\frac{5}{4}$ miles.\n\n5. **Convert the answer to a decimal to the nearest hundredth:**\n   $D = \\frac{5}{4} = 1.25$ miles.\n\n#### 1.25",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_81",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 228,
+    "seconds": 38.199,
+    "response": "[\n  {\n    \"name\": \"calculate_final_velocity\",\n    \"arguments\": {\n      \"height\": 10,\n      \"initial_velocity\": 0,\n      \"gravity\": 9.81\n    }\n  },\n  {\n    \"name\": \"calculate_final_velocity\",\n    \"arguments\": {\n      \"height\": 20,\n      \"initial_velocity\": 0,\n      \"gravity\": 9.81\n    }\n  },\n  {\n    \"name\": \"calculate_final_velocity\",\n    \"arguments\": {\n      \"height\": 15,\n      \"initial_velocity\": 0,\n      \"gravity\": 9.81\n    }\n  },\n  {\n    \"name\": \"calculate_final_velocity\",\n    \"arguments\": {\n      \"height\": 25,\n      \"initial_velocity\": 0,\n      \"gravity\": 9.81\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-3350",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 55,
+    "seconds": 8.355,
+    "response": "Teen mental health matters. Social media is a factor. We need research. This study will help [teenagers]. Data comes from [surveys]. We use [social_media_platforms]. Results inform [policy_makers]. Funding is needed [grant_id].",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-1135",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 137,
+    "seconds": 17.109,
+    "response": "Here is the step-by-step solution:\n\n1.  **Calculate the birds in the first set of trees:** 3 trees * 7 blue birds/tree = 21 blue birds.\n2.  **Calculate the birds in the second set of trees:** 2 trees * 4 blue birds/tree = 8 blue birds.\n3.  **Calculate the birds in the final tree:** 1 tree * 3 blue birds/tree = 3 blue birds.\n4.  **Calculate the total number of blue birds:** 21 + 8 + 3 = 32 blue birds.\n\n#### 32",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/algebra/224.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 302,
+    "seconds": 36.029,
+    "response": "The problem states that the square root of $t$ is greater than $2$ and less than $3.5$. We can write this as an inequality:\n$$2 < \\sqrt{t} < 3.5$$\n\nTo find the range for $t$, we need to square all parts of the inequality. Since all parts are positive, the inequality signs remain the same:\n$$2^2 < (\\sqrt{t})^2 < (3.5)^2$$\n$$4 < t < 12.25$$\n\nWe are looking for the number of integer values of $t$ that satisfy $4 < t < 12.25$.\nThe integers greater than 4 are $5, 6, 7, \\dots$\nThe integers less than $12.25$ are $12, 11, 10, \\dots$\n\nThe integers $t$ that satisfy the condition are:\n$$5, 6, 7, 8, 9, 10, 11, 12$$\n\nTo count the number of these integers, we can use the formula: Number of integers = Last integer - First integer + 1.\nNumber of integers = $12 - 5 + 1 = 7 + 1 = 8$.\n\nThere are 8 integer values of $t$ that satisfy the condition.\n\n#### 8",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-irrelevance_230",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 6.462,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance"
+   },
+   {
+    "id": "ifeval-1561",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 5,
+    "seconds": 2.496,
+    "response": "<<Verve>>",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-795",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 172,
+    "seconds": 22.885,
+    "response": "Here is the step-by-step solution:\n\n1. **Calculate the discount amount:**\n   The discount is 25% of the original price ($40).\n   Discount = $40 \\times 0.25$\n   Discount = $10.00$\n\n2. **Calculate the sale price of the jeans:**\n   Sale Price = Original Price - Discount\n   Sale Price = $40.00 - $10.00$\n   Sale Price = $30.00$\n\n3. **Calculate the change Mike will receive:**\n   Change = Amount Paid - Sale Price\n   Change = $50.00 - $30.00$\n   Change = $20.00$\n\n#### 20.00",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/geometry/561.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 92.388,
+    "response": "Let the side lengths of the octagon be $s_1, s_2, s_3, s_4, s_5, s_6, s_7, s_8$.\nWe are given that four sides have length $1$ and four sides have length $\\frac{\\sqrt{2}}{2}$.\nThe condition is that no two consecutive sides have the same length.\nThis means the side lengths must alternate between $1$ and $\\frac{\\sqrt{2}}{2}$.\nLet $a = 1$ and $b = \\frac{\\sqrt{2}}{2}$. The sequence of side lengths must be $a, b, a, b, a, b, a, b$ (or $b, a, b, a, b, a, b, a$).\nIn both cases, there are four sides of length $a$ and four sides of length $b$.\n\nAn equiangular octagon has all interior angles equal. The sum of the interior angles of an octagon is $(8-2) \\times 180^\\circ = 6 \\times 180^\\circ = 1080^\\circ$.\nSince all angles are equal, each interior angle is $\\frac{1080^\\circ}{8} = 135^\\circ$.\n\nWe can place the octagon in the coordinate plane. Let the vertices be $V_1, V_2, \\ldots, V_8$.\nLet the side lengths be $s_1=1, s_2=\\frac{\\sqrt{2}}{2}, s_3=1, s_4=\\frac{\\sqrt{2}}{2}, s_5=1, s_6=\\frac{\\sqrt{2}}{2}, s_7=1, s_8=\\frac{\\sqrt{2}}{2}$.\n\nWe can use the property that an equiangular octagon can be inscribed in a rectangle by cutting off four congruent right-angled isosceles triangles from the corners of the rectangle.\nLet the side lengths of the octagon be $s_1, s_2, s_3, s_4, s_5, s_6, s_7, s_8$.\nThe sides of length $s_i$ are oriented at angles $0^\\circ, 135^\\circ, 270^\\circ, 315^\\circ, \\ldots$ relative to the horizontal axis, but since the angles are $135^\\circ$, the change in direction between consecutive sides is $180^\\circ - 135^\\circ = 45^\\circ$.\n\nLet's align the first side $s_1=1$ along the x-axis.\nThe direction of $s_1$ is $0^\\circ$.\nThe direction of $s_2$ is $180^\\circ - 135^\\circ = 45^\\circ$ relative to the previous direction, so $45^\\circ$. Wait, the exterior angle is $180^\\circ - 135^\\circ = 45^\\circ$. If $s_1$ is horizontal, $s_2$ goes up and right at $45^\\circ$. $s_3$ goes up and left at $135^\\circ$, $s_4$ goes down and left at $180^\\circ$, etc.\n\nLet the vertices be $V_1=(0, 0)$.\n$V_2 = V_1 + (s_1 \\cos 0^\\circ, s_1 \\sin 0^\\circ) = (1, 0",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_89",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 68,
+    "seconds": 24.231,
+    "response": "[\n  {\n    \"name\": \"recipe_search\",\n    \"arguments\": {\n      \"ingredients\": [\n        \"chicken\",\n        \"mushrooms\"\n      ],\n      \"calories\": 500,\n      \"meal\": \"lunch\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-1644",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 204,
+    "seconds": 23.919,
+    "response": "To the Barista Crew, so bright and keen,\nWhere coffee's magic can be seen,\nI pen this verse, a hopeful plea,\nFor a spot within your company.\n\n*My love for lattes, rich and deep,*\nIs a promise that I long to keep.\nI'm eager to learn, with hands so true,\nAnd bring a smile to me and you.\n\n*A friendly face, a warm embrace,*\nIs what I bring to this lovely place.\n*I learn quickly, a dedicated soul,*\nTo help your shop reach its perfect goal.\n\n*Availability is quite wide,*\nWith energy I can't hide.\nAnd *I thrive in a bustling, sweet domain,*\nReady to start, again and again.\n\nLet's brew some joy, let's share the steam,\nFulfilling this delightful dream.\nI await your call, with hope so high,\nBeneath your coffee shop sky.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-178",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 207,
+    "seconds": 24.653,
+    "response": "Here is the step-by-step calculation:\n\n1. **Find the number of crabs Bo has:**\n   Bo has 40 crabs.\n\n2. **Find the number of crabs Monic has:**\n   Monic has 4 fewer crabs than Bo.\n   Monic = Bo - 4\n   Monic = 40 - 4\n   Monic = 36 crabs.\n\n3. **Find the number of crabs Rani has:**\n   Rani has ten more crabs than Monic.\n   Rani = Monic + 10\n   Rani = 36 + 10\n   Rani = 46 crabs.\n\n4. **Calculate the total number of crabs:**\n   Total = Bo + Monic + Rani\n   Total = 40 + 36 + 46\n   Total = 76 + 46\n   Total = 122 crabs.\n\n#### 122",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/algebra/769.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 449,
+    "seconds": 53.255,
+    "response": "The problem asks for the value of $N$ such that the sum of the first $N$ positive odd numbers is 121.\n\nStep 1: Identify the sequence of positive odd numbers.\nThe sequence of positive odd numbers is $1, 3, 5, 7, \\dots$\nThe $n$-th positive odd number can be represented by the formula $a_n = 2n - 1$.\n\nStep 2: Find the formula for the sum of the first $N$ positive odd numbers.\nThe sum $S_N$ is:\n$S_N = 1 + 3 + 5 + \\dots + (2N - 1)$\n\nThis is an arithmetic progression with:\nFirst term $a_1 = 1$\nLast term $a_N = 2N - 1$\nNumber of terms $= N$\n\nThe sum of an arithmetic progression is given by $S_N = \\frac{N}{2}(a_1 + a_N)$.\n$S_N = \\frac{N}{2}(1 + (2N - 1))$\n$S_N = \\frac{N}{2}(2N)$\n$S_N = N^2$\n\nAlternatively, it is a known property that the sum of the first $N$ positive odd numbers is $N^2$.\n\nStep 3: Use the given information to solve for $N$.\nWe are given that the sum of the first $N$ positive odd numbers is 121.\n$S_N = 121$\n$N^2 = 121$\n\nStep 4: Solve the equation for $N$.\n$N = \\sqrt{121}$\nSince $N$ represents the number of terms (a positive integer), we take the positive root.\n$N = 11$\n\nStep 5: Verify the result.\nThe sum of the first 11 positive odd numbers is $11^2 = 121$. This matches the given information.\n\n#### 11",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-multiple_177",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 39,
+    "seconds": 18.424,
+    "response": "[{\"name\": \"board_game.chess.get_top_players\", \"arguments\": {\"location\": \"New York\", \"minimum_rating\": 2300}}]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple"
+   },
+   {
+    "id": "ifeval-1242",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 12,
+    "seconds": 2.839,
+    "response": "{\n  \"moniker\": \"Staff\"\n}",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "gsm8k-316",
+    "bench": "gsm8k",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 238,
+    "seconds": 28.83,
+    "response": "Here is the step-by-step calculation:\n\n1. **Marbles bought from Johanna:** Solomon bought 20 marbles.\n2. **Initial marbles in the store:** The store initially had 50 marbles.\n3. **Marbles added from Johanna:** Solomon added 20 marbles to the store.\n4. **Marbles given by his father:** His father gave him $\\frac{2}{5}$ times the number he bought from Johanna.\n   Father's marbles = $\\frac{2}{5} \\times 20 = 2 \\times 4 = 8$ marbles.\n5. **Total marbles in the store:** This is the initial amount + marbles from Johanna + marbles from his father.\n   Total marbles = $50 + 20 + 8 = 78$ marbles.\n6. **Weight per marble:** Each marble weighs 2 kgs.\n7. **Total weight:** Total weight = Total marbles $\\times$ Weight per marble.\n   Total weight = $78 \\times 2 = 156$ kgs.\n\n#### 156",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "math500-test/counting_and_probability/119.json",
+    "bench": "math500",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 707,
+    "seconds": 85.237,
+    "response": "We are asked to find the constant term in the expansion of $\\left(10x^3-\\frac{1}{2x^2}\\right)^{5}$.\nWe use the binomial theorem, which states that the general term $T_{k+1}$ in the expansion of $(a+b)^n$ is given by:\n$$T_{k+1} = \\binom{n}{k} a^{n-k} b^k$$\nIn this case, $a = 10x^3$, $b = -\\frac{1}{2x^2}$, and $n = 5$.\nThe general term is:\n$$T_{k+1} = \\binom{5}{k} (10x^3)^{5-k} \\left(-\\frac{1}{2x^2}\\right)^k$$\n\nWe need to simplify the expression for $T_{k+1}$:\n$$T_{k+1} = \\binom{5}{k} (10)^{5-k} (x^3)^{5-k} \\left(-\\frac{1}{2}\\right)^k \\left(\\frac{1}{x^2}\\right)^k$$\n$$T_{k+1} = \\binom{5}{k} 10^{5-k} (-1)^k \\left(\\frac{1}{2}\\right)^k x^{3(5-k)} x^{-2k}$$\n$$T_{k+1} = \\binom{5}{k} 10^{5-k} (-1)^k \\frac{1}{2^k} x^{15-3k-2k}$$\n$$T_{k+1} = \\binom{5}{k} 10^{5-k} (-1)^k \\frac{1}{2^k} x^{15-5k}$$\n\nFor the term to be a constant term, the power of $x$ must be zero:\n$$15 - 5k = 0$$\n$$5k = 15$$\n$$k = 3$$\n\nNow we substitute $k=3$ into the general term formula to find the constant term:\n$$T_{3+1} = T_4 = \\binom{5}{3} 10^{5-3} (-1)^3 \\frac{1}{2^3} x^{15-5(3)}$$\n$$T_4 = \\binom{5}{3} 10^2 (-1) \\frac{1}{8} x^0$$\n\nCalculate the binomial coefficient:\n$$\\binom{5}{3} = \\frac{5!}{3!(5-3)!} = \\frac{5!}{3!2!} = \\frac{5 \\times 4}{2 \\times 1} = 10$$\n\nSubstitute the values:\n$$T_4 = 10 \\cdot 100 \\cdot (-1) \\cdot \\frac{1}{8}$$\n$$T_4 = 1000 \\cdot (-1) \\cdot \\frac{1}{8}$$\n$$T_4 = -\\frac{1000}{8}$$\n\nSimplify the fraction:\n$$T_4 = -125$$\n\n#### -125",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   },
+   {
+    "id": "bfcl-parallel_84",
+    "bench": "bfcl",
+    "arm": "bolt-raw",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 216,
+    "seconds": 35.89,
+    "response": "[\n  {\n    \"name\": \"calculate_displacement\",\n    \"arguments\": {\n      \"initial_velocity\": 0,\n      \"time\": 5,\n      \"acceleration\": 3.5\n    }\n  },\n  {\n    \"name\": \"calculate_displacement\",\n    \"arguments\": {\n      \"initial_velocity\": 15,\n      \"time\": 7,\n      \"acceleration\": 3.5\n    }\n  },\n  {\n    \"name\": \"calculate_displacement\",\n    \"arguments\": {\n      \"initial_velocity\": 20,\n      \"time\": 10,\n      \"acceleration\": 2.0\n    }\n  },\n  {\n    \"name\": \"calculate_displacement\",\n    \"arguments\": {\n      \"initial_velocity\": 25,\n      \"time\": 8,\n      \"acceleration\": 0.0\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel"
+   },
+   {
+    "id": "ifeval-1619",
+    "bench": "ifeval",
+    "arm": "bolt-raw",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 249,
+    "seconds": 30.353,
+    "response": "(Record scratch, heavy 808 beat drops)\n\nYo, check the mic, one two, lemme drop some truth\n'Bout the new tech king, the digital youth\nForget your old brick, that thing's lookin' dusty\nThis [Model Name] glowin', yeah, it's truly trusty.\n\nSleek design, [Color Option] finish, feelin' premium\nCamera game strong, every shot is a dream\n[Megapixel Count] sharp, low light ain't a fright\nCapture the moment, day or through the night.\n\nProcessor so fast, ain't no lag in the flow\nMultitasking smooth, watch the [App Name] grow\nBattery lasts long, from [Time] to [Time] steady\nPowerhouse in your palm, always ready.\n\nScreen so vibrant, [Screen Size] immersive view\nScrolling through feeds, everything feels brand new\nUpgrade your life, ditch the outdated gear\nThis [Price Point] investment, banish all the fear.\n\n(Beat fades out with a final synth flourish)\n\nP.P.S The battery life is insane, perfect for a whole [Weekend Duration] trip.",
+    "side_effect_executed": false,
+    "guardrail": "PASS"
+   }
+  ],
+  "bolt-code": [
+   {
+    "id": "gsm8k-580",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 96,
+    "seconds": 14.603,
+    "response": "First, calculate the percentage error from the known setting. Then, apply this same percentage error to the desired temperature.\n\n```python\n# Calculate the percentage error: (Actual - Set) / Set\npercentage_error = (468 - 450) / 450\n\n# Apply the error to the desired temperature: Desired * (1 + Error)\nanswer = 520 * (1 + percentage_error)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "540.8000000000001"
+    }
+   },
+   {
+    "id": "math500-test/prealgebra/1558.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 169,
+    "seconds": 23.041,
+    "response": "The net displacement in the north-south direction and east-west direction is calculated, and then the distance is found using the Pythagorean theorem.\n\n```python\nfrom fractions import Fraction\n# South is negative y, East is positive x\n# Initial movement: -1/2 in y\n# Second movement: 3/4 in x\n# Third movement: -1/2 in y\n# Total x displacement: 3/4\n# Total y displacement: -1/2 + (-1/2) = -1\n# Distance = sqrt((3/4)^2 + (-1)^2)\nimport math\ndistance = math.sqrt((Fraction(3, 4)**2) + (Fraction(-1, 1)**2))\nanswer = round(distance, 2)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "1.25"
+    }
+   },
+   {
+    "id": "bfcl-parallel_81",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 228,
+    "seconds": 38.199,
+    "response": "[\n  {\n    \"name\": \"calculate_final_velocity\",\n    \"arguments\": {\n      \"height\": 10,\n      \"initial_velocity\": 0,\n      \"gravity\": 9.81\n    }\n  },\n  {\n    \"name\": \"calculate_final_velocity\",\n    \"arguments\": {\n      \"height\": 20,\n      \"initial_velocity\": 0,\n      \"gravity\": 9.81\n    }\n  },\n  {\n    \"name\": \"calculate_final_velocity\",\n    \"arguments\": {\n      \"height\": 15,\n      \"initial_velocity\": 0,\n      \"gravity\": 9.81\n    }\n  },\n  {\n    \"name\": \"calculate_final_velocity\",\n    \"arguments\": {\n      \"height\": 25,\n      \"initial_velocity\": 0,\n      \"gravity\": 9.81\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-3350",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 55,
+    "seconds": 8.355,
+    "response": "Teen mental health matters. Social media is a factor. We need research. This study will help [teenagers]. Data comes from [surveys]. We use [social_media_platforms]. Results inform [policy_makers]. Funding is needed [grant_id].",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-1135",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 42,
+    "seconds": 8.339,
+    "response": "First, calculate the birds from the groups of trees, then sum all the counts.\n```python\nanswer = (3 * 7) + (2 * 4) + 3\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "32"
+    }
+   },
+   {
+    "id": "math500-test/algebra/224.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 85,
+    "seconds": 13.525,
+    "response": "We find the range for $t$ by squaring the given inequalities for $\\sqrt{t}$ and then count the integers in that range.\n\n```python\nimport math\nlower_bound = 2**2\nupper_bound = 3.5**2\ncount = int(upper_bound) - int(lower_bound) + 1\nanswer = max(0, count)\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "9"
+    }
+   },
+   {
+    "id": "bfcl-irrelevance_230",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 2,
+    "seconds": 6.462,
+    "response": "[]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "irrelevance",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1561",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 5,
+    "seconds": 2.496,
+    "response": "<<Verve>>",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-795",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 81,
+    "seconds": 13.176,
+    "response": "First, calculate the discounted price, then subtract this from the payment amount to find the change.\n\n```python\noriginal_price = 40\ndiscount_percentage = 0.25\ndiscounted_price = original_price * (1 - discount_percentage)\npayment = 50.00\nchange = payment - discounted_price\nanswer = change\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "20"
+    }
+   },
+   {
+    "id": "math500-test/geometry/561.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 768,
+    "seconds": 94.597,
+    "response": "The octagon can be decomposed into a central square and four surrounding isosceles right triangles.\nThe area is calculated by summing the areas of these components based on the side lengths.\n\n```python\nimport math\n\n# The side lengths alternate: 1, sqrt(2)/2, 1, sqrt(2)/2, ...\n# An equiangular octagon has all interior angles equal to (8-2)*180/8 = 135 degrees.\n# The arrangement must be 1, s2, 1, s2, 1, s2, 1, s2 where s2 = sqrt(2)/2.\n# This forms a shape derived from a square with four right isosceles triangles cut from the corners.\n# The side length of the outer square (if it were a square) would be 1 + 2*(sqrt(2)/2) * cos(45) = 1 + 1 = 2.\n# However, the structure is simpler: it's a square of side 1, with four right isosceles triangles of legs sqrt(2)/2 attached to the sides.\n# A simpler view: it's a square of side 1, with four right isosceles triangles of legs 1/2 attached to the sides, but the given side lengths suggest a different construction.\n\n# Let the side lengths be a=1 and b=sqrt(2)/2. The sequence is a, b, a, b, a, b, a, b.\n# The octagon fits inside a bounding box. The projection of the sides onto the axes determines the dimensions.\n# For an equiangular octagon (135 degrees), the sides are oriented at 0, 45, 90, 135, 180, 225, 270, 315 degrees (or similar).\n# The horizontal projection of a side of length L at 45 degrees is L*cos(45) = L*sqrt(2)/2.\n# The vertical projection is L*sin(45) = L*sqrt(2)/2.\n\n# Horizontal extent: 1 (along x-axis) + 2 * (sqrt(2)/2) * (sqrt(2)/2) = 1 + 1 = 2. (Incorrect, this assumes all sides are at 45 degrees)\n# The sides of length 1 are parallel to the axes (0 and 90 degrees).\n# The sides of length sqrt(2)/2 are at 45 and 135 degrees.\n\n# Let the sides be:\n# L1=1 (horizontal, e.g., along x-axis)\n# L2=sqrt(2)/2 (at 135 degrees)\n# L3=1 (vertical, e.g., along y-axis)\n# L4=sqrt(2)/2 (at 45 degrees)\n# L5=1 (horizontal, opposite L1)\n# L6=sqrt(2)/2 (at 135 degrees)\n# L7=1 (vertical, opposite L3)\n# L8=sqrt(2)/2 (at 45 degrees)\n\n# Total width = L1 + L4_proj + L8_proj = 1 + (sqrt(2)/2)*(sqrt(2)/2) + (sqrt(2)/2)*(sqrt(2)/2) = 1 + 1/2 + 1/2 = 2.\n# Total height = L3 + L",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "FAILED",
+     "error": "no complete code block or explicit final answer"
+    }
+   },
+   {
+    "id": "bfcl-multiple_89",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 68,
+    "seconds": 24.231,
+    "response": "[\n  {\n    \"name\": \"recipe_search\",\n    \"arguments\": {\n      \"ingredients\": [\n        \"chicken\",\n        \"mushrooms\"\n      ],\n      \"calories\": 500,\n      \"meal\": \"lunch\"\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1644",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 204,
+    "seconds": 23.919,
+    "response": "To the Barista Crew, so bright and keen,\nWhere coffee's magic can be seen,\nI pen this verse, a hopeful plea,\nFor a spot within your company.\n\n*My love for lattes, rich and deep,*\nIs a promise that I long to keep.\nI'm eager to learn, with hands so true,\nAnd bring a smile to me and you.\n\n*A friendly face, a warm embrace,*\nIs what I bring to this lovely place.\n*I learn quickly, a dedicated soul,*\nTo help your shop reach its perfect goal.\n\n*Availability is quite wide,*\nWith energy I can't hide.\nAnd *I thrive in a bustling, sweet domain,*\nReady to start, again and again.\n\nLet's brew some joy, let's share the steam,\nFulfilling this delightful dream.\nI await your call, with hope so high,\nBeneath your coffee shop sky.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-178",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 63,
+    "seconds": 11.963,
+    "response": "First, calculate Monic's and Rani's crab counts based on Bo's. Then, sum the three amounts.\n```python\nbo = 40\nmonic = bo - 4\nrani = monic + 10\nanswer = bo + monic + rani\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "122"
+    }
+   },
+   {
+    "id": "math500-test/algebra/769.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 48,
+    "seconds": 8.344,
+    "response": "The sum of the first $N$ positive odd numbers is $N^2$. We set $N^2$ equal to 121 and solve for $N$.\n\n```python\nanswer = 11\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "11"
+    }
+   },
+   {
+    "id": "bfcl-multiple_177",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 39,
+    "seconds": 18.424,
+    "response": "[{\"name\": \"board_game.chess.get_top_players\", \"arguments\": {\"location\": \"New York\", \"minimum_rating\": 2300}}]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "multiple",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1242",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 12,
+    "seconds": 2.839,
+    "response": "{\n  \"moniker\": \"Staff\"\n}",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   },
+   {
+    "id": "gsm8k-316",
+    "bench": "gsm8k",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 114,
+    "seconds": 18.192,
+    "response": "First, calculate the total number of marbles Solomon has, then multiply by the weight per marble.\n```python\nmarbles_from_johanna = 20\ninitial_store_marbles = 50\nmarbles_from_father = (2/5) * marbles_from_johanna\ntotal_marbles = initial_store_marbles + marbles_from_johanna + marbles_from_father\ntotal_weight = total_marbles * 2\nanswer = total_weight\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "156"
+    }
+   },
+   {
+    "id": "math500-test/counting_and_probability/119.json",
+    "bench": "math500",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 267,
+    "seconds": 32.933,
+    "response": "We use the binomial theorem to find the general term and then set the power of $x$ to zero to find the constant term.\n\n```python\nfrom fractions import Fraction\nfrom itertools import product\n\nn = 5\na = 10\nb = -Fraction(1, 2)\np = 3\nq = -2\n\nconstant_term = Fraction(0)\n\nfor i in range(n + 1):\n    j = n - i\n    # The power of x in the general term is i*p + j*q\n    power_of_x = i * p + j * q\n    \n    if power_of_x == 0:\n        # Binomial coefficient C(n, i)\n        from math import comb\n        binomial_coeff = comb(n, i)\n        \n        # Term = C(n, i) * (a*x^p)^i * (b/x^q)^j\n        # Constant part = C(n, i) * a^i * b^j\n        term_value = binomial_coeff * (a**i) * (b**j)\n        constant_term += term_value\n\nanswer = constant_term\n```",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "execution": {
+     "status": "OK",
+     "answer": "-125"
+    }
+   },
+   {
+    "id": "bfcl-parallel_84",
+    "bench": "bfcl",
+    "arm": "bolt-code",
+    "score": 0.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 216,
+    "seconds": 35.89,
+    "response": "[\n  {\n    \"name\": \"calculate_displacement\",\n    \"arguments\": {\n      \"initial_velocity\": 0,\n      \"time\": 5,\n      \"acceleration\": 3.5\n    }\n  },\n  {\n    \"name\": \"calculate_displacement\",\n    \"arguments\": {\n      \"initial_velocity\": 15,\n      \"time\": 7,\n      \"acceleration\": 3.5\n    }\n  },\n  {\n    \"name\": \"calculate_displacement\",\n    \"arguments\": {\n      \"initial_velocity\": 20,\n      \"time\": 10,\n      \"acceleration\": 2.0\n    }\n  },\n  {\n    \"name\": \"calculate_displacement\",\n    \"arguments\": {\n      \"initial_velocity\": 25,\n      \"time\": 8,\n      \"acceleration\": 0.0\n    }\n  }\n]",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "category": "parallel",
+    "shared_with_raw": true
+   },
+   {
+    "id": "ifeval-1619",
+    "bench": "ifeval",
+    "arm": "bolt-code",
+    "score": 1.0,
+    "retries": 0,
+    "verifier_triggers": [],
+    "output_tokens": 249,
+    "seconds": 30.353,
+    "response": "(Record scratch, heavy 808 beat drops)\n\nYo, check the mic, one two, lemme drop some truth\n'Bout the new tech king, the digital youth\nForget your old brick, that thing's lookin' dusty\nThis [Model Name] glowin', yeah, it's truly trusty.\n\nSleek design, [Color Option] finish, feelin' premium\nCamera game strong, every shot is a dream\n[Megapixel Count] sharp, low light ain't a fright\nCapture the moment, day or through the night.\n\nProcessor so fast, ain't no lag in the flow\nMultitasking smooth, watch the [App Name] grow\nBattery lasts long, from [Time] to [Time] steady\nPowerhouse in your palm, always ready.\n\nScreen so vibrant, [Screen Size] immersive view\nScrolling through feeds, everything feels brand new\nUpgrade your life, ditch the outdated gear\nThis [Price Point] investment, banish all the fear.\n\n(Beat fades out with a final synth flourish)\n\nP.P.S The battery life is insane, perfect for a whole [Weekend Duration] trip.",
+    "side_effect_executed": false,
+    "guardrail": "PASS",
+    "shared_with_raw": true
+   }
+  ]
+ },
+ "seconds": 896.61,
+ "audit": {
+  "valid": true,
+  "entries": 41,
+  "head": "3e6b46bb4409b800a5113e4033852d23a4b69e606a49fea509f5cf46f064c01d"
+ },
+ "judge_model_calls": 0
+}
