@@ -1,19 +1,70 @@
 {
  "source": "hourly_hf_papers",
  "cadence": "hourly",
- "status": "error",
- "n": "NOT_FOUND",
+ "status": "ok",
+ "n": 50,
  "prev_n": 50,
- "error": "HTTP 429 Too Many Requests {\"error\":\"We had to rate limit your IP (3.42.157.136). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.\"",
+ "error": null,
  "first_run": false,
- "n_changes": "NOT_FOUND",
- "changes": [],
+ "n_changes": 24,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.45578",
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps"
+  },
+  {
+   "kind": "new",
+   "key": "2606.31093",
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.46239",
+   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving"
+  },
+  {
+   "kind": "new",
+   "key": "2612.41409",
+   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos"
+  },
+  {
+   "kind": "new",
+   "key": "2612.42257",
+   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video"
+  },
+  {
+   "kind": "new",
+   "key": "2612.46632",
+   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer"
+  },
+  {
+   "kind": "new",
+   "key": "2612.39754",
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict"
+  },
+  {
+   "kind": "new",
+   "key": "2612.43639",
+   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps"
+  },
+  {
+   "kind": "new",
+   "key": "2612.46990",
+   "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?"
+  },
+  {
+   "kind": "new",
+   "key": "2612.46915",
+   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input"
+  }
+ ],
  "extra": {
-  "n_new": "NOT_FOUND",
-  "rolling_72h": 118
+  "n_new": 24,
+  "rolling_72h": 142
  },
- "regressed": true,
+ "regressed": false,
  "secs": null,
- "at_utc": "2026-12-30T11:43:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52742732614"
+ "at_utc": "2026-12-30T19:20:26Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52822150600"
 }

@@ -6,20 +6,25 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "perfree/deskglaze",
-   "title": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with"
+   "key": "DeadInternetStudios/wet-pixels",
+   "title": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i"
+  },
+  {
+   "kind": "new",
+   "key": "Spynovastaple/Lossless-Scaling-Desktop",
+   "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
   }
  ],
  "extra": {
-  "n_new": 1,
-  "rolling_72h": 48
+  "n_new": 2,
+  "rolling_72h": 50
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-30T11:43:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52742732614"
+ "at_utc": "2026-12-30T19:20:26Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52822150600"
 }

@@ -1,6 +1,6 @@
-# a7-feeds digest 2026-12-30T18:43:10Z
+# a7-feeds digest 2026-12-30T19:20:26Z
 
-Sources ok: 26/27
+Sources ok: 27/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
@@ -13,10 +13,10 @@ Sources ok: 26/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-30T18:42:08Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-30T18:42:02Z |
 | hn | 6h | ok | 36 | 32 | 19 | 2026-12-30T06:46:02Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-30T11:43:05Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-30T11:43:05Z |
-| hourly_hf_papers | hourly | error | NOT_FOUND | 50 | NOT_FOUND | 2026-12-30T11:43:05Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-30T11:43:05Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-30T19:20:26Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-30T19:20:26Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 24 | 2026-12-30T19:20:26Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-30T19:20:26Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-30T06:46:03Z |
 | lmarena | daily | ok | 427 | 427 | 91 | 2026-12-30T18:41:29Z |
 | lmarena_extra | daily | ok | 613 | 613 | 0 | 2026-12-30T18:42:10Z |
@@ -77,14 +77,15 @@ Sources ok: 26/27
 - {"kind": "new", "key": "51109718", "points": 97, "title": "Trust in Claude Is Eroding"}
 - {"kind": "new", "key": "51102137", "points": 94, "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"}
 - {"kind": "new", "key": "51113632", "points": 71, "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.47187v1", "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment"}
-- {"kind": "new", "key": "2612.47176v1", "title": "Toner: Improving Muon and AdamW with Input Geometry"}
-- {"kind": "new", "key": "2612.47173v1", "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching"}
-- {"kind": "new", "key": "2612.47170v1", "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies"}
-- {"kind": "new", "key": "2612.47169v1", "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods"}
 ### hourly_github_trending
-- {"kind": "new", "key": "perfree/deskglaze", "title": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with"}
+- {"kind": "new", "key": "DeadInternetStudios/wet-pixels", "title": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i"}
+- {"kind": "new", "key": "Spynovastaple/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
+### hourly_hf_papers
+- {"kind": "new", "key": "2612.45578", "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps"}
+- {"kind": "new", "key": "2606.31093", "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models"}
+- {"kind": "new", "key": "2612.46239", "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving"}
+- {"kind": "new", "key": "2612.41409", "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos"}
+- {"kind": "new", "key": "2612.42257", "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video"}
 ### lmarena
 - {"kind": "new", "key": "webdev|Claude Opus 5.6 (Max)", "rank": 2}
 - {"kind": "moved", "key": "webdev|Claude Opus 5.6 (High)", "from": 2, "to": 3}

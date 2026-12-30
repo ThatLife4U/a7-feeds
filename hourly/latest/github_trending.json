@@ -1,7 +1,7 @@
 {
   "source": "github_trending",
-  "fetched_at_pt": "2026-12-30 03:43:01 PT",
-  "fetched_at_utc": "2026-12-30T11:43:01Z",
+  "fetched_at_pt": "2026-12-30 11:20:19 PT",
+  "fetched_at_utc": "2026-12-30T19:20:19Z",
   "url": "https://api.github.com/search/repositories?q=created%3A%3E%3D2026-12-23+stars%3A%3E10&sort=stars&order=desc&per_page=25",
   "http_status": 200,
   "n_items": 25,
@@ -11,8 +11,8 @@
       "html_url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stargazers_count": 12715,
-      "forks_count": 1394,
+      "stargazers_count": 13071,
+      "forks_count": 1429,
       "created_at": "2026-12-24T22:29:12Z",
       "pushed_at": "2026-12-29T15:32:21Z",
       "topics": []
@@ -22,10 +22,10 @@
       "html_url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stargazers_count": 8192,
-      "forks_count": 1310,
+      "stargazers_count": 8259,
+      "forks_count": 1317,
       "created_at": "2026-12-24T12:09:19Z",
-      "pushed_at": "2026-12-30T10:48:49Z",
+      "pushed_at": "2026-12-30T18:56:12Z",
       "topics": []
     },
     {
@@ -33,10 +33,10 @@
       "html_url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stargazers_count": 7292,
-      "forks_count": 426,
+      "stargazers_count": 7557,
+      "forks_count": 447,
       "created_at": "2026-12-25T22:13:37Z",
-      "pushed_at": "2026-12-30T11:42:10Z",
+      "pushed_at": "2026-12-30T19:17:45Z",
       "topics": []
     },
     {
@@ -44,10 +44,10 @@
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stargazers_count": 5206,
-      "forks_count": 390,
+      "stargazers_count": 5430,
+      "forks_count": 422,
       "created_at": "2026-12-25T22:36:33Z",
-      "pushed_at": "2026-12-30T11:26:04Z",
+      "pushed_at": "2026-12-30T18:24:28Z",
       "topics": [
         "automation",
         "blood",
@@ -62,34 +62,14 @@
       ]
     },
     {
-      "full_name": "LiteLoaderCC/LiteloaderCC",
-      "html_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "language": "JavaScript",
-      "stargazers_count": 3256,
-      "forks_count": 317,
-      "created_at": "2026-12-23T04:35:10Z",
-      "pushed_at": "2026-12-30T07:55:46Z",
-      "topics": [
-        "anthropic",
-        "anthropic-claude",
-        "claude",
-        "claude-code",
-        "network",
-        "network-analysis",
-        "network-security",
-        "reverse-enginnering"
-      ]
-    },
-    {
       "full_name": "zhinea/tinydroid",
       "html_url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "language": "C",
-      "stargazers_count": 3081,
-      "forks_count": 354,
+      "language": "Rust",
+      "stargazers_count": 3506,
+      "forks_count": 395,
       "created_at": "2026-12-28T04:20:34Z",
-      "pushed_at": "2026-12-30T11:37:57Z",
+      "pushed_at": "2026-12-30T15:59:46Z",
       "topics": [
         "adb",
         "android",
@@ -104,14 +84,34 @@
       ]
     },
     {
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "html_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "language": "JavaScript",
+      "stargazers_count": 3331,
+      "forks_count": 323,
+      "created_at": "2026-12-23T04:35:10Z",
+      "pushed_at": "2026-12-30T15:55:27Z",
+      "topics": [
+        "anthropic",
+        "anthropic-claude",
+        "claude",
+        "claude-code",
+        "network",
+        "network-analysis",
+        "network-security",
+        "reverse-enginnering"
+      ]
+    },
+    {
       "full_name": "everettjf/PocketNT",
       "html_url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stargazers_count": 2881,
-      "forks_count": 184,
+      "stargazers_count": 3232,
+      "forks_count": 200,
       "created_at": "2026-12-26T01:02:34Z",
-      "pushed_at": "2026-12-30T11:25:58Z",
+      "pushed_at": "2026-12-30T18:31:36Z",
       "topics": [
         "android",
         "arm64",
@@ -132,10 +132,32 @@
       "html_url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin",
-      "stargazers_count": 2204,
-      "forks_count": 201,
+      "stargazers_count": 2595,
+      "forks_count": 241,
       "created_at": "2026-12-28T08:05:24Z",
-      "pushed_at": "2026-12-30T11:23:59Z",
+      "pushed_at": "2026-12-30T16:04:54Z",
+      "topics": []
+    },
+    {
+      "full_name": "constantterm/gln",
+      "html_url": "https://github.com/constantterm/gln",
+      "description": "",
+      "language": "Lean",
+      "stargazers_count": 2316,
+      "forks_count": 457,
+      "created_at": "2026-12-29T06:10:22Z",
+      "pushed_at": "2026-12-29T06:49:31Z",
+      "topics": []
+    },
+    {
+      "full_name": "rysana-os/ftlc",
+      "html_url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "stargazers_count": 2131,
+      "forks_count": 137,
+      "created_at": "2026-12-25T16:00:50Z",
+      "pushed_at": "2026-12-30T18:48:11Z",
       "topics": []
     },
     {
@@ -143,8 +165,8 @@
       "html_url": "https://github.com/andrew-babo/gflow4ai",
       "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "language": "TypeScript",
-      "stargazers_count": 2129,
-      "forks_count": 56,
+      "stargazers_count": 2126,
+      "forks_count": 59,
       "created_at": "2026-12-29T09:47:29Z",
       "pushed_at": "2026-12-29T10:59:01Z",
       "topics": [
@@ -161,28 +183,6 @@
         "open-source",
         "rest-api"
       ]
-    },
-    {
-      "full_name": "rysana-os/ftlc",
-      "html_url": "https://github.com/rysana-os/ftlc",
-      "description": "FTLC is a C and C++ compiler",
-      "language": "C++",
-      "stargazers_count": 2103,
-      "forks_count": 133,
-      "created_at": "2026-12-25T16:00:50Z",
-      "pushed_at": "2026-12-30T07:48:05Z",
-      "topics": []
-    },
-    {
-      "full_name": "constantterm/gln",
-      "html_url": "https://github.com/constantterm/gln",
-      "description": "",
-      "language": "Lean",
-      "stargazers_count": 1978,
-      "forks_count": 364,
-      "created_at": "2026-12-29T06:10:22Z",
-      "pushed_at": "2026-12-29T06:49:31Z",
-      "topics": []
     },
     {
       "full_name": "canaone-ca/canada-one",
@@ -213,8 +213,8 @@
       "html_url": "https://github.com/brocketdesign/cat-cursor",
       "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "language": "Swift",
-      "stargazers_count": 1709,
-      "forks_count": 306,
+      "stargazers_count": 1732,
+      "forks_count": 313,
       "created_at": "2026-12-25T02:53:11Z",
       "pushed_at": "2026-12-26T07:49:31Z",
       "topics": [
@@ -230,18 +230,35 @@
       "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
       "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
       "language": "Python",
-      "stargazers_count": 1663,
-      "forks_count": 295,
+      "stargazers_count": 1703,
+      "forks_count": 308,
       "created_at": "2026-12-23T12:08:43Z",
       "pushed_at": "2026-12-29T22:49:06Z",
       "topics": []
+    },
+    {
+      "full_name": "AgentlyLabs/OpenFactory",
+      "html_url": "https://github.com/AgentlyLabs/OpenFactory",
+      "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "language": "JavaScript",
+      "stargazers_count": 1319,
+      "forks_count": 176,
+      "created_at": "2026-12-24T15:28:49Z",
+      "pushed_at": "2026-12-30T17:26:30Z",
+      "topics": [
+        "agents-md",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "software-factory"
+      ]
     },
     {
       "full_name": "adaptyteam/paywall-expert",
       "html_url": "https://github.com/adaptyteam/paywall-expert",
       "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
       "language": "Python",
-      "stargazers_count": 1272,
+      "stargazers_count": 1279,
       "forks_count": 77,
       "created_at": "2026-12-24T01:17:11Z",
       "pushed_at": "2026-12-24T20:35:06Z",
@@ -254,57 +271,12 @@
       ]
     },
     {
-      "full_name": "AgentlyLabs/OpenFactory",
-      "html_url": "https://github.com/AgentlyLabs/OpenFactory",
-      "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-      "language": "JavaScript",
-      "stargazers_count": 1261,
-      "forks_count": 169,
-      "created_at": "2026-12-24T15:28:49Z",
-      "pushed_at": "2026-12-30T11:39:24Z",
-      "topics": [
-        "agents-md",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "software-factory"
-      ]
-    },
-    {
-      "full_name": "imetn/homelab-os",
-      "html_url": "https://github.com/imetn/homelab-os",
-      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
-      "language": "Go",
-      "stargazers_count": 1219,
-      "forks_count": 128,
-      "created_at": "2026-12-23T07:48:23Z",
-      "pushed_at": "2026-12-30T07:23:01Z",
-      "topics": [
-        "homelab",
-        "mihomo",
-        "openwrt",
-        "router",
-        "self-hosted"
-      ]
-    },
-    {
-      "full_name": "andrewtdiz/anime-pilot",
-      "html_url": "https://github.com/andrewtdiz/anime-pilot",
-      "description": "An anime character built from code in Clay Engine",
-      "language": "TypeScript",
-      "stargazers_count": 1195,
-      "forks_count": 130,
-      "created_at": "2026-12-26T03:51:49Z",
-      "pushed_at": "2026-12-26T04:18:55Z",
-      "topics": []
-    },
-    {
       "full_name": "AliSharjeell/BUADive",
       "html_url": "https://github.com/AliSharjeell/BUADive",
       "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
       "language": "Rust",
-      "stargazers_count": 1158,
-      "forks_count": 176,
+      "stargazers_count": 1262,
+      "forks_count": 191,
       "created_at": "2026-12-25T15:26:17Z",
       "pushed_at": "2026-12-29T23:44:34Z",
       "topics": [
@@ -321,23 +293,91 @@
       ]
     },
     {
+      "full_name": "andrewtdiz/anime-pilot",
+      "html_url": "https://github.com/andrewtdiz/anime-pilot",
+      "description": "An anime character built from code in Clay Engine",
+      "language": "TypeScript",
+      "stargazers_count": 1240,
+      "forks_count": 140,
+      "created_at": "2026-12-26T03:51:49Z",
+      "pushed_at": "2026-12-26T04:18:55Z",
+      "topics": []
+    },
+    {
+      "full_name": "imetn/homelab-os",
+      "html_url": "https://github.com/imetn/homelab-os",
+      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "language": "Go",
+      "stargazers_count": 1225,
+      "forks_count": 130,
+      "created_at": "2026-12-23T07:48:23Z",
+      "pushed_at": "2026-12-30T07:23:01Z",
+      "topics": [
+        "homelab",
+        "mihomo",
+        "openwrt",
+        "router",
+        "self-hosted"
+      ]
+    },
+    {
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "language": "Python",
+      "stargazers_count": 1205,
+      "forks_count": 192,
+      "created_at": "2026-12-30T17:21:59Z",
+      "pushed_at": "2026-12-30T17:56:17Z",
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev",
+        "godot",
+        "godot4"
+      ]
+    },
+    {
       "full_name": "Revealer-team/Terminus",
       "html_url": "https://github.com/Revealer-team/Terminus",
       "description": "",
       "language": "Objective-C",
-      "stargazers_count": 1149,
-      "forks_count": 392,
+      "stargazers_count": 1172,
+      "forks_count": 395,
       "created_at": "2026-12-25T23:54:20Z",
       "pushed_at": "2026-12-30T10:40:36Z",
       "topics": []
+    },
+    {
+      "full_name": "Spynovastaple/Lossless-Scaling-Desktop",
+      "html_url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "stargazers_count": 1154,
+      "forks_count": 0,
+      "created_at": "2026-12-30T18:40:25Z",
+      "pushed_at": "2026-12-30T18:42:19Z",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ]
     },
     {
       "full_name": "Symbolia-Assurance/hybrid-cls-v2",
       "html_url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
       "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
       "language": "Python",
-      "stargazers_count": 1139,
-      "forks_count": 108,
+      "stargazers_count": 1145,
+      "forks_count": 109,
       "created_at": "2026-12-25T01:54:16Z",
       "pushed_at": "2026-12-28T23:40:02Z",
       "topics": []
@@ -347,8 +387,8 @@
       "html_url": "https://github.com/EddizEge/nobody",
       "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
       "language": "TypeScript",
-      "stargazers_count": 1066,
-      "forks_count": 178,
+      "stargazers_count": 1113,
+      "forks_count": 182,
       "created_at": "2026-12-27T20:51:38Z",
       "pushed_at": "2026-12-28T08:20:02Z",
       "topics": [
@@ -371,8 +411,8 @@
       "html_url": "https://github.com/devzeroo/PacketTriage",
       "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Ru",
       "language": "JavaScript",
-      "stargazers_count": 1065,
-      "forks_count": 31,
+      "stargazers_count": 1080,
+      "forks_count": 33,
       "created_at": "2026-12-23T17:13:21Z",
       "pushed_at": "2026-12-28T02:05:03Z",
       "topics": [
@@ -382,49 +422,6 @@
         "network-analysis",
         "networking",
         "timeline-analysis"
-      ]
-    },
-    {
-      "full_name": "perfree/deskglaze",
-      "html_url": "https://github.com/perfree/deskglaze",
-      "description": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
-      "language": "Rust",
-      "stargazers_count": 977,
-      "forks_count": 89,
-      "created_at": "2026-12-24T02:22:39Z",
-      "pushed_at": "2026-12-30T10:38:54Z",
-      "topics": [
-        "app-launcher",
-        "desktop-customization",
-        "desktop-widgets",
-        "dock",
-        "dynamic-island",
-        "plugin-system",
-        "rust",
-        "taskbar",
-        "top-bar",
-        "win32",
-        "windows",
-        "windows-10"
-      ]
-    },
-    {
-      "full_name": "zeeekh35k/deepseek-pojia",
-      "html_url": "https://github.com/zeeekh35k/deepseek-pojia",
-      "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-      "language": "Python",
-      "stargazers_count": 968,
-      "forks_count": 33,
-      "created_at": "2026-12-23T22:15:33Z",
-      "pushed_at": "2026-12-27T03:39:44Z",
-      "topics": [
-        "ai",
-        "deepseek",
-        "dsh",
-        "jailbreak",
-        "llm",
-        "plugin",
-        "prompt"
       ]
     }
   ],
