@@ -1,70 +1,19 @@
 {
  "source": "hourly_hf_papers",
  "cadence": "hourly",
- "status": "ok",
- "n": 50,
+ "status": "error",
+ "n": "NOT_FOUND",
  "prev_n": 50,
- "error": null,
+ "error": "HTTP 429 Too Many Requests {\"error\":\"We had to rate limit your IP (3.42.157.136). To continue using our service, create a HF account or login to your existing account, and make sure you pass a HF_TOKEN if you're using the API.\"",
  "first_run": false,
- "n_changes": 13,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.43752",
-   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering"
-  },
-  {
-   "kind": "new",
-   "key": "2609.35806",
-   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framewo"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45443",
-   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors"
-  },
-  {
-   "kind": "new",
-   "key": "2612.46070",
-   "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.37570",
-   "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning"
-  },
-  {
-   "kind": "new",
-   "key": "2612.40603",
-   "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45409",
-   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control"
-  },
-  {
-   "kind": "new",
-   "key": "2612.45348",
-   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis"
-  },
-  {
-   "kind": "new",
-   "key": "2612.43788",
-   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement"
-  },
-  {
-   "kind": "new",
-   "key": "2612.40754",
-   "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices"
-  }
- ],
+ "n_changes": "NOT_FOUND",
+ "changes": [],
  "extra": {
-  "n_new": 13,
+  "n_new": "NOT_FOUND",
   "rolling_72h": 118
  },
- "regressed": false,
+ "regressed": true,
  "secs": null,
- "at_utc": "2026-12-30T03:24:13Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52670593088"
+ "at_utc": "2026-12-30T11:43:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52742732614"
 }

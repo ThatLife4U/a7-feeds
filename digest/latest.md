@@ -1,6 +1,6 @@
-# a7-feeds digest 2026-12-30T06:46:03Z
+# a7-feeds digest 2026-12-30T11:43:05Z
 
-Sources ok: 27/27
+Sources ok: 26/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-29T19:04:45Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-29T19:04:39Z |
 | hn | 6h | ok | 36 | 32 | 19 | 2026-12-30T06:46:02Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-30T03:24:13Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-30T03:24:13Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 13 | 2026-12-30T03:24:13Z |
-| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-30T03:24:13Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-30T11:43:05Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-30T11:43:05Z |
+| hourly_hf_papers | hourly | error | NOT_FOUND | 50 | NOT_FOUND | 2026-12-30T11:43:05Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-30T11:43:05Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-30T06:46:03Z |
 | lmarena | daily | ok | 427 | 426 | 219 | 2026-12-29T19:04:04Z |
 | lmarena_extra | daily | ok | 613 | 609 | 208 | 2026-12-29T19:04:47Z |
@@ -74,20 +74,13 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51102137", "points": 94, "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"}
 - {"kind": "new", "key": "51113632", "points": 71, "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.46457v1", "title": "Learning from multiple networks at the community recovery boundary"}
-- {"kind": "new", "key": "2612.46453v1", "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher"}
-- {"kind": "new", "key": "2612.46444v1", "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps"}
-- {"kind": "new", "key": "2612.46439v1", "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation"}
-- {"kind": "new", "key": "2612.46437v1", "title": "Scaling General Architectures and Optimizers with Automatic Parameterization"}
+- {"kind": "new", "key": "2612.47187v1", "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment"}
+- {"kind": "new", "key": "2612.47176v1", "title": "Toner: Improving Muon and AdamW with Input Geometry"}
+- {"kind": "new", "key": "2612.47173v1", "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching"}
+- {"kind": "new", "key": "2612.47170v1", "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies"}
+- {"kind": "new", "key": "2612.47169v1", "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods"}
 ### hourly_github_trending
-- {"kind": "new", "key": "AliSharjeell/BUADive", "title": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"}
-- {"kind": "new", "key": "EddizEge/nobody", "title": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU"}
-### hourly_hf_papers
-- {"kind": "new", "key": "2612.43752", "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering"}
-- {"kind": "new", "key": "2609.35806", "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framewo"}
-- {"kind": "new", "key": "2612.45443", "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors"}
-- {"kind": "new", "key": "2612.46070", "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models"}
-- {"kind": "new", "key": "2612.37570", "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning"}
+- {"kind": "new", "key": "perfree/deskglaze", "title": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with"}
 ### lmarena
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 8.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Claude Opus 5 (Max)", "from": 9.0, "to": 8.0}

@@ -10,61 +10,61 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.46457v1",
-   "title": "Learning from multiple networks at the community recovery boundary"
+   "key": "2612.47187v1",
+   "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment"
   },
   {
    "kind": "new",
-   "key": "2612.46453v1",
-   "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher"
+   "key": "2612.47176v1",
+   "title": "Toner: Improving Muon and AdamW with Input Geometry"
   },
   {
    "kind": "new",
-   "key": "2612.46444v1",
-   "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps"
+   "key": "2612.47173v1",
+   "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching"
   },
   {
    "kind": "new",
-   "key": "2612.46439v1",
-   "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation"
+   "key": "2612.47170v1",
+   "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies"
   },
   {
    "kind": "new",
-   "key": "2612.46437v1",
-   "title": "Scaling General Architectures and Optimizers with Automatic Parameterization"
+   "key": "2612.47169v1",
+   "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods"
   },
   {
    "kind": "new",
-   "key": "2612.46434v1",
-   "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis"
+   "key": "2612.47167v1",
+   "title": "Poisson Limits of Bernoulli Bandits"
   },
   {
    "kind": "new",
-   "key": "2612.46433v1",
-   "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy"
+   "key": "2612.47164v1",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"
   },
   {
    "kind": "new",
-   "key": "2612.46430v1",
-   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout"
+   "key": "2612.47157v1",
+   "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med"
   },
   {
    "kind": "new",
-   "key": "2612.46421v1",
-   "title": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives"
+   "key": "2612.47153v1",
+   "title": "Trojan Workers in Decentralized LLM Inference"
   },
   {
    "kind": "new",
-   "key": "2612.46407v1",
-   "title": "Anonymous Authorization and Multilevel Delegation for Autonomous Agents"
+   "key": "2612.47152v1",
+   "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration"
   }
  ],
  "extra": {
   "n_new": 40,
-  "rolling_72h": 120
+  "rolling_72h": 160
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-30T03:24:13Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52670593088"
+ "at_utc": "2026-12-30T11:43:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52742732614"
 }

@@ -6,25 +6,20 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "AliSharjeell/BUADive",
-   "title": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
-  },
-  {
-   "kind": "new",
-   "key": "EddizEge/nobody",
-   "title": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU"
+   "key": "perfree/deskglaze",
+   "title": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with"
   }
  ],
  "extra": {
-  "n_new": 2,
+  "n_new": 1,
   "rolling_72h": 48
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-30T03:24:13Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52670593088"
+ "at_utc": "2026-12-30T11:43:05Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52742732614"
 }
