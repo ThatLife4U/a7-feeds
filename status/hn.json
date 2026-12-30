@@ -2,106 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 32,
- "prev_n": 24,
+ "n": 36,
+ "prev_n": 32,
  "error": null,
  "first_run": false,
  "n_changes": 19,
  "changes": [
   {
    "kind": "new",
-   "key": "51104148",
-   "points": 744,
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude"
+   "key": "51114459",
+   "points": 123,
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments"
   },
   {
    "kind": "new",
-   "key": "51102198",
-   "points": 619,
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+   "key": "51109732",
+   "points": 110,
+   "title": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant"
   },
   {
    "kind": "new",
-   "key": "51101985",
-   "points": 565,
-   "title": "Anthropic removes Claude feature that silently scanned your devices"
+   "key": "51109718",
+   "points": 97,
+   "title": "Trust in Claude Is Eroding"
   },
   {
    "kind": "new",
-   "key": "51107845",
-   "points": 229,
-   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company"
+   "key": "51102137",
+   "points": 94,
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
   },
   {
    "kind": "new",
-   "key": "51101800",
-   "points": 164,
-   "title": "Anthropic has lost the plot"
+   "key": "51113632",
+   "points": 71,
+   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"
   },
   {
    "kind": "new",
-   "key": "51104907",
-   "points": 153,
-   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude"
+   "key": "51109643",
+   "points": 57,
+   "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic"
   },
   {
    "kind": "new",
-   "key": "51106023",
-   "points": 152,
-   "title": "Building language models from scratch [video]"
+   "key": "51111464",
+   "points": 43,
+   "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit"
   },
   {
    "kind": "new",
-   "key": "51101734",
-   "points": 70,
-   "title": "UK jobs being 'devoured' by AI"
+   "key": "51111320",
+   "points": 37,
+   "title": "Anthropic Uses Scientists' Research While Blocking Their Work"
   },
   {
    "kind": "new",
-   "key": "51105698",
-   "points": 69,
-   "title": "Anthropic ignores training opt-out if your account is flagged for safety review"
-  },
-  {
-   "kind": "new",
-   "key": "51100230",
-   "points": 68,
-   "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?"
-  },
-  {
-   "kind": "new",
-   "key": "51104172",
-   "points": 51,
-   "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?"
-  },
-  {
-   "kind": "new",
-   "key": "51108219",
-   "points": 42,
-   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag"
-  },
-  {
-   "kind": "new",
-   "key": "51108165",
-   "points": 32,
-   "title": "Ask HN: What is the end game of AI?"
-  },
-  {
-   "kind": "new",
-   "key": "51106096",
-   "points": 31,
-   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
-  },
-  {
-   "kind": "new",
-   "key": "51100913",
+   "key": "51109415",
    "points": 29,
-   "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark"
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+  },
+  {
+   "kind": "new",
+   "key": "51110632",
+   "points": 26,
+   "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2"
+  },
+  {
+   "kind": "new",
+   "key": "51109147",
+   "points": 24,
+   "title": "Anthropic Is Sorry"
+  },
+  {
+   "kind": "new",
+   "key": "51102408",
+   "points": 22,
+   "title": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU"
+  },
+  {
+   "kind": "new",
+   "key": "51112390",
+   "points": 21,
+   "title": "Meta's AI chief called humans 'stupid'"
+  },
+  {
+   "kind": "new",
+   "key": "51110228",
+   "points": 21,
+   "title": "How Claude Code's compaction changed and what it means for your context"
+  },
+  {
+   "kind": "new",
+   "key": "51109385",
+   "points": 21,
+   "title": "The Real AI Misalignment Problem Is Capitalism"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.8,
- "at_utc": "2026-12-29T20:07:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52603365941"
+ "secs": 3.2,
+ "at_utc": "2026-12-30T06:46:02Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52697274505"
 }

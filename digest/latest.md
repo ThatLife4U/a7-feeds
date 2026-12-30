@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-30T03:24:14Z
+# a7-feeds digest 2026-12-30T06:46:03Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 33 | 2026-12-29T19:04:40Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-29T19:04:45Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-29T19:04:39Z |
-| hn | 6h | ok | 32 | 24 | 19 | 2026-12-29T20:07:05Z |
+| hn | 6h | ok | 36 | 32 | 19 | 2026-12-30T06:46:02Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-30T03:24:13Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-30T03:24:13Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 13 | 2026-12-30T03:24:13Z |
 | hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-30T03:24:13Z |
-| lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-29T20:07:06Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-30T06:46:03Z |
 | lmarena | daily | ok | 427 | 426 | 219 | 2026-12-29T19:04:04Z |
 | lmarena_extra | daily | ok | 613 | 609 | 208 | 2026-12-29T19:04:47Z |
-| lobsters | 6h | ok | 52 | 51 | 4 | 2026-12-29T20:07:06Z |
+| lobsters | 6h | ok | 50 | 52 | 0 | 2026-12-30T06:46:02Z |
 | npm | daily | ok | 14 | 14 | 1 | 2026-12-29T19:04:44Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
 | openrouter | daily | ok | 491 | 491 | 8 | 2026-12-29T19:04:01Z |
@@ -68,11 +68,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "datasets|saltlux/EthicsAI-K-Culture-VQA", "pos": 55}
 - {"kind": "new", "key": "datasets|m-a-p/FineFineWeb", "pos": 58}
 ### hn
-- {"kind": "new", "key": "51104148", "points": 744, "title": "I'm starting to feel like I need a lawyer present when talking to Claude"}
-- {"kind": "new", "key": "51102198", "points": 619, "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"}
-- {"kind": "new", "key": "51101985", "points": 565, "title": "Anthropic removes Claude feature that silently scanned your devices"}
-- {"kind": "new", "key": "51107845", "points": 229, "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company"}
-- {"kind": "new", "key": "51101800", "points": 164, "title": "Anthropic has lost the plot"}
+- {"kind": "new", "key": "51114459", "points": 123, "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments"}
+- {"kind": "new", "key": "51109732", "points": 110, "title": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant"}
+- {"kind": "new", "key": "51109718", "points": 97, "title": "Trust in Claude Is Eroding"}
+- {"kind": "new", "key": "51102137", "points": 94, "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"}
+- {"kind": "new", "key": "51113632", "points": 71, "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.46457v1", "title": "Learning from multiple networks at the community recovery boundary"}
 - {"kind": "new", "key": "2612.46453v1", "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher"}
@@ -88,12 +88,6 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.45443", "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors"}
 - {"kind": "new", "key": "2612.46070", "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models"}
 - {"kind": "new", "key": "2612.37570", "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning"}
-### lab_blogs
-- {"kind": "new", "key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title": "Dedicated cryptanalysis safeguards for Gemini", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
-- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
-- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
 ### lmarena
 - {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 8.0, "to": 7.0}
 - {"kind": "moved", "key": "text|Claude Opus 5 (Max)", "from": 9.0, "to": 8.0}
@@ -106,11 +100,6 @@ Sources ok: 27/27
 - {"kind": "moved", "key": "agent_task_outcome|Gemini 3.8 Flash (High)", "from": 40, "to": 37}
 - {"kind": "moved", "key": "agent_capability|Muse Ember 1.0 (Max)", "from": 41, "to": 38}
 - {"kind": "moved", "key": "text_factuality|Kimi K3.2 Flash (Max)", "from": 35, "to": 38}
-### lobsters
-- {"kind": "new", "key": "edkzvc", "score": 3}
-- {"kind": "new", "key": "4tosum", "score": 2}
-- {"kind": "new", "key": "gr2lrw", "score": 12}
-- {"kind": "new", "key": "vsnifk", "score": 2}
 ### npm
 - {"kind": "moved", "key": "ai", "from": "7.1.21", "to": "7.1.22"}
 ### openreview
