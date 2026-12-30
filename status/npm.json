@@ -6,20 +6,32 @@
  "prev_n": 14,
  "error": null,
  "first_run": false,
- "n_changes": 1,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "moved",
    "key": "ai",
-   "from": "7.1.21",
-   "to": "7.1.22"
+   "from": "7.1.22",
+   "to": "7.1.23"
+  },
+  {
+   "kind": "moved",
+   "key": "mcp-remote",
+   "from": "0.20.0",
+   "to": "0.21.1"
+  },
+  {
+   "kind": "moved",
+   "key": "fastmcp",
+   "from": "4.31.0",
+   "to": "4.32.0"
   }
  ],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 1.4,
- "at_utc": "2026-12-29T19:04:44Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52592167556"
+ "secs": 1.2,
+ "at_utc": "2026-12-30T18:42:06Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
 }

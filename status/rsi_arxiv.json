@@ -2,39 +2,39 @@
  "source": "rsi_arxiv",
  "cadence": "daily",
  "status": "ok",
- "n": 174,
+ "n": 175,
  "prev_n": 174,
  "error": null,
  "first_run": false,
- "n_changes": 8,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.45391",
-   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-   "published": "2026-12-28",
+   "key": "2612.46393",
+   "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+   "published": "2026-12-29",
    "terms": [
     "recursive self-improvement",
-    "self-evolving",
+    "self-improvement",
+    "self-modifying"
+   ]
+  },
+  {
+   "kind": "new",
+   "key": "2612.45929",
+   "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+   "published": "2026-12-29",
+   "terms": [
+    "recursive self-improvement",
+    "self-editing",
     "self-improvement"
    ]
   },
   {
    "kind": "new",
-   "key": "2612.45343",
-   "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
-   "published": "2026-12-28",
-   "terms": [
-    "recursive self-improvement",
-    "self-improvement",
-    "self-improving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.45062",
-   "title": "ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus",
-   "published": "2026-12-28",
+   "key": "2612.46500",
+   "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
+   "published": "2026-12-29",
    "terms": [
     "recursive self-improvement",
     "self-improvement"
@@ -42,89 +42,81 @@
   },
   {
    "kind": "new",
-   "key": "2612.44748",
-   "title": "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis",
-   "published": "2026-12-28",
+   "key": "2612.46397",
+   "title": "Continual Self-Improvement for Personal Agents",
+   "published": "2026-12-29",
    "terms": [
-    "self-evolving"
+    "recursive self-improvement",
+    "self-improvement"
    ]
   },
   {
    "kind": "new",
-   "key": "2612.44287",
-   "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
-   "published": "2026-12-28",
+   "key": "2612.46053",
+   "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+   "published": "2026-12-29",
    "terms": [
-    "self-evolving"
+    "recursive self-improvement",
+    "self-improvement"
    ]
   },
   {
    "kind": "new",
-   "key": "2612.42872",
-   "title": "EVOTEST: Self-Evolving Agent for Test Suite Generation with Repository Context",
-   "published": "2026-12-26",
+   "key": "2612.46720",
+   "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+   "published": "2026-12-29",
    "terms": [
-    "self-evolving"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.41673",
-   "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
-   "published": "2026-12-25",
-   "terms": [
-    "self-improvement",
     "self-improving"
    ]
   },
   {
    "kind": "new",
-   "key": "2612.43961",
-   "title": "RESIST: Compiler-Assisted Crash-Consistency Enforcement for Self-Improving Storage Systems",
-   "published": "2026-12-24",
+   "key": "2612.46850",
+   "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+   "published": "2026-12-29",
    "terms": [
-    "self-improving"
+    "evolutionary search"
    ]
   }
  ],
  "extra": {
   "latest": [
    [
-    "2612.45391",
-    "2026-12-28",
-    "Reelvolve: Recursively Self-Evolving Code-Video Agents"
+    "2612.46393",
+    "2026-12-29",
+    "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Comp"
    ],
    [
-    "2612.45343",
-    "2026-12-28",
-    "Constant Share: Compute-Optimal Recursive Self-Improvement"
+    "2612.45929",
+    "2026-12-29",
+    "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes"
    ],
    [
-    "2612.45062",
-    "2026-12-28",
-    "ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus"
+    "2612.46500",
+    "2026-12-29",
+    "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Des"
    ],
    [
-    "2612.44748",
-    "2026-12-28",
-    "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysi"
+    "2612.46397",
+    "2026-12-29",
+    "Continual Self-Improvement for Personal Agents"
    ],
    [
-    "2612.44287",
-    "2026-12-28",
-    "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents"
+    "2612.46053",
+    "2026-12-29",
+    "Cadence: bounded two-tempo recursive self-improvement in language-model agents"
    ],
    [
-    "2612.42872",
-    "2026-12-26",
-    "EVOTEST: Self-Evolving Agent for Test Suite Generation with Repository Context"
+    "2612.46720",
+    "2026-12-29",
+    "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing A"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 51.0,
- "at_utc": "2026-12-29T19:05:39Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52592167556"
+ "secs": 49.2,
+ "at_utc": "2026-12-30T18:42:59Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
 }

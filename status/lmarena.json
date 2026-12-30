@@ -3,100 +3,99 @@
  "cadence": "daily",
  "status": "ok",
  "n": 427,
- "prev_n": 426,
+ "prev_n": 427,
  "error": null,
  "first_run": false,
- "n_changes": 219,
+ "n_changes": 91,
  "changes": [
   {
-   "kind": "moved",
-   "key": "text|Gemini 4 Hydrogen (xHigh)",
-   "from": 8.0,
-   "to": 7.0
+   "kind": "new",
+   "key": "webdev|Claude Opus 5.6 (Max)",
+   "rank": 2
   },
   {
    "kind": "moved",
-   "key": "text|Claude Opus 5 (Max)",
-   "from": 9.0,
-   "to": 8.0
+   "key": "webdev|Claude Opus 5.6 (High)",
+   "from": 2,
+   "to": 3
   },
   {
    "kind": "moved",
-   "key": "text|Muse Wonder (Max)",
-   "from": 7.0,
-   "to": 9.0
+   "key": "webdev|Claude Opus 5.5 (Max)",
+   "from": 3,
+   "to": 4
   },
   {
    "kind": "moved",
-   "key": "text|Muse Spark 1.3 (Max)",
-   "from": 16.0,
-   "to": 15.0
+   "key": "webdev|Claude Fable 5.2 (xHigh)",
+   "from": 4,
+   "to": 5
   },
   {
    "kind": "moved",
-   "key": "text|MiMo-V2.6-Pro",
-   "from": 15.0,
-   "to": 16.0
+   "key": "webdev|GPT-6.2 Astra (Max)",
+   "from": 5,
+   "to": 6
   },
   {
    "kind": "moved",
-   "key": "text|Gemini 3.7 Flash (High)",
-   "from": 19.0,
-   "to": 18.0
+   "key": "webdev|Kimi K3.2 Flash (Max)",
+   "from": 6,
+   "to": 7
   },
   {
    "kind": "moved",
-   "key": "text|Claude Opus 4.7 (High)",
-   "from": 18.0,
-   "to": 19.0
+   "key": "webdev|Claude Sonnet 5.5 (xHigh)",
+   "from": 7,
+   "to": 8
   },
   {
    "kind": "moved",
-   "key": "text|Gemini 3.6 Flash (High)",
-   "from": 27.0,
-   "to": 25.0
+   "key": "webdev|GPT-6 Astra (Max)",
+   "from": 8,
+   "to": 9
   },
   {
    "kind": "moved",
-   "key": "text|Muse Spark 1.1",
-   "from": 28.0,
-   "to": 27.0
+   "key": "webdev|Gemini 4 Neon (xHigh)",
+   "from": 9,
+   "to": 10
   },
   {
    "kind": "moved",
-   "key": "text|Claude Fable 5.2 (Max)",
-   "from": 25.0,
-   "to": 28.0
+   "key": "webdev|Gemini 4 Carbon (High)",
+   "from": 10,
+   "to": 11
   },
   {
    "kind": "moved",
-   "key": "text|Qwen3.5-Max-Preview",
-   "from": 35.0,
-   "to": 34.0
+   "key": "webdev|GPT-6.2 Sol (Max)",
+   "from": 11,
+   "to": 12
   },
   {
    "kind": "moved",
-   "key": "text|GPT-5.5 (High)",
-   "from": 34.0,
-   "to": 35.0
+   "key": "webdev|Gemini Helium (xHigh)",
+   "from": 12,
+   "to": 13
   },
   {
    "kind": "moved",
-   "key": "text|GLM-5.2 (Max)",
-   "from": 38.0,
-   "to": 37.0
+   "key": "webdev|GPT-6.1 Sol (Max)",
+   "from": 13,
+   "to": 14
   },
   {
    "kind": "moved",
-   "key": "text|Claude Sonnet 5.5 (xHigh)",
-   "from": 37.0,
-   "to": 38.0
+   "key": "webdev|Claude Fable 5.1 (Max)",
+   "from": 14,
+   "to": 16
   },
   {
    "kind": "moved",
-   "key": "text|Claude Sonnet 5.6 (Medium)",
-   "from": 49.0,
-   "to": 48.0
+   "key": "webdev|Qwen4-Max (xHigh)",
+   "from": 16,
+   "to": 18
   }
  ],
  "extra": {
@@ -108,8 +107,8 @@
    ],
    "webdev": [
     "GPT-6.3 Astra (Max)",
-    "Claude Opus 5.6 (High)",
-    "Claude Opus 5.5 (Max)"
+    "Claude Opus 5.6 (Max)",
+    "Claude Opus 5.6 (High)"
    ],
    "vision": [
     "GPT-6.3 Astra (Max)",
@@ -129,7 +128,7 @@
   }
  },
  "regressed": false,
- "secs": 2.8,
- "at_utc": "2026-12-29T19:04:04Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52592167556"
+ "secs": 0.9,
+ "at_utc": "2026-12-30T18:41:29Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
 }

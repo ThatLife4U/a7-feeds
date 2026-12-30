@@ -6,23 +6,18 @@
  "prev_n": 15,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "pushed",
    "key": "codelion/openevolve",
-   "at": "2026-12-29T16:36:07Z"
-  },
-  {
-   "kind": "pushed",
-   "key": "All-Hands-AI/OpenHands",
-   "at": "2026-12-29T16:20:36Z"
+   "at": "2026-12-30T16:15:15Z"
   }
  ],
  "extra": {
   "most_recent_push": [
    [
-    "2026-12-29T16:36:07Z",
+    "2026-12-30T16:15:15Z",
     "algorithmicsuperintelligence/openevolve"
    ],
    [
@@ -45,7 +40,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 10.6,
- "at_utc": "2026-12-29T19:05:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52592167556"
+ "secs": 10.7,
+ "at_utc": "2026-12-30T18:43:10Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
 }

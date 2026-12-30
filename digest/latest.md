@@ -1,72 +1,76 @@
-# a7-feeds digest 2026-12-30T11:43:05Z
+# a7-feeds digest 2026-12-30T18:43:10Z
 
 Sources ok: 26/27
 
 | source | cadence | status | n | prev_n | changes | at (UTC) |
 |---|---|---|---|---|---|---|
-| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-29T19:04:01Z |
-| cisa_kev | daily | ok | 93 | 91 | 4 | 2026-12-29T19:04:48Z |
+| aider_polyglot | daily | ok | 69 | 69 | 0 | 2026-12-30T18:41:28Z |
+| cisa_kev | daily | ok | 101 | 93 | 8 | 2026-12-30T18:42:10Z |
 | epoch_models | weekly | ok | 1119 | 1119 | 4 | 2026-12-28T23:00:54Z |
-| gh_repos | daily | ok | 45 | 45 | 47 | 2026-12-29T19:04:39Z |
-| hf_agent_models | daily | ok | 158 | 160 | 40 | 2026-12-29T19:04:40Z |
-| hf_daily_papers | daily | ok | 100 | 100 | 33 | 2026-12-29T19:04:40Z |
-| hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-29T19:04:45Z |
-| hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-29T19:04:39Z |
+| gh_repos | daily | ok | 45 | 45 | 48 | 2026-12-30T18:42:02Z |
+| hf_agent_models | daily | ok | 158 | 158 | 42 | 2026-12-30T18:42:03Z |
+| hf_daily_papers | daily | ok | 100 | 100 | 38 | 2026-12-30T18:42:03Z |
+| hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-30T18:42:08Z |
+| hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-30T18:42:02Z |
 | hn | 6h | ok | 36 | 32 | 19 | 2026-12-30T06:46:02Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-30T11:43:05Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-30T11:43:05Z |
 | hourly_hf_papers | hourly | error | NOT_FOUND | 50 | NOT_FOUND | 2026-12-30T11:43:05Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-30T11:43:05Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-30T06:46:03Z |
-| lmarena | daily | ok | 427 | 426 | 219 | 2026-12-29T19:04:04Z |
-| lmarena_extra | daily | ok | 613 | 609 | 208 | 2026-12-29T19:04:47Z |
+| lmarena | daily | ok | 427 | 427 | 91 | 2026-12-30T18:41:29Z |
+| lmarena_extra | daily | ok | 613 | 613 | 0 | 2026-12-30T18:42:10Z |
 | lobsters | 6h | ok | 50 | 52 | 0 | 2026-12-30T06:46:02Z |
-| npm | daily | ok | 14 | 14 | 1 | 2026-12-29T19:04:44Z |
+| npm | daily | ok | 14 | 14 | 3 | 2026-12-30T18:42:06Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
-| openrouter | daily | ok | 491 | 491 | 8 | 2026-12-29T19:04:01Z |
-| pypi | daily | ok | 27 | 27 | 3 | 2026-12-29T19:04:42Z |
-| rsi_arxiv | daily | ok | 174 | 174 | 8 | 2026-12-29T19:05:39Z |
-| rsi_benchmarks | daily | ok | 65 | 65 | 0 | 2026-12-29T19:05:50Z |
-| rsi_repos | daily | ok | 15 | 15 | 2 | 2026-12-29T19:05:49Z |
+| openrouter | daily | ok | 491 | 491 | 12 | 2026-12-30T18:41:28Z |
+| pypi | daily | ok | 27 | 27 | 2 | 2026-12-30T18:42:05Z |
+| rsi_arxiv | daily | ok | 175 | 174 | 7 | 2026-12-30T18:42:59Z |
+| rsi_benchmarks | daily | ok | 65 | 65 | 0 | 2026-12-30T18:43:10Z |
+| rsi_repos | daily | ok | 15 | 15 | 1 | 2026-12-30T18:43:10Z |
 | s2_citations | weekly | ok | 61 | 54 | 18 | 2026-12-28T23:00:54Z |
 | security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-29T20:25:05Z |
-| swebench | daily | ok | 323 | 323 | 0 | 2026-12-29T19:04:01Z |
+| swebench | daily | ok | 323 | 323 | 0 | 2026-12-30T18:41:28Z |
 
 ## Top changes
 ### cisa_kev
-- {"kind": "kev_added", "key": "CVE-2026-161211", "vendor": "Validator", "product": "Nu.Validator", "added": "2026-12-29"}
-- {"kind": "kev_added", "key": "CVE-2026-52728", "vendor": "pluginsGLPI", "product": "GenericObject", "added": "2026-12-29"}
-- {"kind": "kev_added", "key": "CVE-2020-15175", "vendor": "GLPI Project / Teclib", "product": "GLPI", "added": "2026-12-29"}
-- {"kind": "kev_added", "key": "CVE-2026-149358", "vendor": "CAREL", "product": "boss Supervisors", "added": "2026-12-29"}
+- {"kind": "kev_added", "key": "CVE-2026-107105", "vendor": "Trellix", "product": "Trellix HX Console", "added": "2026-12-30"}
+- {"kind": "kev_added", "key": "CVE-2026-149566", "vendor": "Broadcom", "product": "VMware vCenter", "added": "2026-12-30"}
+- {"kind": "kev_added", "key": "CVE-2026-13403", "vendor": "Trellix", "product": "Trellix HX Console", "added": "2026-12-30"}
+- {"kind": "kev_added", "key": "CVE-2026-107101", "vendor": "Trellix", "product": "Trellix HX Console", "added": "2026-12-30"}
+- {"kind": "kev_added", "key": "CVE-2026-94182", "vendor": "PaperCut", "product": "PaperCut NG/MF", "added": "2026-12-30"}
 ### epoch_models
 - {"kind": "moved", "key": "Inkling 2 Small|Thinking Machines", "from": "2.13418e+23", "to": "1.280508e+24"}
 - {"kind": "moved", "key": "Grok 4|xAI", "from": "5.0000000000001e+26", "to": "3.00001e+26"}
 - {"kind": "moved", "key": "GPT-4.5|OpenAI", "from": "3.8e+26", "to": "2.5e+26"}
 - {"kind": "moved", "key": "Grok 3|xAI", "from": "3.5e+26", "to": "2.3e+26"}
 ### gh_repos
-- {"kind": "release", "key": "langchain-ai/langgraph", "from": "1.3.6", "to": "checkpointpostgres==3.3.1"}
-- {"kind": "release", "key": "langchain-ai/langchain", "from": "langchain-core==1.9.7", "to": "langchain-core==1.9.8"}
-- {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13760", "to": "b13805"}
-- {"kind": "release", "key": "pydantic/pydantic-ai", "from": "v2.85.0", "to": "clai2-bleeding"}
-- {"kind": "release", "key": "sst/opencode", "from": "cli-rs-v0.1.0-preview.10", "to": "v2.7.0"}
+- {"kind": "release", "key": "UKGovernmentBEIS/inspect_ai", "from": "0.3.298", "to": "0.3.299"}
+- {"kind": "release", "key": "ggml-org/llama.cpp", "from": "b13805", "to": "b13838"}
+- {"kind": "release", "key": "BerriAI/litellm", "from": "v1.115.1", "to": "v1.117.0-rc.1"}
+- {"kind": "release", "key": "Significant-Gravitas/AutoGPT", "from": "autogpt-platform-beta-v0.12.27", "to": "autogpt-platform-beta-v0.12.29"}
+- {"kind": "stars", "key": "sst/opencode", "delta": 384, "stars": 237943}
 ### hf_agent_models
-- {"kind": "new", "key": "DataScience-UIBK/Reason2Vec-Agent-4B", "created": "2026-12-29T18:19:48.000Z"}
-- {"kind": "new", "key": "ilgduhdfkugzd/Agent-Venus-35BA3B-W4A16-AutoRound", "created": "2026-12-29T17:45:15.000Z"}
-- {"kind": "new", "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step845", "created": "2026-12-29T17:32:41.000Z"}
-- {"kind": "new", "key": "charlesnchr/Qwen3.5-4B-Agent-GGUF", "created": "2026-12-29T15:23:42.000Z"}
-- {"kind": "new", "key": "thkim0305-SNU/Safety_Tuning-Qwen3.5-4B-Base-GRPO-Newmix-AgentBenign-JudgeHGen-lr1e-6-p16-step780", "created": "2026-12-29T15:02:02.000Z"}
+- {"kind": "new", "key": "romand001/nano-voice-agent-models", "created": "2026-12-30T16:57:02.000Z"}
+- {"kind": "new", "key": "S4MPL3BI4S/Qwen3.5-4B-Blood-Coding-Agent-GGUF", "created": "2026-12-30T16:04:30.000Z"}
+- {"kind": "new", "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gpGreedy_temp0_add_prompt_boot64_floor008_win5_sni-626069a1ee1d", "created": "2026-12-30T15:04:11.000Z"}
+- {"kind": "new", "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gpGreedy_temp0_add_prompt_boot64_floor008_snis_ins-427b3a2f5418", "created": "2026-12-30T14:40:19.000Z"}
+- {"kind": "new", "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_per_arm_refresh5_empirical_floor005_sni-4a6c21c8452b", "created": "2026-12-30T14:20:59.000Z"}
 ### hf_daily_papers
-- {"kind": "new", "key": "2612.21216", "upvotes": 1}
-- {"kind": "new", "key": "2612.31372", "upvotes": 1}
-- {"kind": "new", "key": "2612.42892", "upvotes": 0}
-- {"kind": "new", "key": "2612.42984", "upvotes": 1}
-- {"kind": "new", "key": "2612.37636", "upvotes": 1}
+- {"kind": "new", "key": "2612.45578", "upvotes": 2}
+- {"kind": "new", "key": "2606.31093", "upvotes": 0}
+- {"kind": "new", "key": "2612.46239", "upvotes": 9}
+- {"kind": "new", "key": "2612.41409", "upvotes": 10}
+- {"kind": "new", "key": "2612.42257", "upvotes": 2}
+### hf_lab_models
+- {"kind": "new", "key": "microsoft/MoGe-4D", "created": "2026-12-27T14:21:15.000Z", "lab": "microsoft"}
+- {"kind": "new", "key": "tencent/Joi-C1-Avatar", "created": "2026-12-22T14:03:38.000Z", "lab": "tencent"}
 ### hf_trending
-- {"kind": "new", "key": "models|sand-ai/MAGI-2", "pos": 11}
-- {"kind": "new", "key": "models|inclusionAI/Agent-Venus-35BA3B", "pos": 29}
-- {"kind": "new", "key": "datasets|espnet/yodas3.1", "pos": 52}
-- {"kind": "new", "key": "datasets|saltlux/EthicsAI-K-Culture-VQA", "pos": 55}
-- {"kind": "new", "key": "datasets|m-a-p/FineFineWeb", "pos": 58}
+- {"kind": "new", "key": "models|openbmb/MiniCPM-o-5_5", "pos": 4}
+- {"kind": "new", "key": "models|facebook/stem-fission", "pos": 26}
+- {"kind": "new", "key": "models|facebook/sam-3d-body-dinov3", "pos": 28}
+- {"kind": "new", "key": "models|meta-llama/Meta-Llama-3-8B-Instruct", "pos": 29}
+- {"kind": "new", "key": "datasets|gaia-benchmark/GAIA", "pos": 52}
 ### hn
 - {"kind": "new", "key": "51114459", "points": 123, "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments"}
 - {"kind": "new", "key": "51109732", "points": 110, "title": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant"}
@@ -82,42 +86,36 @@ Sources ok: 26/27
 ### hourly_github_trending
 - {"kind": "new", "key": "perfree/deskglaze", "title": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with"}
 ### lmarena
-- {"kind": "moved", "key": "text|Gemini 4 Hydrogen (xHigh)", "from": 8.0, "to": 7.0}
-- {"kind": "moved", "key": "text|Claude Opus 5 (Max)", "from": 9.0, "to": 8.0}
-- {"kind": "moved", "key": "text|Muse Wonder (Max)", "from": 7.0, "to": 9.0}
-- {"kind": "moved", "key": "text|Muse Spark 1.3 (Max)", "from": 16.0, "to": 15.0}
-- {"kind": "moved", "key": "text|MiMo-V2.6-Pro", "from": 15.0, "to": 16.0}
-### lmarena_extra
-- {"kind": "moved", "key": "agent_capability|Claude Sonnet 5.5 (High)", "from": 18, "to": 22}
-- {"kind": "moved", "key": "text_factuality|Claude Opus 5.6 (Medium)", "from": 26, "to": 30}
-- {"kind": "moved", "key": "agent_task_outcome|Gemini 3.8 Flash (High)", "from": 40, "to": 37}
-- {"kind": "moved", "key": "agent_capability|Muse Ember 1.0 (Max)", "from": 41, "to": 38}
-- {"kind": "moved", "key": "text_factuality|Kimi K3.2 Flash (Max)", "from": 35, "to": 38}
+- {"kind": "new", "key": "webdev|Claude Opus 5.6 (Max)", "rank": 2}
+- {"kind": "moved", "key": "webdev|Claude Opus 5.6 (High)", "from": 2, "to": 3}
+- {"kind": "moved", "key": "webdev|Claude Opus 5.5 (Max)", "from": 3, "to": 4}
+- {"kind": "moved", "key": "webdev|Claude Fable 5.2 (xHigh)", "from": 4, "to": 5}
+- {"kind": "moved", "key": "webdev|GPT-6.2 Astra (Max)", "from": 5, "to": 6}
 ### npm
-- {"kind": "moved", "key": "ai", "from": "7.1.21", "to": "7.1.22"}
+- {"kind": "moved", "key": "ai", "from": "7.1.22", "to": "7.1.23"}
+- {"kind": "moved", "key": "mcp-remote", "from": "0.20.0", "to": "0.21.1"}
+- {"kind": "moved", "key": "fastmcp", "from": "4.31.0", "to": "4.32.0"}
 ### openreview
 - {"kind": "new", "key": "JaRihIHbZm", "cdate": 1727480124961}
 - {"kind": "new", "key": "HK9OWSMgoq", "cdate": 1778306096417}
 - {"kind": "new", "key": "SzUgx5r3wy", "cdate": 1756761228118}
 ### openrouter
-- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.00000002/0.0000001", "to": "0.000000015/0.00000006"}
-- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214:batch", "from": "0.000000023/0.000000135", "to": "0.000000038/0.000000135"}
-- {"kind": "price_change", "key": "thinkingmachines/inkling-2-small", "from": "0.00000015/0.0000005", "to": "0.00000019/0.0000015"}
-- {"kind": "price_change", "key": "~deepseek/deepseek-flash-latest", "from": "0.00000002/0.0000001", "to": "0.000000015/0.00000006"}
-- {"kind": "price_change", "key": "deepseek/deepseek-v4-pro", "from": "0.00000085866/0.0000015217", "to": "0.00000087894/0.0000015069"}
+- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214", "from": "0.000000015/0.00000006", "to": "0.00000015/0.0000006"}
+- {"kind": "price_change", "key": "deepseek/deepseek-v4.1-flash-1214:batch", "from": "0.000000038/0.000000135", "to": "0.00000005/0.00000015"}
+- {"kind": "price_change", "key": "qwen/qwen4-35b-a3b", "from": "0.00000002/0.00000015", "to": "0.00000006/0.00000036"}
+- {"kind": "price_change", "key": "amazon/ergo-1.0:batch", "from": "0.0000005/0.000001337", "to": "0.000000496/0.000001451"}
+- {"kind": "price_change", "key": "tencent/hy4-flash", "from": "0.000000035/0.0000001405", "to": "0.00000005/0.0000002"}
 ### pypi
-- {"kind": "moved", "key": "langchain-core", "from": "1.9.7", "to": "1.9.8"}
-- {"kind": "moved", "key": "fastmcp", "from": "4.2.11", "to": "4.2.12"}
-- {"kind": "moved", "key": "trl", "from": "1.20.0", "to": "1.21.0"}
+- {"kind": "moved", "key": "inspect-ai", "from": "0.3.298", "to": "0.3.299"}
+- {"kind": "moved", "key": "litellm", "from": "1.115.1", "to": "1.116.0"}
 ### rsi_arxiv
-- {"kind": "new", "key": "2612.45391", "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents", "published": "2026-12-28", "terms": ["recursive self-improvement", "self-evolving", "self-improvement"]}
-- {"kind": "new", "key": "2612.45343", "title": "Constant Share: Compute-Optimal Recursive Self-Improvement", "published": "2026-12-28", "terms": ["recursive self-improvement", "self-improvement", "self-improving"]}
-- {"kind": "new", "key": "2612.45062", "title": "ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus", "published": "2026-12-28", "terms": ["recursive self-improvement", "self-improvement"]}
-- {"kind": "new", "key": "2612.44748", "title": "ZYMA: falsification-driven self-evolving modeling across multi-scale biocatalysis", "published": "2026-12-28", "terms": ["self-evolving"]}
-- {"kind": "new", "key": "2612.44287", "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents", "published": "2026-12-28", "terms": ["self-evolving"]}
+- {"kind": "new", "key": "2612.46393", "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel", "published": "2026-12-29", "terms": ["recursive self-improvement", "self-impro
+- {"kind": "new", "key": "2612.45929", "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes", "published": "2026-12-29", "terms": ["recursive self-improvement", "self-editing", "self-improv
+- {"kind": "new", "key": "2612.46500", "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results", "published": "2026-12-29", "terms": ["recursive self-improvement", 
+- {"kind": "new", "key": "2612.46397", "title": "Continual Self-Improvement for Personal Agents", "published": "2026-12-29", "terms": ["recursive self-improvement", "self-improvement"]}
+- {"kind": "new", "key": "2612.46053", "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents", "published": "2026-12-29", "terms": ["recursive self-improvement", "self-improvement"]}
 ### rsi_repos
-- {"kind": "pushed", "key": "codelion/openevolve", "at": "2026-12-29T16:36:07Z"}
-- {"kind": "pushed", "key": "All-Hands-AI/OpenHands", "at": "2026-12-29T16:20:36Z"}
+- {"kind": "pushed", "key": "codelion/openevolve", "at": "2026-12-30T16:15:15Z"}
 ### s2_citations
 - {"kind": "citations", "key": "2303.11366", "delta": 474, "to": 7922}
 - {"kind": "citations", "key": "2310.06770", "delta": 359, "to": 5855}
