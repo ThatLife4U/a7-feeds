@@ -2,106 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 36,
- "prev_n": 32,
+ "n": 32,
+ "prev_n": 36,
  "error": null,
  "first_run": false,
- "n_changes": 19,
+ "n_changes": 16,
  "changes": [
   {
    "kind": "new",
-   "key": "51114459",
-   "points": 123,
-   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments"
+   "key": "51120884",
+   "points": 332,
+   "title": "How LLMs work, an intuitive and visual guide"
   },
   {
    "kind": "new",
-   "key": "51109732",
-   "points": 110,
-   "title": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant"
+   "key": "51120843",
+   "points": 154,
+   "title": "Shrooms.md – recreational drugs for your agent"
   },
   {
    "kind": "new",
-   "key": "51109718",
-   "points": 97,
-   "title": "Trust in Claude Is Eroding"
+   "key": "51121955",
+   "points": 135,
+   "title": "SpaceX covertly used Anthropic AI to train Grok"
   },
   {
    "kind": "new",
-   "key": "51102137",
-   "points": 94,
-   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
+   "key": "51117896",
+   "points": 77,
+   "title": "Claude is refusing to do a ton of math now"
   },
   {
    "kind": "new",
-   "key": "51113632",
-   "points": 71,
-   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"
+   "key": "51122825",
+   "points": 63,
+   "title": "Claude 5.6 now bans genealogical research"
   },
   {
    "kind": "new",
-   "key": "51109643",
-   "points": 57,
-   "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic"
+   "key": "51120164",
+   "points": 53,
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority"
   },
   {
    "kind": "new",
-   "key": "51111464",
-   "points": 43,
-   "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit"
+   "key": "51119693",
+   "points": 53,
+   "title": "Anthropic is building a program to get right wing medias on board"
   },
   {
    "kind": "new",
-   "key": "51111320",
-   "points": 37,
-   "title": "Anthropic Uses Scientists' Research While Blocking Their Work"
+   "key": "51114987",
+   "points": 39,
+   "title": "Anthropic refused $100k refund to AI researcher"
   },
   {
    "kind": "new",
-   "key": "51109415",
-   "points": 29,
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+   "key": "51114779",
+   "points": 34,
+   "title": "Anthropic removes hidden Claude Desktop system scanner after backlash"
   },
   {
    "kind": "new",
-   "key": "51110632",
-   "points": 26,
-   "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2"
+   "key": "51120401",
+   "points": 30,
+   "title": "Elon Musk Copied Anthropic's A.I. and Got Caught"
   },
   {
    "kind": "new",
-   "key": "51109147",
-   "points": 24,
-   "title": "Anthropic Is Sorry"
-  },
-  {
-   "kind": "new",
-   "key": "51102408",
-   "points": 22,
-   "title": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU"
-  },
-  {
-   "kind": "new",
-   "key": "51112390",
+   "key": "51121343",
    "points": 21,
-   "title": "Meta's AI chief called humans 'stupid'"
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid'"
   },
   {
    "kind": "new",
-   "key": "51110228",
-   "points": 21,
-   "title": "How Claude Code's compaction changed and what it means for your context"
+   "key": "51116077",
+   "points": 20,
+   "title": "Google says cutting-edge AI code stolen in Christmas hack"
   },
   {
    "kind": "new",
-   "key": "51109385",
-   "points": 21,
-   "title": "The Real AI Misalignment Problem Is Capitalism"
+   "key": "51118745",
+   "points": 19,
+   "title": "OpenAI User got banned for \"CSAM\" material from Medical Flashcards"
+  },
+  {
+   "kind": "new",
+   "key": "51120816",
+   "points": 18,
+   "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT"
+  },
+  {
+   "kind": "new",
+   "key": "51113538",
+   "points": 18,
+   "title": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 3.2,
- "at_utc": "2026-12-30T06:46:02Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52697274505"
+ "secs": 0.5,
+ "at_utc": "2026-12-30T19:41:45Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52825825735"
 }

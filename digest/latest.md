@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-30T19:20:26Z
+# a7-feeds digest 2026-12-30T19:41:47Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 38 | 2026-12-30T18:42:03Z |
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-30T18:42:08Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-30T18:42:02Z |
-| hn | 6h | ok | 36 | 32 | 19 | 2026-12-30T06:46:02Z |
+| hn | 6h | ok | 32 | 36 | 16 | 2026-12-30T19:41:45Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-30T19:20:26Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-30T19:20:26Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 24 | 2026-12-30T19:20:26Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-30T19:20:26Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-30T06:46:03Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-30T19:41:47Z |
 | lmarena | daily | ok | 427 | 427 | 91 | 2026-12-30T18:41:29Z |
 | lmarena_extra | daily | ok | 613 | 613 | 0 | 2026-12-30T18:42:10Z |
-| lobsters | 6h | ok | 50 | 52 | 0 | 2026-12-30T06:46:02Z |
+| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-30T19:41:46Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-30T18:42:06Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
 | openrouter | daily | ok | 491 | 491 | 12 | 2026-12-30T18:41:28Z |
@@ -72,11 +72,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|meta-llama/Meta-Llama-3-8B-Instruct", "pos": 29}
 - {"kind": "new", "key": "datasets|gaia-benchmark/GAIA", "pos": 52}
 ### hn
-- {"kind": "new", "key": "51114459", "points": 123, "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments"}
-- {"kind": "new", "key": "51109732", "points": 110, "title": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant"}
-- {"kind": "new", "key": "51109718", "points": 97, "title": "Trust in Claude Is Eroding"}
-- {"kind": "new", "key": "51102137", "points": 94, "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"}
-- {"kind": "new", "key": "51113632", "points": 71, "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"}
+- {"kind": "new", "key": "51120884", "points": 332, "title": "How LLMs work, an intuitive and visual guide"}
+- {"kind": "new", "key": "51120843", "points": 154, "title": "Shrooms.md – recreational drugs for your agent"}
+- {"kind": "new", "key": "51121955", "points": 135, "title": "SpaceX covertly used Anthropic AI to train Grok"}
+- {"kind": "new", "key": "51117896", "points": 77, "title": "Claude is refusing to do a ton of math now"}
+- {"kind": "new", "key": "51122825", "points": 63, "title": "Claude 5.6 now bans genealogical research"}
 ### hourly_github_trending
 - {"kind": "new", "key": "DeadInternetStudios/wet-pixels", "title": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i"}
 - {"kind": "new", "key": "Spynovastaple/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
@@ -92,6 +92,8 @@ Sources ok: 27/27
 - {"kind": "moved", "key": "webdev|Claude Opus 5.5 (Max)", "from": 3, "to": 4}
 - {"kind": "moved", "key": "webdev|Claude Fable 5.2 (xHigh)", "from": 4, "to": 5}
 - {"kind": "moved", "key": "webdev|GPT-6.2 Astra (Max)", "from": 5, "to": 6}
+### lobsters
+- {"kind": "new", "key": "qxr6vd", "score": 1}
 ### npm
 - {"kind": "moved", "key": "ai", "from": "7.1.22", "to": "7.1.23"}
 - {"kind": "moved", "key": "mcp-remote", "from": "0.20.0", "to": "0.21.1"}
