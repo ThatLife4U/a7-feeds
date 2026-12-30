@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-29T22:39:09Z
+# a7-feeds digest 2026-12-30T03:24:14Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-29T19:04:45Z |
 | hf_trending | daily | ok | 90 | 90 | 9 | 2026-12-29T19:04:39Z |
 | hn | 6h | ok | 32 | 24 | 19 | 2026-12-29T20:07:05Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-29T22:39:09Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-29T22:39:09Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 5 | 2026-12-29T22:39:09Z |
-| hourly_security_watch | hourly | ok | 1 | 0 | 1 | 2026-12-29T22:39:09Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-30T03:24:13Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-30T03:24:13Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 13 | 2026-12-30T03:24:13Z |
+| hourly_security_watch | hourly | ok | 0 | 1 | 0 | 2026-12-30T03:24:13Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2026-12-29T20:07:06Z |
 | lmarena | daily | ok | 427 | 426 | 219 | 2026-12-29T19:04:04Z |
 | lmarena_extra | daily | ok | 613 | 609 | 208 | 2026-12-29T19:04:47Z |
@@ -73,17 +73,21 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51101985", "points": 565, "title": "Anthropic removes Claude feature that silently scanned your devices"}
 - {"kind": "new", "key": "51107845", "points": 229, "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company"}
 - {"kind": "new", "key": "51101800", "points": 164, "title": "Anthropic has lost the plot"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.46457v1", "title": "Learning from multiple networks at the community recovery boundary"}
+- {"kind": "new", "key": "2612.46453v1", "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher"}
+- {"kind": "new", "key": "2612.46444v1", "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps"}
+- {"kind": "new", "key": "2612.46439v1", "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation"}
+- {"kind": "new", "key": "2612.46437v1", "title": "Scaling General Architectures and Optimizers with Automatic Parameterization"}
 ### hourly_github_trending
-- {"kind": "new", "key": "constantterm/gln", "title": ""}
-- {"kind": "new", "key": "FogTsuchikage/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
+- {"kind": "new", "key": "AliSharjeell/BUADive", "title": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"}
+- {"kind": "new", "key": "EddizEge/nobody", "title": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.45073", "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models"}
-- {"kind": "new", "key": "2612.21216", "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs"}
-- {"kind": "new", "key": "2612.31372", "title": "Social Robots and Loneliness: A Meta-Analysis"}
-- {"kind": "new", "key": "2612.42892", "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction"}
-- {"kind": "new", "key": "2612.42984", "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation"}
-### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-wgjf-2hg5-2533", "title": "Duplicate Advisory: n8n has Webhook Forgery on Zendesk Trigger Node"}
+- {"kind": "new", "key": "2612.43752", "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering"}
+- {"kind": "new", "key": "2609.35806", "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framewo"}
+- {"kind": "new", "key": "2612.45443", "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors"}
+- {"kind": "new", "key": "2612.46070", "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models"}
+- {"kind": "new", "key": "2612.37570", "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title": "Dedicated cryptanalysis safeguards for Gemini", "lab": "deepmind"}
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
