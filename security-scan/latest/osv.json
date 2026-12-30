@@ -97,9 +97,9 @@
         {
           "package": {
             "name": "ai",
-            "version": "7.1.22",
+            "version": "7.1.23",
             "ecosystem": "npm",
-            "purl": "pkg:npm/ai@7.1.22"
+            "purl": "pkg:npm/ai@7.1.23"
           }
         },
         {
@@ -787,9 +787,9 @@
         {
           "package": {
             "name": "inspect-ai",
-            "version": "0.3.298",
+            "version": "0.3.299",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/inspect-ai@0.3.298"
+            "purl": "pkg:pypi/inspect-ai@0.3.299"
           }
         },
         {
@@ -851,9 +851,9 @@
         {
           "package": {
             "name": "litellm",
-            "version": "1.115.1",
+            "version": "1.116.0",
             "ecosystem": "PyPI",
-            "purl": "pkg:pypi/litellm@1.115.1"
+            "purl": "pkg:pypi/litellm@1.116.0"
           }
         },
         {
@@ -875,9 +875,9 @@
         {
           "package": {
             "name": "mcp-remote",
-            "version": "0.20.2",
+            "version": "0.21.1",
             "ecosystem": "npm",
-            "purl": "pkg:npm/mcp-remote@0.20.2"
+            "purl": "pkg:npm/mcp-remote@0.21.1"
           }
         },
         {
@@ -899,9 +899,9 @@
         {
           "package": {
             "name": "n8n",
-            "version": "2.50.21",
+            "version": "2.50.22",
             "ecosystem": "npm",
-            "purl": "pkg:npm/n8n@2.50.21"
+            "purl": "pkg:npm/n8n@2.50.22"
           }
         },
         {
