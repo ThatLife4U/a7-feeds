@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-30 23:49:41 PT",
-  "fetched_at_utc": "2026-12-31T07:49:41Z",
+  "fetched_at_pt": "2026-12-31 08:13:50 PT",
+  "fetched_at_utc": "2026-12-31T16:13:50Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -119,12 +119,12 @@
         "id": "2612.47800",
         "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
         "url": "https://huggingface.co/papers/2612.47800",
-        "score": 3.867,
+        "score": 3.917,
         "terms": [
           "agent_evals:benchmark",
           "time_horizon:long-horizon"
         ],
-        "upvotes": 4
+        "upvotes": 5
       },
       {
         "id": "2612.45391",
@@ -134,37 +134,27 @@
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 34
+        "upvotes": 75
       },
       {
-        "id": "2612.39754",
-        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-        "url": "https://huggingface.co/papers/2612.39754",
-        "score": 2.3,
+        "id": "2612.48633",
+        "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+        "url": "https://huggingface.co/papers/2612.48633",
+        "score": 3.167,
         "terms": [
-          "agent_evals:benchmark"
+          "tool_use:computer use"
         ],
-        "upvotes": 6
+        "upvotes": 39
       },
       {
         "id": "2612.48151",
         "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
         "url": "https://huggingface.co/papers/2612.48151",
-        "score": 2.25,
+        "score": 2.3,
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 5
-      },
-      {
-        "id": "2612.46239",
-        "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-        "url": "https://huggingface.co/papers/2612.46239",
-        "score": 2.217,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "upvotes": 11
+        "upvotes": 6
       },
       {
         "id": "2612.41708",
@@ -190,11 +180,11 @@
         "id": "2612.47118",
         "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
         "url": "https://huggingface.co/papers/2612.47118",
-        "score": 1.867,
+        "score": 1.967,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "upvotes": 4
+        "upvotes": 6
       },
       {
         "id": "2612.46914",
@@ -207,12 +197,20 @@
         "upvotes": 1
       },
       {
-        "id": "2606.31093",
-        "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-        "url": "https://huggingface.co/papers/2606.31093",
+        "id": "2611.02440",
+        "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+        "url": "https://huggingface.co/papers/2611.02440",
         "score": 0.0,
         "terms": [],
-        "upvotes": 0
+        "upvotes": 3
+      },
+      {
+        "id": "2612.28931",
+        "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+        "url": "https://huggingface.co/papers/2612.28931",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 6
       }
     ],
     "github_trending": [
@@ -220,41 +218,41 @@
         "id": "andrew-babo/gflow4ai",
         "title": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
         "url": "https://github.com/andrew-babo/gflow4ai",
-        "score": 3.999,
+        "score": 4.0,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2138
+        "stars": 2152
       },
       {
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 3.126,
+        "score": 3.129,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 5659
+        "stars": 5797
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.177,
+        "score": 2.178,
         "terms": [
           "harness:harness"
         ],
-        "stars": 8366
+        "stars": 8444
       },
       {
         "id": "AliSharjeell/BUADive",
         "title": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
         "url": "https://github.com/AliSharjeell/BUADive",
-        "score": 1.772,
+        "score": 1.778,
         "terms": [
           "tool_use:computer use"
         ],
-        "stars": 1346
+        "stars": 1404
       },
       {
         "id": "AgentlyLabs/OpenFactory",
@@ -262,7 +260,7 @@
         "url": "https://github.com/AgentlyLabs/OpenFactory",
         "score": 0.0,
         "terms": [],
-        "stars": 1397
+        "stars": 1458
       },
       {
         "id": "DeadInternetStudios/wet-pixels",
@@ -270,7 +268,7 @@
         "url": "https://github.com/DeadInternetStudios/wet-pixels",
         "score": 0.0,
         "terms": [],
-        "stars": 2817
+        "stars": 3563
       },
       {
         "id": "EddizEge/nobody",
@@ -278,7 +276,7 @@
         "url": "https://github.com/EddizEge/nobody",
         "score": 0.0,
         "terms": [],
-        "stars": 1185
+        "stars": 1228
       },
       {
         "id": "NarYuki/Droidmony",
@@ -286,7 +284,7 @@
         "url": "https://github.com/NarYuki/Droidmony",
         "score": 0.0,
         "terms": [],
-        "stars": 2919
+        "stars": 3163
       },
       {
         "id": "Revealer-team/Terminus",
@@ -294,7 +292,7 @@
         "url": "https://github.com/Revealer-team/Terminus",
         "score": 0.0,
         "terms": [],
-        "stars": 1197
+        "stars": 1206
       },
       {
         "id": "Spynovastaple/Lossless-Scaling-Desktop",
@@ -302,7 +300,7 @@
         "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
         "score": 0.0,
         "terms": [],
-        "stars": 1154
+        "stars": 1155
       }
     ]
   },

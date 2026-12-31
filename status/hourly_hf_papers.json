@@ -6,65 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 31,
+ "n_changes": 18,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.48898",
-   "title": "PAMPA: Photos And Multilingual Polygon Annotations"
+   "key": "2612.44631",
+   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP"
   },
   {
    "kind": "new",
-   "key": "2612.46857",
-   "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images"
+   "key": "2612.46643",
+   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds"
   },
   {
    "kind": "new",
-   "key": "2612.48821",
-   "title": "SkyCUA: Towards Real-Time Computer-Use Agents"
+   "key": "2612.41457",
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions"
   },
   {
    "kind": "new",
-   "key": "2612.48799",
-   "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation"
+   "key": "2612.49053",
+   "title": "Image Generation Is Not Pixel Reconstruction"
   },
   {
    "kind": "new",
-   "key": "2612.47164",
-   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"
+   "key": "2612.35352",
+   "title": "RoboVIF: Do Robots Follow What They Are Shown?"
   },
   {
    "kind": "new",
-   "key": "2612.47616",
-   "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening"
+   "key": "2611.02440",
+   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions"
   },
   {
    "kind": "new",
-   "key": "2612.46912",
-   "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation"
+   "key": "2612.47699",
+   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-trainin"
   },
   {
    "kind": "new",
-   "key": "2612.48731",
-   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code"
+   "key": "2612.39124",
+   "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training"
   },
   {
    "kind": "new",
-   "key": "2612.46283",
-   "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse"
+   "key": "2612.46094",
+   "title": "Weight-Space Programming as Compilation"
   },
   {
    "kind": "new",
-   "key": "2612.48994",
-   "title": "Omni Agents' Last Exam"
+   "key": "2612.46057",
+   "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding"
   }
  ],
  "extra": {
-  "n_new": 31,
-  "rolling_72h": 157
+  "n_new": 18,
+  "rolling_72h": 172
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-31T07:49:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52926337693"
+ "at_utc": "2026-12-31T16:13:54Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52997437345"
 }

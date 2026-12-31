@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-31T07:49:49Z
+# a7-feeds digest 2026-12-31T16:13:54Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-30T18:42:08Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-30T18:42:02Z |
 | hn | 6h | ok | 28 | 32 | 15 | 2026-12-31T06:44:16Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-31T07:49:49Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-31T07:49:49Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 31 | 2026-12-31T07:49:49Z |
-| hourly_security_watch | hourly | ok | 0 | 5 | 0 | 2026-12-31T07:49:49Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-31T16:13:54Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-31T16:13:54Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 18 | 2026-12-31T16:13:54Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-31T16:13:54Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-31T06:44:17Z |
 | lmarena | daily | ok | 427 | 427 | 91 | 2026-12-30T18:41:29Z |
 | lmarena_extra | daily | ok | 613 | 613 | 0 | 2026-12-30T18:42:10Z |
@@ -77,20 +77,12 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51123733", "points": 186, "title": "Nobody asked for this AI future"}
 - {"kind": "new", "key": "51129158", "points": 141, "title": "Anthropic Claude Desktop Privacy Class Action Complaint"}
 - {"kind": "new", "key": "51126021", "points": 59, "title": "The Most Important Question of the Post-AI Era"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.49159v1", "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption"}
-- {"kind": "new", "key": "2612.49157v1", "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence"}
-- {"kind": "new", "key": "2612.49156v1", "title": "In-context calibration enables universal motor decoding across individuals, tasks and species"}
-- {"kind": "new", "key": "2612.49152v1", "title": "Threat Protection Configuration for AI-Assisted Programming"}
-- {"kind": "new", "key": "2612.49149v1", "title": "Weight-Space 3D Object Localization on Real-World NeRFs"}
-### hourly_github_trending
-- {"kind": "new", "key": "colombo-77/Trapman", "title": "Endless honeypot maze for AI attack agents"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.48898", "title": "PAMPA: Photos And Multilingual Polygon Annotations"}
-- {"kind": "new", "key": "2612.46857", "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images"}
-- {"kind": "new", "key": "2612.48821", "title": "SkyCUA: Towards Real-Time Computer-Use Agents"}
-- {"kind": "new", "key": "2612.48799", "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation"}
-- {"kind": "new", "key": "2612.47164", "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"}
+- {"kind": "new", "key": "2612.44631", "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP"}
+- {"kind": "new", "key": "2612.46643", "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds"}
+- {"kind": "new", "key": "2612.41457", "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions"}
+- {"kind": "new", "key": "2612.49053", "title": "Image Generation Is Not Pixel Reconstruction"}
+- {"kind": "new", "key": "2612.35352", "title": "RoboVIF: Do Robots Follow What They Are Shown?"}
 ### lmarena
 - {"kind": "new", "key": "webdev|Claude Opus 5.6 (Max)", "rank": 2}
 - {"kind": "moved", "key": "webdev|Claude Opus 5.6 (High)", "from": 2, "to": 3}
