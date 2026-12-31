@@ -6,14 +6,25 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 2,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "mino-minomushi/NatuPy",
+   "title": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+  },
+  {
+   "kind": "new",
+   "key": "farrashaykar/not-just-x",
+   "title": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad"
+  }
+ ],
  "extra": {
-  "n_new": 0,
-  "rolling_72h": 41
+  "n_new": 2,
+  "rolling_72h": 43
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-31T16:13:54Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52997437345"
+ "at_utc": "2026-12-31T22:34:57Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53049292296"
 }

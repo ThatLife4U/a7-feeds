@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-31T20:09:56Z
+# a7-feeds digest 2026-12-31T22:34:57Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-31T18:59:19Z |
 | hf_trending | daily | ok | 90 | 90 | 6 | 2026-12-31T18:59:16Z |
 | hn | 6h | ok | 28 | 28 | 17 | 2026-12-31T19:57:38Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-31T16:13:54Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-31T16:13:54Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 18 | 2026-12-31T16:13:54Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-31T16:13:54Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-31T22:34:57Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-31T22:34:57Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 3 | 2026-12-31T22:34:57Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-31T22:34:57Z |
 | lab_blogs | 6h | ok | 75 | 75 | 1 | 2026-12-31T19:57:39Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2026-12-31T18:58:44Z |
 | lmarena_extra | daily | ok | 615 | 613 | 149 | 2026-12-31T18:59:20Z |
@@ -70,12 +70,13 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51134890", "points": 238, "title": "Claude Sift Beacon Evidence"}
 - {"kind": "new", "key": "51133791", "points": 213, "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"}
 - {"kind": "new", "key": "51137223", "points": 209, "title": "Every new Democrat in the House has campaign money from people at Anthropic"}
+### hourly_github_trending
+- {"kind": "new", "key": "mino-minomushi/NatuPy", "title": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"}
+- {"kind": "new", "key": "farrashaykar/not-just-x", "title": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.44631", "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP"}
-- {"kind": "new", "key": "2612.46643", "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds"}
-- {"kind": "new", "key": "2612.41457", "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions"}
-- {"kind": "new", "key": "2612.49053", "title": "Image Generation Is Not Pixel Reconstruction"}
-- {"kind": "new", "key": "2612.35352", "title": "RoboVIF: Do Robots Follow What They Are Shown?"}
+- {"kind": "new", "key": "2612.47693", "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?"}
+- {"kind": "new", "key": "2612.49042", "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions"}
+- {"kind": "new", "key": "2612.29415", "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models"}
 ### lab_blogs
 - {"kind": "new", "key": "https://huggingface.co/blog/agentic-resource-discovery", "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data", "lab": "huggingface"}
 ### lmarena_extra
