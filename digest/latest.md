@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-31T00:57:57Z
+# a7-feeds digest 2026-12-31T06:44:17Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 38 | 2026-12-30T18:42:03Z |
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-30T18:42:08Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-30T18:42:02Z |
-| hn | 6h | ok | 32 | 36 | 16 | 2026-12-30T19:41:45Z |
+| hn | 6h | ok | 28 | 32 | 15 | 2026-12-31T06:44:16Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-31T00:57:57Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-31T00:57:57Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 2 | 2026-12-31T00:57:57Z |
 | hourly_security_watch | hourly | ok | 5 | 0 | 5 | 2026-12-31T00:57:57Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-30T19:41:47Z |
+| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-31T06:44:17Z |
 | lmarena | daily | ok | 427 | 427 | 91 | 2026-12-30T18:41:29Z |
 | lmarena_extra | daily | ok | 613 | 613 | 0 | 2026-12-30T18:42:10Z |
-| lobsters | 6h | ok | 50 | 50 | 1 | 2026-12-30T19:41:46Z |
+| lobsters | 6h | ok | 50 | 50 | 0 | 2026-12-31T06:44:17Z |
 | npm | daily | ok | 14 | 14 | 3 | 2026-12-30T18:42:06Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
 | openrouter | daily | ok | 491 | 491 | 12 | 2026-12-30T18:41:28Z |
@@ -72,11 +72,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|meta-llama/Meta-Llama-3-8B-Instruct", "pos": 29}
 - {"kind": "new", "key": "datasets|gaia-benchmark/GAIA", "pos": 52}
 ### hn
-- {"kind": "new", "key": "51120884", "points": 332, "title": "How LLMs work, an intuitive and visual guide"}
-- {"kind": "new", "key": "51120843", "points": 154, "title": "Shrooms.md – recreational drugs for your agent"}
-- {"kind": "new", "key": "51121955", "points": 135, "title": "SpaceX covertly used Anthropic AI to train Grok"}
-- {"kind": "new", "key": "51117896", "points": 77, "title": "Claude is refusing to do a ton of math now"}
-- {"kind": "new", "key": "51122825", "points": 63, "title": "Claude 5.6 now bans genealogical research"}
+- {"kind": "new", "key": "51127182", "points": 409, "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit"}
+- {"kind": "new", "key": "51128612", "points": 208, "title": "Request Your Claude Data"}
+- {"kind": "new", "key": "51123733", "points": 186, "title": "Nobody asked for this AI future"}
+- {"kind": "new", "key": "51129158", "points": 141, "title": "Anthropic Claude Desktop Privacy Class Action Complaint"}
+- {"kind": "new", "key": "51126021", "points": 59, "title": "The Most Important Question of the Post-AI Era"}
 ### hourly_github_trending
 - {"kind": "new", "key": "WindySha/WinDroid", "title": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."}
 - {"kind": "new", "key": "kklemon/gpucc", "title": "An experimental fully GPU-based C compiler"}
@@ -96,8 +96,6 @@ Sources ok: 27/27
 - {"kind": "moved", "key": "webdev|Claude Opus 5.5 (Max)", "from": 3, "to": 4}
 - {"kind": "moved", "key": "webdev|Claude Fable 5.2 (xHigh)", "from": 4, "to": 5}
 - {"kind": "moved", "key": "webdev|GPT-6.2 Astra (Max)", "from": 5, "to": 6}
-### lobsters
-- {"kind": "new", "key": "qxr6vd", "score": 1}
 ### npm
 - {"kind": "moved", "key": "ai", "from": "7.1.22", "to": "7.1.23"}
 - {"kind": "moved", "key": "mcp-remote", "from": "0.20.0", "to": "0.21.1"}

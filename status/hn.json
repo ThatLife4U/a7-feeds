@@ -2,106 +2,106 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 32,
- "prev_n": 36,
+ "n": 28,
+ "prev_n": 32,
  "error": null,
  "first_run": false,
- "n_changes": 16,
+ "n_changes": 15,
  "changes": [
   {
    "kind": "new",
-   "key": "51120884",
-   "points": 332,
-   "title": "How LLMs work, an intuitive and visual guide"
+   "key": "51127182",
+   "points": 409,
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit"
   },
   {
    "kind": "new",
-   "key": "51120843",
-   "points": 154,
-   "title": "Shrooms.md – recreational drugs for your agent"
+   "key": "51128612",
+   "points": 208,
+   "title": "Request Your Claude Data"
   },
   {
    "kind": "new",
-   "key": "51121955",
-   "points": 135,
-   "title": "SpaceX covertly used Anthropic AI to train Grok"
+   "key": "51123733",
+   "points": 186,
+   "title": "Nobody asked for this AI future"
   },
   {
    "kind": "new",
-   "key": "51117896",
-   "points": 77,
-   "title": "Claude is refusing to do a ton of math now"
+   "key": "51129158",
+   "points": 141,
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint"
   },
   {
    "kind": "new",
-   "key": "51122825",
-   "points": 63,
-   "title": "Claude 5.6 now bans genealogical research"
+   "key": "51126021",
+   "points": 59,
+   "title": "The Most Important Question of the Post-AI Era"
   },
   {
    "kind": "new",
-   "key": "51120164",
-   "points": 53,
-   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority"
+   "key": "51125536",
+   "points": 42,
+   "title": "Meta AI chief: Humans are 'retards' and tech will replace them"
   },
   {
    "kind": "new",
-   "key": "51119693",
-   "points": 53,
-   "title": "Anthropic is building a program to get right wing medias on board"
+   "key": "51122781",
+   "points": 42,
+   "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated"
   },
   {
    "kind": "new",
-   "key": "51114987",
-   "points": 39,
-   "title": "Anthropic refused $100k refund to AI researcher"
+   "key": "51123829",
+   "points": 41,
+   "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]"
   },
   {
    "kind": "new",
-   "key": "51114779",
-   "points": 34,
-   "title": "Anthropic removes hidden Claude Desktop system scanner after backlash"
+   "key": "51125001",
+   "points": 23,
+   "title": "AI is taking away my vacation"
   },
   {
    "kind": "new",
-   "key": "51120401",
-   "points": 30,
-   "title": "Elon Musk Copied Anthropic's A.I. and Got Caught"
-  },
-  {
-   "kind": "new",
-   "key": "51121343",
-   "points": 21,
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid'"
-  },
-  {
-   "kind": "new",
-   "key": "51116077",
+   "key": "51126376",
    "points": 20,
-   "title": "Google says cutting-edge AI code stolen in Christmas hack"
+   "title": "Developers are leaving the Anthropic ecosystem in droves"
   },
   {
    "kind": "new",
-   "key": "51118745",
-   "points": 19,
-   "title": "OpenAI User got banned for \"CSAM\" material from Medical Flashcards"
+   "key": "51123267",
+   "points": 20,
+   "title": "AI is going to kill us all"
   },
   {
    "kind": "new",
-   "key": "51120816",
+   "key": "51123786",
    "points": 18,
-   "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT"
+   "title": "Show HN: I indexed 200k UI components so Claude stops building its own"
   },
   {
    "kind": "new",
-   "key": "51113538",
+   "key": "51121809",
    "points": 18,
-   "title": "Anthropic Asked Rabbi Who Justifies Killing Babies to Help Shape Claude's Morals"
+   "title": "The Big Sleep Theory: When to Sleep in the Era of AI?"
+  },
+  {
+   "kind": "new",
+   "key": "51121498",
+   "points": 18,
+   "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts"
+  },
+  {
+   "kind": "new",
+   "key": "51128617",
+   "points": 17,
+   "title": "Claude sending plain-text chat titles to Sift Science"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.5,
- "at_utc": "2026-12-30T19:41:45Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52825825735"
+ "at_utc": "2026-12-31T06:44:16Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52917970788"
 }
