@@ -10,22 +10,22 @@
  "changes": [
   {
    "kind": "moved",
-   "key": "inspect-ai",
-   "from": "0.3.298",
-   "to": "0.3.299"
+   "key": "agno",
+   "from": "3.3.6",
+   "to": "3.3.7"
   },
   {
    "kind": "moved",
-   "key": "litellm",
-   "from": "1.115.1",
-   "to": "1.116.0"
+   "key": "strands-agents",
+   "from": "1.71.0",
+   "to": "1.72.0"
   }
  ],
  "extra": {
   "watched": 27
  },
  "regressed": false,
- "secs": 2.0,
- "at_utc": "2026-12-30T18:42:05Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
+ "secs": 0.7,
+ "at_utc": "2026-12-31T18:59:17Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
 }

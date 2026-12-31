@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 158,
+ "n": 154,
  "prev_n": 158,
  "error": null,
  "first_run": false,
- "n_changes": 42,
+ "n_changes": 46,
  "changes": [
   {
    "kind": "new",
-   "key": "romand001/nano-voice-agent-models",
-   "created": "2026-12-30T16:57:02.000Z"
+   "key": "OS-Software/Agent-Venus-35BA3B-VAL-APEX-V3-Uncensored-Heretic-GGUF",
+   "created": "2026-12-31T18:33:33.000Z"
   },
   {
    "kind": "new",
-   "key": "S4MPL3BI4S/Qwen3.5-4B-Blood-Coding-Agent-GGUF",
-   "created": "2026-12-30T16:04:30.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_4b-episode_r4-6d1c42bc868c",
+   "created": "2026-12-31T18:08:44.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gpGreedy_temp0_add_prompt_boot64_floor008_win5_sni-626069a1ee1d",
-   "created": "2026-12-30T15:04:11.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_8b-episode_w_dense_step-de49d2fc15f1",
+   "created": "2026-12-31T18:08:36.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gpGreedy_temp0_add_prompt_boot64_floor008_snis_ins-427b3a2f5418",
-   "created": "2026-12-30T14:40:19.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gaussianTS_global_forced_temp025_prompt_em-e6087557b419",
+   "created": "2026-12-31T18:08:27.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianTS_per_arm_refresh5_empirical_floor005_sni-4a6c21c8452b",
-   "created": "2026-12-30T14:20:59.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_8b-dense_step-f7ecb0e6f673",
+   "created": "2026-12-31T18:08:21.000Z"
   },
   {
    "kind": "new",
-   "key": "wh-wh-wh/LFM2.5-24B-A2B-gguf-train-agent-lora",
-   "created": "2026-12-30T13:36:14.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gaussianUCB_global_forced_k1_empirical_flo-0c28aaac75ec",
+   "created": "2026-12-31T18:08:17.000Z"
   },
   {
    "kind": "new",
-   "key": "wh-wh-wh/Qwen3.6-35B-A3B-gguf-train-agent-lora",
-   "created": "2026-12-30T13:35:49.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gaussianTS_global_forced_temp025_empirical-ac5164a7c1a7",
+   "created": "2026-12-31T18:08:14.000Z"
   },
   {
    "kind": "new",
-   "key": "wh-wh-wh/Qwen3.8-27B-gguf-train-agent-lora",
-   "created": "2026-12-30T13:35:05.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_8b-episode-6632f05dbe55",
+   "created": "2026-12-31T18:08:14.000Z"
   },
   {
    "kind": "new",
-   "key": "ortexvortex/Agent-Venus-35BA3B-Halogen-HT4",
-   "created": "2026-12-30T13:26:16.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-macro_grpo_1_7b_reasoning_r4-50516c8e6bbd",
+   "created": "2026-12-31T18:07:34.000Z"
   },
   {
    "kind": "new",
-   "key": "Oomniels/agent-arcade",
-   "created": "2026-12-30T11:43:21.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gpUCB_add_k050_prompt_empirical_floor002_s-07e181202438",
+   "created": "2026-12-31T17:52:15.000Z"
   },
   {
    "kind": "new",
-   "key": "gorearchit050/Agent-Venus-35BA3B-NVFP4-Basalt",
-   "created": "2026-12-30T09:24:28.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gpUCB_add_k025_prompt_boot64_floor008_snis-ee879c9771c6",
+   "created": "2026-12-31T17:50:30.000Z"
   },
   {
    "kind": "new",
-   "key": "Xylolabs/Agent-Venus-35BA3B-MLX-6bit",
-   "created": "2026-12-30T09:15:42.000Z"
+   "key": "Nicolas-Montanaro/qwen3-0.6b-agentic-threat-triage",
+   "created": "2026-12-31T17:38:05.000Z"
   },
   {
    "kind": "new",
-   "key": "br1-pist/Muse-Glimmer-1.5-30B-AgentCoder",
-   "created": "2026-12-30T08:12:00.000Z"
+   "key": "victor/agent-test-d02b8896c0",
+   "created": "2026-12-31T17:27:02.000Z"
   },
   {
    "kind": "new",
-   "key": "inlmouse/AgentVLN-Qwen3VL-2B-StopAug",
-   "created": "2026-12-30T07:48:09.000Z"
+   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianUCB_global_forced_k025_empirical_floor005_-e87a0d5038d7",
+   "created": "2026-12-31T16:55:46.000Z"
   },
   {
    "kind": "new",
-   "key": "moonSea/qwen3-4b-rar-agentic-origin-science-lr5e-6",
-   "created": "2026-12-30T05:06:55.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-fixed_episode_dense50_then_episode_v2_100s-c1d05507d63a",
+   "created": "2026-12-31T16:26:07.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.4,
- "at_utc": "2026-12-30T18:42:03Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
+ "secs": 0.2,
+ "at_utc": "2026-12-31T18:59:16Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
 }

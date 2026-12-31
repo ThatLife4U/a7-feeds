@@ -6,13 +6,96 @@
  "prev_n": 65,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 21,
+ "changes": [
+  {
+   "kind": "moved",
+   "key": "swebench:Multilingual|Gemini 3 Flash",
+   "from": 72.7,
+   "to": 72.67
+  },
+  {
+   "kind": "moved",
+   "key": "swebench:Multilingual|Claude 4.5 Opus",
+   "from": 70.7,
+   "to": 70.67
+  },
+  {
+   "kind": "moved",
+   "key": "swebench:Multilingual|GLM 5",
+   "from": 69.7,
+   "to": 69.67
+  },
+  {
+   "kind": "moved",
+   "key": "swebench:Multilingual|Gemini 3 Pro",
+   "from": 68.7,
+   "to": 68.67
+  },
+  {
+   "kind": "moved",
+   "key": "swebench:Multilingual|MiniMax M2.5",
+   "from": 68.3,
+   "to": 67.67
+  },
+  {
+   "kind": "moved",
+   "key": "swebench:Multilingual|Kimi K2.5",
+   "from": 67.3,
+   "to": 67.33
+  },
+  {
+   "kind": "new",
+   "key": "swebench:Multilingual|Gemini 3.5 Flash",
+   "score": 67.0
+  },
+  {
+   "kind": "moved",
+   "key": "swebench:Multilingual|GPT 5.2 (high)",
+   "from": 66.7,
+   "to": 66.67
+  },
+  {
+   "kind": "new",
+   "key": "swebench:Test|AutoCodeRover (v20240620) + GPT 4o (2024-05-13)",
+   "score": 18.83
+  },
+  {
+   "kind": "new",
+   "key": "swebench:Verified|Lingxi v2.0 x Minimax-m2.5",
+   "score": 81.2
+  },
+  {
+   "kind": "new",
+   "key": "swebench:Verified|InfCode",
+   "score": 79.4
+  },
+  {
+   "kind": "new",
+   "key": "swebench:Verified|OpenHands + Claude Opus 4.5",
+   "score": 77.6
+  },
+  {
+   "kind": "new",
+   "key": "swebench:Lite|大兮智脑 (Daxy Brain)",
+   "score": 88.67
+  },
+  {
+   "kind": "new",
+   "key": "swebench:Lite|harness9",
+   "score": 88.67
+  },
+  {
+   "kind": "new",
+   "key": "swebench:Lite|AiWork.Code",
+   "score": 74.33
+  }
+ ],
  "extra": {
   "top": {
    "SWE-bench Multilingual": [
     "Gemini 3 Flash",
-    72.7,
+    72.67,
     "2026-02-13"
    ],
    "SWE-bench Test": [
@@ -21,14 +104,14 @@
     "2025-12-19"
    ],
    "SWE-bench Verified": [
-    "Sonar Foundation Agent + Claude 4.5 Opus",
-    79.2,
-    "2025-12-05"
+    "Lingxi v2.0 x Minimax-m2.5",
+    81.2,
+    "2026-03-27"
    ],
    "SWE-bench Lite": [
-    "ExpeRepair-v1.0 + Claude 4 Sonnet",
-    60.33,
-    "2025-06-25"
+    "大兮智脑 (Daxy Brain)",
+    88.67,
+    "2026-09-02"
    ],
    "SWE-bench Multimodal": [
     "GUIRepair + o3 (2025-04-16)",
@@ -45,7 +128,7 @@
   "note": "scores are as published by each leaderboard; LiveCodeBench mean is computed here from the public per-question file, not an official score"
  },
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2026-12-30T18:43:10Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
+ "secs": 0.2,
+ "at_utc": "2026-12-31T19:00:18Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
 }

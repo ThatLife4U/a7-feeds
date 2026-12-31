@@ -10,100 +10,100 @@
  "changes": [
   {
    "kind": "release",
-   "key": "UKGovernmentBEIS/inspect_ai",
-   "from": "0.3.298",
-   "to": "0.3.299"
-  },
-  {
-   "kind": "release",
    "key": "ggml-org/llama.cpp",
-   "from": "b13805",
-   "to": "b13838"
+   "from": "b13838",
+   "to": "v1.3.0"
   },
   {
    "kind": "release",
-   "key": "BerriAI/litellm",
-   "from": "v1.115.1",
-   "to": "v1.117.0-rc.1"
+   "key": "google-gemini/gemini-cli",
+   "from": "v0.76.0-nightly.20261218.gd2cc59adf",
+   "to": "v0.76.0-nightly.20261230.g4b0312ccb"
+  },
+  {
+   "kind": "release",
+   "key": "agno-agi/agno",
+   "from": "v3.3.6",
+   "to": "v3.3.7"
+  },
+  {
+   "kind": "release",
+   "key": "sst/opencode",
+   "from": "v2.7.0",
+   "to": "cli-rs-v0.1.0-preview.11"
+  },
+  {
+   "kind": "release",
+   "key": "strands-agents/sdk-python",
+   "from": "typescript/v1.30.0",
+   "to": "python/v1.72.0"
   },
   {
    "kind": "release",
    "key": "Significant-Gravitas/AutoGPT",
-   "from": "autogpt-platform-beta-v0.12.27",
-   "to": "autogpt-platform-beta-v0.12.29"
+   "from": "autogpt-platform-beta-v0.12.29",
+   "to": "autogpt-platform-beta-v0.12.31"
   },
   {
    "kind": "stars",
    "key": "sst/opencode",
-   "delta": 384,
-   "stars": 237943
+   "delta": 355,
+   "stars": 238298
   },
   {
    "kind": "stars",
    "key": "openai/codex",
-   "delta": 147,
-   "stars": 140725
-  },
-  {
-   "kind": "stars",
-   "key": "ggml-org/llama.cpp",
-   "delta": 141,
-   "stars": 141320
-  },
-  {
-   "kind": "stars",
-   "key": "ollama/ollama",
-   "delta": 105,
-   "stars": 191954
+   "delta": 124,
+   "stars": 140849
   },
   {
    "kind": "stars",
    "key": "anthropics/claude-code",
-   "delta": 90,
-   "stars": 160995
+   "delta": 115,
+   "stars": 161110
   },
   {
    "kind": "stars",
-   "key": "vllm-project/vllm",
-   "delta": 74,
-   "stars": 99908
+   "key": "stanfordnlp/dspy",
+   "delta": 114,
+   "stars": 39888
+  },
+  {
+   "kind": "stars",
+   "key": "ggml-org/llama.cpp",
+   "delta": 111,
+   "stars": 141431
+  },
+  {
+   "kind": "stars",
+   "key": "ollama/ollama",
+   "delta": 90,
+   "stars": 192044
   },
   {
    "kind": "stars",
    "key": "All-Hands-AI/OpenHands",
-   "delta": 63,
-   "stars": 96722
+   "delta": 59,
+   "stars": 96781
   },
   {
    "kind": "stars",
    "key": "browser-use/browser-use",
-   "delta": 60,
-   "stars": 124707
+   "delta": 59,
+   "stars": 124766
   },
   {
    "kind": "stars",
-   "key": "google-gemini/gemini-cli",
-   "delta": 56,
-   "stars": 110442
-  },
-  {
-   "kind": "stars",
-   "key": "BerriAI/litellm",
-   "delta": 56,
-   "stars": 66421
-  },
-  {
-   "kind": "stars",
-   "key": "NVIDIA/garak",
+   "key": "vllm-project/vllm",
    "delta": 55,
-   "stars": 13786
+   "stars": 99963
   }
  ],
  "extra": {
   "errors": []
  },
  "regressed": false,
- "secs": 32.6,
- "at_utc": "2026-12-30T18:42:02Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
+ "secs": 31.5,
+ "at_utc": "2026-12-31T18:59:16Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
 }

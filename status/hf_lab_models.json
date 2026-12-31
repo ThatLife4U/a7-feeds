@@ -6,21 +6,8 @@
  "prev_n": 122,
  "error": null,
  "first_run": false,
- "n_changes": 2,
- "changes": [
-  {
-   "kind": "new",
-   "key": "microsoft/MoGe-4D",
-   "created": "2026-12-27T14:21:15.000Z",
-   "lab": "microsoft"
-  },
-  {
-   "kind": "new",
-   "key": "tencent/Joi-C1-Avatar",
-   "created": "2026-12-22T14:03:38.000Z",
-   "lab": "tencent"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "latest": [
    [
@@ -51,7 +38,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 1.6,
- "at_utc": "2026-12-30T18:42:08Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
+ "secs": 0.6,
+ "at_utc": "2026-12-31T18:59:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
 }

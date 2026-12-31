@@ -2,12 +2,101 @@
  "source": "lmarena_extra",
  "cadence": "daily",
  "status": "ok",
- "n": 613,
+ "n": 615,
  "prev_n": 613,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 149,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "image_edit|Qwen-Image-3.5",
+   "rank": 4
+  },
+  {
+   "kind": "new",
+   "key": "text_to_image|Qwen-Image-3.5",
+   "rank": 8
+  },
+  {
+   "kind": "moved",
+   "key": "text_to_image|GPT-Image-2.6 Flare (Medium)",
+   "from": 6,
+   "to": 5
+  },
+  {
+   "kind": "moved",
+   "key": "image_edit|MAI-Image-2.7",
+   "from": 4,
+   "to": 5
+  },
+  {
+   "kind": "moved",
+   "key": "text_to_image|MAI-Image-2.7",
+   "from": 5,
+   "to": 6
+  },
+  {
+   "kind": "moved",
+   "key": "image_edit|Gemini Nano Banana 3",
+   "from": 5,
+   "to": 6
+  },
+  {
+   "kind": "moved",
+   "key": "image_edit|GPT-Image-2 (Medium)",
+   "from": 6,
+   "to": 7
+  },
+  {
+   "kind": "moved",
+   "key": "text_to_image|Gemini Nano Banana 3",
+   "from": 8,
+   "to": 9
+  },
+  {
+   "kind": "moved",
+   "key": "image_edit|Muse Image 2",
+   "from": 7,
+   "to": 9
+  },
+  {
+   "kind": "moved",
+   "key": "text_to_image|MAI-Image-2.6",
+   "from": 9,
+   "to": 10
+  },
+  {
+   "kind": "moved",
+   "key": "image_edit|Grok Imagine Image 2.0",
+   "from": 9,
+   "to": 10
+  },
+  {
+   "kind": "moved",
+   "key": "text_to_image|Grok Imagine Image 2.0",
+   "from": 10,
+   "to": 11
+  },
+  {
+   "kind": "moved",
+   "key": "image_edit|MAI-Image-2.6",
+   "from": 10,
+   "to": 11
+  },
+  {
+   "kind": "moved",
+   "key": "text_to_image|Gemini Nano Banana 2.1",
+   "from": 11,
+   "to": 12
+  },
+  {
+   "kind": "moved",
+   "key": "image_edit|Seedream 5.5",
+   "from": 11,
+   "to": 12
+  }
+ ],
  "extra": {
   "top3": {
    "agent_capability": [
@@ -54,7 +143,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 2.2,
- "at_utc": "2026-12-30T18:42:10Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52815395636"
+ "secs": 0.9,
+ "at_utc": "2026-12-31T18:59:20Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
 }
