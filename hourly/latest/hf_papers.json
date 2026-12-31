@@ -1,11 +1,27 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-30 11:20:18 PT",
-  "fetched_at_utc": "2026-12-30T19:20:18Z",
+  "fetched_at_pt": "2026-12-30 16:57:53 PT",
+  "fetched_at_utc": "2026-12-31T00:57:53Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
+    {
+      "id": "2612.43775",
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+      "published_at": "2026-12-26T19:00:00.000Z",
+      "upvotes": 18,
+      "submitted_by": "binxia",
+      "url": "https://huggingface.co/papers/2612.43775"
+    },
+    {
+      "id": "2612.45362",
+      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+      "published_at": "2026-12-27T19:00:00.000Z",
+      "upvotes": 4,
+      "submitted_by": "PranathReddy",
+      "url": "https://huggingface.co/papers/2612.45362"
+    },
     {
       "id": "2612.45578",
       "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
@@ -26,7 +42,7 @@
       "id": "2612.46239",
       "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "lmzae",
       "url": "https://huggingface.co/papers/2612.46239"
     },
@@ -34,7 +50,7 @@
       "id": "2612.41409",
       "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 10,
+      "upvotes": 12,
       "submitted_by": "mahfaerac",
       "url": "https://huggingface.co/papers/2612.41409"
     },
@@ -50,7 +66,7 @@
       "id": "2612.46632",
       "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "LeeYG",
       "url": "https://huggingface.co/papers/2612.46632"
     },
@@ -74,7 +90,7 @@
       "id": "2612.46990",
       "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "pminervini",
       "url": "https://huggingface.co/papers/2612.46990"
     },
@@ -98,7 +114,7 @@
       "id": "2612.43893",
       "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 32,
+      "upvotes": 33,
       "submitted_by": "gwkrsrch",
       "url": "https://huggingface.co/papers/2612.43893"
     },
@@ -146,7 +162,7 @@
       "id": "2612.45943",
       "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 15,
       "submitted_by": "KID-22",
       "url": "https://huggingface.co/papers/2612.45943"
     },
@@ -154,7 +170,7 @@
       "id": "2612.46308",
       "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 5,
       "submitted_by": "peiranW",
       "url": "https://huggingface.co/papers/2612.46308"
     },
@@ -162,7 +178,7 @@
       "id": "2612.44936",
       "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
       "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "mahirlabibdihan",
       "url": "https://huggingface.co/papers/2612.44936"
     },
@@ -170,7 +186,7 @@
       "id": "2612.44245",
       "title": "When Agents Can Rewrite Model Weights",
       "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 83,
+      "upvotes": 87,
       "submitted_by": "tianchez",
       "url": "https://huggingface.co/papers/2612.44245"
     },
@@ -186,7 +202,7 @@
       "id": "2612.46746",
       "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 15,
+      "upvotes": 16,
       "submitted_by": "ACEEE1222",
       "url": "https://huggingface.co/papers/2612.46746"
     },
@@ -194,7 +210,7 @@
       "id": "2612.32781",
       "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 11,
+      "upvotes": 12,
       "submitted_by": "1e12Leon",
       "url": "https://huggingface.co/papers/2612.32781"
     },
@@ -218,7 +234,7 @@
       "id": "2612.45443",
       "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
       "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 33,
+      "upvotes": 34,
       "submitted_by": "little-aztl",
       "url": "https://huggingface.co/papers/2612.45443"
     },
@@ -250,7 +266,7 @@
       "id": "2612.45409",
       "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
       "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 87,
+      "upvotes": 89,
       "submitted_by": "Luka-Wang",
       "url": "https://huggingface.co/papers/2612.45409"
     },
@@ -258,7 +274,7 @@
       "id": "2612.45348",
       "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
       "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 24,
+      "upvotes": 25,
       "submitted_by": "Yqy6",
       "url": "https://huggingface.co/papers/2612.45348"
     },
@@ -290,7 +306,7 @@
       "id": "2612.45408",
       "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
       "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 100,
+      "upvotes": 168,
       "submitted_by": "Alex11556666",
       "url": "https://huggingface.co/papers/2612.45408"
     },
@@ -389,22 +405,6 @@
       "upvotes": 18,
       "submitted_by": "RyanWW",
       "url": "https://huggingface.co/papers/2612.31986"
-    },
-    {
-      "id": "2612.45296",
-      "title": "OMNIVIA Technical Report",
-      "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 8,
-      "submitted_by": "ilya16",
-      "url": "https://huggingface.co/papers/2612.45296"
-    },
-    {
-      "id": "2612.45136",
-      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-      "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 20,
-      "submitted_by": "txiong23",
-      "url": "https://huggingface.co/papers/2612.45136"
     }
   ],
   "error": null,

@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2026-12-30 11:20:19 PT",
-  "fetched_at_utc": "2026-12-30T19:20:19Z",
+  "fetched_at_pt": "2026-12-30 16:57:54 PT",
+  "fetched_at_utc": "2026-12-31T00:57:54Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -158,11 +158,11 @@
         "id": "2612.46239",
         "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
         "url": "https://huggingface.co/papers/2612.46239",
-        "score": 2.117,
+        "score": 2.167,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "upvotes": 9
+        "upvotes": 10
       },
       {
         "id": "2609.35806",
@@ -212,7 +212,7 @@
         "url": "https://huggingface.co/papers/2612.32781",
         "score": 0.0,
         "terms": [],
-        "upvotes": 11
+        "upvotes": 12
       }
     ],
     "github_trending": [
@@ -230,11 +230,11 @@
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 3.12,
+        "score": 3.123,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 5430
+        "stars": 5534
       },
       {
         "id": "yetone/alma",
@@ -244,17 +244,17 @@
         "terms": [
           "harness:harness"
         ],
-        "stars": 8259
+        "stars": 8266
       },
       {
         "id": "AliSharjeell/BUADive",
         "title": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
         "url": "https://github.com/AliSharjeell/BUADive",
-        "score": 1.764,
+        "score": 1.768,
         "terms": [
           "tool_use:computer use"
         ],
-        "stars": 1262
+        "stars": 1304
       },
       {
         "id": "AgentlyLabs/OpenFactory",
@@ -262,7 +262,7 @@
         "url": "https://github.com/AgentlyLabs/OpenFactory",
         "score": 0.0,
         "terms": [],
-        "stars": 1319
+        "stars": 1347
       },
       {
         "id": "DeadInternetStudios/wet-pixels",
@@ -270,7 +270,7 @@
         "url": "https://github.com/DeadInternetStudios/wet-pixels",
         "score": 0.0,
         "terms": [],
-        "stars": 1205
+        "stars": 1937
       },
       {
         "id": "EddizEge/nobody",
@@ -278,15 +278,7 @@
         "url": "https://github.com/EddizEge/nobody",
         "score": 0.0,
         "terms": [],
-        "stars": 1113
-      },
-      {
-        "id": "LiteLoaderCC/LiteloaderCC",
-        "title": "\u8f7b\u91cf\u7b80\u6d01\u7684Claude Code\u684c\u9762\u7aef\u63d2\u4ef6\u6846\u67b6\uff0c\u5185\u7f6e\u53cd\u68c0\u6d4b\u63d2\u4ef6\u3002Fuck Claude! (\u256c\u2594\u76bf\u2594)\u256f",
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-        "score": 0.0,
-        "terms": [],
-        "stars": 3331
+        "stars": 1145
       },
       {
         "id": "NarYuki/Droidmony",
@@ -294,7 +286,15 @@
         "url": "https://github.com/NarYuki/Droidmony",
         "score": 0.0,
         "terms": [],
-        "stars": 2595
+        "stars": 2691
+      },
+      {
+        "id": "Ping-2o/lara-f2",
+        "title": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+        "url": "https://github.com/Ping-2o/lara-f2",
+        "score": 0.0,
+        "terms": [],
+        "stars": 881
       },
       {
         "id": "Revealer-team/Terminus",
@@ -302,13 +302,79 @@
         "url": "https://github.com/Revealer-team/Terminus",
         "score": 0.0,
         "terms": [],
-        "stars": 1172
+        "stars": 1178
       }
     ]
   },
   "security": {
-    "new_count": 0,
-    "items": [],
+    "new_count": 5,
+    "items": [
+      {
+        "source": "ghsa",
+        "kind": "watch",
+        "id": "GHSA-cpqq-22v3-2wfm",
+        "cve": "CVE-2026-15978",
+        "severity": "critical",
+        "packages": [
+          "sglang"
+        ],
+        "summary": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+        "published_at": "2026-12-30T21:44:40Z",
+        "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm"
+      },
+      {
+        "source": "ghsa",
+        "kind": "watch",
+        "id": "GHSA-x6x2-r266-cx9p",
+        "cve": null,
+        "severity": "high",
+        "packages": [
+          "sglang"
+        ],
+        "summary": "Duplicate Advisory: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+        "published_at": "2026-07-30T21:31:49Z",
+        "url": "https://github.com/advisories/GHSA-x6x2-r266-cx9p"
+      },
+      {
+        "source": "ghsa",
+        "kind": "watch",
+        "id": "GHSA-r8xv-p3w3-58q4",
+        "cve": "CVE-2026-15977",
+        "severity": "high",
+        "packages": [
+          "sglang"
+        ],
+        "summary": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+        "published_at": "2026-12-30T21:36:24Z",
+        "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4"
+      },
+      {
+        "source": "ghsa",
+        "kind": "watch",
+        "id": "GHSA-vwmc-327h-6x3j",
+        "cve": null,
+        "severity": "high",
+        "packages": [
+          "sglang"
+        ],
+        "summary": "Duplicate Advisory: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+        "published_at": "2026-07-30T21:31:49Z",
+        "url": "https://github.com/advisories/GHSA-vwmc-327h-6x3j"
+      },
+      {
+        "source": "ghsa",
+        "kind": "watch",
+        "id": "GHSA-8qg5-x5vm-75jx",
+        "cve": "CVE-2026-18236",
+        "severity": "critical",
+        "packages": [
+          "google-adk"
+        ],
+        "summary": "Google Agent Development Kit (ADK) has vulnerability that allows for continuation forgery in tool confirmations",
+        "published_at": "2026-07-29T18:31:40Z",
+        "url": "https://github.com/advisories/GHSA-8qg5-x5vm-75jx"
+      }
+    ],
     "cold_start": false,
     "all_checks_ok": true,
     "checks": {

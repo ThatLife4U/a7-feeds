@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-30T19:52:42Z
+# a7-feeds digest 2026-12-31T00:57:57Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-30T18:42:08Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-30T18:42:02Z |
 | hn | 6h | ok | 32 | 36 | 16 | 2026-12-30T19:41:45Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-30T19:20:26Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-30T19:20:26Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 24 | 2026-12-30T19:20:26Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-30T19:20:26Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-31T00:57:57Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-31T00:57:57Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 2 | 2026-12-31T00:57:57Z |
+| hourly_security_watch | hourly | ok | 5 | 0 | 5 | 2026-12-31T00:57:57Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-30T19:41:47Z |
 | lmarena | daily | ok | 427 | 427 | 91 | 2026-12-30T18:41:29Z |
 | lmarena_extra | daily | ok | 613 | 613 | 0 | 2026-12-30T18:42:10Z |
@@ -78,14 +78,18 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51117896", "points": 77, "title": "Claude is refusing to do a ton of math now"}
 - {"kind": "new", "key": "51122825", "points": 63, "title": "Claude 5.6 now bans genealogical research"}
 ### hourly_github_trending
-- {"kind": "new", "key": "DeadInternetStudios/wet-pixels", "title": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i"}
-- {"kind": "new", "key": "Spynovastaple/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
+- {"kind": "new", "key": "WindySha/WinDroid", "title": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."}
+- {"kind": "new", "key": "kklemon/gpucc", "title": "An experimental fully GPU-based C compiler"}
+- {"kind": "new", "key": "Ping-2o/lara-f2", "title": "lara customization toolbox ported to the ANE kernel R/W exploit."}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.45578", "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps"}
-- {"kind": "new", "key": "2606.31093", "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models"}
-- {"kind": "new", "key": "2612.46239", "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving"}
-- {"kind": "new", "key": "2612.41409", "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos"}
-- {"kind": "new", "key": "2612.42257", "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video"}
+- {"kind": "new", "key": "2612.43775", "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design"}
+- {"kind": "new", "key": "2612.45362", "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging"}
+### hourly_security_watch
+- {"kind": "advisory", "key": "GHSA-cpqq-22v3-2wfm", "title": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)"}
+- {"kind": "advisory", "key": "GHSA-x6x2-r266-cx9p", "title": "Duplicate Advisory: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)"}
+- {"kind": "advisory", "key": "GHSA-r8xv-p3w3-58q4", "title": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)"}
+- {"kind": "advisory", "key": "GHSA-vwmc-327h-6x3j", "title": "Duplicate Advisory: `/server_info` discloses the configured API keys (CVE-2026-15977)"}
+- {"kind": "advisory", "key": "GHSA-8qg5-x5vm-75jx", "title": "Google Agent Development Kit (ADK) has vulnerability that allows for continuation forgery in tool confirmations"}
 ### lmarena
 - {"kind": "new", "key": "webdev|Claude Opus 5.6 (Max)", "rank": 2}
 - {"kind": "moved", "key": "webdev|Claude Opus 5.6 (High)", "from": 2, "to": 3}

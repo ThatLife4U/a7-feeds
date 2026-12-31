@@ -6,65 +6,25 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 24,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.45578",
-   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps"
+   "key": "2612.43775",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design"
   },
   {
    "kind": "new",
-   "key": "2606.31093",
-   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.46239",
-   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41409",
-   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos"
-  },
-  {
-   "kind": "new",
-   "key": "2612.42257",
-   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video"
-  },
-  {
-   "kind": "new",
-   "key": "2612.46632",
-   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer"
-  },
-  {
-   "kind": "new",
-   "key": "2612.39754",
-   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict"
-  },
-  {
-   "kind": "new",
-   "key": "2612.43639",
-   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps"
-  },
-  {
-   "kind": "new",
-   "key": "2612.46990",
-   "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?"
-  },
-  {
-   "kind": "new",
-   "key": "2612.46915",
-   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input"
+   "key": "2612.45362",
+   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging"
   }
  ],
  "extra": {
-  "n_new": 24,
-  "rolling_72h": 142
+  "n_new": 2,
+  "rolling_72h": 133
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-30T19:20:26Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52822150600"
+ "at_utc": "2026-12-31T00:57:57Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52874710616"
 }
