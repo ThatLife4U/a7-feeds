@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-31T19:00:18Z
+# a7-feeds digest 2026-12-31T19:57:39Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 54 | 2026-12-31T18:59:16Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-31T18:59:19Z |
 | hf_trending | daily | ok | 90 | 90 | 6 | 2026-12-31T18:59:16Z |
-| hn | 6h | ok | 28 | 32 | 15 | 2026-12-31T06:44:16Z |
+| hn | 6h | ok | 28 | 28 | 17 | 2026-12-31T19:57:38Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-31T16:13:54Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2026-12-31T16:13:54Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 18 | 2026-12-31T16:13:54Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-31T16:13:54Z |
-| lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-31T06:44:17Z |
+| lab_blogs | 6h | ok | 75 | 75 | 1 | 2026-12-31T19:57:39Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2026-12-31T18:58:44Z |
 | lmarena_extra | daily | ok | 615 | 613 | 149 | 2026-12-31T18:59:20Z |
-| lobsters | 6h | ok | 50 | 50 | 0 | 2026-12-31T06:44:17Z |
+| lobsters | 6h | ok | 51 | 50 | 3 | 2026-12-31T19:57:38Z |
 | npm | daily | ok | 14 | 14 | 2 | 2026-12-31T18:59:18Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
 | openrouter | daily | ok | 489 | 491 | 11 | 2026-12-31T18:58:43Z |
@@ -65,23 +65,29 @@ Sources ok: 27/27
 - {"kind": "new", "key": "spaces|DontPlanToEnd/UGI-Leaderboard", "pos": 85}
 - {"kind": "new", "key": "spaces|Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3", "pos": 87}
 ### hn
-- {"kind": "new", "key": "51127182", "points": 409, "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit"}
-- {"kind": "new", "key": "51128612", "points": 208, "title": "Request Your Claude Data"}
-- {"kind": "new", "key": "51123733", "points": 186, "title": "Nobody asked for this AI future"}
-- {"kind": "new", "key": "51129158", "points": 141, "title": "Anthropic Claude Desktop Privacy Class Action Complaint"}
-- {"kind": "new", "key": "51126021", "points": 59, "title": "The Most Important Question of the Post-AI Era"}
+- {"kind": "new", "key": "51130170", "points": 1324, "title": "Claude Sift Beacon Evidence"}
+- {"kind": "new", "key": "51130327", "points": 460, "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"}
+- {"kind": "new", "key": "51134890", "points": 238, "title": "Claude Sift Beacon Evidence"}
+- {"kind": "new", "key": "51133791", "points": 213, "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"}
+- {"kind": "new", "key": "51137223", "points": 209, "title": "Every new Democrat in the House has campaign money from people at Anthropic"}
 ### hourly_hf_papers
 - {"kind": "new", "key": "2612.44631", "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP"}
 - {"kind": "new", "key": "2612.46643", "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds"}
 - {"kind": "new", "key": "2612.41457", "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions"}
 - {"kind": "new", "key": "2612.49053", "title": "Image Generation Is Not Pixel Reconstruction"}
 - {"kind": "new", "key": "2612.35352", "title": "RoboVIF: Do Robots Follow What They Are Shown?"}
+### lab_blogs
+- {"kind": "new", "key": "https://huggingface.co/blog/agentic-resource-discovery", "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data", "lab": "huggingface"}
 ### lmarena_extra
 - {"kind": "new", "key": "image_edit|Qwen-Image-3.5", "rank": 4}
 - {"kind": "new", "key": "text_to_image|Qwen-Image-3.5", "rank": 8}
 - {"kind": "moved", "key": "text_to_image|GPT-Image-2.6 Flare (Medium)", "from": 6, "to": 5}
 - {"kind": "moved", "key": "image_edit|MAI-Image-2.7", "from": 4, "to": 5}
 - {"kind": "moved", "key": "text_to_image|MAI-Image-2.7", "from": 5, "to": 6}
+### lobsters
+- {"kind": "new", "key": "8w3ymm", "score": 0}
+- {"kind": "new", "key": "dfykch", "score": 3}
+- {"kind": "new", "key": "0fidy2", "score": 33}
 ### npm
 - {"kind": "moved", "key": "mcp-remote", "from": "0.21.1", "to": "0.21.2"}
 - {"kind": "moved", "key": "fastmcp", "from": "4.32.0", "to": "4.33.2"}
