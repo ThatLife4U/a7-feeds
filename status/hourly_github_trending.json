@@ -6,30 +6,20 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 1,
  "changes": [
   {
    "kind": "new",
-   "key": "WindySha/WinDroid",
-   "title": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."
-  },
-  {
-   "kind": "new",
-   "key": "kklemon/gpucc",
-   "title": "An experimental fully GPU-based C compiler"
-  },
-  {
-   "kind": "new",
-   "key": "Ping-2o/lara-f2",
-   "title": "lara customization toolbox ported to the ANE kernel R/W exploit."
+   "key": "colombo-77/Trapman",
+   "title": "Endless honeypot maze for AI attack agents"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 49
+  "n_new": 1,
+  "rolling_72h": 48
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-31T00:57:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52874710616"
+ "at_utc": "2026-12-31T07:49:49Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52926337693"
 }

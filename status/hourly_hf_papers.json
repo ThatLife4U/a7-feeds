@@ -6,25 +6,65 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 31,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.43775",
-   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design"
+   "key": "2612.48898",
+   "title": "PAMPA: Photos And Multilingual Polygon Annotations"
   },
   {
    "kind": "new",
-   "key": "2612.45362",
-   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging"
+   "key": "2612.46857",
+   "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images"
+  },
+  {
+   "kind": "new",
+   "key": "2612.48821",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.48799",
+   "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.47164",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"
+  },
+  {
+   "kind": "new",
+   "key": "2612.47616",
+   "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening"
+  },
+  {
+   "kind": "new",
+   "key": "2612.46912",
+   "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.48731",
+   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code"
+  },
+  {
+   "kind": "new",
+   "key": "2612.46283",
+   "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse"
+  },
+  {
+   "kind": "new",
+   "key": "2612.48994",
+   "title": "Omni Agents' Last Exam"
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 133
+  "n_new": 31,
+  "rolling_72h": 157
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-31T00:57:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52874710616"
+ "at_utc": "2026-12-31T07:49:49Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/52926337693"
 }

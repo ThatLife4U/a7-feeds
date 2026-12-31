@@ -3,127 +3,129 @@
   "top": {
     "arxiv": [
       {
-        "id": "2612.47121v1",
-        "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-        "url": "http://arxiv.org/abs/2612.47121v1",
-        "score": 2.833,
+        "id": "2612.49102v1",
+        "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+        "url": "http://arxiv.org/abs/2612.49102v1",
+        "score": 2.5,
         "terms": [
-          "mcp_security:guardrail",
           "multi_agent:multi-agent"
         ],
-        "published": "2026-12-29T18:27:29Z"
+        "published": "2026-12-30T18:47:00Z"
       },
       {
-        "id": "2612.47152v1",
-        "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
-        "url": "http://arxiv.org/abs/2612.47152v1",
+        "id": "2612.49047v1",
+        "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+        "url": "http://arxiv.org/abs/2612.49047v1",
         "score": 2.0,
         "terms": [
-          "harness:orchestration"
+          "self_improvement:self-evolv"
         ],
-        "published": "2026-12-29T18:45:40Z"
+        "published": "2026-12-30T18:29:12Z"
       },
       {
-        "id": "2612.47169v1",
-        "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-        "url": "http://arxiv.org/abs/2612.47169v1",
-        "score": 2.0,
-        "terms": [
-          "agent_evals:benchmark"
-        ],
-        "published": "2026-12-29T18:53:31Z"
-      },
-      {
-        "id": "2612.47031v1",
-        "title": "Task-Based double-precision linear algebra on Tenstorrent Blackhole",
-        "url": "http://arxiv.org/abs/2612.47031v1",
-        "score": 1.0,
-        "terms": [
-          "harness:runtime"
-        ],
-        "published": "2026-12-29T17:47:04Z"
-      },
-      {
-        "id": "2612.47046v1",
-        "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
-        "url": "http://arxiv.org/abs/2612.47046v1",
-        "score": 1.0,
-        "terms": [
-          "agent_evals:contamination"
-        ],
-        "published": "2026-12-29T17:53:27Z"
-      },
-      {
-        "id": "2612.47167v1",
-        "title": "Poisson Limits of Bernoulli Bandits",
-        "url": "http://arxiv.org/abs/2612.47167v1",
-        "score": 0.833,
-        "terms": [
-          "time_horizon:time horizon"
-        ],
-        "published": "2026-12-29T18:52:23Z"
-      },
-      {
-        "id": "2612.47027v1",
-        "title": "Orbit: State Tracking with Orthogonal and Triangular State-Space Models",
-        "url": "http://arxiv.org/abs/2612.47027v1",
+        "id": "2612.49010v1",
+        "title": "Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses",
+        "url": "http://arxiv.org/abs/2612.49010v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-29T17:44:34Z"
+        "published": "2026-12-30T18:04:15Z"
       },
       {
-        "id": "2612.47028v1",
-        "title": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
-        "url": "http://arxiv.org/abs/2612.47028v1",
+        "id": "2612.49012v1",
+        "title": "A panoramic model of quantum information in spacetime",
+        "url": "http://arxiv.org/abs/2612.49012v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-29T17:45:22Z"
+        "published": "2026-12-30T18:08:07Z"
       },
       {
-        "id": "2612.47032v1",
-        "title": "Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles",
-        "url": "http://arxiv.org/abs/2612.47032v1",
+        "id": "2612.49014v1",
+        "title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+        "url": "http://arxiv.org/abs/2612.49014v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-29T17:47:13Z"
+        "published": "2026-12-30T18:08:29Z"
       },
       {
-        "id": "2612.47034v1",
-        "title": "LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models",
-        "url": "http://arxiv.org/abs/2612.47034v1",
+        "id": "2612.49032v1",
+        "title": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
+        "url": "http://arxiv.org/abs/2612.49032v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-29T17:47:39Z"
+        "published": "2026-12-30T18:21:00Z"
+      },
+      {
+        "id": "2612.49036v1",
+        "title": "Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions",
+        "url": "http://arxiv.org/abs/2612.49036v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-30T18:23:17Z"
+      },
+      {
+        "id": "2612.49037v1",
+        "title": "Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning",
+        "url": "http://arxiv.org/abs/2612.49037v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-30T18:23:46Z"
+      },
+      {
+        "id": "2612.49038v1",
+        "title": "Depth Bounds for 1-Lipschitz Neural Networks",
+        "url": "http://arxiv.org/abs/2612.49038v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-30T18:24:09Z"
+      },
+      {
+        "id": "2612.49041v1",
+        "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+        "url": "http://arxiv.org/abs/2612.49041v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-30T18:24:22Z"
       }
     ],
     "hf_papers": [
       {
-        "id": "2612.43788",
-        "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-        "url": "https://huggingface.co/papers/2612.43788",
-        "score": 3.5,
+        "id": "2612.47800",
+        "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+        "url": "https://huggingface.co/papers/2612.47800",
+        "score": 3.867,
         "terms": [
-          "self_improvement:self-improv"
-        ],
-        "upvotes": 45
-      },
-      {
-        "id": "2612.37570",
-        "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
-        "url": "https://huggingface.co/papers/2612.37570",
-        "score": 2.517,
-        "terms": [
+          "agent_evals:benchmark",
           "time_horizon:long-horizon"
         ],
-        "upvotes": 17
+        "upvotes": 4
+      },
+      {
+        "id": "2612.45391",
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+        "url": "https://huggingface.co/papers/2612.45391",
+        "score": 3.5,
+        "terms": [
+          "self_improvement:self-evolv"
+        ],
+        "upvotes": 34
       },
       {
         "id": "2612.39754",
         "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
         "url": "https://huggingface.co/papers/2612.39754",
-        "score": 2.25,
+        "score": 2.3,
         "terms": [
           "agent_evals:benchmark"
+        ],
+        "upvotes": 6
+      },
+      {
+        "id": "2612.48151",
+        "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+        "url": "https://huggingface.co/papers/2612.48151",
+        "score": 2.25,
+        "terms": [
+          "self_improvement:self-improv"
         ],
         "upvotes": 5
       },
@@ -131,21 +133,51 @@
         "id": "2612.46239",
         "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
         "url": "https://huggingface.co/papers/2612.46239",
-        "score": 2.167,
+        "score": 2.217,
         "terms": [
           "multi_agent:multi-agent"
         ],
-        "upvotes": 10
+        "upvotes": 11
       },
       {
-        "id": "2609.35806",
-        "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
-        "url": "https://huggingface.co/papers/2609.35806",
-        "score": 1.483,
+        "id": "2612.41708",
+        "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+        "url": "https://huggingface.co/papers/2612.41708",
+        "score": 2.1,
         "terms": [
-          "memory:retrieval"
+          "agent_evals:benchmark"
         ],
-        "upvotes": 3
+        "upvotes": 2
+      },
+      {
+        "id": "2612.48799",
+        "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+        "url": "https://huggingface.co/papers/2612.48799",
+        "score": 2.017,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "upvotes": 7
+      },
+      {
+        "id": "2612.47118",
+        "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+        "url": "https://huggingface.co/papers/2612.47118",
+        "score": 1.867,
+        "terms": [
+          "multi_agent:multi-agent"
+        ],
+        "upvotes": 4
+      },
+      {
+        "id": "2612.46914",
+        "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+        "url": "https://huggingface.co/papers/2612.46914",
+        "score": 1.383,
+        "terms": [
+          "memory:agent memory"
+        ],
+        "upvotes": 1
       },
       {
         "id": "2606.31093",
@@ -154,38 +186,6 @@
         "score": 0.0,
         "terms": [],
         "upvotes": 0
-      },
-      {
-        "id": "2612.21216",
-        "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-        "url": "https://huggingface.co/papers/2612.21216",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 2
-      },
-      {
-        "id": "2612.31372",
-        "title": "Social Robots and Loneliness: A Meta-Analysis",
-        "url": "https://huggingface.co/papers/2612.31372",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 2
-      },
-      {
-        "id": "2612.31986",
-        "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-        "url": "https://huggingface.co/papers/2612.31986",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 18
-      },
-      {
-        "id": "2612.32781",
-        "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
-        "url": "https://huggingface.co/papers/2612.32781",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 12
       }
     ],
     "github_trending": [
@@ -193,41 +193,41 @@
         "id": "andrew-babo/gflow4ai",
         "title": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
         "url": "https://github.com/andrew-babo/gflow4ai",
-        "score": 3.998,
+        "score": 3.999,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2126
+        "stars": 2138
       },
       {
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 3.123,
+        "score": 3.126,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 5534
+        "stars": 5659
       },
       {
         "id": "yetone/alma",
         "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma",
-        "score": 2.175,
+        "score": 2.177,
         "terms": [
           "harness:harness"
         ],
-        "stars": 8266
+        "stars": 8366
       },
       {
         "id": "AliSharjeell/BUADive",
         "title": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
         "url": "https://github.com/AliSharjeell/BUADive",
-        "score": 1.768,
+        "score": 1.772,
         "terms": [
           "tool_use:computer use"
         ],
-        "stars": 1304
+        "stars": 1346
       },
       {
         "id": "AgentlyLabs/OpenFactory",
@@ -235,7 +235,7 @@
         "url": "https://github.com/AgentlyLabs/OpenFactory",
         "score": 0.0,
         "terms": [],
-        "stars": 1347
+        "stars": 1397
       },
       {
         "id": "DeadInternetStudios/wet-pixels",
@@ -243,7 +243,7 @@
         "url": "https://github.com/DeadInternetStudios/wet-pixels",
         "score": 0.0,
         "terms": [],
-        "stars": 1937
+        "stars": 2817
       },
       {
         "id": "EddizEge/nobody",
@@ -251,7 +251,7 @@
         "url": "https://github.com/EddizEge/nobody",
         "score": 0.0,
         "terms": [],
-        "stars": 1145
+        "stars": 1185
       },
       {
         "id": "NarYuki/Droidmony",
@@ -259,15 +259,7 @@
         "url": "https://github.com/NarYuki/Droidmony",
         "score": 0.0,
         "terms": [],
-        "stars": 2691
-      },
-      {
-        "id": "Ping-2o/lara-f2",
-        "title": "lara customization toolbox ported to the ANE kernel R/W exploit.",
-        "url": "https://github.com/Ping-2o/lara-f2",
-        "score": 0.0,
-        "terms": [],
-        "stars": 881
+        "stars": 2919
       },
       {
         "id": "Revealer-team/Terminus",
@@ -275,7 +267,15 @@
         "url": "https://github.com/Revealer-team/Terminus",
         "score": 0.0,
         "terms": [],
-        "stars": 1178
+        "stars": 1197
+      },
+      {
+        "id": "Spynovastaple/Lossless-Scaling-Desktop",
+        "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1154
       }
     ]
   },
@@ -285,8 +285,8 @@
     "github_trending": 25
   },
   "n_nonzero": {
-    "arxiv": 6,
-    "hf_papers": 5,
+    "arxiv": 2,
+    "hf_papers": 9,
     "github_trending": 4
   }
 }

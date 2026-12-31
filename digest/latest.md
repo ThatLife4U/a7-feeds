@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-31T06:44:17Z
+# a7-feeds digest 2026-12-31T07:49:49Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 2 | 2026-12-30T18:42:08Z |
 | hf_trending | daily | ok | 90 | 90 | 10 | 2026-12-30T18:42:02Z |
 | hn | 6h | ok | 28 | 32 | 15 | 2026-12-31T06:44:16Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-31T00:57:57Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2026-12-31T00:57:57Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 2 | 2026-12-31T00:57:57Z |
-| hourly_security_watch | hourly | ok | 5 | 0 | 5 | 2026-12-31T00:57:57Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2026-12-31T07:49:49Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 1 | 2026-12-31T07:49:49Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 31 | 2026-12-31T07:49:49Z |
+| hourly_security_watch | hourly | ok | 0 | 5 | 0 | 2026-12-31T07:49:49Z |
 | lab_blogs | 6h | ok | 75 | 75 | 0 | 2026-12-31T06:44:17Z |
 | lmarena | daily | ok | 427 | 427 | 91 | 2026-12-30T18:41:29Z |
 | lmarena_extra | daily | ok | 613 | 613 | 0 | 2026-12-30T18:42:10Z |
@@ -77,19 +77,20 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51123733", "points": 186, "title": "Nobody asked for this AI future"}
 - {"kind": "new", "key": "51129158", "points": 141, "title": "Anthropic Claude Desktop Privacy Class Action Complaint"}
 - {"kind": "new", "key": "51126021", "points": 59, "title": "The Most Important Question of the Post-AI Era"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.49159v1", "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption"}
+- {"kind": "new", "key": "2612.49157v1", "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence"}
+- {"kind": "new", "key": "2612.49156v1", "title": "In-context calibration enables universal motor decoding across individuals, tasks and species"}
+- {"kind": "new", "key": "2612.49152v1", "title": "Threat Protection Configuration for AI-Assisted Programming"}
+- {"kind": "new", "key": "2612.49149v1", "title": "Weight-Space 3D Object Localization on Real-World NeRFs"}
 ### hourly_github_trending
-- {"kind": "new", "key": "WindySha/WinDroid", "title": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."}
-- {"kind": "new", "key": "kklemon/gpucc", "title": "An experimental fully GPU-based C compiler"}
-- {"kind": "new", "key": "Ping-2o/lara-f2", "title": "lara customization toolbox ported to the ANE kernel R/W exploit."}
+- {"kind": "new", "key": "colombo-77/Trapman", "title": "Endless honeypot maze for AI attack agents"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.43775", "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design"}
-- {"kind": "new", "key": "2612.45362", "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging"}
-### hourly_security_watch
-- {"kind": "advisory", "key": "GHSA-cpqq-22v3-2wfm", "title": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)"}
-- {"kind": "advisory", "key": "GHSA-x6x2-r266-cx9p", "title": "Duplicate Advisory: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)"}
-- {"kind": "advisory", "key": "GHSA-r8xv-p3w3-58q4", "title": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)"}
-- {"kind": "advisory", "key": "GHSA-vwmc-327h-6x3j", "title": "Duplicate Advisory: `/server_info` discloses the configured API keys (CVE-2026-15977)"}
-- {"kind": "advisory", "key": "GHSA-8qg5-x5vm-75jx", "title": "Google Agent Development Kit (ADK) has vulnerability that allows for continuation forgery in tool confirmations"}
+- {"kind": "new", "key": "2612.48898", "title": "PAMPA: Photos And Multilingual Polygon Annotations"}
+- {"kind": "new", "key": "2612.46857", "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images"}
+- {"kind": "new", "key": "2612.48821", "title": "SkyCUA: Towards Real-Time Computer-Use Agents"}
+- {"kind": "new", "key": "2612.48799", "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation"}
+- {"kind": "new", "key": "2612.47164", "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"}
 ### lmarena
 - {"kind": "new", "key": "webdev|Claude Opus 5.6 (Max)", "rank": 2}
 - {"kind": "moved", "key": "webdev|Claude Opus 5.6 (High)", "from": 2, "to": 3}
