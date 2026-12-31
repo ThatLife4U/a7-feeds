@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-31T19:57:39Z
+# a7-feeds digest 2026-12-31T20:09:56Z
 
 Sources ok: 27/27
 
@@ -29,7 +29,7 @@ Sources ok: 27/27
 | rsi_benchmarks | daily | ok | 65 | 65 | 21 | 2026-12-31T19:00:18Z |
 | rsi_repos | daily | ok | 15 | 15 | 3 | 2026-12-31T19:00:18Z |
 | s2_citations | weekly | ok | 61 | 54 | 18 | 2026-12-28T23:00:54Z |
-| security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-30T19:52:42Z |
+| security_scan | daily | ok | 9 | 9 | NOT_FOUND | 2026-12-31T20:09:56Z |
 | swebench | daily | ok | 321 | 323 | 65 | 2026-12-31T18:58:43Z |
 
 ## Top changes

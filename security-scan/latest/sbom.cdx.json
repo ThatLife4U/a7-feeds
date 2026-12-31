@@ -90,9 +90,9 @@
   {
    "type": "library",
    "name": "agno",
-   "version": "3.3.6",
-   "purl": "pkg:pypi/agno@3.3.6",
-   "bom-ref": "pkg:pypi/agno@3.3.6"
+   "version": "3.3.7",
+   "purl": "pkg:pypi/agno@3.3.7",
+   "bom-ref": "pkg:pypi/agno@3.3.7"
   },
   {
    "type": "library",
@@ -216,9 +216,9 @@
   {
    "type": "library",
    "name": "strands-agents",
-   "version": "1.71.0",
-   "purl": "pkg:pypi/strands-agents@1.71.0",
-   "bom-ref": "pkg:pypi/strands-agents@1.71.0"
+   "version": "1.72.0",
+   "purl": "pkg:pypi/strands-agents@1.72.0",
+   "bom-ref": "pkg:pypi/strands-agents@1.72.0"
   },
   {
    "type": "library",
@@ -314,9 +314,9 @@
   {
    "type": "library",
    "name": "n8n",
-   "version": "2.50.22",
-   "purl": "pkg:npm/n8n@2.50.22",
-   "bom-ref": "pkg:npm/n8n@2.50.22"
+   "version": "2.50.23",
+   "purl": "pkg:npm/n8n@2.50.23",
+   "bom-ref": "pkg:npm/n8n@2.50.23"
   },
   {
    "type": "library",
@@ -335,9 +335,9 @@
   {
    "type": "library",
    "name": "mcp-remote",
-   "version": "0.21.1",
-   "purl": "pkg:npm/mcp-remote@0.21.1",
-   "bom-ref": "pkg:npm/mcp-remote@0.21.1"
+   "version": "0.21.2",
+   "purl": "pkg:npm/mcp-remote@0.21.2",
+   "bom-ref": "pkg:npm/mcp-remote@0.21.2"
   },
   {
    "type": "library",
