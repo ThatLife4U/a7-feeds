@@ -1,11 +1,67 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2026-12-31 14:34:50 PT",
-  "fetched_at_utc": "2026-12-31T22:34:50Z",
+  "fetched_at_pt": "2026-12-31 19:41:35 PT",
+  "fetched_at_utc": "2027-01-01T03:41:35Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
   "items": [
+    {
+      "id": "2612.44359",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "published_at": "2026-12-28T19:00:00.000Z",
+      "upvotes": 2,
+      "submitted_by": "RAGLAB",
+      "url": "https://huggingface.co/papers/2612.44359"
+    },
+    {
+      "id": "2612.43762",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "published_at": "2026-12-23T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "Liu-Hy",
+      "url": "https://huggingface.co/papers/2612.43762"
+    },
+    {
+      "id": "2612.48314",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "published_at": "2026-12-29T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "yanlinli",
+      "url": "https://huggingface.co/papers/2612.48314"
+    },
+    {
+      "id": "2612.45789",
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "published_at": "2026-12-28T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "lalitdv9",
+      "url": "https://huggingface.co/papers/2612.45789"
+    },
+    {
+      "id": "2612.48191",
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "published_at": "2026-12-29T19:00:00.000Z",
+      "upvotes": 1,
+      "submitted_by": "littlepeachs",
+      "url": "https://huggingface.co/papers/2612.48191"
+    },
+    {
+      "id": "2612.36047",
+      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+      "published_at": "2026-12-21T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "rgoswami",
+      "url": "https://huggingface.co/papers/2612.36047"
+    },
+    {
+      "id": "2612.33914",
+      "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+      "published_at": "2026-12-20T19:00:00.000Z",
+      "upvotes": 0,
+      "submitted_by": "rgoswami",
+      "url": "https://huggingface.co/papers/2612.33914"
+    },
     {
       "id": "2612.47693",
       "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
@@ -114,7 +170,7 @@
       "id": "2612.47762",
       "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 6,
+      "upvotes": 7,
       "submitted_by": "zxl1127",
       "url": "https://huggingface.co/papers/2612.47762"
     },
@@ -146,7 +202,7 @@
       "id": "2612.36549",
       "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "alex-weers",
       "url": "https://huggingface.co/papers/2612.36549"
     },
@@ -170,7 +226,7 @@
       "id": "2612.48633",
       "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 42,
+      "upvotes": 43,
       "submitted_by": "zhixiangwei",
       "url": "https://huggingface.co/papers/2612.48633"
     },
@@ -210,7 +266,7 @@
       "id": "2612.47164",
       "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 107,
+      "upvotes": 108,
       "submitted_by": "lastdefiance20",
       "url": "https://huggingface.co/papers/2612.47164"
     },
@@ -250,7 +306,7 @@
       "id": "2612.48994",
       "title": "Omni Agents' Last Exam",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 93,
+      "upvotes": 94,
       "submitted_by": "wang-jiahao",
       "url": "https://huggingface.co/papers/2612.48994"
     },
@@ -266,7 +322,7 @@
       "id": "2612.48151",
       "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "kishanpb",
       "url": "https://huggingface.co/papers/2612.48151"
     },
@@ -322,7 +378,7 @@
       "id": "2612.31360",
       "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
       "published_at": "2026-12-17T19:00:00.000Z",
-      "upvotes": 7,
+      "upvotes": 8,
       "submitted_by": "kanguyen-vn",
       "url": "https://huggingface.co/papers/2612.31360"
     },
@@ -330,7 +386,7 @@
       "id": "2612.45391",
       "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
       "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 78,
+      "upvotes": 79,
       "submitted_by": "merrick-lei",
       "url": "https://huggingface.co/papers/2612.45391"
     },
@@ -349,62 +405,6 @@
       "upvotes": 2,
       "submitted_by": "kyoyachuan",
       "url": "https://huggingface.co/papers/2612.44220"
-    },
-    {
-      "id": "2612.28931",
-      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
-      "published_at": "2026-12-18T19:00:00.000Z",
-      "upvotes": 7,
-      "submitted_by": "cjy2210",
-      "url": "https://huggingface.co/papers/2612.28931"
-    },
-    {
-      "id": "2612.47240",
-      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
-      "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 10,
-      "submitted_by": "shantanuacharya",
-      "url": "https://huggingface.co/papers/2612.47240"
-    },
-    {
-      "id": "2612.44628",
-      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-      "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 10,
-      "submitted_by": "xjcvcvxj",
-      "url": "https://huggingface.co/papers/2612.44628"
-    },
-    {
-      "id": "2612.47551",
-      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
-      "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 3,
-      "submitted_by": "Seongyun",
-      "url": "https://huggingface.co/papers/2612.47551"
-    },
-    {
-      "id": "2612.47118",
-      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-      "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 6,
-      "submitted_by": "Sunboy0617",
-      "url": "https://huggingface.co/papers/2612.47118"
-    },
-    {
-      "id": "2612.47191",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 46,
-      "submitted_by": "yawenluo",
-      "url": "https://huggingface.co/papers/2612.47191"
-    },
-    {
-      "id": "2612.41775",
-      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-      "published_at": "2026-12-24T19:00:00.000Z",
-      "upvotes": 5,
-      "submitted_by": "ghost233lism",
-      "url": "https://huggingface.co/papers/2612.41775"
     }
   ],
   "error": null,

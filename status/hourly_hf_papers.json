@@ -6,30 +6,50 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 3,
+ "n_changes": 7,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.47693",
-   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?"
+   "key": "2612.44359",
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?"
   },
   {
    "kind": "new",
-   "key": "2612.49042",
-   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions"
+   "key": "2612.43762",
+   "title": "In Search of Lost Consistency in Dataset Distillation"
   },
   {
    "kind": "new",
-   "key": "2612.29415",
-   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models"
+   "key": "2612.48314",
+   "title": "Compiling Omni-Modality via Unified Programmatic Representation"
+  },
+  {
+   "kind": "new",
+   "key": "2612.45789",
+   "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.48191",
+   "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery"
+  },
+  {
+   "kind": "new",
+   "key": "2612.36047",
+   "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo"
+  },
+  {
+   "kind": "new",
+   "key": "2612.33914",
+   "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration"
   }
  ],
  "extra": {
-  "n_new": 3,
-  "rolling_72h": 175
+  "n_new": 7,
+  "rolling_72h": 173
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-31T22:34:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53049292296"
+ "at_utc": "2027-01-01T03:41:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53083638527"
 }

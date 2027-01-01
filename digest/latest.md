@@ -1,4 +1,4 @@
-# a7-feeds digest 2026-12-31T22:34:57Z
+# a7-feeds digest 2027-01-01T03:41:39Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-31T18:59:19Z |
 | hf_trending | daily | ok | 90 | 90 | 6 | 2026-12-31T18:59:16Z |
 | hn | 6h | ok | 28 | 28 | 17 | 2026-12-31T19:57:38Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2026-12-31T22:34:57Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2026-12-31T22:34:57Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 3 | 2026-12-31T22:34:57Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2026-12-31T22:34:57Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2027-01-01T03:41:39Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2027-01-01T03:41:39Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2027-01-01T03:41:39Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-01T03:41:39Z |
 | lab_blogs | 6h | ok | 75 | 75 | 1 | 2026-12-31T19:57:39Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2026-12-31T18:58:44Z |
 | lmarena_extra | daily | ok | 615 | 613 | 149 | 2026-12-31T18:59:20Z |
@@ -70,13 +70,23 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51134890", "points": 238, "title": "Claude Sift Beacon Evidence"}
 - {"kind": "new", "key": "51133791", "points": 213, "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"}
 - {"kind": "new", "key": "51137223", "points": 209, "title": "Every new Democrat in the House has campaign money from people at Anthropic"}
+### hourly_arxiv
+- {"kind": "new", "key": "2612.50269v1", "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach"}
+- {"kind": "new", "key": "2612.50266v1", "title": "Cross-modal drifting"}
+- {"kind": "new", "key": "2612.50264v1", "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen"}
+- {"kind": "new", "key": "2612.50258v1", "title": "CHAT: Automated, constrained and hard-label attacks on tabular models"}
+- {"kind": "new", "key": "2612.50257v1", "title": "Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks"}
 ### hourly_github_trending
-- {"kind": "new", "key": "mino-minomushi/NatuPy", "title": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"}
-- {"kind": "new", "key": "farrashaykar/not-just-x", "title": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad"}
+- {"kind": "new", "key": "anomalyco/bleed", "title": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."}
+- {"kind": "new", "key": "anomalyco/switchblade", "title": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood."}
+- {"kind": "new", "key": "AffPapa/Kaban", "title": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Doc"}
+- {"kind": "new", "key": "xraymemory/shrooms.md", "title": "LOG IN, TURN ON, FREAK OUT"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.47693", "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?"}
-- {"kind": "new", "key": "2612.49042", "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions"}
-- {"kind": "new", "key": "2612.29415", "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models"}
+- {"kind": "new", "key": "2612.44359", "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?"}
+- {"kind": "new", "key": "2612.43762", "title": "In Search of Lost Consistency in Dataset Distillation"}
+- {"kind": "new", "key": "2612.48314", "title": "Compiling Omni-Modality via Unified Programmatic Representation"}
+- {"kind": "new", "key": "2612.45789", "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents"}
+- {"kind": "new", "key": "2612.48191", "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery"}
 ### lab_blogs
 - {"kind": "new", "key": "https://huggingface.co/blog/agentic-resource-discovery", "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data", "lab": "huggingface"}
 ### lmarena_extra

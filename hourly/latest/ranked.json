@@ -3,88 +3,96 @@
   "top": {
     "arxiv": [
       {
-        "id": "2612.49102v1",
-        "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-        "url": "http://arxiv.org/abs/2612.49102v1",
-        "score": 2.5,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "published": "2026-12-30T18:47:00Z"
-      },
-      {
-        "id": "2612.49047v1",
-        "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-        "url": "http://arxiv.org/abs/2612.49047v1",
+        "id": "2612.50163v1",
+        "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+        "url": "http://arxiv.org/abs/2612.50163v1",
         "score": 2.0,
         "terms": [
-          "self_improvement:self-evolv"
+          "harness:harness"
         ],
-        "published": "2026-12-30T18:29:12Z"
+        "published": "2026-12-31T10:01:43Z"
       },
       {
-        "id": "2612.49010v1",
-        "title": "Causality-Inspired Learning for Synthetic Lethality Prediction in Human Cancers via Functional Perturbation Responses",
-        "url": "http://arxiv.org/abs/2612.49010v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-30T18:04:15Z"
+        "id": "2612.50188v1",
+        "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
+        "url": "http://arxiv.org/abs/2612.50188v1",
+        "score": 2.0,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "published": "2026-12-31T10:19:30Z"
       },
       {
-        "id": "2612.49012v1",
-        "title": "A panoramic model of quantum information in spacetime",
-        "url": "http://arxiv.org/abs/2612.49012v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-30T18:08:07Z"
+        "id": "2612.50193v1",
+        "title": "Scalable Private Top-$k$ Retrieval via Rank-Based Selection",
+        "url": "http://arxiv.org/abs/2612.50193v1",
+        "score": 2.0,
+        "terms": [
+          "memory:retrieval"
+        ],
+        "published": "2026-12-31T10:22:36Z"
       },
       {
-        "id": "2612.49014v1",
-        "title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
-        "url": "http://arxiv.org/abs/2612.49014v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-30T18:08:29Z"
+        "id": "2612.50228v1",
+        "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+        "url": "http://arxiv.org/abs/2612.50228v1",
+        "score": 1.667,
+        "terms": [
+          "time_horizon:long-horizon"
+        ],
+        "published": "2026-12-31T10:50:24Z"
       },
       {
-        "id": "2612.49032v1",
-        "title": "Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions",
-        "url": "http://arxiv.org/abs/2612.49032v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-30T18:21:00Z"
+        "id": "2612.50156v1",
+        "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+        "url": "http://arxiv.org/abs/2612.50156v1",
+        "score": 1.0,
+        "terms": [
+          "harness:orchestration"
+        ],
+        "published": "2026-12-31T09:57:09Z"
       },
       {
-        "id": "2612.49036v1",
-        "title": "Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions",
-        "url": "http://arxiv.org/abs/2612.49036v1",
-        "score": 0.0,
-        "terms": [],
-        "published": "2026-12-30T18:23:17Z"
+        "id": "2612.50198v1",
+        "title": "Superhuman AI for real-world multiplayer poker",
+        "url": "http://arxiv.org/abs/2612.50198v1",
+        "score": 1.0,
+        "terms": [
+          "agent_evals:benchmark"
+        ],
+        "published": "2026-12-31T10:25:48Z"
       },
       {
-        "id": "2612.49037v1",
-        "title": "Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning",
-        "url": "http://arxiv.org/abs/2612.49037v1",
+        "id": "2612.50123v1",
+        "title": "Teaching LLMs to Know What They Don't Know Before They Try",
+        "url": "http://arxiv.org/abs/2612.50123v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-30T18:23:46Z"
+        "published": "2026-12-31T09:30:22Z"
       },
       {
-        "id": "2612.49038v1",
-        "title": "Depth Bounds for 1-Lipschitz Neural Networks",
-        "url": "http://arxiv.org/abs/2612.49038v1",
+        "id": "2612.50127v1",
+        "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+        "url": "http://arxiv.org/abs/2612.50127v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-30T18:24:09Z"
+        "published": "2026-12-31T09:33:11Z"
       },
       {
-        "id": "2612.49041v1",
-        "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
-        "url": "http://arxiv.org/abs/2612.49041v1",
+        "id": "2612.50131v1",
+        "title": "Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models",
+        "url": "http://arxiv.org/abs/2612.50131v1",
         "score": 0.0,
         "terms": [],
-        "published": "2026-12-30T18:24:22Z"
+        "published": "2026-12-31T09:40:49Z"
+      },
+      {
+        "id": "2612.50135v1",
+        "title": "From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources",
+        "url": "http://arxiv.org/abs/2612.50135v1",
+        "score": 0.0,
+        "terms": [],
+        "published": "2026-12-31T09:41:41Z"
       }
     ],
     "hf_papers": [
@@ -107,7 +115,7 @@
         "terms": [
           "self_improvement:self-evolv"
         ],
-        "upvotes": 78
+        "upvotes": 79
       },
       {
         "id": "2612.48633",
@@ -117,17 +125,17 @@
         "terms": [
           "tool_use:computer use"
         ],
-        "upvotes": 42
+        "upvotes": 43
       },
       {
         "id": "2612.48151",
         "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
         "url": "https://huggingface.co/papers/2612.48151",
-        "score": 2.4,
+        "score": 2.45,
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 8
+        "upvotes": 9
       },
       {
         "id": "2612.48799",
@@ -140,30 +148,12 @@
         "upvotes": 7
       },
       {
-        "id": "2612.47118",
-        "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-        "url": "https://huggingface.co/papers/2612.47118",
-        "score": 1.967,
-        "terms": [
-          "multi_agent:multi-agent"
-        ],
-        "upvotes": 6
-      },
-      {
         "id": "2611.02440",
         "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
         "url": "https://huggingface.co/papers/2611.02440",
         "score": 0.0,
         "terms": [],
         "upvotes": 5
-      },
-      {
-        "id": "2612.28931",
-        "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
-        "url": "https://huggingface.co/papers/2612.28931",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 7
       },
       {
         "id": "2612.29415",
@@ -179,7 +169,23 @@
         "url": "https://huggingface.co/papers/2612.31360",
         "score": 0.0,
         "terms": [],
-        "upvotes": 7
+        "upvotes": 8
+      },
+      {
+        "id": "2612.33914",
+        "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+        "url": "https://huggingface.co/papers/2612.33914",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 0
+      },
+      {
+        "id": "2612.35352",
+        "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+        "url": "https://huggingface.co/papers/2612.35352",
+        "score": 0.0,
+        "terms": [],
+        "upvotes": 1
       }
     ],
     "github_trending": [
@@ -191,45 +197,45 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2157
+        "stars": 2159
       },
       {
         "id": "context-dot-dev/blood-browser",
         "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 3.131,
+        "score": 3.132,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 5892
+        "stars": 5954
       },
       {
-        "id": "yetone/alma",
-        "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-        "url": "https://github.com/yetone/alma",
-        "score": 2.178,
+        "id": "anomalyco/bleed",
+        "title": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+        "url": "https://github.com/anomalyco/bleed",
+        "score": 1.916,
         "terms": [
-          "harness:harness"
+          "mcp_security:mcp"
         ],
-        "stars": 8470
+        "stars": 1131
       },
       {
         "id": "AliSharjeell/BUADive",
         "title": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
         "url": "https://github.com/AliSharjeell/BUADive",
-        "score": 1.781,
+        "score": 1.783,
         "terms": [
           "tool_use:computer use"
         ],
-        "stars": 1438
+        "stars": 1458
       },
       {
-        "id": "AgentlyLabs/OpenFactory",
-        "title": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
-        "url": "https://github.com/AgentlyLabs/OpenFactory",
+        "id": "AffPapa/Kaban",
+        "title": "Kaban: Browser & Workspace \u2014 a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+        "url": "https://github.com/AffPapa/Kaban",
         "score": 0.0,
         "terms": [],
-        "stars": 1499
+        "stars": 1106
       },
       {
         "id": "DeadInternetStudios/wet-pixels",
@@ -237,7 +243,7 @@
         "url": "https://github.com/DeadInternetStudios/wet-pixels",
         "score": 0.0,
         "terms": [],
-        "stars": 3769
+        "stars": 4056
       },
       {
         "id": "EddizEge/nobody",
@@ -245,7 +251,7 @@
         "url": "https://github.com/EddizEge/nobody",
         "score": 0.0,
         "terms": [],
-        "stars": 1244
+        "stars": 1254
       },
       {
         "id": "NarYuki/Droidmony",
@@ -253,7 +259,7 @@
         "url": "https://github.com/NarYuki/Droidmony",
         "score": 0.0,
         "terms": [],
-        "stars": 3238
+        "stars": 3319
       },
       {
         "id": "Revealer-team/Terminus",
@@ -261,7 +267,7 @@
         "url": "https://github.com/Revealer-team/Terminus",
         "score": 0.0,
         "terms": [],
-        "stars": 1213
+        "stars": 1216
       },
       {
         "id": "Spynovastaple/Lossless-Scaling-Desktop",
@@ -269,7 +275,7 @@
         "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
         "score": 0.0,
         "terms": [],
-        "stars": 1155
+        "stars": 1156
       }
     ]
   },
@@ -279,8 +285,8 @@
     "github_trending": 25
   },
   "n_nonzero": {
-    "arxiv": 2,
-    "hf_papers": 6,
+    "arxiv": 6,
+    "hf_papers": 5,
     "github_trending": 4
   }
 }

@@ -6,14 +6,65 @@
  "prev_n": 40,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 40,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "2612.50269v1",
+   "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach"
+  },
+  {
+   "kind": "new",
+   "key": "2612.50266v1",
+   "title": "Cross-modal drifting"
+  },
+  {
+   "kind": "new",
+   "key": "2612.50264v1",
+   "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen"
+  },
+  {
+   "kind": "new",
+   "key": "2612.50258v1",
+   "title": "CHAT: Automated, constrained and hard-label attacks on tabular models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.50257v1",
+   "title": "Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks"
+  },
+  {
+   "kind": "new",
+   "key": "2612.50256v1",
+   "title": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels"
+  },
+  {
+   "kind": "new",
+   "key": "2612.50250v1",
+   "title": "ReCarve: Exact Unlearning When Shards Are Carved from the Data"
+  },
+  {
+   "kind": "new",
+   "key": "2612.50244v1",
+   "title": "Gaussian approximation for covariance-mixture posteriors"
+  },
+  {
+   "kind": "new",
+   "key": "2612.50241v1",
+   "title": "XTwin: A Zero-Middleware Governance and Reliability Microkernel for Always-On LLM Agents"
+  },
+  {
+   "kind": "new",
+   "key": "2612.50236v1",
+   "title": "How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve"
+  }
+ ],
  "extra": {
-  "n_new": 0,
+  "n_new": 40,
   "rolling_72h": 200
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-31T22:34:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53049292296"
+ "at_utc": "2027-01-01T03:41:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53083638527"
 }

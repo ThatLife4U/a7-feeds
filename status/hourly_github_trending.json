@@ -6,25 +6,35 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "mino-minomushi/NatuPy",
-   "title": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+   "key": "anomalyco/bleed",
+   "title": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
   },
   {
    "kind": "new",
-   "key": "farrashaykar/not-just-x",
-   "title": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad"
+   "key": "anomalyco/switchblade",
+   "title": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood."
+  },
+  {
+   "kind": "new",
+   "key": "AffPapa/Kaban",
+   "title": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Doc"
+  },
+  {
+   "kind": "new",
+   "key": "xraymemory/shrooms.md",
+   "title": "LOG IN, TURN ON, FREAK OUT"
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 43
+  "n_new": 4,
+  "rolling_72h": 45
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2026-12-31T22:34:57Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53049292296"
+ "at_utc": "2027-01-01T03:41:39Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53083638527"
 }
