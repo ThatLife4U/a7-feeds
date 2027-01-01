@@ -1,4 +1,4 @@
-# a7-feeds digest 2027-01-01T20:24:54Z
+# a7-feeds digest 2027-01-01T20:45:44Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2027-01-01T19:00:28Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2027-01-01T19:00:24Z |
 | hn | 6h | ok | 26 | 31 | 11 | 2027-01-01T19:59:09Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2027-01-01T12:29:11Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2027-01-01T12:29:11Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 9 | 2027-01-01T12:29:11Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-01T12:29:11Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2027-01-01T20:45:44Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2027-01-01T20:45:44Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 5 | 2027-01-01T20:45:44Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-01T20:45:44Z |
 | lab_blogs | 6h | ok | 60 | 60 | 0 | 2027-01-01T19:59:10Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2027-01-01T18:59:54Z |
 | lmarena_extra | daily | ok | 615 | 615 | 0 | 2027-01-01T19:00:29Z |
@@ -68,18 +68,15 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51147543", "points": 367, "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)"}
 - {"kind": "new", "key": "51146328", "points": 190, "title": "Ask HN: What career will you switch to when AI replaces developers?"}
 - {"kind": "new", "key": "51147905", "points": 187, "title": "The frustrations of Show HN in the AI age"}
-### hourly_arxiv
-- {"kind": "new", "key": "2612.51184v1", "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"}
-- {"kind": "new", "key": "2612.51164v1", "title": "High-dimensional Bayesian Inversion with Black-box Simulators"}
-- {"kind": "new", "key": "2612.51150v1", "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach"}
-- {"kind": "new", "key": "2612.51148v1", "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks"}
-- {"kind": "new", "key": "2612.51147v1", "title": "When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise"}
+### hourly_github_trending
+- {"kind": "new", "key": "34306/jinsb", "title": "a random injection tool for sb and apps"}
+- {"kind": "new", "key": "SenmuuuuW/dsh-Grind", "title": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.49429", "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter"}
-- {"kind": "new", "key": "2612.51119", "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers"}
-- {"kind": "new", "key": "2612.47860", "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models"}
-- {"kind": "new", "key": "2612.50249", "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era"}
-- {"kind": "new", "key": "2612.47348", "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models"}
+- {"kind": "new", "key": "2612.49973", "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design"}
+- {"kind": "new", "key": "2612.39189", "title": "MetaEnv: Learning to Build an Agent-Native World"}
+- {"kind": "new", "key": "2612.48539", "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction"}
+- {"kind": "new", "key": "2612.51060", "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks"}
+- {"kind": "new", "key": "2612.49350", "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning"}
 ### lobsters
 - {"kind": "new", "key": "uhjlwk", "score": 3}
 - {"kind": "new", "key": "gmvfn9", "score": 10}

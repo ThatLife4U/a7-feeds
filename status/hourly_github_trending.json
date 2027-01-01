@@ -6,14 +6,25 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 0,
- "changes": [],
+ "n_changes": 2,
+ "changes": [
+  {
+   "kind": "new",
+   "key": "34306/jinsb",
+   "title": "a random injection tool for sb and apps"
+  },
+  {
+   "kind": "new",
+   "key": "SenmuuuuW/dsh-Grind",
+   "title": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。"
+  }
+ ],
  "extra": {
-  "n_new": 0,
+  "n_new": 2,
   "rolling_72h": 43
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2027-01-01T12:29:11Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53138511704"
+ "at_utc": "2027-01-01T20:45:44Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53197197181"
 }

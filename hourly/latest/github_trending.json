@@ -1,7 +1,7 @@
 {
   "source": "github_trending",
-  "fetched_at_pt": "2027-01-01 04:29:06 PT",
-  "fetched_at_utc": "2027-01-01T12:29:06Z",
+  "fetched_at_pt": "2027-01-01 12:45:39 PT",
+  "fetched_at_utc": "2027-01-01T20:45:39Z",
   "url": "https://api.github.com/search/repositories?q=created%3A%3E%3D2026-12-25+stars%3A%3E10&sort=stars&order=desc&per_page=25",
   "http_status": 200,
   "n_items": 25,
@@ -11,10 +11,10 @@
       "html_url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stargazers_count": 8733,
-      "forks_count": 550,
+      "stargazers_count": 9006,
+      "forks_count": 582,
       "created_at": "2026-12-25T22:13:37Z",
-      "pushed_at": "2027-01-01T10:04:06Z",
+      "pushed_at": "2027-01-01T20:40:47Z",
       "topics": []
     },
     {
@@ -22,10 +22,10 @@
       "html_url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stargazers_count": 6088,
-      "forks_count": 501,
+      "stargazers_count": 6295,
+      "forks_count": 525,
       "created_at": "2026-12-25T22:36:33Z",
-      "pushed_at": "2027-01-01T12:26:03Z",
+      "pushed_at": "2027-01-01T20:39:33Z",
       "topics": [
         "automation",
         "blood",
@@ -44,10 +44,10 @@
       "html_url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "language": "Rust",
-      "stargazers_count": 4847,
-      "forks_count": 507,
+      "stargazers_count": 5243,
+      "forks_count": 542,
       "created_at": "2026-12-28T04:20:34Z",
-      "pushed_at": "2027-01-01T12:03:04Z",
+      "pushed_at": "2027-01-01T14:38:54Z",
       "topics": [
         "adb",
         "android",
@@ -66,10 +66,10 @@
       "html_url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stargazers_count": 4841,
-      "forks_count": 352,
+      "stargazers_count": 5147,
+      "forks_count": 382,
       "created_at": "2026-12-26T01:02:34Z",
-      "pushed_at": "2027-01-01T12:27:43Z",
+      "pushed_at": "2027-01-01T20:44:28Z",
       "topics": [
         "android",
         "arm64",
@@ -90,10 +90,10 @@
       "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "language": "Python",
-      "stargazers_count": 4634,
-      "forks_count": 247,
+      "stargazers_count": 5120,
+      "forks_count": 265,
       "created_at": "2026-12-30T17:21:59Z",
-      "pushed_at": "2026-12-31T23:45:06Z",
+      "pushed_at": "2027-01-01T20:13:41Z",
       "topics": [
         "2d-graphics",
         "agent-skills",
@@ -114,10 +114,10 @@
       "html_url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin",
-      "stargazers_count": 3492,
-      "forks_count": 322,
+      "stargazers_count": 3614,
+      "forks_count": 332,
       "created_at": "2026-12-28T08:05:24Z",
-      "pushed_at": "2027-01-01T11:07:44Z",
+      "pushed_at": "2027-01-01T17:47:29Z",
       "topics": []
     },
     {
@@ -125,10 +125,21 @@
       "html_url": "https://github.com/constantterm/gln",
       "description": "",
       "language": "Lean",
-      "stargazers_count": 3079,
-      "forks_count": 633,
+      "stargazers_count": 3124,
+      "forks_count": 654,
       "created_at": "2026-12-29T06:10:22Z",
       "pushed_at": "2026-12-29T06:49:31Z",
+      "topics": []
+    },
+    {
+      "full_name": "mino-minomushi/NatuPy",
+      "html_url": "https://github.com/mino-minomushi/NatuPy",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "language": "Python",
+      "stargazers_count": 2440,
+      "forks_count": 230,
+      "created_at": "2026-12-29T07:20:14Z",
+      "pushed_at": "2027-01-01T12:03:15Z",
       "topics": []
     },
     {
@@ -136,10 +147,10 @@
       "html_url": "https://github.com/rysana-os/ftlc",
       "description": "FTLC is a C and C++ compiler",
       "language": "C++",
-      "stargazers_count": 2293,
-      "forks_count": 160,
+      "stargazers_count": 2324,
+      "forks_count": 162,
       "created_at": "2026-12-25T16:00:50Z",
-      "pushed_at": "2027-01-01T07:15:10Z",
+      "pushed_at": "2027-01-01T17:25:12Z",
       "topics": []
     },
     {
@@ -147,8 +158,8 @@
       "html_url": "https://github.com/andrew-babo/gflow4ai",
       "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "language": "TypeScript",
-      "stargazers_count": 2166,
-      "forks_count": 68,
+      "stargazers_count": 2172,
+      "forks_count": 69,
       "created_at": "2026-12-29T09:47:29Z",
       "pushed_at": "2027-01-01T05:46:30Z",
       "topics": [
@@ -167,42 +178,14 @@
       ]
     },
     {
-      "full_name": "mino-minomushi/NatuPy",
-      "html_url": "https://github.com/mino-minomushi/NatuPy",
-      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-      "language": "Python",
-      "stargazers_count": 2108,
-      "forks_count": 198,
-      "created_at": "2026-12-29T07:20:14Z",
-      "pushed_at": "2027-01-01T12:03:15Z",
-      "topics": []
-    },
-    {
-      "full_name": "brocketdesign/cat-cursor",
-      "html_url": "https://github.com/brocketdesign/cat-cursor",
-      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "language": "Swift",
-      "stargazers_count": 1868,
-      "forks_count": 333,
-      "created_at": "2026-12-25T02:53:11Z",
-      "pushed_at": "2027-01-01T11:07:20Z",
-      "topics": [
-        "cat",
-        "cursor",
-        "macos",
-        "menubar-app",
-        "swift"
-      ]
-    },
-    {
       "full_name": "colombo-77/Trapman",
       "html_url": "https://github.com/colombo-77/Trapman",
       "description": "Endless honeypot maze for AI attack agents",
       "language": "JavaScript",
-      "stargazers_count": 1721,
-      "forks_count": 236,
+      "stargazers_count": 2171,
+      "forks_count": 293,
       "created_at": "2026-12-28T20:59:58Z",
-      "pushed_at": "2027-01-01T08:03:27Z",
+      "pushed_at": "2027-01-01T18:27:24Z",
       "topics": [
         "ai-agents",
         "ai-security",
@@ -217,14 +200,51 @@
       ]
     },
     {
+      "full_name": "anomalyco/bleed",
+      "html_url": "https://github.com/anomalyco/bleed",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "language": null,
+      "stargazers_count": 1988,
+      "forks_count": 110,
+      "created_at": "2026-12-29T14:47:44Z",
+      "pushed_at": "2027-01-01T19:56:08Z",
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ]
+    },
+    {
+      "full_name": "brocketdesign/cat-cursor",
+      "html_url": "https://github.com/brocketdesign/cat-cursor",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "language": "Swift",
+      "stargazers_count": 1893,
+      "forks_count": 337,
+      "created_at": "2026-12-25T02:53:11Z",
+      "pushed_at": "2027-01-01T13:03:24Z",
+      "topics": [
+        "cat",
+        "cursor",
+        "macos",
+        "menubar-app",
+        "swift"
+      ]
+    },
+    {
       "full_name": "AliSharjeell/BUADive",
       "html_url": "https://github.com/AliSharjeell/BUADive",
       "description": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
       "language": "Rust",
-      "stargazers_count": 1530,
-      "forks_count": 237,
+      "stargazers_count": 1640,
+      "forks_count": 254,
       "created_at": "2026-12-25T15:26:17Z",
-      "pushed_at": "2027-01-01T07:41:32Z",
+      "pushed_at": "2027-01-01T20:34:21Z",
       "topics": [
         "ai-agent",
         "computer-use",
@@ -239,32 +259,12 @@
       ]
     },
     {
-      "full_name": "anomalyco/bleed",
-      "html_url": "https://github.com/anomalyco/bleed",
-      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "language": null,
-      "stargazers_count": 1513,
-      "forks_count": 85,
-      "created_at": "2026-12-29T14:47:44Z",
-      "pushed_at": "2027-01-01T09:45:40Z",
-      "topics": [
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp",
-        "photo-editor",
-        "webassembly",
-        "webgpu"
-      ]
-    },
-    {
       "full_name": "WindySha/WinDroid",
       "html_url": "https://github.com/WindySha/WinDroid",
       "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
       "language": "C++",
-      "stargazers_count": 1400,
-      "forks_count": 83,
+      "stargazers_count": 1466,
+      "forks_count": 94,
       "created_at": "2026-12-28T08:46:30Z",
       "pushed_at": "2027-01-01T09:47:31Z",
       "topics": []
@@ -274,19 +274,37 @@
       "html_url": "https://github.com/andrewtdiz/anime-pilot",
       "description": "An anime character built from code in Clay Engine",
       "language": "TypeScript",
-      "stargazers_count": 1390,
+      "stargazers_count": 1412,
       "forks_count": 156,
       "created_at": "2026-12-26T03:51:49Z",
       "pushed_at": "2026-12-26T04:18:55Z",
       "topics": []
     },
     {
+      "full_name": "anomalyco/switchblade",
+      "html_url": "https://github.com/anomalyco/switchblade",
+      "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+      "language": "C",
+      "stargazers_count": 1377,
+      "forks_count": 114,
+      "created_at": "2026-12-28T21:47:40Z",
+      "pushed_at": "2027-01-01T20:43:29Z",
+      "topics": [
+        "clipboard-manager",
+        "desktop-search",
+        "launcher",
+        "linux",
+        "macos",
+        "webassembly"
+      ]
+    },
+    {
       "full_name": "EddizEge/nobody",
       "html_url": "https://github.com/EddizEge/nobody",
       "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
       "language": "TypeScript",
-      "stargazers_count": 1276,
-      "forks_count": 216,
+      "stargazers_count": 1295,
+      "forks_count": 219,
       "created_at": "2026-12-27T20:51:38Z",
       "pushed_at": "2026-12-28T08:20:02Z",
       "topics": [
@@ -305,21 +323,34 @@
       ]
     },
     {
-      "full_name": "anomalyco/switchblade",
-      "html_url": "https://github.com/anomalyco/switchblade",
-      "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
-      "language": "C",
-      "stargazers_count": 1245,
-      "forks_count": 106,
-      "created_at": "2026-12-28T21:47:40Z",
-      "pushed_at": "2027-01-01T12:28:53Z",
+      "full_name": "34306/jinsb",
+      "html_url": "https://github.com/34306/jinsb",
+      "description": "a random injection tool for sb and apps",
+      "language": "Assembly",
+      "stargazers_count": 1256,
+      "forks_count": 130,
+      "created_at": "2026-12-30T14:23:02Z",
+      "pushed_at": "2027-01-01T09:00:07Z",
+      "topics": []
+    },
+    {
+      "full_name": "SenmuuuuW/dsh-Grind",
+      "html_url": "https://github.com/SenmuuuuW/dsh-Grind",
+      "description": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+      "language": "TypeScript",
+      "stargazers_count": 1253,
+      "forks_count": 86,
+      "created_at": "2026-12-25T02:58:40Z",
+      "pushed_at": "2027-01-01T16:02:47Z",
       "topics": [
-        "clipboard-manager",
-        "desktop-search",
-        "launcher",
-        "linux",
-        "macos",
-        "webassembly"
+        "ai-tutor",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "education",
+        "feynman-technique",
+        "learning",
+        "whiteboard"
       ]
     },
     {
@@ -327,45 +358,10 @@
       "html_url": "https://github.com/Revealer-team/Terminus",
       "description": "",
       "language": "Objective-C",
-      "stargazers_count": 1227,
-      "forks_count": 400,
+      "stargazers_count": 1236,
+      "forks_count": 404,
       "created_at": "2026-12-25T23:54:20Z",
       "pushed_at": "2026-12-30T19:59:13Z",
-      "topics": []
-    },
-    {
-      "full_name": "farrashaykar/not-just-x",
-      "html_url": "https://github.com/farrashaykar/not-just-x",
-      "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
-      "language": "JavaScript",
-      "stargazers_count": 1187,
-      "forks_count": 202,
-      "created_at": "2026-12-28T07:09:24Z",
-      "pushed_at": "2027-01-01T10:35:13Z",
-      "topics": [
-        "agent-skills",
-        "ai-writing",
-        "anti-slop",
-        "chinese",
-        "claude-code-plugin",
-        "claude-skills",
-        "code-quality",
-        "developer-tools",
-        "french",
-        "humanizer",
-        "indonesian",
-        "japanese"
-      ]
-    },
-    {
-      "full_name": "kklemon/gpucc",
-      "html_url": "https://github.com/kklemon/gpucc",
-      "description": "An experimental fully GPU-based C compiler",
-      "language": "Cuda",
-      "stargazers_count": 1181,
-      "forks_count": 90,
-      "created_at": "2026-12-25T22:15:27Z",
-      "pushed_at": "2027-01-01T09:47:59Z",
       "topics": []
     },
     {
@@ -373,7 +369,7 @@
       "html_url": "https://github.com/AffPapa/Kaban",
       "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
       "language": "Swift",
-      "stargazers_count": 1171,
+      "stargazers_count": 1221,
       "forks_count": 10,
       "created_at": "2026-12-30T10:28:40Z",
       "pushed_at": "2026-12-31T06:33:37Z",
@@ -393,11 +389,46 @@
       ]
     },
     {
+      "full_name": "kklemon/gpucc",
+      "html_url": "https://github.com/kklemon/gpucc",
+      "description": "An experimental fully GPU-based C compiler",
+      "language": "Cuda",
+      "stargazers_count": 1211,
+      "forks_count": 91,
+      "created_at": "2026-12-25T22:15:27Z",
+      "pushed_at": "2027-01-01T09:47:59Z",
+      "topics": []
+    },
+    {
+      "full_name": "farrashaykar/not-just-x",
+      "html_url": "https://github.com/farrashaykar/not-just-x",
+      "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "language": "JavaScript",
+      "stargazers_count": 1198,
+      "forks_count": 199,
+      "created_at": "2026-12-28T07:09:24Z",
+      "pushed_at": "2027-01-01T10:35:13Z",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "anti-slop",
+        "chinese",
+        "claude-code-plugin",
+        "claude-skills",
+        "code-quality",
+        "developer-tools",
+        "french",
+        "humanizer",
+        "indonesian",
+        "japanese"
+      ]
+    },
+    {
       "full_name": "Spynovastaple/Lossless-Scaling-Desktop",
       "html_url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
       "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
       "language": "HTML",
-      "stargazers_count": 1156,
+      "stargazers_count": 1158,
       "forks_count": 0,
       "created_at": "2026-12-30T18:40:25Z",
       "pushed_at": "2026-12-30T18:42:19Z",
@@ -406,34 +437,6 @@
         "lossless-scaling-3-dlss4-unl-2026",
         "lossless-scaling-git-version",
         "lossless-scaling-patched"
-      ]
-    },
-    {
-      "full_name": "Symbolia-Assurance/hybrid-cls-v2",
-      "html_url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-      "language": "Python",
-      "stargazers_count": 1153,
-      "forks_count": 110,
-      "created_at": "2026-12-25T01:54:16Z",
-      "pushed_at": "2026-12-28T23:40:02Z",
-      "topics": []
-    },
-    {
-      "full_name": "xraymemory/shrooms.md",
-      "html_url": "https://github.com/xraymemory/shrooms.md",
-      "description": "LOG IN, TURN ON, FREAK OUT",
-      "language": null,
-      "stargazers_count": 1124,
-      "forks_count": 41,
-      "created_at": "2026-12-30T15:46:02Z",
-      "pushed_at": "2026-12-31T06:50:12Z",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "prompts",
-        "soul-md"
       ]
     }
   ],

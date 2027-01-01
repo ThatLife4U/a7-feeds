@@ -6,60 +6,40 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 9,
+ "n_changes": 5,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.49429",
-   "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter"
+   "key": "2612.49973",
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design"
   },
   {
    "kind": "new",
-   "key": "2612.51119",
-   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers"
+   "key": "2612.39189",
+   "title": "MetaEnv: Learning to Build an Agent-Native World"
   },
   {
    "kind": "new",
-   "key": "2612.47860",
-   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models"
+   "key": "2612.48539",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction"
   },
   {
    "kind": "new",
-   "key": "2612.50249",
-   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era"
+   "key": "2612.51060",
+   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks"
   },
   {
    "kind": "new",
-   "key": "2612.47348",
-   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models"
-  },
-  {
-   "kind": "new",
-   "key": "2609.37656",
-   "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning"
-  },
-  {
-   "kind": "new",
-   "key": "2612.51192",
-   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.47935",
-   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies"
-  },
-  {
-   "kind": "new",
-   "key": "2612.49296",
-   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation"
+   "key": "2612.49350",
+   "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning"
   }
  ],
  "extra": {
-  "n_new": 9,
+  "n_new": 5,
   "rolling_72h": 162
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2027-01-01T12:29:11Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53138511704"
+ "at_utc": "2027-01-01T20:45:44Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53197197181"
 }
