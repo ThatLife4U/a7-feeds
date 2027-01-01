@@ -11,21 +11,21 @@
   {
    "kind": "moved",
    "key": "mcp-remote",
-   "from": "0.21.1",
-   "to": "0.21.2"
+   "from": "0.21.2",
+   "to": "0.21.4"
   },
   {
    "kind": "moved",
    "key": "fastmcp",
-   "from": "4.32.0",
-   "to": "4.33.2"
+   "from": "4.33.2",
+   "to": "4.33.3"
   }
  ],
  "extra": {
   "watched": 14
  },
  "regressed": false,
- "secs": 1.7,
- "at_utc": "2026-12-31T18:59:18Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
+ "secs": 1.9,
+ "at_utc": "2027-01-01T19:00:28Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53184420504"
 }

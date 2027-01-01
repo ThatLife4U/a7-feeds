@@ -3,98 +3,11 @@
  "cadence": "daily",
  "status": "ok",
  "n": 321,
- "prev_n": 323,
+ "prev_n": 321,
  "error": null,
  "first_run": false,
- "n_changes": 65,
- "changes": [
-  {
-   "kind": "moved",
-   "key": "Multilingual|Gemini 3 Flash",
-   "from": 72.7,
-   "to": 72.67
-  },
-  {
-   "kind": "moved",
-   "key": "Multilingual|Claude 4.5 Opus",
-   "from": 70.7,
-   "to": 70.67
-  },
-  {
-   "kind": "moved",
-   "key": "Multilingual|GLM 5",
-   "from": 69.7,
-   "to": 69.67
-  },
-  {
-   "kind": "moved",
-   "key": "Multilingual|Gemini 3 Pro",
-   "from": 68.7,
-   "to": 68.67
-  },
-  {
-   "kind": "moved",
-   "key": "Multilingual|MiniMax M2.5",
-   "from": 68.3,
-   "to": 67.67
-  },
-  {
-   "kind": "moved",
-   "key": "Multilingual|Kimi K2.5",
-   "from": 67.3,
-   "to": 67.33
-  },
-  {
-   "kind": "new",
-   "key": "Multilingual|Gemini 3.5 Flash",
-   "resolved": 67.0
-  },
-  {
-   "kind": "moved",
-   "key": "Multilingual|GPT 5.2 (high)",
-   "from": 66.7,
-   "to": 66.67
-  },
-  {
-   "kind": "moved",
-   "key": "Multilingual|GPT 5.2 Codex",
-   "from": 66.3,
-   "to": 66.33
-  },
-  {
-   "kind": "moved",
-   "key": "Multilingual|Claude 4.5 Haiku",
-   "from": 64.7,
-   "to": 64.67
-  },
-  {
-   "kind": "moved",
-   "key": "Multilingual|GPT 5 mini",
-   "from": 39.7,
-   "to": 39.67
-  },
-  {
-   "kind": "moved",
-   "key": "Test|SWE-agent + Claude 3 Opus",
-   "from": 10.51,
-   "to": 9.29
-  },
-  {
-   "kind": "new",
-   "key": "Verified|Lingxi v2.0 x Minimax-m2.5",
-   "resolved": 81.2
-  },
-  {
-   "kind": "new",
-   "key": "Verified|InfCode",
-   "resolved": 79.4
-  },
-  {
-   "kind": "new",
-   "key": "Verified|OpenHands + Claude Opus 4.5",
-   "resolved": 77.6
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
   "top_verified": [
    [
@@ -126,6 +39,6 @@
  },
  "regressed": false,
  "secs": 0.1,
- "at_utc": "2026-12-31T18:58:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
+ "at_utc": "2027-01-01T18:59:53Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53184420504"
 }

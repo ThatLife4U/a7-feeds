@@ -10,29 +10,29 @@
  "changes": [
   {
    "kind": "release",
-   "key": "codelion/openevolve",
-   "from": "v0.4.2",
-   "to": "v0.4.3"
+   "key": "All-Hands-AI/OpenHands",
+   "from": "v1.60.0",
+   "to": "v1.60.1"
   },
   {
    "kind": "pushed",
    "key": "codelion/openevolve",
-   "at": "2026-12-31T02:57:28Z"
+   "at": "2027-01-01T15:53:46Z"
   },
   {
    "kind": "pushed",
    "key": "All-Hands-AI/OpenHands",
-   "at": "2026-12-31T00:37:59Z"
+   "at": "2027-01-01T09:36:41Z"
   }
  ],
  "extra": {
   "most_recent_push": [
    [
-    "2026-12-31T02:57:28Z",
+    "2027-01-01T15:53:46Z",
     "algorithmicsuperintelligence/openevolve"
    ],
    [
-    "2026-12-31T00:37:59Z",
+    "2027-01-01T09:36:41Z",
     "OpenHands/OpenHands"
    ],
    [
@@ -51,7 +51,7 @@
   "errors": []
  },
  "regressed": false,
- "secs": 10.9,
- "at_utc": "2026-12-31T19:00:18Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
+ "secs": 9.0,
+ "at_utc": "2027-01-01T19:01:27Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53184420504"
 }

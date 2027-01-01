@@ -2,91 +2,91 @@
  "source": "hf_agent_models",
  "cadence": "daily",
  "status": "ok",
- "n": 154,
- "prev_n": 158,
+ "n": 159,
+ "prev_n": 154,
  "error": null,
  "first_run": false,
- "n_changes": 46,
+ "n_changes": 35,
  "changes": [
   {
    "kind": "new",
-   "key": "OS-Software/Agent-Venus-35BA3B-VAL-APEX-V3-Uncensored-Heretic-GGUF",
-   "created": "2026-12-31T18:33:33.000Z"
+   "key": "agentlans/GIST-small-finewebhq-vs-fineweb",
+   "created": "2027-01-01T18:19:33.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_4b-episode_r4-6d1c42bc868c",
-   "created": "2026-12-31T18:08:44.000Z"
+   "key": "pmarmik/Agent-Venus-35BA3B-RIL-Mild-Merged",
+   "created": "2027-01-01T18:12:22.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_8b-episode_w_dense_step-de49d2fc15f1",
-   "created": "2026-12-31T18:08:36.000Z"
+   "key": "agentlans/GIST-small-atlantic-vs-commoncrawl",
+   "created": "2027-01-01T16:32:59.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gaussianTS_global_forced_temp025_prompt_em-e6087557b419",
-   "created": "2026-12-31T18:08:27.000Z"
+   "key": "Aether-Hermes-Agent/breadchonk-nano-95b-basalt",
+   "created": "2027-01-01T16:23:45.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_8b-dense_step-f7ecb0e6f673",
-   "created": "2026-12-31T18:08:21.000Z"
+   "key": "yusuf1789/gemma-4-E4B-tr-agent-rl-v3-GGUF",
+   "created": "2027-01-01T15:47:30.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gaussianUCB_global_forced_k1_empirical_flo-0c28aaac75ec",
-   "created": "2026-12-31T18:08:17.000Z"
+   "key": "yusuf1789/gemma-4-E4B-tr-agent-rl-v3",
+   "created": "2027-01-01T15:39:43.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gaussianTS_global_forced_temp025_empirical-ac5164a7c1a7",
-   "created": "2026-12-31T18:08:14.000Z"
+   "key": "ColossusPrime/Agent-Venus-125BA6B-miFP4-GPTQ-GGUF",
+   "created": "2027-01-01T14:40:36.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_8b-episode-6632f05dbe55",
-   "created": "2026-12-31T18:08:14.000Z"
+   "key": "issoufzousko07/Universal_Vision_Agent_Qwen2.5_3B",
+   "created": "2027-01-01T12:54:26.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-macro_grpo_1_7b_reasoning_r4-50516c8e6bbd",
-   "created": "2026-12-31T18:07:34.000Z"
+   "key": "zeekay/zen-agent-4b",
+   "created": "2027-01-01T12:43:07.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gpUCB_add_k050_prompt_empirical_floor002_s-07e181202438",
-   "created": "2026-12-31T17:52:15.000Z"
+   "key": "hanzoai/zen-agent-4b",
+   "created": "2027-01-01T12:37:29.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gpUCB_add_k025_prompt_boot64_floor008_snis-ee879c9771c6",
-   "created": "2026-12-31T17:50:30.000Z"
+   "key": "zooai/zen-agent-4b",
+   "created": "2027-01-01T12:32:02.000Z"
   },
   {
    "kind": "new",
-   "key": "Nicolas-Montanaro/qwen3-0.6b-agentic-threat-triage",
-   "created": "2026-12-31T17:38:05.000Z"
+   "key": "luxfi/zen-agent-4b",
+   "created": "2027-01-01T09:10:19.000Z"
   },
   {
    "kind": "new",
-   "key": "victor/agent-test-d02b8896c0",
-   "created": "2026-12-31T17:27:02.000Z"
+   "key": "VenkataRamanaKurumallajaddangi/jlfm-376m-8k-agent-lora",
+   "created": "2027-01-01T08:53:06.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianUCB_global_forced_k025_empirical_floor005_-e87a0d5038d7",
-   "created": "2026-12-31T16:55:46.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gpUCB_add_k010_prompt_empirical_floor002_s-e09e3346be97",
+   "created": "2027-01-01T06:48:54.000Z"
   },
   {
    "kind": "new",
-   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-fixed_episode_dense50_then_episode_v2_100s-c1d05507d63a",
-   "created": "2026-12-31T16:26:07.000Z"
+   "key": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-gpUCB_add_k005_prompt_empirical_floor002_s-8aaba64bfdbb",
+   "created": "2027-01-01T06:38:55.000Z"
   }
  ],
  "extra": {},
  "regressed": false,
  "secs": 0.2,
- "at_utc": "2026-12-31T18:59:16Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
+ "at_utc": "2027-01-01T19:00:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53184420504"
 }

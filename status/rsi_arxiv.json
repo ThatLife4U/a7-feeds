@@ -3,27 +3,16 @@
  "cadence": "daily",
  "status": "ok",
  "n": 177,
- "prev_n": 175,
+ "prev_n": 177,
  "error": null,
  "first_run": false,
- "n_changes": 5,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.47817",
-   "title": "CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments",
-   "published": "2026-12-30",
-   "terms": [
-    "recursive self-improvement",
-    "self-evolving",
-    "self-improvement"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.47907",
-   "title": "SoulStage: Interactive AI Companions in a Simulated Society",
-   "published": "2026-12-30",
+   "key": "2612.51042",
+   "title": "Peacodec: Automatic Compressor Discovery with AI",
+   "published": "2026-12-31",
    "terms": [
     "recursive self-improvement",
     "self-improvement"
@@ -31,36 +20,40 @@
   },
   {
    "kind": "new",
-   "key": "2612.47508",
-   "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
-   "published": "2026-12-30",
+   "key": "2612.49969",
+   "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+   "published": "2026-12-31",
    "terms": [
-    "self-improvement",
-    "self-improving"
+    "self-improvement"
    ]
   },
   {
    "kind": "new",
-   "key": "2612.49083",
-   "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-   "published": "2026-12-30",
+   "key": "2612.50728",
+   "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Prin",
+   "published": "2026-12-31",
    "terms": [
-    "evolutionary search"
-   ]
-  },
-  {
-   "kind": "new",
-   "key": "2612.47494",
-   "title": "Adaloom: A Self-Improving Autonomous Software Factory with Shared Context and Isolated Execution",
-   "published": "2026-12-24",
-   "terms": [
-    "self-improvement",
-    "self-improving"
+    "self-debugging"
    ]
   }
  ],
  "extra": {
   "latest": [
+   [
+    "2612.51042",
+    "2026-12-31",
+    "Peacodec: Automatic Compressor Discovery with AI"
+   ],
+   [
+    "2612.49969",
+    "2026-12-31",
+    "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study"
+   ],
+   [
+    "2612.50728",
+    "2026-12-31",
+    "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Plannin"
+   ],
    [
     "2612.47817",
     "2026-12-30",
@@ -75,28 +68,13 @@
     "2612.47508",
     "2026-12-30",
     "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation"
-   ],
-   [
-    "2612.49083",
-    "2026-12-30",
-    "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adap"
-   ],
-   [
-    "2612.46393",
-    "2026-12-29",
-    "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Comp"
-   ],
-   [
-    "2612.45929",
-    "2026-12-29",
-    "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes"
    ]
   ],
   "n_queries": 14,
   "errors": []
  },
  "regressed": false,
- "secs": 46.9,
- "at_utc": "2026-12-31T19:00:07Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
+ "secs": 48.7,
+ "at_utc": "2027-01-01T19:01:18Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53184420504"
 }

@@ -2,83 +2,113 @@
  "source": "openrouter",
  "cadence": "daily",
  "status": "ok",
- "n": 489,
- "prev_n": 491,
+ "n": 490,
+ "prev_n": 489,
  "error": null,
  "first_run": false,
- "n_changes": 11,
+ "n_changes": 15,
  "changes": [
   {
-   "kind": "price_change",
-   "key": "qwen/qwen4-35b-a3b",
-   "from": "0.00000006/0.00000036",
-   "to": "0.00000002/0.00000015"
+   "kind": "new",
+   "key": "river/river-1-base",
+   "price": "0.000001/0.000005"
   },
   {
-   "kind": "new",
-   "key": "z-ai/glm-5.4:tee",
-   "price": "0.0000014/0.0000044"
+   "kind": "price_change",
+   "key": "mistralai/mistral-5-flash",
+   "from": "0.000000084/0.00000024",
+   "to": "0.000000168/0.00000048"
+  },
+  {
+   "kind": "price_change",
+   "key": "mistralai/mistral-5-nano",
+   "from": "0.000000042/0.00000012",
+   "to": "0.000000084/0.00000024"
   },
   {
    "kind": "price_change",
    "key": "amazon/ergo-1.0:batch",
-   "from": "0.000000496/0.000001451",
-   "to": "0.00000044/0.000001317"
+   "from": "0.00000044/0.000001317",
+   "to": "0.000000409/0.000001226"
   },
   {
    "kind": "price_change",
-   "key": "reflection/beam-1.0-501b-a23b",
-   "from": "0.000000125/0.0000004",
-   "to": "0.00000026/0.000001"
+   "key": "deepseek/deepseek-v4.1-flash",
+   "from": "0.00000005/0.00000024",
+   "to": "0.00000013/0.00000059"
   },
   {
    "kind": "price_change",
-   "key": "~z-ai/glm-latest:tee",
-   "from": "0.0000018/0.00000575",
-   "to": "0.0000014/0.0000044"
+   "key": "google/gemini-3.8-flash",
+   "from": "0.000000825/0.000004125",
+   "to": "0.00000165/0.00000825"
   },
   {
    "kind": "price_change",
-   "key": "qwen/qwen3.8-27b:batch",
-   "from": "0.00000016/0.000002",
-   "to": "0.00000012/0.0000015"
+   "key": "google/gemini-3.8-flash:batch",
+   "from": "0.000000375/0.000001875",
+   "to": "0.00000075/0.00000375"
   },
   {
    "kind": "price_change",
-   "key": "deepseek/deepseek-v4-pro",
-   "from": "0.0000009/0.0000017",
-   "to": "0.0000013/0.0000026"
+   "key": "google/gemini-3.7-flash",
+   "from": "0.00000075/0.00000375",
+   "to": "0.0000015/0.0000075"
   },
   {
    "kind": "price_change",
-   "key": "google/gemma-4-31b-it",
-   "from": "0.000000087/0.000000146",
-   "to": "0.000000079/0.000000132"
+   "key": "google/gemini-3.7-flash:batch",
+   "from": "0.000000375/0.000001875",
+   "to": "0.00000075/0.00000375"
   },
   {
-   "kind": "dropped",
-   "key": "mistralai/codestral-2508"
+   "kind": "price_change",
+   "key": "google/gemini-3.6-flash",
+   "from": "0.00000075/0.00000375",
+   "to": "0.0000015/0.0000075"
   },
   {
-   "kind": "dropped",
-   "key": "mistralai/codestral-2508:batch"
+   "kind": "price_change",
+   "key": "google/gemini-3.6-flash:batch",
+   "from": "0.000000375/0.000001875",
+   "to": "0.00000075/0.00000375"
   },
   {
-   "kind": "dropped",
-   "key": "microsoft/phi-4"
+   "kind": "price_change",
+   "key": "qwen/qwen3.6-27b",
+   "from": "0.00000045/0.0000032",
+   "to": "0.00000032/0.0000032"
+  },
+  {
+   "kind": "price_change",
+   "key": "qwen/qwen3.5-27b",
+   "from": "0.00000026/0.0000026",
+   "to": "0.000000195/0.00000156"
+  },
+  {
+   "kind": "price_change",
+   "key": "openai/gpt-oss-safeguard-20b",
+   "from": "0.00000017/0.00000036",
+   "to": "0.00000007/0.0000002"
+  },
+  {
+   "kind": "price_change",
+   "key": "google/gemma-3-4b-it",
+   "from": "0.00000005/0.0000001",
+   "to": "0.00000004/0.00000005"
   }
  ],
  "extra": {
   "newest": [
+   "river/river-1-base",
    "moonshotai/kimi-k3.2-flash",
    "tencent/hy4.1-flash",
    "tencent/hy4.1-flash:tee",
-   "openai/gpt-6.2-cyber",
-   "anthropic/claude-opus-5.6"
+   "openai/gpt-6.2-cyber"
   ]
  },
  "regressed": false,
- "secs": 0.0,
- "at_utc": "2026-12-31T18:58:43Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
+ "secs": 0.1,
+ "at_utc": "2027-01-01T18:59:54Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53184420504"
 }

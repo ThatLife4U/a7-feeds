@@ -6,42 +6,72 @@
  "prev_n": 90,
  "error": null,
  "first_run": false,
- "n_changes": 6,
+ "n_changes": 12,
  "changes": [
   {
    "kind": "new",
-   "key": "models|vllm-sr/mobius-1-flash",
-   "pos": 26
+   "key": "models|riverai-org/River-1-Base",
+   "pos": 13
   },
   {
    "kind": "new",
-   "key": "datasets|google/fleurs",
-   "pos": 58
+   "key": "models|Agnes-AI/Agnes-3.1-Flash",
+   "pos": 16
   },
   {
    "kind": "new",
-   "key": "spaces|tencent/Hunyuan3D-2.1",
-   "pos": 84
+   "key": "models|Agnes-AI/Agnes-3.1-Pro",
+   "pos": 24
   },
   {
    "kind": "new",
-   "key": "spaces|DontPlanToEnd/UGI-Leaderboard",
-   "pos": 85
+   "key": "models|pewdsiepie/Ajax-9B-GGUF",
+   "pos": 25
   },
   {
    "kind": "new",
-   "key": "spaces|Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3",
+   "key": "datasets|nvidia/USDCraft-Daily-10K",
+   "pos": 54
+  },
+  {
+   "kind": "new",
+   "key": "datasets|cais/hle",
+   "pos": 55
+  },
+  {
+   "kind": "new",
+   "key": "datasets|Angais/pixel-art-atlas-1.4m",
+   "pos": 56
+  },
+  {
+   "kind": "new",
+   "key": "datasets|venvoo/china-a-share-l2-level2-limit-order-book-tick-data",
+   "pos": 59
+  },
+  {
+   "kind": "new",
+   "key": "datasets|cais/mmlu",
+   "pos": 60
+  },
+  {
+   "kind": "new",
+   "key": "spaces|speridlabs/iris-360",
    "pos": 87
   },
   {
    "kind": "new",
-   "key": "spaces|prithivMLmods/Qwen-Image-Edit-2509-LoRAs-Fast",
-   "pos": 89
+   "key": "spaces|AlexSinHF/MiniMax-H3-Turbo-Loras",
+   "pos": 88
+  },
+  {
+   "kind": "new",
+   "key": "spaces|Qwen/Qwen3-TTS",
+   "pos": 90
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.2,
- "at_utc": "2026-12-31T18:59:16Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53021271560"
+ "secs": 0.1,
+ "at_utc": "2027-01-01T19:00:24Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53184420504"
 }
