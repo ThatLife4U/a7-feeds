@@ -1,4 +1,4 @@
-# a7-feeds digest 2027-01-01T03:41:39Z
+# a7-feeds digest 2027-01-01T07:10:51Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 54 | 2026-12-31T18:59:16Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-31T18:59:19Z |
 | hf_trending | daily | ok | 90 | 90 | 6 | 2026-12-31T18:59:16Z |
-| hn | 6h | ok | 28 | 28 | 17 | 2026-12-31T19:57:38Z |
+| hn | 6h | ok | 31 | 28 | 18 | 2027-01-01T07:10:49Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2027-01-01T03:41:39Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2027-01-01T03:41:39Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2027-01-01T03:41:39Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-01T03:41:39Z |
-| lab_blogs | 6h | ok | 75 | 75 | 1 | 2026-12-31T19:57:39Z |
+| lab_blogs | 6h | ok | 60 | 75 | 0 | 2027-01-01T07:10:51Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2026-12-31T18:58:44Z |
 | lmarena_extra | daily | ok | 615 | 613 | 149 | 2026-12-31T18:59:20Z |
-| lobsters | 6h | ok | 51 | 50 | 3 | 2026-12-31T19:57:38Z |
+| lobsters | 6h | ok | 51 | 51 | 0 | 2027-01-01T07:10:50Z |
 | npm | daily | ok | 14 | 14 | 2 | 2026-12-31T18:59:18Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
 | openrouter | daily | ok | 489 | 491 | 11 | 2026-12-31T18:58:43Z |
@@ -65,11 +65,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "spaces|DontPlanToEnd/UGI-Leaderboard", "pos": 85}
 - {"kind": "new", "key": "spaces|Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3", "pos": 87}
 ### hn
-- {"kind": "new", "key": "51130170", "points": 1324, "title": "Claude Sift Beacon Evidence"}
-- {"kind": "new", "key": "51130327", "points": 460, "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"}
-- {"kind": "new", "key": "51134890", "points": 238, "title": "Claude Sift Beacon Evidence"}
-- {"kind": "new", "key": "51133791", "points": 213, "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"}
-- {"kind": "new", "key": "51137223", "points": 209, "title": "Every new Democrat in the House has campaign money from people at Anthropic"}
+- {"kind": "new", "key": "51138528", "points": 900, "title": "Grok 5"}
+- {"kind": "new", "key": "51138850", "points": 383, "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"}
+- {"kind": "new", "key": "51139409", "points": 279, "title": "Ask HN: Good alternatives to Claude?"}
+- {"kind": "new", "key": "51139415", "points": 178, "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions"}
+- {"kind": "new", "key": "51141318", "points": 156, "title": "AI isn't out of control. Its CEOs are"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.50269v1", "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach"}
 - {"kind": "new", "key": "2612.50266v1", "title": "Cross-modal drifting"}
@@ -87,18 +87,12 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.48314", "title": "Compiling Omni-Modality via Unified Programmatic Representation"}
 - {"kind": "new", "key": "2612.45789", "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents"}
 - {"kind": "new", "key": "2612.48191", "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery"}
-### lab_blogs
-- {"kind": "new", "key": "https://huggingface.co/blog/agentic-resource-discovery", "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data", "lab": "huggingface"}
 ### lmarena_extra
 - {"kind": "new", "key": "image_edit|Qwen-Image-3.5", "rank": 4}
 - {"kind": "new", "key": "text_to_image|Qwen-Image-3.5", "rank": 8}
 - {"kind": "moved", "key": "text_to_image|GPT-Image-2.6 Flare (Medium)", "from": 6, "to": 5}
 - {"kind": "moved", "key": "image_edit|MAI-Image-2.7", "from": 4, "to": 5}
 - {"kind": "moved", "key": "text_to_image|MAI-Image-2.7", "from": 5, "to": 6}
-### lobsters
-- {"kind": "new", "key": "8w3ymm", "score": 0}
-- {"kind": "new", "key": "dfykch", "score": 3}
-- {"kind": "new", "key": "0fidy2", "score": 33}
 ### npm
 - {"kind": "moved", "key": "mcp-remote", "from": "0.21.1", "to": "0.21.2"}
 - {"kind": "moved", "key": "fastmcp", "from": "4.32.0", "to": "4.33.2"}
