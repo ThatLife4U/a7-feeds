@@ -1,4 +1,4 @@
-# a7-feeds digest 2027-01-01T19:01:27Z
+# a7-feeds digest 2027-01-01T19:59:10Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 18 | 2027-01-01T19:00:25Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2027-01-01T19:00:28Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2027-01-01T19:00:24Z |
-| hn | 6h | ok | 31 | 28 | 18 | 2027-01-01T07:10:49Z |
+| hn | 6h | ok | 26 | 31 | 11 | 2027-01-01T19:59:09Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2027-01-01T12:29:11Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2027-01-01T12:29:11Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 9 | 2027-01-01T12:29:11Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-01T12:29:11Z |
-| lab_blogs | 6h | ok | 60 | 75 | 0 | 2027-01-01T07:10:51Z |
+| lab_blogs | 6h | ok | 60 | 60 | 0 | 2027-01-01T19:59:10Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2027-01-01T18:59:54Z |
 | lmarena_extra | daily | ok | 615 | 615 | 0 | 2027-01-01T19:00:29Z |
-| lobsters | 6h | ok | 51 | 51 | 0 | 2027-01-01T07:10:50Z |
+| lobsters | 6h | ok | 52 | 51 | 2 | 2027-01-01T19:59:09Z |
 | npm | daily | ok | 14 | 14 | 2 | 2027-01-01T19:00:28Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
 | openrouter | daily | ok | 490 | 489 | 15 | 2027-01-01T18:59:54Z |
@@ -63,11 +63,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|pewdsiepie/Ajax-9B-GGUF", "pos": 25}
 - {"kind": "new", "key": "datasets|nvidia/USDCraft-Daily-10K", "pos": 54}
 ### hn
-- {"kind": "new", "key": "51138528", "points": 900, "title": "Grok 5"}
-- {"kind": "new", "key": "51138850", "points": 383, "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"}
-- {"kind": "new", "key": "51139409", "points": 279, "title": "Ask HN: Good alternatives to Claude?"}
-- {"kind": "new", "key": "51139415", "points": 178, "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions"}
-- {"kind": "new", "key": "51141318", "points": 156, "title": "AI isn't out of control. Its CEOs are"}
+- {"kind": "new", "key": "51143884", "points": 965, "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"}
+- {"kind": "new", "key": "51145835", "points": 390, "title": "Tell HN: You can't ever change your Anthropic email"}
+- {"kind": "new", "key": "51147543", "points": 367, "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)"}
+- {"kind": "new", "key": "51146328", "points": 190, "title": "Ask HN: What career will you switch to when AI replaces developers?"}
+- {"kind": "new", "key": "51147905", "points": 187, "title": "The frustrations of Show HN in the AI age"}
 ### hourly_arxiv
 - {"kind": "new", "key": "2612.51184v1", "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"}
 - {"kind": "new", "key": "2612.51164v1", "title": "High-dimensional Bayesian Inversion with Black-box Simulators"}
@@ -80,6 +80,9 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.47860", "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models"}
 - {"kind": "new", "key": "2612.50249", "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era"}
 - {"kind": "new", "key": "2612.47348", "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models"}
+### lobsters
+- {"kind": "new", "key": "uhjlwk", "score": 3}
+- {"kind": "new", "key": "gmvfn9", "score": 10}
 ### npm
 - {"kind": "moved", "key": "mcp-remote", "from": "0.21.2", "to": "0.21.4"}
 - {"kind": "moved", "key": "fastmcp", "from": "4.33.2", "to": "4.33.3"}

@@ -2,106 +2,82 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 31,
- "prev_n": 28,
+ "n": 26,
+ "prev_n": 31,
  "error": null,
  "first_run": false,
- "n_changes": 18,
+ "n_changes": 11,
  "changes": [
   {
    "kind": "new",
-   "key": "51138528",
-   "points": 900,
-   "title": "Grok 5"
+   "key": "51143884",
+   "points": 965,
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
   },
   {
    "kind": "new",
-   "key": "51138850",
-   "points": 383,
-   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
+   "key": "51145835",
+   "points": 390,
+   "title": "Tell HN: You can't ever change your Anthropic email"
   },
   {
    "kind": "new",
-   "key": "51139409",
-   "points": 279,
-   "title": "Ask HN: Good alternatives to Claude?"
+   "key": "51147543",
+   "points": 367,
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)"
   },
   {
    "kind": "new",
-   "key": "51139415",
-   "points": 178,
-   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions"
+   "key": "51146328",
+   "points": 190,
+   "title": "Ask HN: What career will you switch to when AI replaces developers?"
   },
   {
    "kind": "new",
-   "key": "51141318",
-   "points": 156,
-   "title": "AI isn't out of control. Its CEOs are"
+   "key": "51147905",
+   "points": 187,
+   "title": "The frustrations of Show HN in the AI age"
   },
   {
    "kind": "new",
-   "key": "51140488",
-   "points": 122,
-   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?"
+   "key": "51148557",
+   "points": 140,
+   "title": "Newer Claude seems more willing to implement user tracking"
   },
   {
    "kind": "new",
-   "key": "51140320",
-   "points": 113,
-   "title": "Grok 5 and River-1-Base"
+   "key": "51149357",
+   "points": 108,
+   "title": "SpaceX takes ownership of all inputs to Grok"
   },
   {
    "kind": "new",
-   "key": "51137617",
-   "points": 98,
-   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
+   "key": "51148392",
+   "points": 68,
+   "title": "Crusader Kings III and AI Use"
   },
   {
    "kind": "new",
-   "key": "51141956",
-   "points": 60,
-   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks"
+   "key": "51143717",
+   "points": 42,
+   "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm"
   },
   {
    "kind": "new",
-   "key": "51139410",
-   "points": 48,
-   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]"
+   "key": "51148096",
+   "points": 33,
+   "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default"
   },
   {
    "kind": "new",
-   "key": "51141341",
-   "points": 32,
-   "title": "Open Game Master – Self Hosted D&D Server with AI DM"
-  },
-  {
-   "kind": "new",
-   "key": "51139256",
-   "points": 27,
-   "title": "Opus refusing to store any jokes about Dario or Anthropic"
-  },
-  {
-   "kind": "new",
-   "key": "51136429",
-   "points": 26,
-   "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes"
-  },
-  {
-   "kind": "new",
-   "key": "51139338",
-   "points": 21,
-   "title": "Grok 5 Scores 60 on Artificial Analysis"
-  },
-  {
-   "kind": "new",
-   "key": "51140384",
-   "points": 18,
-   "title": "AI prevents racism by erasing races"
+   "key": "51149095",
+   "points": 29,
+   "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.6,
- "at_utc": "2027-01-01T07:10:49Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53105097776"
+ "secs": 0.3,
+ "at_utc": "2027-01-01T19:59:09Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53191563775"
 }
