@@ -6,50 +6,60 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 7,
+ "n_changes": 9,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.44359",
-   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?"
+   "key": "2612.49429",
+   "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter"
   },
   {
    "kind": "new",
-   "key": "2612.43762",
-   "title": "In Search of Lost Consistency in Dataset Distillation"
+   "key": "2612.51119",
+   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers"
   },
   {
    "kind": "new",
-   "key": "2612.48314",
-   "title": "Compiling Omni-Modality via Unified Programmatic Representation"
+   "key": "2612.47860",
+   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models"
   },
   {
    "kind": "new",
-   "key": "2612.45789",
-   "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents"
+   "key": "2612.50249",
+   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era"
   },
   {
    "kind": "new",
-   "key": "2612.48191",
-   "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery"
+   "key": "2612.47348",
+   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models"
   },
   {
    "kind": "new",
-   "key": "2612.36047",
-   "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo"
+   "key": "2609.37656",
+   "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning"
   },
   {
    "kind": "new",
-   "key": "2612.33914",
-   "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration"
+   "key": "2612.51192",
+   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models"
+  },
+  {
+   "kind": "new",
+   "key": "2612.47935",
+   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies"
+  },
+  {
+   "kind": "new",
+   "key": "2612.49296",
+   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation"
   }
  ],
  "extra": {
-  "n_new": 7,
-  "rolling_72h": 173
+  "n_new": 9,
+  "rolling_72h": 162
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2027-01-01T03:41:39Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53083638527"
+ "at_utc": "2027-01-01T12:29:11Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53138511704"
 }

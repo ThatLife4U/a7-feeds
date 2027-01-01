@@ -10,61 +10,61 @@
  "changes": [
   {
    "kind": "new",
-   "key": "2612.50269v1",
-   "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach"
+   "key": "2612.51184v1",
+   "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"
   },
   {
    "kind": "new",
-   "key": "2612.50266v1",
-   "title": "Cross-modal drifting"
+   "key": "2612.51164v1",
+   "title": "High-dimensional Bayesian Inversion with Black-box Simulators"
   },
   {
    "kind": "new",
-   "key": "2612.50264v1",
-   "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen"
+   "key": "2612.51150v1",
+   "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach"
   },
   {
    "kind": "new",
-   "key": "2612.50258v1",
-   "title": "CHAT: Automated, constrained and hard-label attacks on tabular models"
+   "key": "2612.51148v1",
+   "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks"
   },
   {
    "kind": "new",
-   "key": "2612.50257v1",
-   "title": "Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks"
+   "key": "2612.51147v1",
+   "title": "When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise"
   },
   {
    "kind": "new",
-   "key": "2612.50256v1",
-   "title": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels"
+   "key": "2612.51143v1",
+   "title": "A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes"
   },
   {
    "kind": "new",
-   "key": "2612.50250v1",
-   "title": "ReCarve: Exact Unlearning When Shards Are Carved from the Data"
+   "key": "2612.51130v1",
+   "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning"
   },
   {
    "kind": "new",
-   "key": "2612.50244v1",
-   "title": "Gaussian approximation for covariance-mixture posteriors"
+   "key": "2612.51122v1",
+   "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models"
   },
   {
    "kind": "new",
-   "key": "2612.50241v1",
-   "title": "XTwin: A Zero-Middleware Governance and Reliability Microkernel for Always-On LLM Agents"
+   "key": "2612.51117v1",
+   "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning"
   },
   {
    "kind": "new",
-   "key": "2612.50236v1",
-   "title": "How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve"
+   "key": "2612.51114v1",
+   "title": "Modeling Longitudinal Patient States with an EHR World Model"
   }
  ],
  "extra": {
   "n_new": 40,
-  "rolling_72h": 200
+  "rolling_72h": 240
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2027-01-01T03:41:39Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53083638527"
+ "at_utc": "2027-01-01T12:29:11Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53138511704"
 }

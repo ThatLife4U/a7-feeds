@@ -1,4 +1,4 @@
-# a7-feeds digest 2027-01-01T07:10:51Z
+# a7-feeds digest 2027-01-01T12:29:12Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2026-12-31T18:59:19Z |
 | hf_trending | daily | ok | 90 | 90 | 6 | 2026-12-31T18:59:16Z |
 | hn | 6h | ok | 31 | 28 | 18 | 2027-01-01T07:10:49Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2027-01-01T03:41:39Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 4 | 2027-01-01T03:41:39Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 7 | 2027-01-01T03:41:39Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-01T03:41:39Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 40 | 2027-01-01T12:29:11Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 0 | 2027-01-01T12:29:11Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 9 | 2027-01-01T12:29:11Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-01T12:29:11Z |
 | lab_blogs | 6h | ok | 60 | 75 | 0 | 2027-01-01T07:10:51Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2026-12-31T18:58:44Z |
 | lmarena_extra | daily | ok | 615 | 613 | 149 | 2026-12-31T18:59:20Z |
@@ -71,22 +71,17 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51139415", "points": 178, "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions"}
 - {"kind": "new", "key": "51141318", "points": 156, "title": "AI isn't out of control. Its CEOs are"}
 ### hourly_arxiv
-- {"kind": "new", "key": "2612.50269v1", "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach"}
-- {"kind": "new", "key": "2612.50266v1", "title": "Cross-modal drifting"}
-- {"kind": "new", "key": "2612.50264v1", "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen"}
-- {"kind": "new", "key": "2612.50258v1", "title": "CHAT: Automated, constrained and hard-label attacks on tabular models"}
-- {"kind": "new", "key": "2612.50257v1", "title": "Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks"}
-### hourly_github_trending
-- {"kind": "new", "key": "anomalyco/bleed", "title": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."}
-- {"kind": "new", "key": "anomalyco/switchblade", "title": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood."}
-- {"kind": "new", "key": "AffPapa/Kaban", "title": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Doc"}
-- {"kind": "new", "key": "xraymemory/shrooms.md", "title": "LOG IN, TURN ON, FREAK OUT"}
+- {"kind": "new", "key": "2612.51184v1", "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"}
+- {"kind": "new", "key": "2612.51164v1", "title": "High-dimensional Bayesian Inversion with Black-box Simulators"}
+- {"kind": "new", "key": "2612.51150v1", "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach"}
+- {"kind": "new", "key": "2612.51148v1", "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks"}
+- {"kind": "new", "key": "2612.51147v1", "title": "When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise"}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.44359", "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?"}
-- {"kind": "new", "key": "2612.43762", "title": "In Search of Lost Consistency in Dataset Distillation"}
-- {"kind": "new", "key": "2612.48314", "title": "Compiling Omni-Modality via Unified Programmatic Representation"}
-- {"kind": "new", "key": "2612.45789", "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents"}
-- {"kind": "new", "key": "2612.48191", "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery"}
+- {"kind": "new", "key": "2612.49429", "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter"}
+- {"kind": "new", "key": "2612.51119", "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers"}
+- {"kind": "new", "key": "2612.47860", "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models"}
+- {"kind": "new", "key": "2612.50249", "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era"}
+- {"kind": "new", "key": "2612.47348", "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models"}
 ### lmarena_extra
 - {"kind": "new", "key": "image_edit|Qwen-Image-3.5", "rank": 4}
 - {"kind": "new", "key": "text_to_image|Qwen-Image-3.5", "rank": 8}
