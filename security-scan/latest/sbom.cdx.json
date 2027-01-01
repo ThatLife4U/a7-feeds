@@ -314,9 +314,9 @@
   {
    "type": "library",
    "name": "n8n",
-   "version": "2.50.23",
-   "purl": "pkg:npm/n8n@2.50.23",
-   "bom-ref": "pkg:npm/n8n@2.50.23"
+   "version": "2.50.24",
+   "purl": "pkg:npm/n8n@2.50.24",
+   "bom-ref": "pkg:npm/n8n@2.50.24"
   },
   {
    "type": "library",
@@ -335,9 +335,9 @@
   {
    "type": "library",
    "name": "mcp-remote",
-   "version": "0.21.2",
-   "purl": "pkg:npm/mcp-remote@0.21.2",
-   "bom-ref": "pkg:npm/mcp-remote@0.21.2"
+   "version": "0.21.4",
+   "purl": "pkg:npm/mcp-remote@0.21.4",
+   "bom-ref": "pkg:npm/mcp-remote@0.21.4"
   },
   {
    "type": "library",

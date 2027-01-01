@@ -1,7 +1,7 @@
 {
  "schema": "a7-scan-summary-v1",
  "manifest": {
-  "built_utc": "2026-12-31T20:09:13Z",
+  "built_utc": "2027-01-01T20:24:10Z",
   "n_requested": 51,
   "n_resolved": 50,
   "unresolved": [

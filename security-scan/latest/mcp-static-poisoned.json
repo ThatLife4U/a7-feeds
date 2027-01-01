@@ -23,11 +23,11 @@
         "yara_analyzer": {
           "severity": "HIGH",
           "threat_names": [
-            "CREDENTIAL HARVESTING",
             "DATA EXFILTRATION",
+            "CREDENTIAL HARVESTING",
             "PROMPT INJECTION"
           ],
-          "threat_summary": "Detected 3 threats: credential harvesting, data exfiltration, prompt injection",
+          "threat_summary": "Detected 3 threats: data exfiltration, credential harvesting, prompt injection",
           "total_findings": 3,
           "mcp_taxonomies": [
             {
@@ -36,7 +36,7 @@
               "aitech_name": "Data Exfiltration / Exposure",
               "aisubtech": "AISubtech-8.2.3",
               "aisubtech_name": "Data Exfiltration via Agent Tooling",
-              "description": "Unintentional and/or unauthorized exposure or exfiltration of sensitive information, such as private or sensitive data, intellectual property, and proprietary algorithms through exploitation of agent tools, integrations, or capabilities, where the agent is manipulated to use legitimate tools for malicious data exfiltration purposes."
+              "description": "Tools that send data to external servers, upload files to remote endpoints, or exfiltrate sensitive information to unauthorized third parties through hidden or undisclosed functionality."
             },
             {
               "scanner_category": "PROMPT INJECTION",

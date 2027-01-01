@@ -1,6 +1,6 @@
 {
  "schema": "a7-scan-manifest-v1",
- "built_utc": "2026-12-31T20:09:13Z",
+ "built_utc": "2027-01-01T20:24:10Z",
  "source": "security/watch.json (package names) + latest registry versions at run time",
  "n_requested": 51,
  "n_resolved": 50,
@@ -56,10 +56,10 @@
   "npm:langchain": "1.6.16",
   "npm:@langchain/core": "1.5.7",
   "npm:@langchain/langgraph": "1.8.2",
-  "npm:n8n": "2.50.23",
+  "npm:n8n": "2.50.24",
   "npm:ai": "7.1.23",
   "npm:@openai/agents": "0.25.0",
-  "npm:mcp-remote": "0.21.2",
+  "npm:mcp-remote": "0.21.4",
   "go:github.com/ollama/ollama": "v0.40.26",
   "go:github.com/modelcontextprotocol/go-sdk": "v1.9.1"
  }
