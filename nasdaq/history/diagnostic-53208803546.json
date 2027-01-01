@@ -1,0 +1,172 @@
+{
+ "schema": "a7-nasdaq-diagnostic-v1",
+ "status": "PARTIAL",
+ "at_utc": "2027-01-01T22:23:20Z",
+ "run_url": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53208803546",
+ "rows_total_ok_days": 5,
+ "calendar": {
+  "schema": "a7-nasdaq-earnings-v1",
+  "board": {
+   "want": "#1205",
+   "offer": "#1231",
+   "accepted": "#1260"
+  },
+  "source": "https://scanner.tradingview.com/america/scan",
+  "window": "next 2 days (today + tomorrow, America/New_York)",
+  "dates": [
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "fetched_at_utc": "2027-01-01T22:23:20Z",
+  "fetched_at_pt": "2027-01-01 14:23 PST",
+  "days_ok": "1/2",
+  "status": "PARTIAL",
+  "rows_total_ok_days": 5,
+  "days": [
+   {
+    "date": "2027-01-01",
+    "status": "OK",
+    "count": 5,
+    "rows": [
+     {
+      "symbol": "CHRN",
+      "name": "ChronoScale Holdings Corporation",
+      "time": "NOT_FOUND",
+      "marketCap": 976061599,
+      "fiscalQuarterEnding": "NOT_FOUND",
+      "epsForecast": -0.116667,
+      "noOfEsts": "NOT_FOUND",
+      "lastYearEPS": "NOT_FOUND",
+      "lastYearRptDt": "NOT_FOUND",
+      "exchange": "NASDAQ",
+      "date": "2027-01-01",
+      "source_role": "alternative",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com/markets/stocks-usa/earnings/",
+      "provider_timestamp_utc": "2027-01-01T12:00:00Z",
+      "provider_field": "earnings_release_next_date",
+      "date_confirmation": "provider-reported; not independently confirmed"
+     },
+     {
+      "symbol": "HURC",
+      "name": "Hurco Companies, Inc.",
+      "time": "NOT_FOUND",
+      "marketCap": 121884372,
+      "fiscalQuarterEnding": "NOT_FOUND",
+      "epsForecast": "NOT_FOUND",
+      "noOfEsts": "NOT_FOUND",
+      "lastYearEPS": "NOT_FOUND",
+      "lastYearRptDt": "NOT_FOUND",
+      "exchange": "NASDAQ",
+      "date": "2027-01-01",
+      "source_role": "alternative",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com/markets/stocks-usa/earnings/",
+      "provider_timestamp_utc": "2027-01-01T12:00:00Z",
+      "provider_field": "earnings_release_next_date",
+      "date_confirmation": "provider-reported; not independently confirmed"
+     },
+     {
+      "symbol": "ENGN",
+      "name": "enGene Therapeutics Inc.",
+      "time": "NOT_FOUND",
+      "marketCap": 120629358,
+      "fiscalQuarterEnding": "NOT_FOUND",
+      "epsForecast": -0.486917,
+      "noOfEsts": "NOT_FOUND",
+      "lastYearEPS": "NOT_FOUND",
+      "lastYearRptDt": "NOT_FOUND",
+      "exchange": "NASDAQ",
+      "date": "2027-01-01",
+      "source_role": "alternative",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com/markets/stocks-usa/earnings/",
+      "provider_timestamp_utc": "2027-01-01T12:00:00Z",
+      "provider_field": "earnings_release_next_date",
+      "date_confirmation": "provider-reported; not independently confirmed"
+     },
+     {
+      "symbol": "CGNSF",
+      "name": "Cognetivity Neurosciences Ltd.",
+      "time": "NOT_FOUND",
+      "marketCap": "NOT_FOUND",
+      "fiscalQuarterEnding": "NOT_FOUND",
+      "epsForecast": "NOT_FOUND",
+      "noOfEsts": "NOT_FOUND",
+      "lastYearEPS": "NOT_FOUND",
+      "lastYearRptDt": "NOT_FOUND",
+      "exchange": "OTC",
+      "date": "2027-01-01",
+      "source_role": "alternative",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com/markets/stocks-usa/earnings/",
+      "provider_timestamp_utc": "2027-01-01T12:00:00Z",
+      "provider_field": "earnings_release_next_date",
+      "date_confirmation": "provider-reported; not independently confirmed"
+     },
+     {
+      "symbol": "THCBF",
+      "name": "THC BioMed Intl Ltd.",
+      "time": "NOT_FOUND",
+      "marketCap": "NOT_FOUND",
+      "fiscalQuarterEnding": "NOT_FOUND",
+      "epsForecast": "NOT_FOUND",
+      "noOfEsts": "NOT_FOUND",
+      "lastYearEPS": "NOT_FOUND",
+      "lastYearRptDt": "NOT_FOUND",
+      "exchange": "OTC",
+      "date": "2027-01-01",
+      "source_role": "alternative",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com/markets/stocks-usa/earnings/",
+      "provider_timestamp_utc": "2027-01-01T12:00:00Z",
+      "provider_field": "earnings_release_next_date",
+      "date_confirmation": "provider-reported; not independently confirmed"
+     }
+    ],
+    "source": "https://scanner.tradingview.com/america/scan",
+    "source_name": "TradingView",
+    "source_role": "alternative",
+    "http_status": 200,
+    "primary_failure": {
+     "source": "https://api.nasdaq.com/api/calendar/earnings?date=YYYY-MM-DD",
+     "reason": "TimeoutError: The read operation timed out",
+     "http_status": "000",
+     "attempts": 1
+    }
+   },
+   {
+    "date": "2027-01-02",
+    "status": "NOT_FOUND",
+    "count": "NOT_FOUND",
+    "rows": [],
+    "source": "https://scanner.tradingview.com/america/scan",
+    "source_name": "TradingView",
+    "source_role": "alternative",
+    "http_status": 200,
+    "primary_failure": {
+     "source": "https://api.nasdaq.com/api/calendar/earnings?date=YYYY-MM-DD",
+     "reason": "not retried after Nasdaq failed earlier in this run: TimeoutError: The read operation timed out",
+     "http_status": "NOT_FOUND",
+     "attempts": 0
+    },
+    "reason": "Alternative source TradingView returned no entries; Nasdaq data unavailable"
+   }
+  ],
+  "run_url": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53208803546",
+  "model_calls": 0,
+  "fallback_used": true,
+  "source_name": "TradingView",
+  "sources": [
+   "https://scanner.tradingview.com/america/scan"
+  ],
+  "alternative_source": {
+   "name": "TradingView",
+   "role": "alternative",
+   "url": "https://scanner.tradingview.com/america/scan",
+   "note": "Alternative source, not Nasdaq data; coverage differs."
+  },
+  "coverage_note": "Alternative source: TradingView covers US stocks returned by its public screener, including OTC listings. Dates are provider-reported and may be estimates or differ from company announcements. Fields unavailable from TradingView are NOT_FOUND."
+ },
+ "reason": "Earnings calendar fetch incomplete or publication failed"
+}
