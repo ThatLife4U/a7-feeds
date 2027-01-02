@@ -1,4 +1,4 @@
-# a7-feeds digest 2027-01-02T08:57:47Z
+# a7-feeds digest 2027-01-02T16:05:32Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2027-01-01T19:00:28Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2027-01-01T19:00:24Z |
 | hn | 6h | ok | 22 | 26 | 11 | 2027-01-02T06:42:19Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2027-01-02T08:57:47Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2027-01-02T08:57:47Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2027-01-02T08:57:47Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-02T08:57:47Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2027-01-02T16:05:32Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 3 | 2027-01-02T16:05:32Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2027-01-02T16:05:32Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-02T16:05:32Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2027-01-02T06:42:21Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2027-01-01T18:59:54Z |
 | lmarena_extra | daily | ok | 615 | 615 | 0 | 2027-01-01T19:00:29Z |
@@ -69,8 +69,9 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51152617", "points": 52, "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work"}
 - {"kind": "new", "key": "51155017", "points": 37, "title": "Gemini 4 Neon is in a sustained nerf"}
 ### hourly_github_trending
-- {"kind": "new", "key": "achimala/superdream", "title": "An iOS emulator that gives classic games modern graphics."}
-- {"kind": "new", "key": "koalabrezo/ValEngine", "title": "Free, open-source, fan-made VALORANT trainer with its own engine."}
+- {"kind": "new", "key": "indahcajames65/wan-video-cost-comparison", "title": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per us"}
+- {"kind": "new", "key": "chayanforyou/OpenScanner", "title": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account"}
+- {"kind": "new", "key": "adramelech-labs/not-just-x", "title": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad"}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title": "Dedicated cryptanalysis safeguards for Gemini", "lab": "deepmind"}
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}

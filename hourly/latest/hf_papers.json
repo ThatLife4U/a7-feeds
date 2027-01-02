@@ -1,7 +1,7 @@
 {
   "source": "hf_papers",
-  "fetched_at_pt": "2027-01-02 00:57:43 PT",
-  "fetched_at_utc": "2027-01-02T08:57:43Z",
+  "fetched_at_pt": "2027-01-02 08:05:26 PT",
+  "fetched_at_utc": "2027-01-02T16:05:26Z",
   "url": "https://huggingface.co/api/daily_papers",
   "http_status": 200,
   "n_items": 50,
@@ -10,7 +10,7 @@
       "id": "2612.36489",
       "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 0,
+      "upvotes": 1,
       "submitted_by": "goldlen",
       "url": "https://huggingface.co/papers/2612.36489"
     },
@@ -26,7 +26,7 @@
       "id": "2612.41929",
       "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
       "published_at": "2026-12-24T19:00:00.000Z",
-      "upvotes": 0,
+      "upvotes": 2,
       "submitted_by": "CCSunrain",
       "url": "https://huggingface.co/papers/2612.41929"
     },
@@ -42,7 +42,7 @@
       "id": "2612.49973",
       "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
       "published_at": "2026-12-30T19:00:00.000Z",
-      "upvotes": 28,
+      "upvotes": 30,
       "submitted_by": "yilunzhao",
       "url": "https://huggingface.co/papers/2612.49973"
     },
@@ -50,7 +50,7 @@
       "id": "2612.39189",
       "title": "MetaEnv: Learning to Build an Agent-Native World",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 47,
+      "upvotes": 52,
       "submitted_by": "Violet24K",
       "url": "https://huggingface.co/papers/2612.39189"
     },
@@ -58,7 +58,7 @@
       "id": "2612.48539",
       "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 37,
+      "upvotes": 45,
       "submitted_by": "nightgoodl",
       "url": "https://huggingface.co/papers/2612.48539"
     },
@@ -74,7 +74,7 @@
       "id": "2612.49350",
       "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "Yiming-M",
       "url": "https://huggingface.co/papers/2612.49350"
     },
@@ -82,7 +82,7 @@
       "id": "2612.49429",
       "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "datatab",
       "url": "https://huggingface.co/papers/2612.49429"
     },
@@ -98,7 +98,7 @@
       "id": "2612.47860",
       "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "YanJiangJerry",
       "url": "https://huggingface.co/papers/2612.47860"
     },
@@ -114,7 +114,7 @@
       "id": "2612.47348",
       "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 4,
       "submitted_by": "chenyuen0103",
       "url": "https://huggingface.co/papers/2612.47348"
     },
@@ -130,7 +130,7 @@
       "id": "2612.51192",
       "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
       "published_at": "2026-12-30T19:00:00.000Z",
-      "upvotes": 38,
+      "upvotes": 43,
       "submitted_by": "RunpeiDong",
       "url": "https://huggingface.co/papers/2612.51192"
     },
@@ -138,7 +138,7 @@
       "id": "2612.47935",
       "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 13,
+      "upvotes": 15,
       "submitted_by": "Afeng-x",
       "url": "https://huggingface.co/papers/2612.47935"
     },
@@ -154,7 +154,7 @@
       "id": "2612.44359",
       "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 25,
+      "upvotes": 27,
       "submitted_by": "RAGLAB",
       "url": "https://huggingface.co/papers/2612.44359"
     },
@@ -162,7 +162,7 @@
       "id": "2612.43762",
       "title": "In Search of Lost Consistency in Dataset Distillation",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "Liu-Hy",
       "url": "https://huggingface.co/papers/2612.43762"
     },
@@ -170,7 +170,7 @@
       "id": "2612.48314",
       "title": "Compiling Omni-Modality via Unified Programmatic Representation",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "yanlinli",
       "url": "https://huggingface.co/papers/2612.48314"
     },
@@ -218,7 +218,7 @@
       "id": "2612.49042",
       "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "ZihanChen",
       "url": "https://huggingface.co/papers/2612.49042"
     },
@@ -242,7 +242,7 @@
       "id": "2612.46643",
       "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 2,
+      "upvotes": 3,
       "submitted_by": "zylin",
       "url": "https://huggingface.co/papers/2612.46643"
     },
@@ -250,7 +250,7 @@
       "id": "2612.41457",
       "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
       "published_at": "2026-12-23T19:00:00.000Z",
-      "upvotes": 4,
+      "upvotes": 5,
       "submitted_by": "ChocoWu",
       "url": "https://huggingface.co/papers/2612.41457"
     },
@@ -274,7 +274,7 @@
       "id": "2611.02440",
       "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
       "published_at": "2026-12-25T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "Great-Luso",
       "url": "https://huggingface.co/papers/2611.02440"
     },
@@ -282,7 +282,7 @@
       "id": "2612.47699",
       "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "DIYIN",
       "url": "https://huggingface.co/papers/2612.47699"
     },
@@ -290,7 +290,7 @@
       "id": "2612.39124",
       "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
       "published_at": "2026-12-22T19:00:00.000Z",
-      "upvotes": 8,
+      "upvotes": 9,
       "submitted_by": "DIYIN",
       "url": "https://huggingface.co/papers/2612.39124"
     },
@@ -298,7 +298,7 @@
       "id": "2612.46094",
       "title": "Weight-Space Programming as Compilation",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 5,
+      "upvotes": 6,
       "submitted_by": "ahmedehabb",
       "url": "https://huggingface.co/papers/2612.46094"
     },
@@ -306,7 +306,7 @@
       "id": "2612.46057",
       "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
       "published_at": "2026-12-28T19:00:00.000Z",
-      "upvotes": 9,
+      "upvotes": 10,
       "submitted_by": "nn-wang",
       "url": "https://huggingface.co/papers/2612.46057"
     },
@@ -322,7 +322,7 @@
       "id": "2612.47778",
       "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "summerjinwoo",
       "url": "https://huggingface.co/papers/2612.47778"
     },
@@ -346,7 +346,7 @@
       "id": "2612.36549",
       "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
       "published_at": "2026-12-21T19:00:00.000Z",
-      "upvotes": 3,
+      "upvotes": 4,
       "submitted_by": "alex-weers",
       "url": "https://huggingface.co/papers/2612.36549"
     },
@@ -354,7 +354,7 @@
       "id": "2612.44926",
       "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
       "published_at": "2026-12-27T19:00:00.000Z",
-      "upvotes": 1,
+      "upvotes": 2,
       "submitted_by": "wrchen530",
       "url": "https://huggingface.co/papers/2612.44926"
     },
@@ -362,7 +362,7 @@
       "id": "2612.48479",
       "title": "R-DiT: Recursive Diffusion Transformers",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 28,
+      "upvotes": 29,
       "submitted_by": "cossmoss",
       "url": "https://huggingface.co/papers/2612.48479"
     },
@@ -370,7 +370,7 @@
       "id": "2612.48633",
       "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 46,
+      "upvotes": 47,
       "submitted_by": "zhixiangwei",
       "url": "https://huggingface.co/papers/2612.48633"
     },
@@ -378,7 +378,7 @@
       "id": "2612.48898",
       "title": "PAMPA: Photos And Multilingual Polygon Annotations",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 7,
+      "upvotes": 8,
       "submitted_by": "NoeFlandre",
       "url": "https://huggingface.co/papers/2612.48898"
     },
@@ -394,7 +394,7 @@
       "id": "2612.48821",
       "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
       "published_at": "2026-12-29T19:00:00.000Z",
-      "upvotes": 103,
+      "upvotes": 122,
       "submitted_by": "Gnonymous",
       "url": "https://huggingface.co/papers/2612.48821"
     },

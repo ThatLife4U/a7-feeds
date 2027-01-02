@@ -6,25 +6,30 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 2,
+ "n_changes": 3,
  "changes": [
   {
    "kind": "new",
-   "key": "achimala/superdream",
-   "title": "An iOS emulator that gives classic games modern graphics."
+   "key": "indahcajames65/wan-video-cost-comparison",
+   "title": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per us"
   },
   {
    "kind": "new",
-   "key": "koalabrezo/ValEngine",
-   "title": "Free, open-source, fan-made VALORANT trainer with its own engine."
+   "key": "chayanforyou/OpenScanner",
+   "title": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account"
+  },
+  {
+   "kind": "new",
+   "key": "adramelech-labs/not-just-x",
+   "title": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad"
   }
  ],
  "extra": {
-  "n_new": 2,
-  "rolling_72h": 48
+  "n_new": 3,
+  "rolling_72h": 50
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2027-01-02T08:57:47Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53275229986"
+ "at_utc": "2027-01-02T16:05:32Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53321939677"
 }

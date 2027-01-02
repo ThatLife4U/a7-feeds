@@ -112,7 +112,7 @@
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 38
+        "upvotes": 43
       },
       {
         "id": "2612.48633",
@@ -122,7 +122,7 @@
         "terms": [
           "tool_use:computer use"
         ],
-        "upvotes": 46
+        "upvotes": 47
       },
       {
         "id": "2612.48799",
@@ -158,7 +158,7 @@
         "url": "https://huggingface.co/papers/2611.02440",
         "score": 0.0,
         "terms": [],
-        "upvotes": 5
+        "upvotes": 6
       },
       {
         "id": "2612.29415",
@@ -202,27 +202,27 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2181
+        "stars": 2189
       },
       {
         "id": "anomalyco/bleed",
         "title": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
         "url": "https://github.com/anomalyco/bleed",
-        "score": 2.01,
+        "score": 2.024,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2318
+        "stars": 2591
       },
       {
         "id": "Accio-org/SkyCUA",
         "title": "\u26a1 SkyCUA | Real-time computer use \u2014 act fast, think when needed.",
         "url": "https://github.com/Accio-org/SkyCUA",
-        "score": 1.772,
+        "score": 1.793,
         "terms": [
           "tool_use:computer use"
         ],
-        "stars": 1341
+        "stars": 1580
       },
       {
         "id": "34306/jinsb",
@@ -230,7 +230,7 @@
         "url": "https://github.com/34306/jinsb",
         "score": 0.0,
         "terms": [],
-        "stars": 1441
+        "stars": 1566
       },
       {
         "id": "AffPapa/Kaban",
@@ -238,7 +238,7 @@
         "url": "https://github.com/AffPapa/Kaban",
         "score": 0.0,
         "terms": [],
-        "stars": 1288
+        "stars": 1339
       },
       {
         "id": "Dafenxz0/blooddesk",
@@ -246,7 +246,7 @@
         "url": "https://github.com/Dafenxz0/blooddesk",
         "score": 0.0,
         "terms": [],
-        "stars": 1197
+        "stars": 1289
       },
       {
         "id": "DeadInternetStudios/wet-pixels",
@@ -254,7 +254,7 @@
         "url": "https://github.com/DeadInternetStudios/wet-pixels",
         "score": 0.0,
         "terms": [],
-        "stars": 5638
+        "stars": 5986
       },
       {
         "id": "EddizEge/nobody",
@@ -262,7 +262,7 @@
         "url": "https://github.com/EddizEge/nobody",
         "score": 0.0,
         "terms": [],
-        "stars": 1313
+        "stars": 1326
       },
       {
         "id": "Momentumicompact/Lossless-Scaling-Desktop",
@@ -270,7 +270,7 @@
         "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
         "score": 0.0,
         "terms": [],
-        "stars": 1150
+        "stars": 1520
       },
       {
         "id": "NarYuki/Droidmony",
@@ -278,7 +278,7 @@
         "url": "https://github.com/NarYuki/Droidmony",
         "score": 0.0,
         "terms": [],
-        "stars": 3730
+        "stars": 3852
       }
     ]
   },
