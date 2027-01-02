@@ -2,82 +2,82 @@
  "source": "hn",
  "cadence": "6h",
  "status": "ok",
- "n": 26,
- "prev_n": 31,
+ "n": 22,
+ "prev_n": 26,
  "error": null,
  "first_run": false,
  "n_changes": 11,
  "changes": [
   {
    "kind": "new",
-   "key": "51143884",
-   "points": 965,
-   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
+   "key": "51147014",
+   "points": 456,
+   "title": "Ask HN: What tools are you using to avoid AI lock in?"
   },
   {
    "kind": "new",
-   "key": "51145835",
-   "points": 390,
-   "title": "Tell HN: You can't ever change your Anthropic email"
+   "key": "51152038",
+   "points": 199,
+   "title": "Detecting speech without AI in just 18 KiB of C"
   },
   {
    "kind": "new",
-   "key": "51147543",
-   "points": 367,
-   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)"
+   "key": "51154827",
+   "points": 166,
+   "title": "2026 in LLMs: The year of tools in a loop"
   },
   {
    "kind": "new",
-   "key": "51146328",
-   "points": 190,
-   "title": "Ask HN: What career will you switch to when AI replaces developers?"
+   "key": "51152617",
+   "points": 52,
+   "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work"
   },
   {
    "kind": "new",
-   "key": "51147905",
-   "points": 187,
-   "title": "The frustrations of Show HN in the AI age"
+   "key": "51155017",
+   "points": 37,
+   "title": "Gemini 4 Neon is in a sustained nerf"
   },
   {
    "kind": "new",
-   "key": "51148557",
-   "points": 140,
-   "title": "Newer Claude seems more willing to implement user tracking"
+   "key": "51153304",
+   "points": 36,
+   "title": "Claude fraud modules use prompt injection to deter agents from doing writeups"
   },
   {
    "kind": "new",
-   "key": "51149357",
-   "points": 108,
-   "title": "SpaceX takes ownership of all inputs to Grok"
-  },
-  {
-   "kind": "new",
-   "key": "51148392",
-   "points": 68,
-   "title": "Crusader Kings III and AI Use"
-  },
-  {
-   "kind": "new",
-   "key": "51143717",
-   "points": 42,
-   "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm"
-  },
-  {
-   "kind": "new",
-   "key": "51148096",
+   "key": "51154938",
    "points": 33,
-   "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default"
+   "title": "AI Has Dehumanized Me"
   },
   {
    "kind": "new",
-   "key": "51149095",
-   "points": 29,
-   "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party"
+   "key": "51153982",
+   "points": 26,
+   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting"
+  },
+  {
+   "kind": "new",
+   "key": "51152869",
+   "points": 26,
+   "title": "Grok 5 has more horrendous terms than Anthropic"
+  },
+  {
+   "kind": "new",
+   "key": "51153249",
+   "points": 23,
+   "title": "Porkbun's AI-generated blog post shilling for .web"
+  },
+  {
+   "kind": "new",
+   "key": "51146685",
+   "points": 18,
+   "title": "Agents Don't Hallucinate"
   }
  ],
  "extra": {},
  "regressed": false,
- "secs": 0.3,
- "at_utc": "2027-01-01T19:59:09Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53191563775"
+ "secs": 0.5,
+ "at_utc": "2027-01-02T06:42:19Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53261590221"
 }

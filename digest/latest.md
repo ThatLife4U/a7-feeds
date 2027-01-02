@@ -1,4 +1,4 @@
-# a7-feeds digest 2027-01-02T01:54:06Z
+# a7-feeds digest 2027-01-02T06:42:21Z
 
 Sources ok: 27/27
 
@@ -12,15 +12,15 @@ Sources ok: 27/27
 | hf_daily_papers | daily | ok | 100 | 100 | 18 | 2027-01-01T19:00:25Z |
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2027-01-01T19:00:28Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2027-01-01T19:00:24Z |
-| hn | 6h | ok | 26 | 31 | 11 | 2027-01-01T19:59:09Z |
+| hn | 6h | ok | 22 | 26 | 11 | 2027-01-02T06:42:19Z |
 | hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2027-01-02T01:54:06Z |
 | hourly_github_trending | hourly | ok | 25 | 25 | 7 | 2027-01-02T01:54:06Z |
 | hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2027-01-02T01:54:06Z |
 | hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-02T01:54:06Z |
-| lab_blogs | 6h | ok | 60 | 60 | 0 | 2027-01-01T19:59:10Z |
+| lab_blogs | 6h | ok | 75 | 60 | 15 | 2027-01-02T06:42:21Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2027-01-01T18:59:54Z |
 | lmarena_extra | daily | ok | 615 | 615 | 0 | 2027-01-01T19:00:29Z |
-| lobsters | 6h | ok | 52 | 51 | 2 | 2027-01-01T19:59:09Z |
+| lobsters | 6h | ok | 52 | 52 | 1 | 2027-01-02T06:42:20Z |
 | npm | daily | ok | 14 | 14 | 2 | 2027-01-01T19:00:28Z |
 | openreview | weekly | ok | 300 | 300 | 3 | 2026-12-28T23:00:56Z |
 | openrouter | daily | ok | 490 | 489 | 15 | 2027-01-01T18:59:54Z |
@@ -63,11 +63,11 @@ Sources ok: 27/27
 - {"kind": "new", "key": "models|pewdsiepie/Ajax-9B-GGUF", "pos": 25}
 - {"kind": "new", "key": "datasets|nvidia/USDCraft-Daily-10K", "pos": 54}
 ### hn
-- {"kind": "new", "key": "51143884", "points": 965, "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"}
-- {"kind": "new", "key": "51145835", "points": 390, "title": "Tell HN: You can't ever change your Anthropic email"}
-- {"kind": "new", "key": "51147543", "points": 367, "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)"}
-- {"kind": "new", "key": "51146328", "points": 190, "title": "Ask HN: What career will you switch to when AI replaces developers?"}
-- {"kind": "new", "key": "51147905", "points": 187, "title": "The frustrations of Show HN in the AI age"}
+- {"kind": "new", "key": "51147014", "points": 456, "title": "Ask HN: What tools are you using to avoid AI lock in?"}
+- {"kind": "new", "key": "51152038", "points": 199, "title": "Detecting speech without AI in just 18 KiB of C"}
+- {"kind": "new", "key": "51154827", "points": 166, "title": "2026 in LLMs: The year of tools in a loop"}
+- {"kind": "new", "key": "51152617", "points": 52, "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work"}
+- {"kind": "new", "key": "51155017", "points": 37, "title": "Gemini 4 Neon is in a sustained nerf"}
 ### hourly_github_trending
 - {"kind": "new", "key": "yasirnoori/unslop-dashboard", "title": "A Claude skill that turns a vibecoded dashboard into one that looks designed."}
 - {"kind": "new", "key": "Momentumicompact/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
@@ -79,9 +79,14 @@ Sources ok: 27/27
 - {"kind": "new", "key": "2612.49288", "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models"}
 - {"kind": "new", "key": "2612.41929", "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting"}
 - {"kind": "new", "key": "2612.48018", "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"}
+### lab_blogs
+- {"kind": "new", "key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title": "Dedicated cryptanalysis safeguards for Gemini", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/", "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1", "lab": "dee
+- {"kind": "new", "key": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/", "title": "Advancing frontier cyber defense with Gemini Titanium", "lab": "deepmind"}
+- {"kind": "new", "key": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/", "title": "Lyria 4: Evolving music generation into co-production", "lab": "deepmind"}
 ### lobsters
-- {"kind": "new", "key": "uhjlwk", "score": 3}
-- {"kind": "new", "key": "gmvfn9", "score": 10}
+- {"kind": "new", "key": "y8xygr", "score": 68}
 ### npm
 - {"kind": "moved", "key": "mcp-remote", "from": "0.21.2", "to": "0.21.4"}
 - {"kind": "moved", "key": "fastmcp", "from": "4.33.2", "to": "4.33.3"}
