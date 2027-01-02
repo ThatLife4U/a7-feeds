@@ -6,50 +6,25 @@
  "prev_n": 25,
  "error": null,
  "first_run": false,
- "n_changes": 7,
+ "n_changes": 2,
  "changes": [
   {
    "kind": "new",
-   "key": "yasirnoori/unslop-dashboard",
-   "title": "A Claude skill that turns a vibecoded dashboard into one that looks designed."
+   "key": "achimala/superdream",
+   "title": "An iOS emulator that gives classic games modern graphics."
   },
   {
    "kind": "new",
-   "key": "Momentumicompact/Lossless-Scaling-Desktop",
-   "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "
-  },
-  {
-   "kind": "new",
-   "key": "Dafenxz0/blooddesk",
-   "title": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr s"
-  },
-  {
-   "kind": "new",
-   "key": "Accio-org/SkyCUA",
-   "title": "⚡ SkyCUA | Real-time computer use — act fast, think when needed."
-  },
-  {
-   "kind": "new",
-   "key": "iagoesteevezz/toysRust",
-   "title": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process."
-  },
-  {
-   "kind": "new",
-   "key": "stlin256/paper-broadside",
-   "title": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry"
-  },
-  {
-   "kind": "new",
-   "key": "destacalestari56/wan-motion-review",
-   "title": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/"
+   "key": "koalabrezo/ValEngine",
+   "title": "Free, open-source, fan-made VALORANT trainer with its own engine."
   }
  ],
  "extra": {
-  "n_new": 7,
-  "rolling_72h": 47
+  "n_new": 2,
+  "rolling_72h": 48
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2027-01-02T01:54:06Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53232253716"
+ "at_utc": "2027-01-02T08:57:47Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53275229986"
 }

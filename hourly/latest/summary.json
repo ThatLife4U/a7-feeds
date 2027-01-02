@@ -1,7 +1,7 @@
 {
   "kind": "hourly-feeds",
-  "fetched_at_pt": "2027-01-01 17:54:02 PT",
-  "fetched_at_utc": "2027-01-02T01:54:02Z",
+  "fetched_at_pt": "2027-01-02 00:57:44 PT",
+  "fetched_at_utc": "2027-01-02T08:57:44Z",
   "feeds": [
     {
       "source": "arxiv",
@@ -139,7 +139,7 @@
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 34
+        "upvotes": 38
       },
       {
         "id": "2612.48633",
@@ -165,11 +165,11 @@
         "id": "2612.48018",
         "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
         "url": "https://huggingface.co/papers/2612.48018",
-        "score": 1.333,
+        "score": 1.383,
         "terms": [
           "memory:retrieval"
         ],
-        "upvotes": 0
+        "upvotes": 1
       },
       {
         "id": "2609.37656",
@@ -177,7 +177,7 @@
         "url": "https://huggingface.co/papers/2609.37656",
         "score": 0.0,
         "terms": [],
-        "upvotes": 2
+        "upvotes": 3
       },
       {
         "id": "2611.02440",
@@ -225,31 +225,31 @@
         "id": "andrew-babo/gflow4ai",
         "title": "GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
         "url": "https://github.com/andrew-babo/gflow4ai",
-        "score": 4.001,
+        "score": 4.002,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2176
+        "stars": 2181
       },
       {
         "id": "anomalyco/bleed",
         "title": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
         "url": "https://github.com/anomalyco/bleed",
-        "score": 1.998,
+        "score": 2.01,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2119
+        "stars": 2318
       },
       {
         "id": "Accio-org/SkyCUA",
         "title": "\u26a1 SkyCUA | Real-time computer use \u2014 act fast, think when needed.",
         "url": "https://github.com/Accio-org/SkyCUA",
-        "score": 1.746,
+        "score": 1.772,
         "terms": [
           "tool_use:computer use"
         ],
-        "stars": 1103
+        "stars": 1341
       },
       {
         "id": "34306/jinsb",
@@ -257,7 +257,7 @@
         "url": "https://github.com/34306/jinsb",
         "score": 0.0,
         "terms": [],
-        "stars": 1304
+        "stars": 1441
       },
       {
         "id": "AffPapa/Kaban",
@@ -265,7 +265,7 @@
         "url": "https://github.com/AffPapa/Kaban",
         "score": 0.0,
         "terms": [],
-        "stars": 1244
+        "stars": 1288
       },
       {
         "id": "Dafenxz0/blooddesk",
@@ -273,7 +273,7 @@
         "url": "https://github.com/Dafenxz0/blooddesk",
         "score": 0.0,
         "terms": [],
-        "stars": 1131
+        "stars": 1197
       },
       {
         "id": "DeadInternetStudios/wet-pixels",
@@ -281,7 +281,7 @@
         "url": "https://github.com/DeadInternetStudios/wet-pixels",
         "score": 0.0,
         "terms": [],
-        "stars": 5319
+        "stars": 5638
       },
       {
         "id": "EddizEge/nobody",
@@ -289,7 +289,7 @@
         "url": "https://github.com/EddizEge/nobody",
         "score": 0.0,
         "terms": [],
-        "stars": 1303
+        "stars": 1313
       },
       {
         "id": "Momentumicompact/Lossless-Scaling-Desktop",
@@ -305,7 +305,7 @@
         "url": "https://github.com/NarYuki/Droidmony",
         "score": 0.0,
         "terms": [],
-        "stars": 3645
+        "stars": 3730
       }
     ]
   },

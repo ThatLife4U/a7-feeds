@@ -6,35 +6,14 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 4,
- "changes": [
-  {
-   "kind": "new",
-   "key": "2612.36489",
-   "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations"
-  },
-  {
-   "kind": "new",
-   "key": "2612.49288",
-   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models"
-  },
-  {
-   "kind": "new",
-   "key": "2612.41929",
-   "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting"
-  },
-  {
-   "kind": "new",
-   "key": "2612.48018",
-   "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"
-  }
- ],
+ "n_changes": 0,
+ "changes": [],
  "extra": {
-  "n_new": 4,
-  "rolling_72h": 153
+  "n_new": 0,
+  "rolling_72h": 129
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2027-01-02T01:54:06Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53232253716"
+ "at_utc": "2027-01-02T08:57:47Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53275229986"
 }

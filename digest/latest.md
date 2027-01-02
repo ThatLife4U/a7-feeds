@@ -1,4 +1,4 @@
-# a7-feeds digest 2027-01-02T06:42:21Z
+# a7-feeds digest 2027-01-02T08:57:47Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2027-01-01T19:00:28Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2027-01-01T19:00:24Z |
 | hn | 6h | ok | 22 | 26 | 11 | 2027-01-02T06:42:19Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2027-01-02T01:54:06Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 7 | 2027-01-02T01:54:06Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2027-01-02T01:54:06Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-02T01:54:06Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2027-01-02T08:57:47Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2027-01-02T08:57:47Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 0 | 2027-01-02T08:57:47Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-02T08:57:47Z |
 | lab_blogs | 6h | ok | 75 | 60 | 15 | 2027-01-02T06:42:21Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2027-01-01T18:59:54Z |
 | lmarena_extra | daily | ok | 615 | 615 | 0 | 2027-01-01T19:00:29Z |
@@ -69,16 +69,8 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51152617", "points": 52, "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work"}
 - {"kind": "new", "key": "51155017", "points": 37, "title": "Gemini 4 Neon is in a sustained nerf"}
 ### hourly_github_trending
-- {"kind": "new", "key": "yasirnoori/unslop-dashboard", "title": "A Claude skill that turns a vibecoded dashboard into one that looks designed."}
-- {"kind": "new", "key": "Momentumicompact/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
-- {"kind": "new", "key": "Dafenxz0/blooddesk", "title": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr s"}
-- {"kind": "new", "key": "Accio-org/SkyCUA", "title": "⚡ SkyCUA | Real-time computer use — act fast, think when needed."}
-- {"kind": "new", "key": "iagoesteevezz/toysRust", "title": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process."}
-### hourly_hf_papers
-- {"kind": "new", "key": "2612.36489", "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations"}
-- {"kind": "new", "key": "2612.49288", "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models"}
-- {"kind": "new", "key": "2612.41929", "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting"}
-- {"kind": "new", "key": "2612.48018", "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"}
+- {"kind": "new", "key": "achimala/superdream", "title": "An iOS emulator that gives classic games modern graphics."}
+- {"kind": "new", "key": "koalabrezo/ValEngine", "title": "Free, open-source, fan-made VALORANT trainer with its own engine."}
 ### lab_blogs
 - {"kind": "new", "key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/", "title": "Dedicated cryptanalysis safeguards for Gemini", "lab": "deepmind"}
 - {"kind": "new", "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "title": "Bringing real-time security oversight to AI agents", "lab": "deepmind"}
