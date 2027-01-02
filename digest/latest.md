@@ -1,4 +1,4 @@
-# a7-feeds digest 2027-01-01T20:45:44Z
+# a7-feeds digest 2027-01-02T01:54:06Z
 
 Sources ok: 27/27
 
@@ -13,10 +13,10 @@ Sources ok: 27/27
 | hf_lab_models | daily | ok | 122 | 122 | 0 | 2027-01-01T19:00:28Z |
 | hf_trending | daily | ok | 90 | 90 | 12 | 2027-01-01T19:00:24Z |
 | hn | 6h | ok | 26 | 31 | 11 | 2027-01-01T19:59:09Z |
-| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2027-01-01T20:45:44Z |
-| hourly_github_trending | hourly | ok | 25 | 25 | 2 | 2027-01-01T20:45:44Z |
-| hourly_hf_papers | hourly | ok | 50 | 50 | 5 | 2027-01-01T20:45:44Z |
-| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-01T20:45:44Z |
+| hourly_arxiv | hourly | ok | 40 | 40 | 0 | 2027-01-02T01:54:06Z |
+| hourly_github_trending | hourly | ok | 25 | 25 | 7 | 2027-01-02T01:54:06Z |
+| hourly_hf_papers | hourly | ok | 50 | 50 | 4 | 2027-01-02T01:54:06Z |
+| hourly_security_watch | hourly | ok | 0 | 0 | 0 | 2027-01-02T01:54:06Z |
 | lab_blogs | 6h | ok | 60 | 60 | 0 | 2027-01-01T19:59:10Z |
 | lmarena | daily | ok | 427 | 427 | 0 | 2027-01-01T18:59:54Z |
 | lmarena_extra | daily | ok | 615 | 615 | 0 | 2027-01-01T19:00:29Z |
@@ -69,14 +69,16 @@ Sources ok: 27/27
 - {"kind": "new", "key": "51146328", "points": 190, "title": "Ask HN: What career will you switch to when AI replaces developers?"}
 - {"kind": "new", "key": "51147905", "points": 187, "title": "The frustrations of Show HN in the AI age"}
 ### hourly_github_trending
-- {"kind": "new", "key": "34306/jinsb", "title": "a random injection tool for sb and apps"}
-- {"kind": "new", "key": "SenmuuuuW/dsh-Grind", "title": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。"}
+- {"kind": "new", "key": "yasirnoori/unslop-dashboard", "title": "A Claude skill that turns a vibecoded dashboard into one that looks designed."}
+- {"kind": "new", "key": "Momentumicompact/Lossless-Scaling-Desktop", "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms "}
+- {"kind": "new", "key": "Dafenxz0/blooddesk", "title": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr s"}
+- {"kind": "new", "key": "Accio-org/SkyCUA", "title": "⚡ SkyCUA | Real-time computer use — act fast, think when needed."}
+- {"kind": "new", "key": "iagoesteevezz/toysRust", "title": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process."}
 ### hourly_hf_papers
-- {"kind": "new", "key": "2612.49973", "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design"}
-- {"kind": "new", "key": "2612.39189", "title": "MetaEnv: Learning to Build an Agent-Native World"}
-- {"kind": "new", "key": "2612.48539", "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction"}
-- {"kind": "new", "key": "2612.51060", "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks"}
-- {"kind": "new", "key": "2612.49350", "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning"}
+- {"kind": "new", "key": "2612.36489", "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations"}
+- {"kind": "new", "key": "2612.49288", "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models"}
+- {"kind": "new", "key": "2612.41929", "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting"}
+- {"kind": "new", "key": "2612.48018", "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"}
 ### lobsters
 - {"kind": "new", "key": "uhjlwk", "score": 3}
 - {"kind": "new", "key": "gmvfn9", "score": 10}

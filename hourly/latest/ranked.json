@@ -112,7 +112,7 @@
         "terms": [
           "self_improvement:self-improv"
         ],
-        "upvotes": 30
+        "upvotes": 34
       },
       {
         "id": "2612.48633",
@@ -133,6 +133,16 @@
           "time_horizon:long-horizon"
         ],
         "upvotes": 7
+      },
+      {
+        "id": "2612.48018",
+        "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+        "url": "https://huggingface.co/papers/2612.48018",
+        "score": 1.333,
+        "terms": [
+          "memory:retrieval"
+        ],
+        "upvotes": 0
       },
       {
         "id": "2609.37656",
@@ -181,14 +191,6 @@
         "score": 0.0,
         "terms": [],
         "upvotes": 0
-      },
-      {
-        "id": "2612.36549",
-        "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
-        "url": "https://huggingface.co/papers/2612.36549",
-        "score": 0.0,
-        "terms": [],
-        "upvotes": 3
       }
     ],
     "github_trending": [
@@ -200,47 +202,27 @@
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 2172
-      },
-      {
-        "id": "context-dot-dev/blood-browser",
-        "title": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "url": "https://github.com/context-dot-dev/blood-browser",
-        "score": 3.14,
-        "terms": [
-          "mcp_security:mcp"
-        ],
-        "stars": 6295
-      },
-      {
-        "id": "SenmuuuuW/dsh-Grind",
-        "title": "DSH-Grind\uff1aDeepSeek Harness \u7684\u767d\u677f\u5bfc\u5e08\u3002\u6ca1\u61c2\u7684\u5730\u65b9\u5708\u4f4f\u5c31\u80fd\u95ee\uff0c\u542c\u5b8c\u6362\u4f60\u8bb2\u4e00\u904d\u3002",
-        "url": "https://github.com/SenmuuuuW/dsh-Grind",
-        "score": 2.929,
-        "terms": [
-          "harness:harness"
-        ],
-        "stars": 1253
+        "stars": 2176
       },
       {
         "id": "anomalyco/bleed",
         "title": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
         "url": "https://github.com/anomalyco/bleed",
-        "score": 1.99,
+        "score": 1.998,
         "terms": [
           "mcp_security:mcp"
         ],
-        "stars": 1988
+        "stars": 2119
       },
       {
-        "id": "AliSharjeell/BUADive",
-        "title": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-        "url": "https://github.com/AliSharjeell/BUADive",
-        "score": 1.798,
+        "id": "Accio-org/SkyCUA",
+        "title": "\u26a1 SkyCUA | Real-time computer use \u2014 act fast, think when needed.",
+        "url": "https://github.com/Accio-org/SkyCUA",
+        "score": 1.746,
         "terms": [
           "tool_use:computer use"
         ],
-        "stars": 1640
+        "stars": 1103
       },
       {
         "id": "34306/jinsb",
@@ -248,7 +230,7 @@
         "url": "https://github.com/34306/jinsb",
         "score": 0.0,
         "terms": [],
-        "stars": 1256
+        "stars": 1304
       },
       {
         "id": "AffPapa/Kaban",
@@ -256,7 +238,15 @@
         "url": "https://github.com/AffPapa/Kaban",
         "score": 0.0,
         "terms": [],
-        "stars": 1221
+        "stars": 1244
+      },
+      {
+        "id": "Dafenxz0/blooddesk",
+        "title": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.",
+        "url": "https://github.com/Dafenxz0/blooddesk",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1131
       },
       {
         "id": "DeadInternetStudios/wet-pixels",
@@ -264,7 +254,7 @@
         "url": "https://github.com/DeadInternetStudios/wet-pixels",
         "score": 0.0,
         "terms": [],
-        "stars": 5120
+        "stars": 5319
       },
       {
         "id": "EddizEge/nobody",
@@ -272,7 +262,15 @@
         "url": "https://github.com/EddizEge/nobody",
         "score": 0.0,
         "terms": [],
-        "stars": 1295
+        "stars": 1303
+      },
+      {
+        "id": "Momentumicompact/Lossless-Scaling-Desktop",
+        "title": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+        "score": 0.0,
+        "terms": [],
+        "stars": 1150
       },
       {
         "id": "NarYuki/Droidmony",
@@ -280,7 +278,7 @@
         "url": "https://github.com/NarYuki/Droidmony",
         "score": 0.0,
         "terms": [],
-        "stars": 3614
+        "stars": 3645
       }
     ]
   },
@@ -291,7 +289,7 @@
   },
   "n_nonzero": {
     "arxiv": 10,
-    "hf_papers": 3,
-    "github_trending": 5
+    "hf_papers": 4,
+    "github_trending": 3
   }
 }

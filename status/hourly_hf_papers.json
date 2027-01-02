@@ -6,40 +6,35 @@
  "prev_n": 50,
  "error": null,
  "first_run": false,
- "n_changes": 5,
+ "n_changes": 4,
  "changes": [
   {
    "kind": "new",
-   "key": "2612.49973",
-   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design"
+   "key": "2612.36489",
+   "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations"
   },
   {
    "kind": "new",
-   "key": "2612.39189",
-   "title": "MetaEnv: Learning to Build an Agent-Native World"
+   "key": "2612.49288",
+   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models"
   },
   {
    "kind": "new",
-   "key": "2612.48539",
-   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction"
+   "key": "2612.41929",
+   "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting"
   },
   {
    "kind": "new",
-   "key": "2612.51060",
-   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks"
-  },
-  {
-   "kind": "new",
-   "key": "2612.49350",
-   "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning"
+   "key": "2612.48018",
+   "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs"
   }
  ],
  "extra": {
-  "n_new": 5,
-  "rolling_72h": 162
+  "n_new": 4,
+  "rolling_72h": 153
  },
  "regressed": false,
  "secs": null,
- "at_utc": "2027-01-01T20:45:44Z",
- "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53197197181"
+ "at_utc": "2027-01-02T01:54:06Z",
+ "run": "https://github.com/ThatLife4U/a7-feeds/actions/runs/53232253716"
 }
